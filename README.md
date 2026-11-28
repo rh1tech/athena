@@ -12,16 +12,21 @@ is needed.
 | size | 33.3 M parameters stored, 11 M active per token; int4 weights (group 32, fp16 scales), int8 activations |
 | files | `ATHENA2.BIN` 3.6 MB (dense part, loaded into PSRAM) + `EXPERTS.BIN` 16.6 MB (into PSRAM as far as it fits, the rest into flash) |
 | tokenizer | SentencePiece BPE 4096, byte fallback, digits split; one per language |
-| boards | FRANK M2 (Murmulator 2.0 pinout); builds for the Waveshare RP2350-PiZero (Z0) and FRANK Next, not released yet |
+| boards | FRANK M2 (Murmulator 2.0 pinout), Waveshare RP2350-PiZero (Z0); FRANK Next builds from source |
 
 ## Quick start
 
 1. Download from the [latest release](https://github.com/rh1tech/athena/releases/latest):
-   - the firmware for FRANK M2: `m2_athena_1_00.uf2`, or `m2_athena-ru_1_00.uf2` with the boot log in Russian. After loading, the interface follows the model's language;
+   - the firmware for your board:
+     - `m2_athena_1_00.uf2` for FRANK M2;
+     - `z0_athena_1_00.uf2` for the RP2350-PiZero;
+     - the `-ru` images show the boot log in Russian. After loading, the interface follows the model's language;
    - one model pack: `athena-model-en_1_00.zip` (English) or `athena-model-ru_1_00.zip` (Russian).
 2. Unzip the model pack to the root of a FAT32 or exFAT microSD card. That gives `/athena/ATHENA2.BIN` and `/athena/EXPERTS.BIN`.
 3. Hold BOOTSEL, plug the board in, and copy the `.uf2` file onto the drive that appears.
-4. Connect HDMI, and a USB keyboard to the native USB port.
+4. Connect HDMI and a USB keyboard:
+   - on the M2, the keyboard goes into the native USB port;
+   - on the PiZero, it goes into the PIO-USB socket. The PiZero shows 16 colours, and its scanlines are off.
 5. On the first start, the experts that do not fit in PSRAM are written to flash. This takes about 3 minutes and happens only once per model.
 
 Keys:
@@ -50,7 +55,7 @@ Both models are int4 exports, scored by `train/eval.py`:
   - sums, numbers, letters: 99.0%;
   - "I don't know" for made-up names: 98.4%.
 
-On the board, the logits are bit-identical to the Mac runner `ref/athena` (`golden` command). Speed is about 3.5 tokens/s on the M2 at 504 MHz, and the first token arrives after 2–4 s.
+On the board, the logits are bit-identical to the Mac runner `ref/athena` (`golden` command). Speed is about 3.5 tokens/s on the M2 and the PiZero at 504 MHz, and the first token arrives after 2–4 s.
 
 Weak spots:
 - the stories can wander off their topic;
@@ -135,7 +140,7 @@ frank-sdk's own (`~C help~` lists them).
 - **Athena 1:** English only, a dense 7 M-parameter model (D 256, 8 layers) in one 5.1 MB `ATHENA.BIN`.
 - **Athena 2:** the mixture of experts above. It has three times the parameters at about the same cost per token, and the experts that do not fit in PSRAM are read from flash.
 - **Афина:** the same model trained from scratch in Russian on public-domain books, with Cyrillic display and keyboard input in the firmware.
-- **1.00:** the first public release, for the FRANK M2.
+- **1.00:** the first public release, for the FRANK M2 and the RP2350-PiZero.
 
 ## Contributing
 
