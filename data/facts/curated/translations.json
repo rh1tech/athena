@@ -1,0 +1,1799 @@
+[
+ {
+  "en": "hello",
+  "fr": "bonjour",
+  "de": "hallo",
+  "es": "hola",
+  "it": "ciao"
+ },
+ {
+  "en": "goodbye",
+  "fr": "au revoir",
+  "de": "auf Wiedersehen",
+  "es": "adios",
+  "it": "arrivederci"
+ },
+ {
+  "en": "bye",
+  "fr": "salut",
+  "de": "tschuss",
+  "es": "adios",
+  "it": "ciao"
+ },
+ {
+  "en": "good morning",
+  "fr": "bonjour",
+  "de": "guten Morgen",
+  "es": "buenos dias",
+  "it": "buongiorno"
+ },
+ {
+  "en": "good evening",
+  "fr": "bonsoir",
+  "de": "guten Abend",
+  "es": "buenas tardes",
+  "it": "buonasera"
+ },
+ {
+  "en": "good night",
+  "fr": "bonne nuit",
+  "de": "gute Nacht",
+  "es": "buenas noches",
+  "it": "buonanotte"
+ },
+ {
+  "en": "please",
+  "fr": "s'il vous plait",
+  "de": "bitte",
+  "es": "por favor",
+  "it": "per favore"
+ },
+ {
+  "en": "thank you",
+  "fr": "merci",
+  "de": "danke",
+  "es": "gracias",
+  "it": "grazie"
+ },
+ {
+  "en": "thank you very much",
+  "fr": "merci beaucoup",
+  "de": "vielen Dank",
+  "es": "muchas gracias",
+  "it": "grazie mille"
+ },
+ {
+  "en": "you're welcome",
+  "fr": "de rien",
+  "de": "bitte schon",
+  "es": "de nada",
+  "it": "prego"
+ },
+ {
+  "en": "yes",
+  "fr": "oui",
+  "de": "ja",
+  "es": "si",
+  "it": "si"
+ },
+ {
+  "en": "no",
+  "fr": "non",
+  "de": "nein",
+  "es": "no",
+  "it": "no"
+ },
+ {
+  "en": "sorry",
+  "fr": "desole",
+  "de": "Entschuldigung",
+  "es": "lo siento",
+  "it": "scusa"
+ },
+ {
+  "en": "excuse me",
+  "fr": "excusez-moi",
+  "de": "Entschuldigung",
+  "es": "perdon",
+  "it": "mi scusi"
+ },
+ {
+  "en": "how are you",
+  "fr": "comment allez-vous",
+  "de": "wie geht es dir",
+  "es": "como estas",
+  "it": "come stai"
+ },
+ {
+  "en": "i love you",
+  "fr": "je t'aime",
+  "de": "ich liebe dich",
+  "es": "te quiero",
+  "it": "ti amo"
+ },
+ {
+  "en": "what is your name",
+  "fr": "comment vous appelez-vous",
+  "de": "wie heisst du",
+  "es": "como te llamas",
+  "it": "come ti chiami"
+ },
+ {
+  "en": "my name is",
+  "fr": "je m'appelle",
+  "de": "ich heisse",
+  "es": "me llamo",
+  "it": "mi chiamo"
+ },
+ {
+  "en": "cheers",
+  "fr": "sante",
+  "de": "prost",
+  "es": "salud",
+  "it": "salute"
+ },
+ {
+  "en": "happy birthday",
+  "fr": "joyeux anniversaire",
+  "de": "alles Gute zum Geburtstag",
+  "it": "buon compleanno"
+ },
+ {
+  "en": "merry christmas",
+  "fr": "joyeux Noel",
+  "de": "frohe Weihnachten",
+  "es": "feliz Navidad",
+  "it": "buon Natale"
+ },
+ {
+  "en": "one",
+  "fr": "un",
+  "de": "eins",
+  "es": "uno",
+  "it": "uno"
+ },
+ {
+  "en": "two",
+  "fr": "deux",
+  "de": "zwei",
+  "es": "dos",
+  "it": "due"
+ },
+ {
+  "en": "three",
+  "fr": "trois",
+  "de": "drei",
+  "es": "tres",
+  "it": "tre"
+ },
+ {
+  "en": "four",
+  "fr": "quatre",
+  "de": "vier",
+  "es": "cuatro",
+  "it": "quattro"
+ },
+ {
+  "en": "five",
+  "fr": "cinq",
+  "de": "funf",
+  "es": "cinco",
+  "it": "cinque"
+ },
+ {
+  "en": "six",
+  "fr": "six",
+  "de": "sechs",
+  "es": "seis",
+  "it": "sei"
+ },
+ {
+  "en": "seven",
+  "fr": "sept",
+  "de": "sieben",
+  "es": "siete",
+  "it": "sette"
+ },
+ {
+  "en": "eight",
+  "fr": "huit",
+  "de": "acht",
+  "es": "ocho",
+  "it": "otto"
+ },
+ {
+  "en": "nine",
+  "fr": "neuf",
+  "de": "neun",
+  "es": "nueve",
+  "it": "nove"
+ },
+ {
+  "en": "ten",
+  "fr": "dix",
+  "de": "zehn",
+  "es": "diez",
+  "it": "dieci"
+ },
+ {
+  "en": "eleven",
+  "fr": "onze",
+  "de": "elf",
+  "es": "once",
+  "it": "undici"
+ },
+ {
+  "en": "twelve",
+  "fr": "douze",
+  "de": "zwolf",
+  "es": "doce",
+  "it": "dodici"
+ },
+ {
+  "en": "twenty",
+  "fr": "vingt",
+  "de": "zwanzig",
+  "es": "veinte",
+  "it": "venti"
+ },
+ {
+  "en": "hundred",
+  "fr": "cent",
+  "de": "hundert",
+  "es": "cien",
+  "it": "cento"
+ },
+ {
+  "en": "thousand",
+  "fr": "mille",
+  "de": "tausend",
+  "es": "mil",
+  "it": "mille"
+ },
+ {
+  "en": "zero",
+  "fr": "zero",
+  "de": "null",
+  "es": "cero",
+  "it": "zero"
+ },
+ {
+  "en": "dog",
+  "fr": "chien",
+  "de": "Hund",
+  "es": "perro",
+  "it": "cane"
+ },
+ {
+  "en": "cat",
+  "fr": "chat",
+  "de": "Katze",
+  "es": "gato",
+  "it": "gatto"
+ },
+ {
+  "en": "horse",
+  "fr": "cheval",
+  "de": "Pferd",
+  "es": "caballo",
+  "it": "cavallo"
+ },
+ {
+  "en": "cow",
+  "fr": "vache",
+  "de": "Kuh",
+  "es": "vaca",
+  "it": "mucca"
+ },
+ {
+  "en": "pig",
+  "fr": "cochon",
+  "de": "Schwein",
+  "es": "cerdo",
+  "it": "maiale"
+ },
+ {
+  "en": "bird",
+  "fr": "oiseau",
+  "de": "Vogel",
+  "es": "pajaro",
+  "it": "uccello"
+ },
+ {
+  "en": "fish",
+  "fr": "poisson",
+  "de": "Fisch",
+  "es": "pez",
+  "it": "pesce"
+ },
+ {
+  "en": "mouse",
+  "fr": "souris",
+  "de": "Maus",
+  "es": "raton",
+  "it": "topo"
+ },
+ {
+  "en": "rabbit",
+  "fr": "lapin",
+  "de": "Kaninchen",
+  "es": "conejo",
+  "it": "coniglio"
+ },
+ {
+  "en": "bear",
+  "fr": "ours",
+  "de": "Bar",
+  "es": "oso",
+  "it": "orso"
+ },
+ {
+  "en": "lion",
+  "fr": "lion",
+  "de": "Lowe",
+  "es": "leon",
+  "it": "leone"
+ },
+ {
+  "en": "sheep",
+  "fr": "mouton",
+  "de": "Schaf",
+  "es": "oveja",
+  "it": "pecora"
+ },
+ {
+  "en": "chicken",
+  "fr": "poulet",
+  "de": "Huhn",
+  "es": "pollo",
+  "it": "pollo"
+ },
+ {
+  "en": "duck",
+  "fr": "canard",
+  "de": "Ente",
+  "es": "pato",
+  "it": "anatra"
+ },
+ {
+  "en": "frog",
+  "fr": "grenouille",
+  "de": "Frosch",
+  "es": "rana",
+  "it": "rana"
+ },
+ {
+  "en": "snake",
+  "fr": "serpent",
+  "de": "Schlange",
+  "es": "serpiente",
+  "it": "serpente"
+ },
+ {
+  "en": "wolf",
+  "fr": "loup",
+  "de": "Wolf",
+  "es": "lobo",
+  "it": "lupo"
+ },
+ {
+  "en": "fox",
+  "fr": "renard",
+  "de": "Fuchs",
+  "es": "zorro",
+  "it": "volpe"
+ },
+ {
+  "en": "elephant",
+  "fr": "elephant",
+  "de": "Elefant",
+  "es": "elefante",
+  "it": "elefante"
+ },
+ {
+  "en": "monkey",
+  "fr": "singe",
+  "de": "Affe",
+  "es": "mono",
+  "it": "scimmia"
+ },
+ {
+  "en": "red",
+  "fr": "rouge",
+  "de": "rot",
+  "es": "rojo",
+  "it": "rosso"
+ },
+ {
+  "en": "blue",
+  "fr": "bleu",
+  "de": "blau",
+  "es": "azul",
+  "it": "blu"
+ },
+ {
+  "en": "green",
+  "fr": "vert",
+  "de": "grun",
+  "es": "verde",
+  "it": "verde"
+ },
+ {
+  "en": "yellow",
+  "fr": "jaune",
+  "de": "gelb",
+  "es": "amarillo",
+  "it": "giallo"
+ },
+ {
+  "en": "black",
+  "fr": "noir",
+  "de": "schwarz",
+  "es": "negro",
+  "it": "nero"
+ },
+ {
+  "en": "white",
+  "fr": "blanc",
+  "de": "weiss",
+  "es": "blanco",
+  "it": "bianco"
+ },
+ {
+  "en": "orange",
+  "fr": "orange",
+  "de": "orange",
+  "es": "naranja",
+  "it": "arancione"
+ },
+ {
+  "en": "pink",
+  "fr": "rose",
+  "de": "rosa",
+  "es": "rosa",
+  "it": "rosa"
+ },
+ {
+  "en": "brown",
+  "fr": "marron",
+  "de": "braun",
+  "es": "marron",
+  "it": "marrone"
+ },
+ {
+  "en": "gray",
+  "fr": "gris",
+  "de": "grau",
+  "es": "gris",
+  "it": "grigio"
+ },
+ {
+  "en": "purple",
+  "fr": "violet",
+  "de": "lila",
+  "es": "morado",
+  "it": "viola"
+ },
+ {
+  "en": "water",
+  "fr": "eau",
+  "de": "Wasser",
+  "es": "agua",
+  "it": "acqua"
+ },
+ {
+  "en": "bread",
+  "fr": "pain",
+  "de": "Brot",
+  "es": "pan",
+  "it": "pane"
+ },
+ {
+  "en": "milk",
+  "fr": "lait",
+  "de": "Milch",
+  "es": "leche",
+  "it": "latte"
+ },
+ {
+  "en": "cheese",
+  "fr": "fromage",
+  "de": "Kase",
+  "es": "queso",
+  "it": "formaggio"
+ },
+ {
+  "en": "apple",
+  "fr": "pomme",
+  "de": "Apfel",
+  "es": "manzana",
+  "it": "mela"
+ },
+ {
+  "en": "egg",
+  "fr": "oeuf",
+  "de": "Ei",
+  "es": "huevo",
+  "it": "uovo"
+ },
+ {
+  "en": "meat",
+  "fr": "viande",
+  "de": "Fleisch",
+  "es": "carne",
+  "it": "carne"
+ },
+ {
+  "en": "wine",
+  "fr": "vin",
+  "de": "Wein",
+  "es": "vino",
+  "it": "vino"
+ },
+ {
+  "en": "beer",
+  "fr": "biere",
+  "de": "Bier",
+  "es": "cerveza",
+  "it": "birra"
+ },
+ {
+  "en": "coffee",
+  "fr": "cafe",
+  "de": "Kaffee",
+  "es": "cafe",
+  "it": "caffe"
+ },
+ {
+  "en": "tea",
+  "fr": "the",
+  "de": "Tee",
+  "es": "te",
+  "it": "te"
+ },
+ {
+  "en": "sugar",
+  "fr": "sucre",
+  "de": "Zucker",
+  "es": "azucar",
+  "it": "zucchero"
+ },
+ {
+  "en": "salt",
+  "fr": "sel",
+  "de": "Salz",
+  "es": "sal",
+  "it": "sale"
+ },
+ {
+  "en": "butter",
+  "fr": "beurre",
+  "de": "Butter",
+  "es": "mantequilla",
+  "it": "burro"
+ },
+ {
+  "en": "soup",
+  "fr": "soupe",
+  "de": "Suppe",
+  "es": "sopa",
+  "it": "zuppa"
+ },
+ {
+  "en": "rice",
+  "fr": "riz",
+  "de": "Reis",
+  "es": "arroz",
+  "it": "riso"
+ },
+ {
+  "en": "potato",
+  "fr": "pomme de terre",
+  "de": "Kartoffel",
+  "es": "patata",
+  "it": "patata"
+ },
+ {
+  "en": "tomato",
+  "fr": "tomate",
+  "de": "Tomate",
+  "es": "tomate",
+  "it": "pomodoro"
+ },
+ {
+  "en": "banana",
+  "fr": "banane",
+  "de": "Banane",
+  "es": "platano",
+  "it": "banana"
+ },
+ {
+  "en": "strawberry",
+  "fr": "fraise",
+  "de": "Erdbeere",
+  "es": "fresa",
+  "it": "fragola"
+ },
+ {
+  "en": "cake",
+  "fr": "gateau",
+  "de": "Kuchen",
+  "es": "pastel",
+  "it": "torta"
+ },
+ {
+  "en": "chocolate",
+  "fr": "chocolat",
+  "de": "Schokolade",
+  "es": "chocolate",
+  "it": "cioccolato"
+ },
+ {
+  "en": "house",
+  "fr": "maison",
+  "de": "Haus",
+  "es": "casa",
+  "it": "casa"
+ },
+ {
+  "en": "school",
+  "fr": "ecole",
+  "de": "Schule",
+  "es": "escuela",
+  "it": "scuola"
+ },
+ {
+  "en": "book",
+  "fr": "livre",
+  "de": "Buch",
+  "es": "libro",
+  "it": "libro"
+ },
+ {
+  "en": "table",
+  "fr": "table",
+  "de": "Tisch",
+  "es": "mesa",
+  "it": "tavolo"
+ },
+ {
+  "en": "chair",
+  "fr": "chaise",
+  "de": "Stuhl",
+  "es": "silla",
+  "it": "sedia"
+ },
+ {
+  "en": "door",
+  "fr": "porte",
+  "de": "Tur",
+  "es": "puerta",
+  "it": "porta"
+ },
+ {
+  "en": "window",
+  "fr": "fenetre",
+  "de": "Fenster",
+  "es": "ventana",
+  "it": "finestra"
+ },
+ {
+  "en": "bed",
+  "fr": "lit",
+  "de": "Bett",
+  "es": "cama",
+  "it": "letto"
+ },
+ {
+  "en": "car",
+  "fr": "voiture",
+  "de": "Auto",
+  "es": "coche",
+  "it": "macchina"
+ },
+ {
+  "en": "train",
+  "fr": "train",
+  "de": "Zug",
+  "es": "tren",
+  "it": "treno"
+ },
+ {
+  "en": "bicycle",
+  "fr": "velo",
+  "de": "Fahrrad",
+  "es": "bicicleta",
+  "it": "bicicletta"
+ },
+ {
+  "en": "boat",
+  "fr": "bateau",
+  "de": "Boot",
+  "es": "barco",
+  "it": "barca"
+ },
+ {
+  "en": "plane",
+  "fr": "avion",
+  "de": "Flugzeug",
+  "es": "avion",
+  "it": "aereo"
+ },
+ {
+  "en": "street",
+  "fr": "rue",
+  "de": "Strasse",
+  "es": "calle",
+  "it": "strada"
+ },
+ {
+  "en": "city",
+  "fr": "ville",
+  "de": "Stadt",
+  "es": "ciudad",
+  "it": "citta"
+ },
+ {
+  "en": "country",
+  "fr": "pays",
+  "de": "Land",
+  "es": "pais",
+  "it": "paese"
+ },
+ {
+  "en": "sea",
+  "fr": "mer",
+  "de": "Meer",
+  "es": "mar",
+  "it": "mare"
+ },
+ {
+  "en": "mountain",
+  "fr": "montagne",
+  "de": "Berg",
+  "es": "montana",
+  "it": "montagna"
+ },
+ {
+  "en": "river",
+  "fr": "riviere",
+  "de": "Fluss",
+  "es": "rio",
+  "it": "fiume"
+ },
+ {
+  "en": "tree",
+  "fr": "arbre",
+  "de": "Baum",
+  "es": "arbol",
+  "it": "albero"
+ },
+ {
+  "en": "flower",
+  "fr": "fleur",
+  "de": "Blume",
+  "es": "flor",
+  "it": "fiore"
+ },
+ {
+  "en": "sun",
+  "fr": "soleil",
+  "de": "Sonne",
+  "es": "sol",
+  "it": "sole"
+ },
+ {
+  "en": "moon",
+  "fr": "lune",
+  "de": "Mond",
+  "es": "luna",
+  "it": "luna"
+ },
+ {
+  "en": "star",
+  "fr": "etoile",
+  "de": "Stern",
+  "es": "estrella",
+  "it": "stella"
+ },
+ {
+  "en": "sky",
+  "fr": "ciel",
+  "de": "Himmel",
+  "es": "cielo",
+  "it": "cielo"
+ },
+ {
+  "en": "rain",
+  "fr": "pluie",
+  "de": "Regen",
+  "es": "lluvia",
+  "it": "pioggia"
+ },
+ {
+  "en": "snow",
+  "fr": "neige",
+  "de": "Schnee",
+  "es": "nieve",
+  "it": "neve"
+ },
+ {
+  "en": "wind",
+  "fr": "vent",
+  "de": "Wind",
+  "es": "viento",
+  "it": "vento"
+ },
+ {
+  "en": "fire",
+  "fr": "feu",
+  "de": "Feuer",
+  "es": "fuego",
+  "it": "fuoco"
+ },
+ {
+  "en": "earth",
+  "fr": "terre",
+  "de": "Erde",
+  "es": "tierra",
+  "it": "terra"
+ },
+ {
+  "en": "day",
+  "fr": "jour",
+  "de": "Tag",
+  "es": "dia",
+  "it": "giorno"
+ },
+ {
+  "en": "night",
+  "fr": "nuit",
+  "de": "Nacht",
+  "es": "noche",
+  "it": "notte"
+ },
+ {
+  "en": "morning",
+  "fr": "matin",
+  "de": "Morgen",
+  "es": "manana",
+  "it": "mattina"
+ },
+ {
+  "en": "evening",
+  "fr": "soir",
+  "de": "Abend",
+  "es": "tarde",
+  "it": "sera"
+ },
+ {
+  "en": "week",
+  "fr": "semaine",
+  "de": "Woche",
+  "es": "semana",
+  "it": "settimana"
+ },
+ {
+  "en": "month",
+  "fr": "mois",
+  "de": "Monat",
+  "es": "mes",
+  "it": "mese"
+ },
+ {
+  "en": "year",
+  "fr": "an",
+  "de": "Jahr",
+  "it": "anno"
+ },
+ {
+  "en": "today",
+  "fr": "aujourd'hui",
+  "de": "heute",
+  "es": "hoy",
+  "it": "oggi"
+ },
+ {
+  "en": "tomorrow",
+  "fr": "demain",
+  "de": "morgen",
+  "es": "manana",
+  "it": "domani"
+ },
+ {
+  "en": "yesterday",
+  "fr": "hier",
+  "de": "gestern",
+  "es": "ayer",
+  "it": "ieri"
+ },
+ {
+  "en": "now",
+  "fr": "maintenant",
+  "de": "jetzt",
+  "es": "ahora",
+  "it": "adesso"
+ },
+ {
+  "en": "time",
+  "fr": "temps",
+  "de": "Zeit",
+  "es": "tiempo",
+  "it": "tempo"
+ },
+ {
+  "en": "monday",
+  "fr": "lundi",
+  "de": "Montag",
+  "es": "lunes",
+  "it": "lunedi"
+ },
+ {
+  "en": "tuesday",
+  "fr": "mardi",
+  "de": "Dienstag",
+  "es": "martes",
+  "it": "martedi"
+ },
+ {
+  "en": "wednesday",
+  "fr": "mercredi",
+  "de": "Mittwoch",
+  "es": "miercoles",
+  "it": "mercoledi"
+ },
+ {
+  "en": "thursday",
+  "fr": "jeudi",
+  "de": "Donnerstag",
+  "es": "jueves",
+  "it": "giovedi"
+ },
+ {
+  "en": "friday",
+  "fr": "vendredi",
+  "de": "Freitag",
+  "es": "viernes",
+  "it": "venerdi"
+ },
+ {
+  "en": "saturday",
+  "fr": "samedi",
+  "de": "Samstag",
+  "es": "sabado",
+  "it": "sabato"
+ },
+ {
+  "en": "sunday",
+  "fr": "dimanche",
+  "de": "Sonntag",
+  "es": "domingo",
+  "it": "domenica"
+ },
+ {
+  "en": "january",
+  "fr": "janvier",
+  "de": "Januar",
+  "es": "enero",
+  "it": "gennaio"
+ },
+ {
+  "en": "february",
+  "fr": "fevrier",
+  "de": "Februar",
+  "es": "febrero",
+  "it": "febbraio"
+ },
+ {
+  "en": "march",
+  "fr": "mars",
+  "de": "Marz",
+  "es": "marzo",
+  "it": "marzo"
+ },
+ {
+  "en": "april",
+  "fr": "avril",
+  "de": "April",
+  "es": "abril",
+  "it": "aprile"
+ },
+ {
+  "en": "may",
+  "fr": "mai",
+  "de": "Mai",
+  "es": "mayo",
+  "it": "maggio"
+ },
+ {
+  "en": "june",
+  "fr": "juin",
+  "de": "Juni",
+  "es": "junio",
+  "it": "giugno"
+ },
+ {
+  "en": "july",
+  "fr": "juillet",
+  "de": "Juli",
+  "es": "julio",
+  "it": "luglio"
+ },
+ {
+  "en": "august",
+  "fr": "aout",
+  "de": "August",
+  "es": "agosto",
+  "it": "agosto"
+ },
+ {
+  "en": "september",
+  "fr": "septembre",
+  "de": "September",
+  "es": "septiembre",
+  "it": "settembre"
+ },
+ {
+  "en": "october",
+  "fr": "octobre",
+  "de": "Oktober",
+  "es": "octubre",
+  "it": "ottobre"
+ },
+ {
+  "en": "november",
+  "fr": "novembre",
+  "de": "November",
+  "es": "noviembre",
+  "it": "novembre"
+ },
+ {
+  "en": "december",
+  "fr": "decembre",
+  "de": "Dezember",
+  "es": "diciembre",
+  "it": "dicembre"
+ },
+ {
+  "en": "spring",
+  "fr": "printemps",
+  "de": "Fruhling",
+  "es": "primavera",
+  "it": "primavera"
+ },
+ {
+  "en": "summer",
+  "fr": "ete",
+  "de": "Sommer",
+  "es": "verano",
+  "it": "estate"
+ },
+ {
+  "en": "autumn",
+  "fr": "automne",
+  "de": "Herbst",
+  "es": "otono",
+  "it": "autunno"
+ },
+ {
+  "en": "winter",
+  "fr": "hiver",
+  "de": "Winter",
+  "es": "invierno",
+  "it": "inverno"
+ },
+ {
+  "en": "mother",
+  "fr": "mere",
+  "de": "Mutter",
+  "es": "madre",
+  "it": "madre"
+ },
+ {
+  "en": "father",
+  "fr": "pere",
+  "de": "Vater",
+  "es": "padre",
+  "it": "padre"
+ },
+ {
+  "en": "brother",
+  "fr": "frere",
+  "de": "Bruder",
+  "es": "hermano",
+  "it": "fratello"
+ },
+ {
+  "en": "sister",
+  "fr": "soeur",
+  "de": "Schwester",
+  "es": "hermana",
+  "it": "sorella"
+ },
+ {
+  "en": "son",
+  "fr": "fils",
+  "de": "Sohn",
+  "es": "hijo",
+  "it": "figlio"
+ },
+ {
+  "en": "daughter",
+  "fr": "fille",
+  "de": "Tochter",
+  "es": "hija",
+  "it": "figlia"
+ },
+ {
+  "en": "friend",
+  "fr": "ami",
+  "de": "Freund",
+  "es": "amigo",
+  "it": "amico"
+ },
+ {
+  "en": "man",
+  "fr": "homme",
+  "de": "Mann",
+  "es": "hombre",
+  "it": "uomo"
+ },
+ {
+  "en": "woman",
+  "fr": "femme",
+  "de": "Frau",
+  "es": "mujer",
+  "it": "donna"
+ },
+ {
+  "en": "child",
+  "fr": "enfant",
+  "de": "Kind",
+  "es": "nino",
+  "it": "bambino"
+ },
+ {
+  "en": "boy",
+  "fr": "garcon",
+  "de": "Junge",
+  "es": "chico",
+  "it": "ragazzo"
+ },
+ {
+  "en": "girl",
+  "fr": "fille",
+  "de": "Madchen",
+  "es": "chica",
+  "it": "ragazza"
+ },
+ {
+  "en": "baby",
+  "fr": "bebe",
+  "de": "Baby",
+  "es": "bebe",
+  "it": "neonato"
+ },
+ {
+  "en": "family",
+  "fr": "famille",
+  "de": "Familie",
+  "es": "familia",
+  "it": "famiglia"
+ },
+ {
+  "en": "head",
+  "fr": "tete",
+  "de": "Kopf",
+  "es": "cabeza",
+  "it": "testa"
+ },
+ {
+  "en": "hand",
+  "fr": "main",
+  "de": "Hand",
+  "es": "mano",
+  "it": "mano"
+ },
+ {
+  "en": "foot",
+  "fr": "pied",
+  "de": "Fuss",
+  "es": "pie",
+  "it": "piede"
+ },
+ {
+  "en": "eye",
+  "fr": "oeil",
+  "de": "Auge",
+  "es": "ojo",
+  "it": "occhio"
+ },
+ {
+  "en": "ear",
+  "fr": "oreille",
+  "de": "Ohr",
+  "es": "oreja",
+  "it": "orecchio"
+ },
+ {
+  "en": "nose",
+  "fr": "nez",
+  "de": "Nase",
+  "es": "nariz",
+  "it": "naso"
+ },
+ {
+  "en": "mouth",
+  "fr": "bouche",
+  "de": "Mund",
+  "es": "boca",
+  "it": "bocca"
+ },
+ {
+  "en": "heart",
+  "fr": "coeur",
+  "de": "Herz",
+  "es": "corazon",
+  "it": "cuore"
+ },
+ {
+  "en": "hair",
+  "fr": "cheveux",
+  "de": "Haare",
+  "es": "pelo",
+  "it": "capelli"
+ },
+ {
+  "en": "big",
+  "fr": "grand",
+  "de": "gross",
+  "es": "grande",
+  "it": "grande"
+ },
+ {
+  "en": "small",
+  "fr": "petit",
+  "de": "klein",
+  "es": "pequeno",
+  "it": "piccolo"
+ },
+ {
+  "en": "good",
+  "fr": "bon",
+  "de": "gut",
+  "es": "bueno",
+  "it": "buono"
+ },
+ {
+  "en": "bad",
+  "fr": "mauvais",
+  "de": "schlecht",
+  "es": "malo",
+  "it": "cattivo"
+ },
+ {
+  "en": "hot",
+  "fr": "chaud",
+  "de": "heiss",
+  "es": "caliente",
+  "it": "caldo"
+ },
+ {
+  "en": "cold",
+  "fr": "froid",
+  "de": "kalt",
+  "es": "frio",
+  "it": "freddo"
+ },
+ {
+  "en": "new",
+  "fr": "nouveau",
+  "de": "neu",
+  "es": "nuevo",
+  "it": "nuovo"
+ },
+ {
+  "en": "old",
+  "fr": "vieux",
+  "de": "alt",
+  "es": "viejo",
+  "it": "vecchio"
+ },
+ {
+  "en": "beautiful",
+  "fr": "beau",
+  "de": "schon",
+  "es": "bonito",
+  "it": "bello"
+ },
+ {
+  "en": "happy",
+  "fr": "heureux",
+  "de": "glucklich",
+  "es": "feliz",
+  "it": "felice"
+ },
+ {
+  "en": "sad",
+  "fr": "triste",
+  "de": "traurig",
+  "es": "triste",
+  "it": "triste"
+ },
+ {
+  "en": "fast",
+  "fr": "rapide",
+  "de": "schnell",
+  "es": "rapido",
+  "it": "veloce"
+ },
+ {
+  "en": "slow",
+  "fr": "lent",
+  "de": "langsam",
+  "es": "lento",
+  "it": "lento"
+ },
+ {
+  "en": "long",
+  "fr": "long",
+  "de": "lang",
+  "es": "largo",
+  "it": "lungo"
+ },
+ {
+  "en": "short",
+  "fr": "court",
+  "de": "kurz",
+  "es": "corto",
+  "it": "corto"
+ },
+ {
+  "en": "easy",
+  "fr": "facile",
+  "de": "leicht",
+  "es": "facil",
+  "it": "facile"
+ },
+ {
+  "en": "difficult",
+  "fr": "difficile",
+  "de": "schwer",
+  "es": "dificil",
+  "it": "difficile"
+ },
+ {
+  "en": "here",
+  "fr": "ici",
+  "de": "hier",
+  "es": "aqui",
+  "it": "qui"
+ },
+ {
+  "en": "there",
+  "fr": "la",
+  "de": "dort",
+  "es": "alli",
+  "it": "li"
+ },
+ {
+  "en": "left",
+  "fr": "gauche",
+  "de": "links",
+  "es": "izquierda",
+  "it": "sinistra"
+ },
+ {
+  "en": "right",
+  "fr": "droite",
+  "de": "rechts",
+  "es": "derecha",
+  "it": "destra"
+ },
+ {
+  "en": "up",
+  "fr": "en haut",
+  "de": "oben",
+  "es": "arriba",
+  "it": "su"
+ },
+ {
+  "en": "down",
+  "fr": "en bas",
+  "de": "unten",
+  "es": "abajo",
+  "it": "giu"
+ },
+ {
+  "en": "and",
+  "fr": "et",
+  "de": "und",
+  "es": "y",
+  "it": "e"
+ },
+ {
+  "en": "or",
+  "fr": "ou",
+  "de": "oder",
+  "es": "o",
+  "it": "o"
+ },
+ {
+  "en": "with",
+  "fr": "avec",
+  "de": "mit",
+  "es": "con",
+  "it": "con"
+ },
+ {
+  "en": "without",
+  "fr": "sans",
+  "de": "ohne",
+  "es": "sin",
+  "it": "senza"
+ },
+ {
+  "en": "very",
+  "fr": "tres",
+  "de": "sehr",
+  "es": "muy",
+  "it": "molto"
+ },
+ {
+  "en": "what",
+  "fr": "quoi",
+  "de": "was",
+  "es": "que",
+  "it": "che cosa"
+ },
+ {
+  "en": "who",
+  "fr": "qui",
+  "de": "wer",
+  "es": "quien",
+  "it": "chi"
+ },
+ {
+  "en": "where",
+  "fr": "ou",
+  "de": "wo",
+  "es": "donde",
+  "it": "dove"
+ },
+ {
+  "en": "when",
+  "fr": "quand",
+  "de": "wann",
+  "es": "cuando",
+  "it": "quando"
+ },
+ {
+  "en": "why",
+  "fr": "pourquoi",
+  "de": "warum",
+  "es": "por que",
+  "it": "perche"
+ },
+ {
+  "en": "how",
+  "fr": "comment",
+  "de": "wie",
+  "es": "como",
+  "it": "come"
+ },
+ {
+  "en": "i",
+  "fr": "je",
+  "de": "ich",
+  "es": "yo",
+  "it": "io"
+ },
+ {
+  "en": "you",
+  "fr": "tu",
+  "de": "du",
+  "es": "tu",
+  "it": "tu"
+ },
+ {
+  "en": "he",
+  "fr": "il",
+  "de": "er",
+  "es": "el",
+  "it": "lui"
+ },
+ {
+  "en": "she",
+  "fr": "elle",
+  "de": "sie",
+  "es": "ella",
+  "it": "lei"
+ },
+ {
+  "en": "we",
+  "fr": "nous",
+  "de": "wir",
+  "es": "nosotros",
+  "it": "noi"
+ },
+ {
+  "en": "they",
+  "fr": "ils",
+  "de": "sie",
+  "es": "ellos",
+  "it": "loro"
+ },
+ {
+  "en": "to eat",
+  "fr": "manger",
+  "de": "essen",
+  "es": "comer",
+  "it": "mangiare"
+ },
+ {
+  "en": "to drink",
+  "fr": "boire",
+  "de": "trinken",
+  "es": "beber",
+  "it": "bere"
+ },
+ {
+  "en": "to sleep",
+  "fr": "dormir",
+  "de": "schlafen",
+  "es": "dormir",
+  "it": "dormire"
+ },
+ {
+  "en": "to speak",
+  "fr": "parler",
+  "de": "sprechen",
+  "es": "hablar",
+  "it": "parlare"
+ },
+ {
+  "en": "to go",
+  "fr": "aller",
+  "de": "gehen",
+  "es": "ir",
+  "it": "andare"
+ },
+ {
+  "en": "to come",
+  "fr": "venir",
+  "de": "kommen",
+  "es": "venir",
+  "it": "venire"
+ },
+ {
+  "en": "to see",
+  "fr": "voir",
+  "de": "sehen",
+  "es": "ver",
+  "it": "vedere"
+ },
+ {
+  "en": "to have",
+  "fr": "avoir",
+  "de": "haben",
+  "es": "tener",
+  "it": "avere"
+ },
+ {
+  "en": "to be",
+  "fr": "etre",
+  "de": "sein",
+  "es": "ser",
+  "it": "essere"
+ },
+ {
+  "en": "to love",
+  "fr": "aimer",
+  "de": "lieben",
+  "es": "amar",
+  "it": "amare"
+ },
+ {
+  "en": "to read",
+  "fr": "lire",
+  "de": "lesen",
+  "es": "leer",
+  "it": "leggere"
+ },
+ {
+  "en": "to write",
+  "fr": "ecrire",
+  "de": "schreiben",
+  "es": "escribir",
+  "it": "scrivere"
+ },
+ {
+  "en": "to play",
+  "fr": "jouer",
+  "de": "spielen",
+  "es": "jugar",
+  "it": "giocare"
+ },
+ {
+  "en": "to run",
+  "fr": "courir",
+  "de": "laufen",
+  "es": "correr",
+  "it": "correre"
+ },
+ {
+  "en": "to sing",
+  "fr": "chanter",
+  "de": "singen",
+  "es": "cantar",
+  "it": "cantare"
+ },
+ {
+  "en": "to dance",
+  "fr": "danser",
+  "de": "tanzen",
+  "es": "bailar",
+  "it": "ballare"
+ },
+ {
+  "en": "to buy",
+  "fr": "acheter",
+  "de": "kaufen",
+  "es": "comprar",
+  "it": "comprare"
+ },
+ {
+  "en": "to know",
+  "fr": "savoir",
+  "de": "wissen",
+  "es": "saber",
+  "it": "sapere"
+ },
+ {
+  "en": "to work",
+  "fr": "travailler",
+  "de": "arbeiten",
+  "es": "trabajar",
+  "it": "lavorare"
+ },
+ {
+  "en": "to help",
+  "fr": "aider",
+  "de": "helfen",
+  "es": "ayudar",
+  "it": "aiutare"
+ },
+ {
+  "en": "money",
+  "fr": "argent",
+  "de": "Geld",
+  "es": "dinero",
+  "it": "soldi"
+ },
+ {
+  "en": "music",
+  "fr": "musique",
+  "de": "Musik",
+  "es": "musica",
+  "it": "musica"
+ },
+ {
+  "en": "love",
+  "fr": "amour",
+  "de": "Liebe",
+  "es": "amor",
+  "it": "amore"
+ },
+ {
+  "en": "peace",
+  "fr": "paix",
+  "de": "Frieden",
+  "es": "paz",
+  "it": "pace"
+ },
+ {
+  "en": "work",
+  "fr": "travail",
+  "de": "Arbeit",
+  "es": "trabajo",
+  "it": "lavoro"
+ },
+ {
+  "en": "shop",
+  "fr": "magasin",
+  "de": "Geschaft",
+  "es": "tienda",
+  "it": "negozio"
+ },
+ {
+  "en": "doctor",
+  "fr": "medecin",
+  "de": "Arzt",
+  "es": "medico",
+  "it": "medico"
+ },
+ {
+  "en": "teacher",
+  "fr": "professeur",
+  "de": "Lehrer",
+  "es": "profesor",
+  "it": "insegnante"
+ },
+ {
+  "en": "king",
+  "fr": "roi",
+  "de": "Konig",
+  "es": "rey",
+  "it": "re"
+ },
+ {
+  "en": "queen",
+  "fr": "reine",
+  "de": "Konigin",
+  "es": "reina",
+  "it": "regina"
+ },
+ {
+  "en": "computer",
+  "fr": "ordinateur",
+  "de": "Computer",
+  "es": "ordenador",
+  "it": "computer"
+ },
+ {
+  "en": "telephone",
+  "fr": "telephone",
+  "de": "Telefon",
+  "es": "telefono",
+  "it": "telefono"
+ },
+ {
+  "en": "key",
+  "fr": "cle",
+  "de": "Schlussel",
+  "es": "llave",
+  "it": "chiave"
+ },
+ {
+  "en": "ball",
+  "fr": "balle",
+  "de": "Ball",
+  "es": "pelota",
+  "it": "palla"
+ },
+ {
+  "en": "game",
+  "fr": "jeu",
+  "de": "Spiel",
+  "es": "juego",
+  "it": "gioco"
+ },
+ {
+  "en": "hospital",
+  "fr": "hopital",
+  "de": "Krankenhaus",
+  "es": "hospital",
+  "it": "ospedale"
+ },
+ {
+  "en": "church",
+  "fr": "eglise",
+  "de": "Kirche",
+  "es": "iglesia",
+  "it": "chiesa"
+ },
+ {
+  "en": "garden",
+  "fr": "jardin",
+  "de": "Garten",
+  "es": "jardin",
+  "it": "giardino"
+ },
+ {
+  "en": "kitchen",
+  "fr": "cuisine",
+  "de": "Kuche",
+  "es": "cocina",
+  "it": "cucina"
+ }
+]

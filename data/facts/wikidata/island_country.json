@@ -1,0 +1,4496 @@
+[
+{
+"s": "Rugen",
+"qid": "Q3237",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "Java",
+"qid": "Q3757",
+"v": [
+"Indonesia"
+],
+"vq": [
+"Q252"
+]
+},
+{
+"s": "Sumatra",
+"qid": "Q3492",
+"v": [
+"Indonesia"
+],
+"vq": [
+"Q252"
+]
+},
+{
+"s": "Iona",
+"qid": "Q610",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Neuwerk",
+"qid": "Q1622",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "K'gari",
+"qid": "Q134905",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Buru Island",
+"qid": "Q271030",
+"v": [
+"Indonesia"
+],
+"vq": [
+"Q252"
+]
+},
+{
+"s": "Stromboli",
+"qid": "Q131148",
+"v": [
+"Italy"
+],
+"vq": [
+"Q38"
+]
+},
+{
+"s": "Santorini",
+"qid": "Q129296",
+"v": [
+"Greece"
+],
+"vq": [
+"Q41"
+]
+},
+{
+"s": "Heybeliada",
+"qid": "Q253317",
+"v": [
+"Turkey"
+],
+"vq": [
+"Q43"
+]
+},
+{
+"s": "Cheung Chau",
+"qid": "Q137563",
+"v": [
+"People's Republic of China"
+],
+"vq": [
+"Q148"
+]
+},
+{
+"s": "Zakynthos",
+"qid": "Q144880",
+"v": [
+"Greece"
+],
+"vq": [
+"Q41"
+]
+},
+{
+"s": "Melville Island",
+"qid": "Q134116",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Hiiumaa",
+"qid": "Q146530",
+"v": [
+"Estonia"
+],
+"vq": [
+"Q191"
+]
+},
+{
+"s": "Efate",
+"qid": "Q266594",
+"v": [
+"Vanuatu"
+],
+"vq": [
+"Q686"
+]
+},
+{
+"s": "Pohnpei",
+"qid": "Q319836",
+"v": [
+"Federated States of Micronesia"
+],
+"vq": [
+"Q702"
+]
+},
+{
+"s": "Flores Island",
+"qid": "Q148440",
+"v": [
+"Indonesia"
+],
+"vq": [
+"Q252"
+]
+},
+{
+"s": "Bali Island",
+"qid": "Q4648",
+"v": [
+"Indonesia"
+],
+"vq": [
+"Q252"
+]
+},
+{
+"s": "St. Martin's Island",
+"qid": "Q254495",
+"v": [
+"Bangladesh"
+],
+"vq": [
+"Q902"
+]
+},
+{
+"s": "Kavaratti",
+"qid": "Q271287",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Lundy",
+"qid": "Q324812",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Sulawesi",
+"qid": "Q3812",
+"v": [
+"Indonesia"
+],
+"vq": [
+"Q252"
+]
+},
+{
+"s": "Hashima Island",
+"qid": "Q285468",
+"v": [
+"Japan"
+],
+"vq": [
+"Q17"
+]
+},
+{
+"s": "Sakhalin",
+"qid": "Q7792",
+"v": [
+"Russia"
+],
+"vq": [
+"Q159"
+]
+},
+{
+"s": "Ailsa Craig",
+"qid": "Q405346",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Howland Island",
+"qid": "Q131305",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Ellesmere Island",
+"qid": "Q146841",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Ko Samui",
+"qid": "Q270375",
+"v": [
+"Thailand"
+],
+"vq": [
+"Q869"
+]
+},
+{
+"s": "Oahu",
+"qid": "Q131347",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Vanua Levu",
+"qid": "Q327733",
+"v": [
+"Fiji"
+],
+"vq": [
+"Q712"
+]
+},
+{
+"s": "Dawson Island",
+"qid": "Q429041",
+"v": [
+"Chile"
+],
+"vq": [
+"Q298"
+]
+},
+{
+"s": "Schouwen-Duiveland",
+"qid": "Q10079",
+"v": [
+"Netherlands"
+],
+"vq": [
+"Q55"
+]
+},
+{
+"s": "Rab",
+"qid": "Q13277",
+"v": [
+"Croatia"
+],
+"vq": [
+"Q224"
+]
+},
+{
+"s": "Alcatraz Island",
+"qid": "Q131354",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Reunion",
+"qid": "Q17070",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Samos",
+"qid": "Q156882",
+"v": [
+"Greece"
+],
+"vq": [
+"Q41"
+]
+},
+{
+"s": "Oleron Island",
+"qid": "Q292568",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Whidbey Island",
+"qid": "Q360141",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Lewis and Harris",
+"qid": "Q363778",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Liberty Island",
+"qid": "Q319821",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Catanduanes",
+"qid": "Q13778",
+"v": [
+"Philippines"
+],
+"vq": [
+"Q928"
+]
+},
+{
+"s": "Antigua",
+"qid": "Q316390",
+"v": [
+"Antigua and Barbuda"
+],
+"vq": [
+"Q781"
+]
+},
+{
+"s": "Isle of Wight",
+"qid": "Q9679",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Rum",
+"qid": "Q278082",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Saint Vincent",
+"qid": "Q379656",
+"v": [
+"Saint Vincent and the Grenadines"
+],
+"vq": [
+"Q757"
+]
+},
+{
+"s": "Sula Sgeir",
+"qid": "Q151631",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Mallorca",
+"qid": "Q8828",
+"v": [
+"Spain"
+],
+"vq": [
+"Q29"
+]
+},
+{
+"s": "Henderson Island",
+"qid": "Q379759",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Krk",
+"qid": "Q6059",
+"v": [
+"Croatia"
+],
+"vq": [
+"Q224"
+]
+},
+{
+"s": "Moneron Island",
+"qid": "Q494269",
+"v": [
+"Russia"
+],
+"vq": [
+"Q159"
+]
+},
+{
+"s": "Snake Island",
+"qid": "Q155868",
+"v": [
+"Ukraine"
+],
+"vq": [
+"Q212"
+]
+},
+{
+"s": "Masbate",
+"qid": "Q938563",
+"v": [
+"Philippines"
+],
+"vq": [
+"Q928"
+]
+},
+{
+"s": "Vancouver Island",
+"qid": "Q170479",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Imrali",
+"qid": "Q343902",
+"v": [
+"Turkey"
+],
+"vq": [
+"Q43"
+]
+},
+{
+"s": "Brani Island",
+"qid": "Q3521274",
+"v": [
+"Singapore"
+],
+"vq": [
+"Q334"
+]
+},
+{
+"s": "Fogo",
+"qid": "Q426555",
+"v": [
+"Cape Verde"
+],
+"vq": [
+"Q1011"
+]
+},
+{
+"s": "Maio",
+"qid": "Q492551",
+"v": [
+"Cape Verde"
+],
+"vq": [
+"Q1011"
+]
+},
+{
+"s": "Netaji Subhash Chandra Bose Island",
+"qid": "Q3521265",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Ada Kaleh",
+"qid": "Q346141",
+"v": [
+"Romania"
+],
+"vq": [
+"Q218"
+]
+},
+{
+"s": "Korcula",
+"qid": "Q13288",
+"v": [
+"Croatia"
+],
+"vq": [
+"Q224"
+]
+},
+{
+"s": "Silba",
+"qid": "Q13294",
+"v": [
+"Croatia"
+],
+"vq": [
+"Q224"
+]
+},
+{
+"s": "Shikoku",
+"qid": "Q13991",
+"v": [
+"Japan"
+],
+"vq": [
+"Q17"
+]
+},
+{
+"s": "Okunoshima",
+"qid": "Q385313",
+"v": [
+"Japan"
+],
+"vq": [
+"Q17"
+]
+},
+{
+"s": "Burhou",
+"qid": "Q945712",
+"v": [
+"Guernsey"
+],
+"vq": [
+"Q25230"
+]
+},
+{
+"s": "Crevichon",
+"qid": "Q2989520",
+"v": [
+"Guernsey"
+],
+"vq": [
+"Q25230"
+]
+},
+{
+"s": "Robinson Crusoe Island",
+"qid": "Q329422",
+"v": [
+"Chile"
+],
+"vq": [
+"Q298"
+]
+},
+{
+"s": "Anglesey",
+"qid": "Q168159",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Iriomote Island",
+"qid": "Q432124",
+"v": [
+"Japan"
+],
+"vq": [
+"Q17"
+]
+},
+{
+"s": "Valcour Island",
+"qid": "Q385294",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Hong Kong Island",
+"qid": "Q19483",
+"v": [
+"People's Republic of China"
+],
+"vq": [
+"Q148"
+]
+},
+{
+"s": "Kosrae",
+"qid": "Q459848",
+"v": [
+"Federated States of Micronesia"
+],
+"vq": [
+"Q702"
+]
+},
+{
+"s": "Isla de los Estados",
+"qid": "Q492520",
+"v": [
+"Argentina"
+],
+"vq": [
+"Q414"
+]
+},
+{
+"s": "Andros",
+"qid": "Q175741",
+"v": [
+"Greece"
+],
+"vq": [
+"Q41"
+]
+},
+{
+"s": "Victoria Island",
+"qid": "Q158129",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Orust",
+"qid": "Q974760",
+"v": [
+"Sweden"
+],
+"vq": [
+"Q34"
+]
+},
+{
+"s": "Paradise Island",
+"qid": "Q3181503",
+"v": [
+"The Bahamas"
+],
+"vq": [
+"Q778"
+]
+},
+{
+"s": "Lombok Island",
+"qid": "Q7564",
+"v": [
+"Indonesia"
+],
+"vq": [
+"Q252"
+]
+},
+{
+"s": "Froson",
+"qid": "Q1004189",
+"v": [
+"Sweden"
+],
+"vq": [
+"Q34"
+]
+},
+{
+"s": "Faro",
+"qid": "Q1004693",
+"v": [
+"Sweden"
+],
+"vq": [
+"Q34"
+]
+},
+{
+"s": "Grode",
+"qid": "Q20754",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "Ambergris Caye",
+"qid": "Q457186",
+"v": [
+"Belize"
+],
+"vq": [
+"Q242"
+]
+},
+{
+"s": "Isle of Raasay",
+"qid": "Q969065",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Kyushu",
+"qid": "Q13987",
+"v": [
+"Japan"
+],
+"vq": [
+"Q17"
+]
+},
+{
+"s": "Buyukada",
+"qid": "Q989883",
+"v": [
+"Turkey"
+],
+"vq": [
+"Q43"
+]
+},
+{
+"s": "Montserrat",
+"qid": "Q13353",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Great Bernera",
+"qid": "Q496364",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Ulva",
+"qid": "Q496415",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Muck",
+"qid": "Q501215",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Jan Mayen",
+"qid": "Q14056",
+"v": [
+"Norway"
+],
+"vq": [
+"Q20"
+]
+},
+{
+"s": "Gotska Sandon",
+"qid": "Q387843",
+"v": [
+"Sweden"
+],
+"vq": [
+"Q34"
+]
+},
+{
+"s": "Skorpios",
+"qid": "Q1325264",
+"v": [
+"Greece"
+],
+"vq": [
+"Q41"
+]
+},
+{
+"s": "Yapen Island",
+"qid": "Q1323436",
+"v": [
+"Indonesia"
+],
+"vq": [
+"Q252"
+]
+},
+{
+"s": "Egholm",
+"qid": "Q1297770",
+"v": [
+"Denmark"
+],
+"vq": [
+"Q35"
+]
+},
+{
+"s": "Jaco",
+"qid": "Q960906",
+"v": [
+"Timor-Leste"
+],
+"vq": [
+"Q574"
+]
+},
+{
+"s": "Sao Nicolau",
+"qid": "Q492509",
+"v": [
+"Cape Verde"
+],
+"vq": [
+"Q1011"
+]
+},
+{
+"s": "Redonda",
+"qid": "Q457261",
+"v": [
+"Antigua and Barbuda"
+],
+"vq": [
+"Q781"
+]
+},
+{
+"s": "Wrangell Island",
+"qid": "Q1190447",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Governors Island",
+"qid": "Q1190547",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Pedra Branca",
+"qid": "Q1190558",
+"v": [
+"Singapore"
+],
+"vq": [
+"Q334"
+]
+},
+{
+"s": "Spitsbergen",
+"qid": "Q21162",
+"v": [
+"Norway"
+],
+"vq": [
+"Q20"
+]
+},
+{
+"s": "Jethou",
+"qid": "Q898856",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Brecqhou",
+"qid": "Q904566",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Long Island",
+"qid": "Q890879",
+"v": [
+"The Bahamas"
+],
+"vq": [
+"Q778"
+]
+},
+{
+"s": "Chiloe Island",
+"qid": "Q504449",
+"v": [
+"Chile"
+],
+"vq": [
+"Q298"
+]
+},
+{
+"s": "Santa Catarina Island",
+"qid": "Q1191273",
+"v": [
+"Brazil"
+],
+"vq": [
+"Q155"
+]
+},
+{
+"s": "Long Island",
+"qid": "Q18438",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Saaremaa",
+"qid": "Q951302",
+"v": [
+"Estonia"
+],
+"vq": [
+"Q191"
+]
+},
+{
+"s": "Lantau Island",
+"qid": "Q502379",
+"v": [
+"People's Republic of China"
+],
+"vq": [
+"Q148"
+]
+},
+{
+"s": "Fatu Hiva",
+"qid": "Q632061",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Roosevelt Island",
+"qid": "Q909777",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Taiwan Island",
+"qid": "Q22502",
+"v": [
+"Taiwan"
+],
+"vq": [
+"Q865"
+]
+},
+{
+"s": "Manoel Island",
+"qid": "Q949457",
+"v": [
+"Malta"
+],
+"vq": [
+"Q233"
+]
+},
+{
+"s": "Okinotorishima",
+"qid": "Q908529",
+"v": [
+"Japan"
+],
+"vq": [
+"Q17"
+]
+},
+{
+"s": "Goeree-Overflakkee",
+"qid": "Q933459",
+"v": [
+"Netherlands"
+],
+"vq": [
+"Q55"
+]
+},
+{
+"s": "Camano Island",
+"qid": "Q918673",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Gorgona",
+"qid": "Q19347",
+"v": [
+"Italy"
+],
+"vq": [
+"Q38"
+]
+},
+{
+"s": "Giannutri",
+"qid": "Q19378",
+"v": [
+"Italy"
+],
+"vq": [
+"Q38"
+]
+},
+{
+"s": "Cyprus",
+"qid": "Q644636",
+"v": [
+"United Kingdom",
+"Northern Cyprus"
+],
+"vq": [
+"Q145",
+"Q23681"
+]
+},
+{
+"s": "Inaccessible Island",
+"qid": "Q914225",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Fungus Rock",
+"qid": "Q537627",
+"v": [
+"Malta"
+],
+"vq": [
+"Q233"
+]
+},
+{
+"s": "Cat Island",
+"qid": "Q1050154",
+"v": [
+"The Bahamas"
+],
+"vq": [
+"Q778"
+]
+},
+{
+"s": "Crooked Island",
+"qid": "Q1140993",
+"v": [
+"The Bahamas"
+],
+"vq": [
+"Q778"
+]
+},
+{
+"s": "Yas Island",
+"qid": "Q1274177",
+"v": [
+"United Arab Emirates"
+],
+"vq": [
+"Q878"
+]
+},
+{
+"s": "Tobago",
+"qid": "Q185111",
+"v": [
+"Trinidad and Tobago"
+],
+"vq": [
+"Q754"
+]
+},
+{
+"s": "Ruhnu",
+"qid": "Q1240598",
+"v": [
+"Estonia"
+],
+"vq": [
+"Q191"
+]
+},
+{
+"s": "St. Lawrence Island",
+"qid": "Q638407",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Saint Croix",
+"qid": "Q642481",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Tubuai",
+"qid": "Q514626",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "North Jutlandic Island",
+"qid": "Q21158",
+"v": [
+"Denmark"
+],
+"vq": [
+"Q35"
+]
+},
+{
+"s": "Capri",
+"qid": "Q173292",
+"v": [
+"Italy"
+],
+"vq": [
+"Q38"
+]
+},
+{
+"s": "Visingso",
+"qid": "Q529887",
+"v": [
+"Sweden"
+],
+"vq": [
+"Q34"
+]
+},
+{
+"s": "Hoy",
+"qid": "Q1139771",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Molokini",
+"qid": "Q1225759",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Easter Island",
+"qid": "Q14452",
+"v": [
+"Chile"
+],
+"vq": [
+"Q298"
+]
+},
+{
+"s": "Bylot Island",
+"qid": "Q645180",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Niuatoputapu",
+"qid": "Q1144842",
+"v": [
+"Tonga"
+],
+"vq": [
+"Q678"
+]
+},
+{
+"s": "Ireland",
+"qid": "Q22890",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Gough Island",
+"qid": "Q505935",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Eigg",
+"qid": "Q514481",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Rottnest Island",
+"qid": "Q585317",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Zealand",
+"qid": "Q25535",
+"v": [
+"Denmark"
+],
+"vq": [
+"Q35"
+]
+},
+{
+"s": "Gotland",
+"qid": "Q1027830",
+"v": [
+"Sweden"
+],
+"vq": [
+"Q34"
+]
+},
+{
+"s": "Malden Island",
+"qid": "Q532590",
+"v": [
+"Kiribati"
+],
+"vq": [
+"Q710"
+]
+},
+{
+"s": "Saint Martin",
+"qid": "Q25596",
+"v": [
+"France",
+"Sint Maarten"
+],
+"vq": [
+"Q142",
+"Q26273"
+]
+},
+{
+"s": "Saint Thomas",
+"qid": "Q463937",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Gran Canaria",
+"qid": "Q178925",
+"v": [
+"Spain"
+],
+"vq": [
+"Q29"
+]
+},
+{
+"s": "Burias",
+"qid": "Q1016296",
+"v": [
+"Philippines"
+],
+"vq": [
+"Q928"
+]
+},
+{
+"s": "Clipperton Island",
+"qid": "Q161258",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Eleuthera",
+"qid": "Q1141700",
+"v": [
+"The Bahamas"
+],
+"vq": [
+"Q778"
+]
+},
+{
+"s": "Weno",
+"qid": "Q1009384",
+"v": [
+"Federated States of Micronesia"
+],
+"vq": [
+"Q702"
+]
+},
+{
+"s": "Okinawa",
+"qid": "Q600614",
+"v": [
+"Japan"
+],
+"vq": [
+"Q17"
+]
+},
+{
+"s": "Neduntheevu",
+"qid": "Q580763",
+"v": [
+"Sri Lanka"
+],
+"vq": [
+"Q854"
+]
+},
+{
+"s": "Chios",
+"qid": "Q160483",
+"v": [
+"Greece"
+],
+"vq": [
+"Q41"
+]
+},
+{
+"s": "Rarotonga",
+"qid": "Q471793",
+"v": [
+"Cook Islands"
+],
+"vq": [
+"Q26988"
+]
+},
+{
+"s": "Lolland",
+"qid": "Q605839",
+"v": [
+"Denmark"
+],
+"vq": [
+"Q35"
+]
+},
+{
+"s": "Chhera Island",
+"qid": "Q576816",
+"v": [
+"Bangladesh"
+],
+"vq": [
+"Q902"
+]
+},
+{
+"s": "Surtsey",
+"qid": "Q178124",
+"v": [
+"Iceland"
+],
+"vq": [
+"Q189"
+]
+},
+{
+"s": "Brava",
+"qid": "Q492528",
+"v": [
+"Cape Verde"
+],
+"vq": [
+"Q1011"
+]
+},
+{
+"s": "Santa Luzia",
+"qid": "Q492531",
+"v": [
+"Cape Verde"
+],
+"vq": [
+"Q1011"
+]
+},
+{
+"s": "Walney Island",
+"qid": "Q494853",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Isle Royale",
+"qid": "Q163503",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Melville Island",
+"qid": "Q504763",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Ganghwa Island",
+"qid": "Q494786",
+"v": [
+"South Korea"
+],
+"vq": [
+"Q884"
+]
+},
+{
+"s": "Marado",
+"qid": "Q495231",
+"v": [
+"South Korea"
+],
+"vq": [
+"Q884"
+]
+},
+{
+"s": "Homonhon",
+"qid": "Q1626237",
+"v": [
+"Philippines"
+],
+"vq": [
+"Q928"
+]
+},
+{
+"s": "Culebra",
+"qid": "Q775056",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Guam",
+"qid": "Q16635",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Sanday",
+"qid": "Q1268170",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Great Britain",
+"qid": "Q23666",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Mill Rock",
+"qid": "Q1339592",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Comino",
+"qid": "Q191098",
+"v": [
+"Malta"
+],
+"vq": [
+"Q233"
+]
+},
+{
+"s": "Rottumerplaat",
+"qid": "Q1479319",
+"v": [
+"Netherlands"
+],
+"vq": [
+"Q55"
+]
+},
+{
+"s": "Noorderhaaks",
+"qid": "Q1483775",
+"v": [
+"Netherlands"
+],
+"vq": [
+"Q55"
+]
+},
+{
+"s": "Mykonos",
+"qid": "Q190210",
+"v": [
+"Greece"
+],
+"vq": [
+"Q41"
+]
+},
+{
+"s": "Manuae",
+"qid": "Q1329453",
+"v": [
+"Cook Islands"
+],
+"vq": [
+"Q26988"
+]
+},
+{
+"s": "Inagua",
+"qid": "Q1353668",
+"v": [
+"The Bahamas"
+],
+"vq": [
+"Q778"
+]
+},
+{
+"s": "Cephalonia",
+"qid": "Q178488",
+"v": [
+"Greece"
+],
+"vq": [
+"Q41"
+]
+},
+{
+"s": "Grand Turk",
+"qid": "Q1473924",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Roanoke Island",
+"qid": "Q1636839",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Grassy Key",
+"qid": "Q1383267",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Fire Island",
+"qid": "Q1418789",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Bouvet Island",
+"qid": "Q23408",
+"v": [
+"Norway"
+],
+"vq": [
+"Q20"
+]
+},
+{
+"s": "Providenciales",
+"qid": "Q1616654",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Staats Island",
+"qid": "Q1629296",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Nordkvaloya",
+"qid": "Q725085",
+"v": [
+"Norway"
+],
+"vq": [
+"Q20"
+]
+},
+{
+"s": "Phillip Island",
+"qid": "Q785760",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Saint John",
+"qid": "Q849441",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "North Sentinel Island",
+"qid": "Q1260331",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Delos",
+"qid": "Q173148",
+"v": [
+"Greece"
+],
+"vq": [
+"Q41"
+]
+},
+{
+"s": "Euboea",
+"qid": "Q173096",
+"v": [
+"Greece"
+],
+"vq": [
+"Q41"
+]
+},
+{
+"s": "French Island",
+"qid": "Q1455259",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Bathala",
+"qid": "Q810788",
+"v": [
+"Maldives"
+],
+"vq": [
+"Q826"
+]
+},
+{
+"s": "Montagu Island",
+"qid": "Q1367281",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Possession Island",
+"qid": "Q1361133",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Gozo",
+"qid": "Q170488",
+"v": [
+"Malta"
+],
+"vq": [
+"Q233"
+]
+},
+{
+"s": "Kaffeklubben Island",
+"qid": "Q826471",
+"v": [
+"Greenland"
+],
+"vq": [
+"Q223"
+]
+},
+{
+"s": "Mackinac Island",
+"qid": "Q1431148",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Canouan",
+"qid": "Q647143",
+"v": [
+"Saint Vincent and the Grenadines"
+],
+"vq": [
+"Q757"
+]
+},
+{
+"s": "Gili Meno",
+"qid": "Q1524355",
+"v": [
+"Indonesia"
+],
+"vq": [
+"Q252"
+]
+},
+{
+"s": "Gili Trawangan",
+"qid": "Q1524363",
+"v": [
+"Indonesia"
+],
+"vq": [
+"Q252"
+]
+},
+{
+"s": "Island of Stroma",
+"qid": "Q1429561",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Graso",
+"qid": "Q1472782",
+"v": [
+"Sweden"
+],
+"vq": [
+"Q34"
+]
+},
+{
+"s": "Robben Island",
+"qid": "Q192493",
+"v": [
+"South Africa"
+],
+"vq": [
+"Q258"
+]
+},
+{
+"s": "Arguin",
+"qid": "Q651207",
+"v": [
+"Mauritania"
+],
+"vq": [
+"Q1025"
+]
+},
+{
+"s": "Tjorn",
+"qid": "Q1521279",
+"v": [
+"Sweden"
+],
+"vq": [
+"Q34"
+]
+},
+{
+"s": "Vieques",
+"qid": "Q737624",
+"v": [
+"United States",
+"Puerto Rico"
+],
+"vq": [
+"Q30",
+"Q1183"
+]
+},
+{
+"s": "Lanai",
+"qid": "Q187063",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Tongatapu",
+"qid": "Q620452",
+"v": [
+"Tonga"
+],
+"vq": [
+"Q678"
+]
+},
+{
+"s": "Ilha da Queimada Grande",
+"qid": "Q181544",
+"v": [
+"Brazil"
+],
+"vq": [
+"Q155"
+]
+},
+{
+"s": "Devon Island",
+"qid": "Q186841",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Rona",
+"qid": "Q773842",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Milos",
+"qid": "Q203979",
+"v": [
+"Greece"
+],
+"vq": [
+"Q41"
+]
+},
+{
+"s": "Bornholm",
+"qid": "Q769680",
+"v": [
+"Denmark"
+],
+"vq": [
+"Q35"
+]
+},
+{
+"s": "Terschelling",
+"qid": "Q204412",
+"v": [
+"Netherlands"
+],
+"vq": [
+"Q55"
+]
+},
+{
+"s": "Topoxte",
+"qid": "Q1438240",
+"v": [
+"Guatemala"
+],
+"vq": [
+"Q774"
+]
+},
+{
+"s": "Lefkada",
+"qid": "Q190138",
+"v": [
+"Greece"
+],
+"vq": [
+"Q41"
+]
+},
+{
+"s": "Cape Breton Island",
+"qid": "Q188489",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Shodo Island",
+"qid": "Q2166413",
+"v": [
+"Japan"
+],
+"vq": [
+"Q17"
+]
+},
+{
+"s": "Navassa Island",
+"qid": "Q25359",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Achill Island",
+"qid": "Q631581",
+"v": [
+"Ireland"
+],
+"vq": [
+"Q27"
+]
+},
+{
+"s": "Lanzarote",
+"qid": "Q182432",
+"v": [
+"Spain"
+],
+"vq": [
+"Q29"
+]
+},
+{
+"s": "Ragged Island",
+"qid": "Q1532634",
+"v": [
+"The Bahamas"
+],
+"vq": [
+"Q778"
+]
+},
+{
+"s": "Mayaguana",
+"qid": "Q1540098",
+"v": [
+"The Bahamas"
+],
+"vq": [
+"Q778"
+]
+},
+{
+"s": "Escudo de Veraguas",
+"qid": "Q1367364",
+"v": [
+"Panama"
+],
+"vq": [
+"Q804"
+]
+},
+{
+"s": "Hispaniola",
+"qid": "Q25277",
+"v": [
+"Dominican Republic",
+"Haiti"
+],
+"vq": [
+"Q786",
+"Q790"
+]
+},
+{
+"s": "Anak Krakatau Island",
+"qid": "Q2205302",
+"v": [
+"Indonesia"
+],
+"vq": [
+"Q252"
+]
+},
+{
+"s": "Kunashir Island",
+"qid": "Q847285",
+"v": [
+"Japan",
+"Russia"
+],
+"vq": [
+"Q17",
+"Q159"
+]
+},
+{
+"s": "Ithaca",
+"qid": "Q187471",
+"v": [
+"Greece"
+],
+"vq": [
+"Q41"
+]
+},
+{
+"s": "Crete",
+"qid": "Q34374",
+"v": [
+"Greece"
+],
+"vq": [
+"Q41"
+]
+},
+{
+"s": "Kos",
+"qid": "Q187027",
+"v": [
+"Greece"
+],
+"vq": [
+"Q41"
+]
+},
+{
+"s": "Karpathos",
+"qid": "Q204757",
+"v": [
+"Greece"
+],
+"vq": [
+"Q41"
+]
+},
+{
+"s": "Sir Bani Yas",
+"qid": "Q2289965",
+"v": [
+"United Arab Emirates"
+],
+"vq": [
+"Q878"
+]
+},
+{
+"s": "Tasman Island",
+"qid": "Q2219708",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Canna",
+"qid": "Q194446",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Grand Cayman",
+"qid": "Q737765",
+"v": [
+"United Kingdom",
+"Cayman Islands"
+],
+"vq": [
+"Q145",
+"Q5785"
+]
+},
+{
+"s": "Diego Garcia",
+"qid": "Q184851",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Tromsoya",
+"qid": "Q1190341",
+"v": [
+"Norway"
+],
+"vq": [
+"Q20"
+]
+},
+{
+"s": "Kiritimati",
+"qid": "Q193331",
+"v": [
+"Kiribati"
+],
+"vq": [
+"Q710"
+]
+},
+{
+"s": "Wolf Island",
+"qid": "Q1157066",
+"v": [
+"Ecuador"
+],
+"vq": [
+"Q736"
+]
+},
+{
+"s": "Maui",
+"qid": "Q188705",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Sint Eustatius",
+"qid": "Q26180",
+"v": [
+"Netherlands"
+],
+"vq": [
+"Q55"
+]
+},
+{
+"s": "Sriharikota",
+"qid": "Q1816821",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Saba",
+"qid": "Q25528",
+"v": [
+"Netherlands"
+],
+"vq": [
+"Q55"
+]
+},
+{
+"s": "Rinca Island",
+"qid": "Q1164773",
+"v": [
+"Indonesia"
+],
+"vq": [
+"Q252"
+]
+},
+{
+"s": "Ulleungdo",
+"qid": "Q41172",
+"v": [
+"South Korea"
+],
+"vq": [
+"Q884"
+]
+},
+{
+"s": "Jarvis Island",
+"qid": "Q62218",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Guadalcanal",
+"qid": "Q192767",
+"v": [
+"Solomon Islands"
+],
+"vq": [
+"Q685"
+]
+},
+{
+"s": "Tsushima Island",
+"qid": "Q52051",
+"v": [
+"Japan"
+],
+"vq": [
+"Q17"
+]
+},
+{
+"s": "San Salvador Island",
+"qid": "Q845540",
+"v": [
+"The Bahamas"
+],
+"vq": [
+"Q778"
+]
+},
+{
+"s": "Tahiti",
+"qid": "Q42000",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Benbecula",
+"qid": "Q755739",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Patmos",
+"qid": "Q190053",
+"v": [
+"Greece"
+],
+"vq": [
+"Q41"
+]
+},
+{
+"s": "Rum Cay",
+"qid": "Q1859950",
+"v": [
+"The Bahamas"
+],
+"vq": [
+"Q778"
+]
+},
+{
+"s": "Funen",
+"qid": "Q26503",
+"v": [
+"Denmark"
+],
+"vq": [
+"Q35"
+]
+},
+{
+"s": "Fair Isle",
+"qid": "Q762752",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Innamaadhoo",
+"qid": "Q1828650",
+"v": [
+"Maldives"
+],
+"vq": [
+"Q826"
+]
+},
+{
+"s": "Corisco",
+"qid": "Q749561",
+"v": [
+"Equatorial Guinea"
+],
+"vq": [
+"Q983"
+]
+},
+{
+"s": "Atauro",
+"qid": "Q753794",
+"v": [
+"Timor-Leste"
+],
+"vq": [
+"Q574"
+]
+},
+{
+"s": "Gili Air",
+"qid": "Q1490118",
+"v": [
+"Indonesia"
+],
+"vq": [
+"Q252"
+]
+},
+{
+"s": "Nusapenida Island",
+"qid": "Q1520301",
+"v": [
+"Indonesia"
+],
+"vq": [
+"Q252"
+]
+},
+{
+"s": "Nusa Lembongan",
+"qid": "Q1970352",
+"v": [
+"Indonesia"
+],
+"vq": [
+"Q252"
+]
+},
+{
+"s": "Filfla",
+"qid": "Q743970",
+"v": [
+"Malta"
+],
+"vq": [
+"Q233"
+]
+},
+{
+"s": "Bardsey Island",
+"qid": "Q1991483",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "St. David's Island",
+"qid": "Q2062552",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Pulau Ubin",
+"qid": "Q1928550",
+"v": [
+"Singapore"
+],
+"vq": [
+"Q334"
+]
+},
+{
+"s": "Bougainville Island",
+"qid": "Q201766",
+"v": [
+"Papua New Guinea"
+],
+"vq": [
+"Q691"
+]
+},
+{
+"s": "Yoronjima",
+"qid": "Q94762",
+"v": [
+"Japan"
+],
+"vq": [
+"Q17"
+]
+},
+{
+"s": "Sumbawa Island",
+"qid": "Q186367",
+"v": [
+"Indonesia"
+],
+"vq": [
+"Q252"
+]
+},
+{
+"s": "Rodrigues",
+"qid": "Q208668",
+"v": [
+"Mauritius"
+],
+"vq": [
+"Q1027"
+]
+},
+{
+"s": "Amorgos",
+"qid": "Q208587",
+"v": [
+"Greece"
+],
+"vq": [
+"Q41"
+]
+},
+{
+"s": "Macquarie Island",
+"qid": "Q46650",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Lord Howe Island",
+"qid": "Q104784",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Axel Heiberg Island",
+"qid": "Q207666",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Block Island",
+"qid": "Q884674",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Naxos Island",
+"qid": "Q188527",
+"v": [
+"Greece"
+],
+"vq": [
+"Q41"
+]
+},
+{
+"s": "St Paul's Island",
+"qid": "Q755984",
+"v": [
+"Malta"
+],
+"vq": [
+"Q233"
+]
+},
+{
+"s": "Serifos",
+"qid": "Q217214",
+"v": [
+"Greece"
+],
+"vq": [
+"Q41"
+]
+},
+{
+"s": "Ticao Island",
+"qid": "Q1861798",
+"v": [
+"Philippines"
+],
+"vq": [
+"Q928"
+]
+},
+{
+"s": "Panglao Island",
+"qid": "Q1899920",
+"v": [
+"Philippines"
+],
+"vq": [
+"Q928"
+]
+},
+{
+"s": "Syros",
+"qid": "Q211230",
+"v": [
+"Greece"
+],
+"vq": [
+"Q41"
+]
+},
+{
+"s": "Sentosa",
+"qid": "Q870844",
+"v": [
+"Singapore"
+],
+"vq": [
+"Q334"
+]
+},
+{
+"s": "Kahoolawe",
+"qid": "Q224086",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Sumba Island",
+"qid": "Q206368",
+"v": [
+"Indonesia"
+],
+"vq": [
+"Q252"
+]
+},
+{
+"s": "Lehua",
+"qid": "Q1789871",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "New Moor",
+"qid": "Q2000538",
+"v": [
+"Bangladesh",
+"India"
+],
+"vq": [
+"Q902",
+"Q668"
+]
+},
+{
+"s": "Great Palm Island",
+"qid": "Q1519356",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Isle of Arran",
+"qid": "Q211873",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Viti Levu",
+"qid": "Q208198",
+"v": [
+"Fiji"
+],
+"vq": [
+"Q712"
+]
+},
+{
+"s": "Heimaey",
+"qid": "Q211182",
+"v": [
+"Iceland"
+],
+"vq": [
+"Q189"
+]
+},
+{
+"s": "Scyros",
+"qid": "Q208566",
+"v": [
+"Greece"
+],
+"vq": [
+"Q41"
+]
+},
+{
+"s": "Tortuga",
+"qid": "Q208345",
+"v": [
+"Haiti"
+],
+"vq": [
+"Q790"
+]
+},
+{
+"s": "Molokai",
+"qid": "Q193253",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Tiengemeten",
+"qid": "Q2066368",
+"v": [
+"Netherlands"
+],
+"vq": [
+"Q55"
+]
+},
+{
+"s": "Iturup",
+"qid": "Q215727",
+"v": [
+"Russia"
+],
+"vq": [
+"Q159"
+]
+},
+{
+"s": "Tromelin Island",
+"qid": "Q234208",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Martha's Vineyard",
+"qid": "Q49148",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Nantucket",
+"qid": "Q49149",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Bozcaada",
+"qid": "Q211817",
+"v": [
+"Turkey"
+],
+"vq": [
+"Q43"
+]
+},
+{
+"s": "Budelli",
+"qid": "Q1892625",
+"v": [
+"Italy"
+],
+"vq": [
+"Q38"
+]
+},
+{
+"s": "Nordaustlandet",
+"qid": "Q207374",
+"v": [
+"Norway"
+],
+"vq": [
+"Q20"
+]
+},
+{
+"s": "Santa Maria Island",
+"qid": "Q217262",
+"v": [
+"Portugal"
+],
+"vq": [
+"Q45"
+]
+},
+{
+"s": "Devil's Island",
+"qid": "Q220385",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Santa Catalina Island",
+"qid": "Q845229",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Elba",
+"qid": "Q45328",
+"v": [
+"Italy"
+],
+"vq": [
+"Q38"
+]
+},
+{
+"s": "Lelepa",
+"qid": "Q1816654",
+"v": [
+"Vanuatu"
+],
+"vq": [
+"Q686"
+]
+},
+{
+"s": "Jura",
+"qid": "Q111509",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Rottumeroog",
+"qid": "Q1758944",
+"v": [
+"Netherlands"
+],
+"vq": [
+"Q55"
+]
+},
+{
+"s": "Marajo",
+"qid": "Q193264",
+"v": [
+"Brazil"
+],
+"vq": [
+"Q155"
+]
+},
+{
+"s": "Ibiza",
+"qid": "Q52631",
+"v": [
+"Spain"
+],
+"vq": [
+"Q29"
+]
+},
+{
+"s": "Menorca",
+"qid": "Q52636",
+"v": [
+"Spain"
+],
+"vq": [
+"Q29"
+]
+},
+{
+"s": "Sao Vicente",
+"qid": "Q112031",
+"v": [
+"Cape Verde"
+],
+"vq": [
+"Q1011"
+]
+},
+{
+"s": "Coco Island",
+"qid": "Q215081",
+"v": [
+"Costa Rica"
+],
+"vq": [
+"Q800"
+]
+},
+{
+"s": "Banks Island",
+"qid": "Q200226",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Staffa",
+"qid": "Q250117",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "New Guinea",
+"qid": "Q40285",
+"v": [
+"Indonesia",
+"Papua New Guinea"
+],
+"vq": [
+"Q252",
+"Q691"
+]
+},
+{
+"s": "South Uist",
+"qid": "Q841059",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Niihau",
+"qid": "Q239743",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Ko Lan",
+"qid": "Q1777774",
+"v": [
+"Thailand"
+],
+"vq": [
+"Q869"
+]
+},
+{
+"s": "Baffin Island",
+"qid": "Q81178",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Kauai",
+"qid": "Q201026",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Montecristo",
+"qid": "Q203169",
+"v": [
+"Italy"
+],
+"vq": [
+"Q38"
+]
+},
+{
+"s": "Sal",
+"qid": "Q111989",
+"v": [
+"Cape Verde"
+],
+"vq": [
+"Q1011"
+]
+},
+{
+"s": "Rapa Iti",
+"qid": "Q114832",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Barbuda",
+"qid": "Q238752",
+"v": [
+"Antigua and Barbuda"
+],
+"vq": [
+"Q781"
+]
+},
+{
+"s": "Kvaloya, Troms",
+"qid": "Q74652",
+"v": [
+"Norway"
+],
+"vq": [
+"Q20"
+]
+},
+{
+"s": "Rhodes",
+"qid": "Q43048",
+"v": [
+"Greece"
+],
+"vq": [
+"Q41"
+]
+},
+{
+"s": "Komodo Island",
+"qid": "Q107640",
+"v": [
+"Indonesia"
+],
+"vq": [
+"Q252"
+]
+},
+{
+"s": "New Britain",
+"qid": "Q59771",
+"v": [
+"Papua New Guinea"
+],
+"vq": [
+"Q691"
+]
+},
+{
+"s": "Oland",
+"qid": "Q239276",
+"v": [
+"Sweden"
+],
+"vq": [
+"Q34"
+]
+},
+{
+"s": "Southampton Island",
+"qid": "Q207751",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Ascension Island",
+"qid": "Q46197",
+"v": [
+"realm of the United Kingdom"
+],
+"vq": [
+"Q124653007"
+]
+},
+{
+"s": "Utoya",
+"qid": "Q106357",
+"v": [
+"Norway"
+],
+"vq": [
+"Q20"
+]
+},
+{
+"s": "Sao Miguel Island",
+"qid": "Q209036",
+"v": [
+"Portugal"
+],
+"vq": [
+"Q45"
+]
+},
+{
+"s": "Saipan",
+"qid": "Q51679",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Ellis Island",
+"qid": "Q202175",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Prince of Wales Island",
+"qid": "Q207925",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Santiago",
+"qid": "Q108448",
+"v": [
+"Cape Verde"
+],
+"vq": [
+"Q1011"
+]
+},
+{
+"s": "Somerset Island",
+"qid": "Q212219",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Vlieland",
+"qid": "Q207851",
+"v": [
+"Netherlands"
+],
+"vq": [
+"Q55"
+]
+},
+{
+"s": "Paros",
+"qid": "Q201272",
+"v": [
+"Greece"
+],
+"vq": [
+"Q41"
+]
+},
+{
+"s": "Isle of Skye",
+"qid": "Q107393",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Jurong Island",
+"qid": "Q2383204",
+"v": [
+"Singapore"
+],
+"vq": [
+"Q334"
+]
+},
+{
+"s": "Pulau Tekong",
+"qid": "Q2611322",
+"v": [
+"Singapore"
+],
+"vq": [
+"Q334"
+]
+},
+{
+"s": "Nevis",
+"qid": "Q207794",
+"v": [
+"Saint Kitts and Nevis"
+],
+"vq": [
+"Q763"
+]
+},
+{
+"s": "Plantation Key",
+"qid": "Q2920488",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Pianosa",
+"qid": "Q208114",
+"v": [
+"Italy"
+],
+"vq": [
+"Q38"
+]
+},
+{
+"s": "Ortac",
+"qid": "Q2084749",
+"v": [
+"Guernsey"
+],
+"vq": [
+"Q25230"
+]
+},
+{
+"s": "Kvaloya, Finnmark",
+"qid": "Q1725867",
+"v": [
+"Norway"
+],
+"vq": [
+"Q20"
+]
+},
+{
+"s": "Grand Cay",
+"qid": "Q2524373",
+"v": [
+"The Bahamas"
+],
+"vq": [
+"Q778"
+]
+},
+{
+"s": "Isla de la Juventud",
+"qid": "Q115027",
+"v": [
+"Cuba"
+],
+"vq": [
+"Q241"
+]
+},
+{
+"s": "Kihnu",
+"qid": "Q1741199",
+"v": [
+"Estonia"
+],
+"vq": [
+"Q191"
+]
+},
+{
+"s": "Herm",
+"qid": "Q202023",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Kangaroo Island",
+"qid": "Q210371",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Schiermonnikoog",
+"qid": "Q208011",
+"v": [
+"Netherlands"
+],
+"vq": [
+"Q55"
+]
+},
+{
+"s": "Boa Vista",
+"qid": "Q110440",
+"v": [
+"Cape Verde"
+],
+"vq": [
+"Q1011"
+]
+},
+{
+"s": "Isle of Mull",
+"qid": "Q111444",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Icaria",
+"qid": "Q209576",
+"v": [
+"Greece"
+],
+"vq": [
+"Q41"
+]
+},
+{
+"s": "Christmas Island",
+"qid": "Q31063",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Rikers Island",
+"qid": "Q120119",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Borneo",
+"qid": "Q36117",
+"v": [
+"Indonesia",
+"Malaysia",
+"Brunei"
+],
+"vq": [
+"Q252",
+"Q833",
+"Q921"
+]
+},
+{
+"s": "Saint Kitts",
+"qid": "Q204989",
+"v": [
+"Saint Kitts and Nevis"
+],
+"vq": [
+"Q763"
+]
+},
+{
+"s": "Principe",
+"qid": "Q210636",
+"v": [
+"Sao Tome and Principe"
+],
+"vq": [
+"Q1039"
+]
+},
+{
+"s": "South Island",
+"qid": "Q120755",
+"v": [
+"New Zealand"
+],
+"vq": [
+"Q664"
+]
+},
+{
+"s": "Santo Antao",
+"qid": "Q112232",
+"v": [
+"Cape Verde"
+],
+"vq": [
+"Q1011"
+]
+},
+{
+"s": "Timor",
+"qid": "Q83067",
+"v": [
+"Indonesia",
+"Timor-Leste"
+],
+"vq": [
+"Q252",
+"Q574"
+]
+},
+{
+"s": "San Blas Islands",
+"qid": "Q1670879",
+"v": [
+"Panama"
+],
+"vq": [
+"Q804"
+]
+},
+{
+"s": "Socotra",
+"qid": "Q82859",
+"v": [
+"Yemen"
+],
+"vq": [
+"Q805"
+]
+},
+{
+"s": "Barren Island",
+"qid": "Q248212",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Luzon",
+"qid": "Q125384",
+"v": [
+"Philippines"
+],
+"vq": [
+"Q928"
+]
+},
+{
+"s": "Lampedusa",
+"qid": "Q107338",
+"v": [
+"Italy"
+],
+"vq": [
+"Q38"
+]
+},
+{
+"s": "Yakushima",
+"qid": "Q242176",
+"v": [
+"Japan"
+],
+"vq": [
+"Q17"
+]
+},
+{
+"s": "North Island",
+"qid": "Q118863",
+"v": [
+"New Zealand"
+],
+"vq": [
+"Q664"
+]
+},
+{
+"s": "Jeju Island",
+"qid": "Q29151",
+"v": [
+"South Korea"
+],
+"vq": [
+"Q884"
+]
+},
+{
+"s": "Lesbos",
+"qid": "Q128087",
+"v": [
+"Greece"
+],
+"vq": [
+"Q41"
+]
+},
+{
+"s": "Djurgarden",
+"qid": "Q831527",
+"v": [
+"Sweden"
+],
+"vq": [
+"Q34"
+]
+},
+{
+"s": "Hisingen",
+"qid": "Q851977",
+"v": [
+"Sweden"
+],
+"vq": [
+"Q34"
+]
+},
+{
+"s": "New Providence",
+"qid": "Q858513",
+"v": [
+"The Bahamas"
+],
+"vq": [
+"Q778"
+]
+},
+{
+"s": "Varmdo",
+"qid": "Q2382382",
+"v": [
+"Sweden"
+],
+"vq": [
+"Q34"
+]
+},
+{
+"s": "King Island",
+"qid": "Q126043",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Corfu",
+"qid": "Q121378",
+"v": [
+"Greece"
+],
+"vq": [
+"Q41"
+]
+},
+{
+"s": "Saint Helena",
+"qid": "Q34497",
+"v": [
+"realm of the United Kingdom"
+],
+"vq": [
+"Q124653007"
+]
+},
+{
+"s": "Newfoundland",
+"qid": "Q48335",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Bioko",
+"qid": "Q205022",
+"v": [
+"Equatorial Guinea"
+],
+"vq": [
+"Q983"
+]
+},
+{
+"s": "San Nicolas Island",
+"qid": "Q128362",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Wrangel Island",
+"qid": "Q106594",
+"v": [
+"Russia"
+],
+"vq": [
+"Q159"
+]
+},
+{
+"s": "Harbour Island",
+"qid": "Q2357510",
+"v": [
+"The Bahamas"
+],
+"vq": [
+"Q778"
+]
+},
+{
+"s": "Cominotto",
+"qid": "Q828250",
+"v": [
+"Malta"
+],
+"vq": [
+"Q233"
+]
+},
+{
+"s": "Mindanao",
+"qid": "Q124873",
+"v": [
+"Philippines"
+],
+"vq": [
+"Q928"
+]
+},
+{
+"s": "Edgeoya",
+"qid": "Q695120",
+"v": [
+"Norway"
+],
+"vq": [
+"Q20"
+]
+},
+{
+"s": "Manitoulin Island",
+"qid": "Q654405",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Hans Island",
+"qid": "Q681389",
+"v": [
+"Canada",
+"Kingdom of Denmark"
+],
+"vq": [
+"Q16",
+"Q756617"
+]
+},
+{
+"s": "Wieringen",
+"qid": "Q669547",
+"v": [
+"Netherlands"
+],
+"vq": [
+"Q55"
+]
+},
+{
+"s": "Kungsholmen",
+"qid": "Q666729",
+"v": [
+"Sweden"
+],
+"vq": [
+"Q34"
+]
+},
+{
+"s": "Chappaquiddick Island",
+"qid": "Q1062779",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Asinara National Park",
+"qid": "Q1091068",
+"v": [
+"Italy"
+],
+"vq": [
+"Q38"
+]
+},
+{
+"s": "North Uist",
+"qid": "Q662158",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Sark",
+"qid": "Q3405693",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Guernsey",
+"qid": "Q3311985",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Rathlin Island",
+"qid": "Q1136111",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Ernst Thalmann Island",
+"qid": "Q704637",
+"v": [
+"Cuba"
+],
+"vq": [
+"Q241"
+]
+},
+{
+"s": "Sugar Island",
+"qid": "Q2733382",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Cockatoo Island",
+"qid": "Q1105244",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Deas Island",
+"qid": "Q5247020",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Rhun Island",
+"qid": "Q1072848",
+"v": [
+"Indonesia"
+],
+"vq": [
+"Q252"
+]
+},
+{
+"s": "MacMillan Island",
+"qid": "Q4284361",
+"v": [
+"Greenland"
+],
+"vq": [
+"Q223"
+]
+},
+{
+"s": "Abdul Kalam Island",
+"qid": "Q2699953",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Tylos",
+"qid": "Q3244266",
+"v": [
+"Bahrain"
+],
+"vq": [
+"Q398"
+]
+},
+{
+"s": "Kabe Island",
+"qid": "Q11399769",
+"v": [
+"Japan"
+],
+"vq": [
+"Q17"
+]
+},
+{
+"s": "Green Turtle Cay",
+"qid": "Q3249446",
+"v": [
+"The Bahamas"
+],
+"vq": [
+"Q778"
+]
+},
+{
+"s": "Clifton Oyster Rocks",
+"qid": "Q3306315",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Churna Island",
+"qid": "Q3306370",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Moore's Island",
+"qid": "Q2702345",
+"v": [
+"The Bahamas"
+],
+"vq": [
+"Q778"
+]
+},
+{
+"s": "Boullanger Island",
+"qid": "Q4949698",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Churchill Island",
+"qid": "Q5118194",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Dot Island",
+"qid": "Q5299392",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Runi Island",
+"qid": "Q4117258",
+"v": [
+"Indonesia"
+],
+"vq": [
+"Q252"
+]
+},
+{
+"s": "Mangrove Cay",
+"qid": "Q2702334",
+"v": [
+"The Bahamas"
+],
+"vq": [
+"Q778"
+]
+},
+{
+"s": "Darwin's Arch",
+"qid": "Q2860022",
+"v": [
+"Ecuador"
+],
+"vq": [
+"Q736"
+]
+},
+{
+"s": "Astola Island",
+"qid": "Q4283228",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Baba and Bhit Islands",
+"qid": "Q4284472",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Buddo Island",
+"qid": "Q4984756",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Bundal Island",
+"qid": "Q4099178",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Oak Island",
+"qid": "Q7073603",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Palm Island",
+"qid": "Q7128046",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Peaks Island",
+"qid": "Q7157897",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Rat Island",
+"qid": "Q7295387",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "St. Catherines Island",
+"qid": "Q7587464",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "St. Vincent Island, Florida",
+"qid": "Q7592098",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Zeca",
+"qid": "Q3444053",
+"v": [
+"Croatia"
+],
+"vq": [
+"Q224"
+]
+},
+{
+"s": "Capraia",
+"qid": "Q3593349",
+"v": [
+"Italy"
+],
+"vq": [
+"Q38"
+]
+},
+{
+"s": "Great Saint James",
+"qid": "Q5599902",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Grosse Ile",
+"qid": "Q5610539",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Hakoya",
+"qid": "Q5963511",
+"v": [
+"Norway"
+],
+"vq": [
+"Q20"
+]
+},
+{
+"s": "Reinoya",
+"qid": "Q6515057",
+"v": [
+"Norway"
+],
+"vq": [
+"Q20"
+]
+},
+{
+"s": "Long Island",
+"qid": "Q6672641",
+"v": [
+"Antigua and Barbuda"
+],
+"vq": [
+"Q781"
+]
+},
+{
+"s": "Cozumel Island",
+"qid": "Q20119933",
+"v": [
+"Mexico"
+],
+"vq": [
+"Q96"
+]
+},
+{
+"s": "Khiprianwala Island",
+"qid": "Q6401718",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "South East Mutton Bird Islet",
+"qid": "Q7567127",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Bohol",
+"qid": "Q6497558",
+"v": [
+"Philippines"
+],
+"vq": [
+"Q928"
+]
+},
+{
+"s": "Malan Island",
+"qid": "Q12858991",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Oryukdo",
+"qid": "Q11261050",
+"v": [
+"South Korea"
+],
+"vq": [
+"Q884"
+]
+},
+{
+"s": "Macalayo Island",
+"qid": "Q6722444",
+"v": [
+"Philippines"
+],
+"vq": [
+"Q928"
+]
+},
+{
+"s": "Korkeasaari",
+"qid": "Q54824182",
+"v": [
+"Finland"
+],
+"vq": [
+"Q33"
+]
+},
+{
+"s": "Lazarus Island",
+"qid": "Q24947358",
+"v": [
+"Singapore"
+],
+"vq": [
+"Q334"
+]
+},
+{
+"s": "Bonds Cay",
+"qid": "Q21713709",
+"v": [
+"The Bahamas"
+],
+"vq": [
+"Q778"
+]
+},
+{
+"s": "Calamba Island",
+"qid": "Q25231155",
+"v": [
+"Philippines"
+],
+"vq": [
+"Q928"
+]
+},
+{
+"s": "Andis Island",
+"qid": "Q31466320",
+"v": [
+"Philippines"
+],
+"vq": [
+"Q928"
+]
+}
+]

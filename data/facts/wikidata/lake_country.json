@@ -1,0 +1,2446 @@
+[
+{
+"s": "Lake Ontario",
+"qid": "Q1062",
+"v": [
+"Canada",
+"United States"
+],
+"vq": [
+"Q16",
+"Q30"
+]
+},
+{
+"s": "Lake Chaubunagungamaug",
+"qid": "Q337",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Lake Superior",
+"qid": "Q1066",
+"v": [
+"United States",
+"Canada"
+],
+"vq": [
+"Q30",
+"Q16"
+]
+},
+{
+"s": "Lake Tanganyika",
+"qid": "Q5511",
+"v": [
+"Zambia",
+"Tanzania",
+"Burundi",
+"Democratic Republic of the Congo"
+],
+"vq": [
+"Q953",
+"Q924",
+"Q967",
+"Q974"
+]
+},
+{
+"s": "Lake Michigan",
+"qid": "Q1169",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Lake Erie",
+"qid": "Q5492",
+"v": [
+"Canada",
+"United States"
+],
+"vq": [
+"Q16",
+"Q30"
+]
+},
+{
+"s": "Lake Huron",
+"qid": "Q1383",
+"v": [
+"Canada",
+"United States"
+],
+"vq": [
+"Q16",
+"Q30"
+]
+},
+{
+"s": "Jaasjarvi",
+"qid": "Q474661",
+"v": [
+"Finland"
+],
+"vq": [
+"Q33"
+]
+},
+{
+"s": "Lake Victoria",
+"qid": "Q5505",
+"v": [
+"Kenya",
+"Tanzania",
+"Uganda"
+],
+"vq": [
+"Q114",
+"Q924",
+"Q1036"
+]
+},
+{
+"s": "Lake Baikal",
+"qid": "Q5513",
+"v": [
+"Russia"
+],
+"vq": [
+"Q159"
+]
+},
+{
+"s": "Lake Thun",
+"qid": "Q14426",
+"v": [
+"Switzerland"
+],
+"vq": [
+"Q39"
+]
+},
+{
+"s": "Lake Maggiore",
+"qid": "Q14379",
+"v": [
+"Italy",
+"Switzerland"
+],
+"vq": [
+"Q38",
+"Q39"
+]
+},
+{
+"s": "Lake Mweru",
+"qid": "Q504433",
+"v": [
+"Zambia",
+"Democratic Republic of the Congo"
+],
+"vq": [
+"Q953",
+"Q974"
+]
+},
+{
+"s": "Egelsee",
+"qid": "Q668051",
+"v": [
+"Switzerland"
+],
+"vq": [
+"Q39"
+]
+},
+{
+"s": "Great Bear Lake",
+"qid": "Q5525",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Lake Neuchatel",
+"qid": "Q14375",
+"v": [
+"Switzerland"
+],
+"vq": [
+"Q39"
+]
+},
+{
+"s": "Caspian Sea",
+"qid": "Q5484",
+"v": [
+"Russia",
+"Kazakhstan",
+"Azerbaijan",
+"Turkmenistan"
+],
+"vq": [
+"Q159",
+"Q232",
+"Q227",
+"Q874"
+]
+},
+{
+"s": "Lake Winnipeg",
+"qid": "Q3272",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "West Lake",
+"qid": "Q502371",
+"v": [
+"People's Republic of China"
+],
+"vq": [
+"Q148"
+]
+},
+{
+"s": "Lake Biel",
+"qid": "Q14429",
+"v": [
+"Switzerland"
+],
+"vq": [
+"Q39"
+]
+},
+{
+"s": "Lake Zug",
+"qid": "Q14436",
+"v": [
+"Switzerland"
+],
+"vq": [
+"Q39"
+]
+},
+{
+"s": "Lagos Lagoon",
+"qid": "Q499414",
+"v": [
+"Nigeria"
+],
+"vq": [
+"Q1033"
+]
+},
+{
+"s": "Lake Brienz",
+"qid": "Q14442",
+"v": [
+"Switzerland"
+],
+"vq": [
+"Q39"
+]
+},
+{
+"s": "Walensee",
+"qid": "Q14444",
+"v": [
+"Switzerland"
+],
+"vq": [
+"Q39"
+]
+},
+{
+"s": "Sun Moon Lake",
+"qid": "Q716206",
+"v": [
+"Taiwan"
+],
+"vq": [
+"Q865"
+]
+},
+{
+"s": "Lake Zurich",
+"qid": "Q14407",
+"v": [
+"Switzerland"
+],
+"vq": [
+"Q39"
+]
+},
+{
+"s": "Eagle Lake",
+"qid": "Q17515057",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Pulicat Lake",
+"qid": "Q708366",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Okanagan Lake",
+"qid": "Q525072",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Chiemsee",
+"qid": "Q4138",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "Lake Saiful Muluk",
+"qid": "Q523461",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Petit lac Calve",
+"qid": "Q22522524",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Kasinimnikwanapikak Lake",
+"qid": "Q22540251",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Frith Lake",
+"qid": "Q22614084",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Martinsen Lake",
+"qid": "Q22622562",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Druksiai",
+"qid": "Q597311",
+"v": [
+"Lithuania",
+"Belarus"
+],
+"vq": [
+"Q37",
+"Q184"
+]
+},
+{
+"s": "Great Bitter Lake",
+"qid": "Q526440",
+"v": [
+"Egypt"
+],
+"vq": [
+"Q79"
+]
+},
+{
+"s": "Lake Albert",
+"qid": "Q125888",
+"v": [
+"Uganda",
+"Democratic Republic of the Congo"
+],
+"vq": [
+"Q1036",
+"Q974"
+]
+},
+{
+"s": "Lake Amadeus",
+"qid": "Q584201",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Lake Malawi",
+"qid": "Q5532",
+"v": [
+"Tanzania",
+"Malawi",
+"Mozambique"
+],
+"vq": [
+"Q924",
+"Q1020",
+"Q1029"
+]
+},
+{
+"s": "Oulujarvi",
+"qid": "Q580019",
+"v": [
+"Finland"
+],
+"vq": [
+"Q33"
+]
+},
+{
+"s": "Lake Murten",
+"qid": "Q14448",
+"v": [
+"Switzerland"
+],
+"vq": [
+"Q39"
+]
+},
+{
+"s": "Lake Sempach",
+"qid": "Q14459",
+"v": [
+"Switzerland"
+],
+"vq": [
+"Q39"
+]
+},
+{
+"s": "Drachensee",
+"qid": "Q21034656",
+"v": [
+"Austria"
+],
+"vq": [
+"Q40"
+]
+},
+{
+"s": "Lake Hallwil",
+"qid": "Q14465",
+"v": [
+"Switzerland"
+],
+"vq": [
+"Q39"
+]
+},
+{
+"s": "Lake Sarnen",
+"qid": "Q14505",
+"v": [
+"Switzerland"
+],
+"vq": [
+"Q39"
+]
+},
+{
+"s": "Lungerersee",
+"qid": "Q14527",
+"v": [
+"Switzerland"
+],
+"vq": [
+"Q39"
+]
+},
+{
+"s": "Lake Lugano",
+"qid": "Q14418",
+"v": [
+"Italy",
+"Switzerland"
+],
+"vq": [
+"Q38",
+"Q39"
+]
+},
+{
+"s": "Geneva Lake",
+"qid": "Q14714439",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Moose Pond",
+"qid": "Q14715287",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Lost Lake",
+"qid": "Q19963474",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Lake Balkhash",
+"qid": "Q134485",
+"v": [
+"Kazakhstan"
+],
+"vq": [
+"Q232"
+]
+},
+{
+"s": "Lake Galeziste",
+"qid": "Q14339050",
+"v": [
+"Poland"
+],
+"vq": [
+"Q36"
+]
+},
+{
+"s": "Taal Lake",
+"qid": "Q537695",
+"v": [
+"Philippines"
+],
+"vq": [
+"Q928"
+]
+},
+{
+"s": "Pielinen",
+"qid": "Q845891",
+"v": [
+"Finland"
+],
+"vq": [
+"Q33"
+]
+},
+{
+"s": "Vanern",
+"qid": "Q173596",
+"v": [
+"Sweden"
+],
+"vq": [
+"Q34"
+]
+},
+{
+"s": "Lake Bonney SE",
+"qid": "Q4093352",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Lake Okeechobee",
+"qid": "Q202905",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Loch Stack",
+"qid": "Q20713041",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Loch Urigill",
+"qid": "Q24636547",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Loch an Leathaid Bhuain",
+"qid": "Q24640495",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Fionn Loch",
+"qid": "Q24643271",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Loch Dionaird",
+"qid": "Q24649316",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Cam Loch",
+"qid": "Q110634612",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Loch na Gainimh",
+"qid": "Q111378525",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Loch Poll",
+"qid": "Q114044428",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Loch an Leothaid",
+"qid": "Q114070397",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Wabamun Lake",
+"qid": "Q3892504",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Rotelsee",
+"qid": "Q4398635",
+"v": [
+"Switzerland"
+],
+"vq": [
+"Q39"
+]
+},
+{
+"s": "Austin Lake",
+"qid": "Q4823161",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Lake Inari",
+"qid": "Q203137",
+"v": [
+"Finland"
+],
+"vq": [
+"Q33"
+]
+},
+{
+"s": "Koyashskoye",
+"qid": "Q20089018",
+"v": [
+"Russia",
+"Ukraine"
+],
+"vq": [
+"Q159",
+"Q212"
+]
+},
+{
+"s": "Lake Karachay",
+"qid": "Q827202",
+"v": [
+"Russia"
+],
+"vq": [
+"Q159"
+]
+},
+{
+"s": "Upper Kachura Lake",
+"qid": "Q4929523",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Borith Lake",
+"qid": "Q4945506",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Mahodand Lake",
+"qid": "Q5221372",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Dudipatsar",
+"qid": "Q5311766",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Algae Lake",
+"qid": "Q3564698",
+"v": [
+"Poland",
+"Soviet Union"
+],
+"vq": [
+"Q36",
+"Q15180"
+]
+},
+{
+"s": "Loch Veyatie",
+"qid": "Q3777090",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Prestvannet",
+"qid": "Q3911250",
+"v": [
+"Norway"
+],
+"vq": [
+"Q20"
+]
+},
+{
+"s": "Iesjavri",
+"qid": "Q3845329",
+"v": [
+"Norway"
+],
+"vq": [
+"Q20"
+]
+},
+{
+"s": "Mingyue Lake",
+"qid": "Q113577447",
+"v": [
+"People's Republic of China"
+],
+"vq": [
+"Q148"
+]
+},
+{
+"s": "Loch Beannach",
+"qid": "Q17463882",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Kajbagar",
+"qid": "Q3309948",
+"v": [
+"Kazakhstan"
+],
+"vq": [
+"Q232"
+]
+},
+{
+"s": "North Aral Sea",
+"qid": "Q3358037",
+"v": [
+"Kazakhstan"
+],
+"vq": [
+"Q232"
+]
+},
+{
+"s": "Lake Peipus",
+"qid": "Q19253",
+"v": [
+"Estonia",
+"Russia"
+],
+"vq": [
+"Q191",
+"Q159"
+]
+},
+{
+"s": "Blue Lagoon",
+"qid": "Q886946",
+"v": [
+"Iceland"
+],
+"vq": [
+"Q189"
+]
+},
+{
+"s": "Kaikondrahalli Lake",
+"qid": "Q106416248",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Lake Coorong",
+"qid": "Q18344840",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Lake Grivita",
+"qid": "Q12731860",
+"v": [
+"Romania"
+],
+"vq": [
+"Q218"
+]
+},
+{
+"s": "Colentina Lake",
+"qid": "Q15712189",
+"v": [
+"Romania"
+],
+"vq": [
+"Q218"
+]
+},
+{
+"s": "Kerey",
+"qid": "Q23014768",
+"v": [
+"Kazakhstan"
+],
+"vq": [
+"Q232"
+]
+},
+{
+"s": "Situ Lembang",
+"qid": "Q19728388",
+"v": [
+"Indonesia"
+],
+"vq": [
+"Q252"
+]
+},
+{
+"s": "Agulu",
+"qid": "Q4694574",
+"v": [
+"Nigeria"
+],
+"vq": [
+"Q1033"
+]
+},
+{
+"s": "Storsjon",
+"qid": "Q629354",
+"v": [
+"Sweden"
+],
+"vq": [
+"Q34"
+]
+},
+{
+"s": "Lake Yirol",
+"qid": "Q20909511",
+"v": [
+"South Sudan"
+],
+"vq": [
+"Q958"
+]
+},
+{
+"s": "Oberblegisee",
+"qid": "Q663078",
+"v": [
+"Switzerland"
+],
+"vq": [
+"Q39"
+]
+},
+{
+"s": "Gerzensee",
+"qid": "Q667508",
+"v": [
+"Switzerland"
+],
+"vq": [
+"Q39"
+]
+},
+{
+"s": "Dove Lake",
+"qid": "Q638699",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Lago di Ghirla",
+"qid": "Q1081290",
+"v": [
+"Italy"
+],
+"vq": [
+"Q38"
+]
+},
+{
+"s": "Lago di Ganna",
+"qid": "Q1089655",
+"v": [
+"Italy"
+],
+"vq": [
+"Q38"
+]
+},
+{
+"s": "Lake Ohrid",
+"qid": "Q156258",
+"v": [
+"North Macedonia",
+"Albania"
+],
+"vq": [
+"Q221",
+"Q222"
+]
+},
+{
+"s": "Lake Iseo",
+"qid": "Q15648",
+"v": [
+"Italy"
+],
+"vq": [
+"Q38"
+]
+},
+{
+"s": "Lake Kasumigaura",
+"qid": "Q1077984",
+"v": [
+"Japan"
+],
+"vq": [
+"Q17"
+]
+},
+{
+"s": "Clear Lake",
+"qid": "Q1099503",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Lake Ladoga",
+"qid": "Q15288",
+"v": [
+"Russia"
+],
+"vq": [
+"Q159"
+]
+},
+{
+"s": "Lake Anosy",
+"qid": "Q15278794",
+"v": [
+"Madagascar"
+],
+"vq": [
+"Q1019"
+]
+},
+{
+"s": "Qinghai Lake",
+"qid": "Q201294",
+"v": [
+"People's Republic of China"
+],
+"vq": [
+"Q148"
+]
+},
+{
+"s": "Loch Ness",
+"qid": "Q49650",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Lake Garda",
+"qid": "Q6414",
+"v": [
+"Italy"
+],
+"vq": [
+"Q38"
+]
+},
+{
+"s": "Lake Nicaragua",
+"qid": "Q173862",
+"v": [
+"Nicaragua"
+],
+"vq": [
+"Q811"
+]
+},
+{
+"s": "Titicaca",
+"qid": "Q35342",
+"v": [
+"Peru",
+"Bolivia"
+],
+"vq": [
+"Q419",
+"Q750"
+]
+},
+{
+"s": "Lake Chad",
+"qid": "Q125309",
+"v": [
+"Cameroon",
+"Chad",
+"Niger",
+"Nigeria"
+],
+"vq": [
+"Q1009",
+"Q657",
+"Q1032",
+"Q1033"
+]
+},
+{
+"s": "Issyk-Kul",
+"qid": "Q42191",
+"v": [
+"Kyrgyzstan"
+],
+"vq": [
+"Q813"
+]
+},
+{
+"s": "Lake Laberge",
+"qid": "Q937444",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Lake Genval",
+"qid": "Q764863",
+"v": [
+"Belgium"
+],
+"vq": [
+"Q31"
+]
+},
+{
+"s": "Lake Keitele",
+"qid": "Q890537",
+"v": [
+"Finland"
+],
+"vq": [
+"Q33"
+]
+},
+{
+"s": "Lake Lucerne",
+"qid": "Q14381",
+"v": [
+"Switzerland"
+],
+"vq": [
+"Q39"
+]
+},
+{
+"s": "Loch Lomond",
+"qid": "Q208926",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Lake Saint Clair",
+"qid": "Q736707",
+"v": [
+"Canada",
+"United States"
+],
+"vq": [
+"Q16",
+"Q30"
+]
+},
+{
+"s": "Derwentwater",
+"qid": "Q934551",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Loch Assynt",
+"qid": "Q911980",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Lake Maracaibo",
+"qid": "Q182137",
+"v": [
+"Venezuela"
+],
+"vq": [
+"Q717"
+]
+},
+{
+"s": "Nasijarvi",
+"qid": "Q824371",
+"v": [
+"Finland"
+],
+"vq": [
+"Q33"
+]
+},
+{
+"s": "Lake Balaton",
+"qid": "Q6383",
+"v": [
+"Hungary"
+],
+"vq": [
+"Q28"
+]
+},
+{
+"s": "Lake Manasarovar",
+"qid": "Q233627",
+"v": [
+"People's Republic of China"
+],
+"vq": [
+"Q148"
+]
+},
+{
+"s": "Attabad Lake",
+"qid": "Q780770",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Wular Lake",
+"qid": "Q744741",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Lake Champlain",
+"qid": "Q68467",
+"v": [
+"Canada",
+"United States"
+],
+"vq": [
+"Q16",
+"Q30"
+]
+},
+{
+"s": "Iliamna Lake",
+"qid": "Q965436",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Lake Tengiz",
+"qid": "Q931708",
+"v": [
+"Kazakhstan"
+],
+"vq": [
+"Q232"
+]
+},
+{
+"s": "Lake Onega",
+"qid": "Q166162",
+"v": [
+"Russia"
+],
+"vq": [
+"Q159"
+]
+},
+{
+"s": "Lugu Lake",
+"qid": "Q1351120",
+"v": [
+"People's Republic of China"
+],
+"vq": [
+"Q148"
+]
+},
+{
+"s": "Lake Washington",
+"qid": "Q1323525",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Lake Pontchartrain",
+"qid": "Q1331750",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Ulfljotsvatn",
+"qid": "Q330216",
+"v": [
+"Iceland"
+],
+"vq": [
+"Q189"
+]
+},
+{
+"s": "ingvallavatn",
+"qid": "Q335432",
+"v": [
+"Iceland"
+],
+"vq": [
+"Q189"
+]
+},
+{
+"s": "Karakul",
+"qid": "Q720015",
+"v": [
+"Tajikistan"
+],
+"vq": [
+"Q863"
+]
+},
+{
+"s": "Lago di Annone",
+"qid": "Q63172",
+"v": [
+"Italy"
+],
+"vq": [
+"Q38"
+]
+},
+{
+"s": "Viinijarvi",
+"qid": "Q1280965",
+"v": [
+"Finland"
+],
+"vq": [
+"Q33"
+]
+},
+{
+"s": "Mirror Lake",
+"qid": "Q3215062",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Lough Leane",
+"qid": "Q6686132",
+"v": [
+"Ireland"
+],
+"vq": [
+"Q27"
+]
+},
+{
+"s": "Lake Ulemiste",
+"qid": "Q334761",
+"v": [
+"Estonia"
+],
+"vq": [
+"Q191"
+]
+},
+{
+"s": "Coniston Water",
+"qid": "Q1126099",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Lago d'Origlio",
+"qid": "Q3247911",
+"v": [
+"Switzerland"
+],
+"vq": [
+"Q39"
+]
+},
+{
+"s": "Malaren",
+"qid": "Q184492",
+"v": [
+"Sweden"
+],
+"vq": [
+"Q34"
+]
+},
+{
+"s": "Rainy Lake",
+"qid": "Q202019",
+"v": [
+"Canada",
+"United States"
+],
+"vq": [
+"Q16",
+"Q30"
+]
+},
+{
+"s": "Lake Sidenreng",
+"qid": "Q3215204",
+"v": [
+"Indonesia"
+],
+"vq": [
+"Q252"
+]
+},
+{
+"s": "Lake Colac",
+"qid": "Q1337242",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Lake Fundeni",
+"qid": "Q3214894",
+"v": [
+"Romania"
+],
+"vq": [
+"Q218"
+]
+},
+{
+"s": "Lake Mattamuskeet",
+"qid": "Q5969534",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Lake Maxinkuckee",
+"qid": "Q6476845",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Phoksundo Lake",
+"qid": "Q3215132",
+"v": [
+"Nepal"
+],
+"vq": [
+"Q837"
+]
+},
+{
+"s": "Phewa Lake",
+"qid": "Q1192928",
+"v": [
+"Nepal"
+],
+"vq": [
+"Q837"
+]
+},
+{
+"s": "Lake McKenzie",
+"qid": "Q3181150",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Lake Macquarie",
+"qid": "Q3215030",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Demenzsee",
+"qid": "Q1185329",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "Derchinger Baggersee",
+"qid": "Q1199973",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "Rautavesi",
+"qid": "Q5477363",
+"v": [
+"Finland"
+],
+"vq": [
+"Q33"
+]
+},
+{
+"s": "Joutjarvi",
+"qid": "Q5482839",
+"v": [
+"Finland"
+],
+"vq": [
+"Q33"
+]
+},
+{
+"s": "Luirojarvi",
+"qid": "Q890095",
+"v": [
+"Finland"
+],
+"vq": [
+"Q33"
+]
+},
+{
+"s": "Ruovesi",
+"qid": "Q890099",
+"v": [
+"Finland"
+],
+"vq": [
+"Q33"
+]
+},
+{
+"s": "Hoytiainen",
+"qid": "Q890266",
+"v": [
+"Finland"
+],
+"vq": [
+"Q33"
+]
+},
+{
+"s": "Kallavesi",
+"qid": "Q890532",
+"v": [
+"Finland"
+],
+"vq": [
+"Q33"
+]
+},
+{
+"s": "Lake Hindmarsh",
+"qid": "Q6476178",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Loch Morar",
+"qid": "Q1444264",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Virmajarvi",
+"qid": "Q890305",
+"v": [
+"Russia"
+],
+"vq": [
+"Q159"
+]
+},
+{
+"s": "Lake George",
+"qid": "Q1495651",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Lake Lanao",
+"qid": "Q1384940",
+"v": [
+"Philippines"
+],
+"vq": [
+"Q928"
+]
+},
+{
+"s": "Haleji Lake",
+"qid": "Q5641471",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Kundol Lake",
+"qid": "Q6444350",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Lulusar Lake",
+"qid": "Q6702961",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Crater Lake",
+"qid": "Q329266",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Christina Lake",
+"qid": "Q316465",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Mooselookmeguntic Lake",
+"qid": "Q6908686",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Ossipee Lake",
+"qid": "Q7107525",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Kodaikanal Lake",
+"qid": "Q6425075",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Kukkarahalli lake",
+"qid": "Q6442499",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Pikku-Vesijarvi",
+"qid": "Q11888101",
+"v": [
+"Finland"
+],
+"vq": [
+"Q33"
+]
+},
+{
+"s": "Pekwachnamaykoskwaskwaypinwanik Lake",
+"qid": "Q7161125",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Traunsee",
+"qid": "Q250907",
+"v": [
+"Austria"
+],
+"vq": [
+"Q40"
+]
+},
+{
+"s": "Keenjhar Lake",
+"qid": "Q3246838",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Ansoo Lake",
+"qid": "Q3246863",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Madhobpur Lake",
+"qid": "Q1134088",
+"v": [
+"Bangladesh"
+],
+"vq": [
+"Q902"
+]
+},
+{
+"s": "Lake Tondano",
+"qid": "Q1159279",
+"v": [
+"Indonesia"
+],
+"vq": [
+"Q252"
+]
+},
+{
+"s": "Ladik Lake",
+"qid": "Q6587092",
+"v": [
+"Turkey"
+],
+"vq": [
+"Q43"
+]
+},
+{
+"s": "Xuanwu Lake",
+"qid": "Q7361660",
+"v": [
+"People's Republic of China"
+],
+"vq": [
+"Q148"
+]
+},
+{
+"s": "Dal Lake",
+"qid": "Q325391",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Lake Albacutya",
+"qid": "Q7361531",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Lake Dey Dey",
+"qid": "Q9173310",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Roldalsvatnet",
+"qid": "Q1519842",
+"v": [
+"Norway"
+],
+"vq": [
+"Q20"
+]
+},
+{
+"s": "Lake Mackay",
+"qid": "Q1074063",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Paijanne",
+"qid": "Q213769",
+"v": [
+"Finland"
+],
+"vq": [
+"Q33"
+]
+},
+{
+"s": "Wimbleball Lake",
+"qid": "Q7348416",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Ixelles Ponds",
+"qid": "Q1073360",
+"v": [
+"Belgium"
+],
+"vq": [
+"Q31"
+]
+},
+{
+"s": "Chungara Lake",
+"qid": "Q287760",
+"v": [
+"Chile"
+],
+"vq": [
+"Q298"
+]
+},
+{
+"s": "Pangong Tso",
+"qid": "Q1032254",
+"v": [
+"India",
+"People's Republic of China"
+],
+"vq": [
+"Q668",
+"Q148"
+]
+},
+{
+"s": "Hjalmaren",
+"qid": "Q211425",
+"v": [
+"Sweden"
+],
+"vq": [
+"Q34"
+]
+},
+{
+"s": "Kulykol",
+"qid": "Q11123649",
+"v": [
+"Kazakhstan"
+],
+"vq": [
+"Q232"
+]
+},
+{
+"s": "Ashchykol",
+"qid": "Q12649853",
+"v": [
+"Kazakhstan"
+],
+"vq": [
+"Q232"
+]
+},
+{
+"s": "Seebensee",
+"qid": "Q2264576",
+"v": [
+"Austria"
+],
+"vq": [
+"Q40"
+]
+},
+{
+"s": "Saimaa",
+"qid": "Q192770",
+"v": [
+"Finland"
+],
+"vq": [
+"Q33"
+]
+},
+{
+"s": "Vesijarvi",
+"qid": "Q1784076",
+"v": [
+"Finland"
+],
+"vq": [
+"Q33"
+]
+},
+{
+"s": "Pihlajavesi",
+"qid": "Q2062505",
+"v": [
+"Finland"
+],
+"vq": [
+"Q33"
+]
+},
+{
+"s": "Poyang Lake",
+"qid": "Q207690",
+"v": [
+"People's Republic of China"
+],
+"vq": [
+"Q148"
+]
+},
+{
+"s": "Nakki Lake",
+"qid": "Q7334956",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Senchal Lake",
+"qid": "Q7335564",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Ayke",
+"qid": "Q2659831",
+"v": [
+"Russia"
+],
+"vq": [
+"Q159"
+]
+},
+{
+"s": "Lago di Muzzano",
+"qid": "Q2738959",
+"v": [
+"Switzerland"
+],
+"vq": [
+"Q39"
+]
+},
+{
+"s": "Rama Lake",
+"qid": "Q7288644",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Sheosar Lake",
+"qid": "Q7335267",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Lake McDonald",
+"qid": "Q3178685",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Moosehead Lake",
+"qid": "Q2514433",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Vattern",
+"qid": "Q188195",
+"v": [
+"Sweden"
+],
+"vq": [
+"Q34"
+]
+},
+{
+"s": "Lough Neagh",
+"qid": "Q206942",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Loch Naver",
+"qid": "Q2388063",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Lake Goygol",
+"qid": "Q2471263",
+"v": [
+"Azerbaijan"
+],
+"vq": [
+"Q227"
+]
+},
+{
+"s": "Lake Sarysu",
+"qid": "Q2752255",
+"v": [
+"Azerbaijan"
+],
+"vq": [
+"Q227"
+]
+},
+{
+"s": "Lake Herastrau",
+"qid": "Q2747597",
+"v": [
+"Romania"
+],
+"vq": [
+"Q218"
+]
+},
+{
+"s": "Lake Mungo",
+"qid": "Q452812",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Apavatn",
+"qid": "Q388709",
+"v": [
+"Iceland"
+],
+"vq": [
+"Q189"
+]
+},
+{
+"s": "Strusta",
+"qid": "Q2380940",
+"v": [
+"Belarus"
+],
+"vq": [
+"Q184"
+]
+},
+{
+"s": "Lake Sevan",
+"qid": "Q181932",
+"v": [
+"Armenia"
+],
+"vq": [
+"Q399"
+]
+},
+{
+"s": "Loktak Lake",
+"qid": "Q2995601",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Tso Moriri",
+"qid": "Q2087758",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Windermere",
+"qid": "Q390370",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Ludwigshofer See",
+"qid": "Q1875433",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "Etang Saumatre",
+"qid": "Q2722327",
+"v": [
+"Dominican Republic",
+"Haiti"
+],
+"vq": [
+"Q786",
+"Q790"
+]
+},
+{
+"s": "Lake Sebu",
+"qid": "Q2263514",
+"v": [
+"Philippines"
+],
+"vq": [
+"Q928"
+]
+},
+{
+"s": "Kati Thanda-Lake Eyre",
+"qid": "Q179970",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Kow Swamp",
+"qid": "Q1785673",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Lake Alexandrina",
+"qid": "Q1794394",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Lake Blanche",
+"qid": "Q1800866",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Indawgyi Lake",
+"qid": "Q3056649",
+"v": [
+"Myanmar"
+],
+"vq": [
+"Q836"
+]
+},
+{
+"s": "Rara Lake",
+"qid": "Q2120180",
+"v": [
+"Nepal"
+],
+"vq": [
+"Q837"
+]
+},
+{
+"s": "Manchar Lake",
+"qid": "Q2977085",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Rush Lake",
+"qid": "Q2176800",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Lower Kachura Lake",
+"qid": "Q2497476",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+}
+]

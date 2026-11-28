@@ -1,0 +1,1347 @@
+[
+ {
+  "id": "atari-800",
+  "name": "Atari 800",
+  "description": "Atari 800 home computer emulator.",
+  "category": "computer",
+  "compat": [
+   "M1P1"
+  ],
+  "video": [
+   "HDMI",
+   "VGA"
+  ],
+  "psram": "none",
+  "features": [],
+  "repo": ""
+ },
+ {
+  "id": "atari-lynx",
+  "name": "Atari Lynx",
+  "description": "Handheld game console released in 1989 by Atari - the first handheld with a color LCD. VGA output via the Murmulator devboard.",
+  "category": "console",
+  "compat": [
+   "M1P1",
+   "M1P2",
+   "M2P2"
+  ],
+  "video": [
+   "HDMI",
+   "VGA"
+  ],
+  "psram": "none",
+  "features": [],
+  "repo": "https://github.com/DnCraptor/pico-lynx",
+  "page": "consoles",
+  "title": "Atari Lynx",
+  "developer": "xrip_ru, DnCraptor",
+  "audio": [
+   "PWM",
+   "I2S"
+  ],
+  "releases": "https://github.com/DnCraptor/pico-lynx/releases"
+ },
+ {
+  "id": "bk-0011m",
+  "name": "BK-0011M",
+  "description": "Emulator for the Soviet BK-0010(-01) and BK-0011 home computers, selectable from the file manager. The BK-0011 (1990) is an improved BK-0011 from NPO Scientific Center: 18011 processor (a PDP-11 clone) at 4 MHz, 128 KB RAM, 512x256 mono or 256x256 4-color graphics, with restored BK-0010 compatibility and a floppy disk controller. Audio mixes a 12-bit PWM beeper with AY-3-8910 and Covox channels.",
+  "category": "computer",
+  "compat": [
+   "M1P1",
+   "M1P2"
+  ],
+  "video": [
+   "VGA"
+  ],
+  "psram": "none",
+  "features": [],
+  "repo": "https://github.com/DnCraptor/PICO-BK",
+  "page": "soviet",
+  "title": "BK-0011M",
+  "developer": "DnCraptor",
+  "audio": [
+   "PWM"
+  ],
+  "releases": "https://github.com/DnCraptor/PICO-BK/"
+ },
+ {
+  "id": "doom",
+  "name": "DOOM",
+  "description": "DOOM port for the Murmulator board. Plays the DOOM1 shareware WAD on a stock 2 MB Pico; Ultimate Doom and Doom II run on 8 MB devices. 9-channel OPL2 music plus 9-channel stereo SFX, with PWM and I2S audio backends. Supports PS/2 and USB keyboards/mice via Type-C OTG, NES joystick. 320x200 VGA at 60 Hz.",
+  "category": "misc",
+  "compat": [
+   "M1P1"
+  ],
+  "video": [
+   "VGA"
+  ],
+  "psram": "none",
+  "features": [],
+  "repo": "https://github.com/xrip/pico-doom",
+  "page": "misc",
+  "title": "DOOM",
+  "developer": "xrip_ru",
+  "audio": [
+   "PWM",
+   "I2S"
+  ],
+  "releases": "https://github.com/xrip/pico-doom/releases"
+ },
+ {
+  "id": "emu80",
+  "name": "Soviet Computers (emu80)",
+  "description": "Port of Emu80 4.x to the Murmulator dev board (Raspberry Pi Pico 2 / RP2350). Emulates Radio-86RK, Apogey, Partner, Mikrosha, Elektronika KR-04, Specialist, Eureka, Specialist-MX, Orion, PK-8000, Vector, Lvov, Korvet and modifications. VGA, HDMI, and TFT video are selectable build flags; audio via PWM or I2S DAC.",
+  "category": "computer",
+  "compat": [
+   "M1P2"
+  ],
+  "video": [
+   "VGA"
+  ],
+  "psram": "none",
+  "features": [],
+  "repo": "https://github.com/DnCraptor/emu80v4",
+  "page": "soviet",
+  "title": "emu80",
+  "developer": "DnCraptor, emu80.org",
+  "audio": [
+   "PWM",
+   "I2S"
+  ],
+  "releases": "https://github.com/DnCraptor/emu80v4/releases"
+ },
+ {
+  "id": "frank-386",
+  "name": "IBM PC i386",
+  "description": "IBM PC i386 emulator - runs DOS, Windows 3.x/95, and Linux. Requires 8MB PSRAM. FRANK-native firmware with M1 and M2 layout support.",
+  "category": "computer",
+  "compat": [
+   "M1",
+   "M2"
+  ],
+  "video": [
+   "HDMI",
+   "VGA"
+  ],
+  "psram": "required",
+  "features": [],
+  "repo": "https://github.com/rh1tech/frank-386",
+  "summary": "A tiny386 port for FRANK. Boots DOS, Windows 3.x, Windows 95, and small Linux builds, with a complete VGA pipeline and a choice of I2S or PWM audio.",
+  "excerpt": "IBM PC i386 emulator - runs DOS, Windows 3.x / 95, and Linux.",
+  "highlights": [
+   "i386 core based on tiny386, with Cortex-M33 ARM-assembly hot paths.",
+   "Boots MS-DOS, Windows 3.x, Windows 95 and small Linux builds.",
+   "VGA-class video pipeline shared by HDMI and VGA outputs (256-colour modes, text and graphics).",
+   "AdLib / OPL2, Sound Blaster 16, PC Speaker, Tandy SN76489, and Disney Sound Source emulation.",
+   "PS/2 keyboard and mouse, USB HID, NES/SNES gamepads (with mouse-emulation mode).",
+   "PCI bus, IDE, FDD, CMOS/RTC; SD-as-network-drive via mapdrive.com."
+  ],
+  "audio": [
+   "PWM",
+   "I2S"
+  ],
+  "releases": "https://github.com/rh1tech/frank-386/releases",
+  "page": "ibmpc",
+  "title": "frank-386",
+  "developer": "Mikhail Matveev"
+ },
+ {
+  "id": "frank-apple",
+  "name": "Apple IIe",
+  "description": "Apple //e emulator for RP2350. PSRAM optional.",
+  "category": "console",
+  "compat": [
+   "M1",
+   "M2"
+  ],
+  "video": [
+   "HDMI",
+   "VGA"
+  ],
+  "psram": "optional",
+  "features": [],
+  "repo": "https://github.com/rh1tech/frank-apple",
+  "summary": "An Apple //e emulator for FRANK. The classic 65C02 machine with Disk II support, all native video modes, and a choice of I2S or PWM audio.",
+  "excerpt": "Apple //e emulator for FRANK.",
+  "highlights": [
+   "65C02 core with all Apple //e video modes (Text, Lo-Res, Hi-Res, Double Hi-Res).",
+   "Native 320x240 HDMI or VGA output via PIO.",
+   "I2S or PWM audio, selectable at build (PWM is the default).",
+   "Disk II floppy support for DSK, NIB, WOZ, and BDSK images, with disk-write-back.",
+   "PS/2 keyboard, USB HID keyboard, NES gamepad over USB.",
+   "Builds for both RP2040 and RP2350; PSRAM optional."
+  ],
+  "audio": [
+   "PWM",
+   "I2S"
+  ],
+  "releases": "https://github.com/rh1tech/frank-apple/releases",
+  "page": "consoles",
+  "title": "frank-apple",
+  "developer": "Mikhail Matveev"
+ },
+ {
+  "id": "frank-c64",
+  "name": "Commodore 64",
+  "description": "Commodore 64 emulator for RP2350. Requires 8MB PSRAM.",
+  "category": "console",
+  "compat": [
+   "M1",
+   "M2"
+  ],
+  "video": [
+   "HDMI",
+   "VGA"
+  ],
+  "psram": "optional",
+  "features": [],
+  "repo": "https://github.com/rh1tech/frank-c64",
+  "summary": "A Frodo-based Commodore 64 emulator for FRANK. Loads .D64, .T64 and .CRT images from an SD card; HDMI or VGA output, with I2S or PWM audio.",
+  "excerpt": "Commodore 64 emulator (Frodo) for FRANK.",
+  "highlights": [
+   "Frodo Lite by default; cycle-accurate Frodo SC available as a build option.",
+   "6510 CPU and SID 6581 / 8580 sound emulation.",
+   "HDMI or VGA output, mutually exclusive at build.",
+   "I2S or PWM audio, selectable at build.",
+   "PS/2 keyboard, USB HID keyboard / gamepad, NES/SNES gamepads.",
+   "Cartridge, REU, and disk image support; embedded Basic / Char / Kernal ROMs."
+  ],
+  "audio": [
+   "PWM",
+   "I2S"
+  ],
+  "releases": "https://github.com/rh1tech/frank-c64/releases",
+  "page": "consoles",
+  "title": "frank-c64",
+  "developer": "Mikhail Matveev"
+ },
+ {
+  "id": "frank-cpc",
+  "name": "frank-cpc",
+  "description": "",
+  "category": "console",
+  "compat": [
+   "M1",
+   "M2"
+  ],
+  "video": [
+   "HDMI",
+   "VGA",
+   "Composite"
+  ],
+  "psram": "required",
+  "features": [],
+  "repo": "https://github.com/rh1tech/frank-cpc",
+  "summary": "A Caprice32-based Amstrad CPC emulator for RP2350. Supports CPC 464/664/6128, SD-card loading for .DSK/.IPF/.CDT/.CPR media, HDMI/VGA/composite output, and configurable HDMI/I2S/PWM audio paths.",
+  "excerpt": "Amstrad CPC 464/664/6128 emulator for FRANK (Caprice32 core).",
+  "highlights": [
+   "CPC 464, CPC 664, and CPC 6128 models with switchable RAM profiles.",
+   "Disk, tape, and cartridge loading: .DSK, .IPF, .CDT/.CAS, .CPR.",
+   "HDMI (PIO), VGA via HSTX (M2), and software composite PAL/NTSC video.",
+   "PS/2 keyboard, NES/SNES pads, and optional USB HID/XInput input stack.",
+   "8 MB PSRAM-backed runtime with SD browser and persistent settings."
+  ],
+  "audio": [
+   "PWM",
+   "I2S"
+  ],
+  "releases": "https://github.com/rh1tech/frank-cpc/releases"
+ },
+ {
+  "id": "frank-digger",
+  "name": "Digger Remastered",
+  "description": "Digger Remastered port. No PSRAM required.",
+  "category": "game",
+  "compat": [
+   "M1",
+   "M2"
+  ],
+  "video": [
+   "HDMI"
+  ],
+  "psram": "none",
+  "features": [],
+  "repo": "https://github.com/rh1tech/frank-digger",
+  "summary": "An Andrew Jenner's Digger Remastered port for the RP2350. Faithful CGA-mode rendering at 320x240 HDMI output. The firmware fits entirely in 512 KB of internal SRAM and runs without PSRAM.",
+  "excerpt": "Digger Remastered - runs without PSRAM.",
+  "highlights": [
+   "Andrew Jenner's Digger Remastered, ported to the RP2350.",
+   "Authentic CGA palettes (0/0i/1/1i and 2bpp packed font).",
+   "HDMI 320x240 output via PIO; 4-bit packed framebuffer.",
+   "I2S audio output.",
+   "Runs in 512 KB SRAM without any PSRAM requirement.",
+   "PS/2 keyboard and USB HID keyboard, both active simultaneously."
+  ],
+  "audio": [
+   "I2S"
+  ],
+  "releases": "https://github.com/rh1tech/frank-digger/releases",
+  "page": "games",
+  "title": "frank-digger",
+  "developer": "Mikhail Matveev"
+ },
+ {
+  "id": "frank-doom",
+  "name": "DOOM (standalone)",
+  "description": "DOOM (standalone). Standalone DOOM port. Requires 8MB PSRAM.",
+  "category": "game",
+  "compat": [
+   "M1",
+   "M2"
+  ],
+  "video": [
+   "HDMI"
+  ],
+  "psram": "required",
+  "features": [],
+  "repo": "https://github.com/rh1tech/frank-doom",
+  "summary": "A standalone DOOM build for the RP2350, based on doomgeneric and Chocolate Doom. Faster cold boot than the combined idTech1 firmware when only DOOM is required.",
+  "excerpt": "Standalone DOOM port for FRANK.",
+  "highlights": [
+   "doomgeneric + Chocolate Doom engine, smaller image than the combined build.",
+   "Native 320x240 HDMI output via PIO.",
+   "OPL2 music via EMU8950 with ARM-assembly inner loop.",
+   "I2S audio output.",
+   "PS/2 keyboard and mouse, USB HID keyboard and mouse, USB hub supported.",
+   "Loads any DOOM-engine WAD from SD; saves to /savegame/."
+  ],
+  "audio": [
+   "I2S"
+  ],
+  "releases": "https://github.com/rh1tech/frank-doom/releases",
+  "page": "games",
+  "title": "frank-doom",
+  "developer": "Mikhail Matveev"
+ },
+ {
+  "id": "frank-duke3d",
+  "name": "Duke Nukem 3D",
+  "description": "Duke Nukem 3D port. Requires 8MB PSRAM.",
+  "category": "game",
+  "compat": [
+   "M1",
+   "M2"
+  ],
+  "video": [
+   "HDMI"
+  ],
+  "psram": "required",
+  "features": [],
+  "repo": "https://github.com/rh1tech/frank-duke3d",
+  "summary": "A Duke Nukem 3D port for the RP2350 derived from Chocolate Duke3D and the Duke3D ESP32 port. Native 320x200 HDMI video, OPL2 music via EMU8950, and I2S audio.",
+  "excerpt": "Duke Nukem 3D port for FRANK.",
+  "highlights": [
+   "Build engine + 3D Realms game code (Ken Silverman + Apogee audiolib).",
+   "Native 320x200 HDMI output via PIO.",
+   "OPL2 music via EMU8950; I2S audio output.",
+   "PS/2 keyboard input; optional USB HID stack.",
+   "Requires DUKE3D.GRP on the SD card."
+  ],
+  "audio": [
+   "I2S"
+  ],
+  "releases": "https://github.com/rh1tech/frank-duke3d/releases",
+  "page": "games",
+  "title": "frank-duke3d",
+  "developer": "Mikhail Matveev"
+ },
+ {
+  "id": "frank-fodder",
+  "name": "frank-fodder",
+  "description": "",
+  "category": "game",
+  "compat": [
+   "M1",
+   "M2"
+  ],
+  "video": [
+   "HDMI"
+  ],
+  "psram": "required",
+  "features": [],
+  "repo": "https://github.com/rh1tech/frank-fodder",
+  "summary": "An Open Fodder-based Cannon Fodder port for the RP2350. Runs both the Amiga and PC data backends with PAULA / RJP1 sound emulation, HDMI 640x480 video and PS/2 keyboard + mouse on independent PIOs.",
+  "excerpt": "Cannon Fodder (Open Fodder) port for FRANK.",
+  "highlights": [
+   "Cannon Fodder Amiga + PC data backends, mission selector, briefings, MPEG cutscenes, Hill Street Blues theme.",
+   "Per-frame software rendering at 320x240 with palette translation, scaled to HDMI 640x480.",
+   "Full Amiga PAULA / RJP1 sound emulation via I2S DAC or PWM speaker.",
+   "8 MB QSPI PSRAM hosts ROM data, sprite caches, map state and the entire game heap (new/malloc wrapped onto PSRAM).",
+   "PS/2 keyboard and PS/2 mouse on independent PIO state machines, plus optional USB HID host.",
+   "Settings menu with options, briefing, debugger and copy-protection bypass for development."
+  ],
+  "audio": [
+   "PWM",
+   "I2S"
+  ],
+  "releases": "https://github.com/rh1tech/frank-fodder/releases"
+ },
+ {
+  "id": "frank-genesis",
+  "name": "Sega Genesis / Mega Drive",
+  "description": "Sega Genesis / Mega Drive emulator for RP2350. FRANK-native firmware. Requires 8MB PSRAM.",
+  "category": "console",
+  "compat": [
+   "M1",
+   "M2"
+  ],
+  "video": [
+   "HDMI"
+  ],
+  "psram": "required",
+  "features": [],
+  "repo": "https://github.com/rh1tech/frank-genesis",
+  "summary": "A Gwenesis-based Sega Genesis emulator for the RP2350. Loads ROMs directly from an SD card; HDMI 320x240 video and I2S audio.",
+  "excerpt": "Sega Genesis emulator for FRANK.",
+  "highlights": [
+   "Gwenesis VDP, M68K and Z80 cores; YM2612 FM with ASM optimisation and SN76489 PSG.",
+   "Native 320x240 HDMI output via PIO.",
+   "I2S audio output.",
+   "NES and SNES gamepads direct, USB HID host (opt-in build flag).",
+   "Save states, configurable frameskip, CRT scanlines."
+  ],
+  "audio": [
+   "I2S"
+  ],
+  "releases": "https://github.com/rh1tech/frank-genesis/releases",
+  "page": "consoles",
+  "title": "frank-genesis",
+  "developer": "Mikhail Matveev"
+ },
+ {
+  "id": "frank-heretic",
+  "name": "Heretic",
+  "description": "Heretic. Heretic game engine port. Requires 8MB PSRAM.",
+  "category": "game",
+  "compat": [
+   "M1",
+   "M2"
+  ],
+  "video": [
+   "HDMI"
+  ],
+  "psram": "required",
+  "features": [],
+  "repo": "https://github.com/rh1tech/frank-heretic",
+  "summary": "A standalone Heretic build for FRANK based on Chocolate Heretic and doomgeneric. Smaller image and faster cold boot than the combined idTech1 firmware.",
+  "excerpt": "Standalone Heretic port for FRANK.",
+  "highlights": [
+   "Chocolate Heretic + doomgeneric engine, faster cold boot than the combined image.",
+   "Native 320x240 HDMI output via PIO.",
+   "OPL2 music via EMU8950 (pure C path).",
+   "I2S audio output.",
+   "Loads HERETIC.WAD or HERETIC1.WAD (shareware) from SD; saves to heretic/saves/.",
+   "PS/2 keyboard and mouse, USB HID keyboard and mouse."
+  ],
+  "audio": [
+   "I2S"
+  ],
+  "releases": "https://github.com/rh1tech/frank-heretic/releases",
+  "page": "games",
+  "title": "frank-heretic",
+  "developer": "Mikhail Matveev"
+ },
+ {
+  "id": "frank-idtech1",
+  "name": "id Tech 1 (DOOM, Heretic, Hexen, Strife)",
+  "description": "DOOM, Heretic, Hexen, Strife (all-in-one). All-in-one id Tech 1 engine port. Requires 8MB PSRAM.",
+  "category": "game",
+  "compat": [
+   "M1",
+   "M2"
+  ],
+  "video": [
+   "HDMI"
+  ],
+  "psram": "required",
+  "features": [],
+  "repo": "https://github.com/rh1tech/frank-idtech1",
+  "summary": "A combined idTech1 build that runs DOOM, Heretic, Hexen, and Strife from a single firmware image. Engine selected by the WAD on the SD card. HDMI 320x240 video and I2S audio.",
+  "excerpt": "DOOM, Heretic, Hexen, Strife - idTech1 in one firmware.",
+  "highlights": [
+   "Four classic idTech1 engines linked into a single binary via per-engine symbol prefixes.",
+   "WAD picker at boot reads the SD card.",
+   "HDMI 320x240 video output via PIO.",
+   "OPL2 music via EMU8950; I2S audio output.",
+   "PS/2 keyboard and mouse, USB HID keyboard and mouse."
+  ],
+  "audio": [
+   "I2S"
+  ],
+  "releases": "https://github.com/rh1tech/frank-idtech1/releases",
+  "page": "games",
+  "title": "frank-idtech1",
+  "developer": "Mikhail Matveev"
+ },
+ {
+  "id": "frank-kickstart",
+  "name": "FRANK Kickstart",
+  "description": "FRANK Kickstart. UF2 firmware launcher/bootloader with SD card browser. Graphical launcher that reflashes from SD without BOOTSEL.",
+  "category": "os",
+  "compat": [
+   "M1",
+   "M2"
+  ],
+  "video": [
+   "HDMI"
+  ],
+  "psram": "optional",
+  "features": [],
+  "repo": "https://github.com/rh1tech/frank-kickstart",
+  "summary": "A graphical launcher that reflashes FRANK with any UF2 firmware from the SD card without holding BOOTSEL or attaching a host computer. Reboot is handed off via a watchdog scratch register and a vector-table swap.",
+  "excerpt": "UF2 launcher / bootloader with an SD card browser.",
+  "highlights": [
+   "Reflashes any UF2 from the SD card without BOOTSEL.",
+   "On-screen browser with thumbnails and metadata.",
+   "HDMI output via libdvi/PicoDVI (800x600 with 400x300 doubled internal mode).",
+   "PS/2 keyboard, USB HID keyboard / gamepad, NES/SNES gamepad.",
+   "Up to 128 firmware entries with PSRAM, 16 without."
+  ],
+  "audio": [
+   "PWM",
+   "I2S"
+  ],
+  "releases": "https://github.com/rh1tech/frank-kickstart/releases",
+  "page": "os",
+  "title": "frank-kickstart",
+  "developer": "Mikhail Matveev"
+ },
+ {
+  "id": "frank-manul",
+  "name": "FRANK Manul",
+  "description": "FRANK Manul. Text web browser (HTTP/HTTPS) via ESP-01S WiFi module. Stores WiFi credentials in flash.",
+  "category": "os",
+  "compat": [
+   "M1",
+   "M2"
+  ],
+  "video": [
+   "HDMI",
+   "VGA"
+  ],
+  "psram": "required",
+  "features": [],
+  "repo": "https://github.com/rh1tech/frank-manul",
+  "page": "os",
+  "title": "frank-manul",
+  "developer": "Mikhail Matveev",
+  "audio": [
+   "PWM",
+   "I2S"
+  ],
+  "releases": ""
+ },
+ {
+  "id": "frank-micro",
+  "name": "frank-micro",
+  "description": "",
+  "category": "console",
+  "compat": [
+   "M1",
+   "M2"
+  ],
+  "video": [
+   "HDMI"
+  ],
+  "psram": "none",
+  "features": [],
+  "repo": "https://github.com/rh1tech/frank-micro",
+  "summary": "A B-em-based BBC Micro emulator for RP2350. Supports Model B and Master 128 with SD-card disk browser, HDMI video with embedded audio support, and PS/2, NES/SNES, or optional USB HID input.",
+  "excerpt": "BBC Micro (Model B / Master 128) emulator for FRANK.",
+  "highlights": [
+   "BBC Model B and Master 128 emulation with switchable machine profile.",
+   "Disc image loading: .SSD, .DSD, .ADF, .ADL, .IMG from SD card.",
+   "HDMI 640x480 output; audio backends switchable between HDMI, I2S, and PWM.",
+   "PS/2 keyboard, NES/SNES pads, and optional USB HID/XInput support.",
+   "No PSRAM required; runs on stock RP2350 internal SRAM."
+  ],
+  "audio": [
+   "PWM",
+   "I2S"
+  ],
+  "releases": "https://github.com/rh1tech/frank-micro/releases"
+ },
+ {
+  "id": "frank-msx",
+  "name": "frank-msx",
+  "description": "MSX / MSX2 / MSX2+ emulator port (fMSX core) for FRANK boards. Requires 8MB PSRAM.",
+  "category": "console",
+  "compat": [
+   "M1",
+   "M2"
+  ],
+  "video": [
+   "HDMI",
+   "VGA",
+   "Composite"
+  ],
+  "psram": "required",
+  "features": [],
+  "repo": "https://github.com/rh1tech/frank-msx",
+  "summary": "A port of the fMSX core to FRANK. Supports MSX, MSX2, and MSX2+ titles on RP2350 with PSRAM, with HDMI, VGA (HSTX), or software composite output and switchable I2S, PWM, or HDMI data-island audio.",
+  "excerpt": "MSX / MSX2 / MSX2+ emulator (fMSX core) for FRANK.",
+  "highlights": [
+   "MSX1, MSX2, and MSX2+ support; up to 512 KB RAM and 512 KB VRAM in PSRAM.",
+   "V9938 / V9958 VDP, AY-3-8910 PSG, Konami SCC+, YM2413 OPLL, WD1793 floppy.",
+   "HDMI (PIO and HSTX), VGA (HSTX), and software composite PAL/NTSC output.",
+   "PS/2 keyboard and mouse, NES/SNES gamepads, optional USB HID stack.",
+   "Cassette (.CAS) loading, MegaROM mappers with manual override, six save-state slots per ROM."
+  ],
+  "audio": [
+   "PWM",
+   "I2S"
+  ],
+  "releases": "https://github.com/rh1tech/frank-msx/releases",
+  "page": "consoles",
+  "title": "frank-msx",
+  "developer": "Mikhail Matveev"
+ },
+ {
+  "id": "frank-nes",
+  "name": "NES / Famicom (Dendy)",
+  "description": "Native NES / Famicom / Dendy emulator for RP2350. FRANK-native firmware with HDMI/VGA output. Requires 8MB PSRAM.",
+  "category": "console",
+  "compat": [
+   "M1",
+   "M2"
+  ],
+  "video": [
+   "HDMI",
+   "VGA",
+   "Composite"
+  ],
+  "psram": "required",
+  "features": [],
+  "repo": "https://github.com/rh1tech/frank-nes",
+  "summary": "A QuickNES port for the RP2350. Plays NES / Famicom / Dendy ROMs from an SD card with HDMI, VGA, or composite TV output, and audio over I2S, PWM, or HDMI data-island channels.",
+  "excerpt": "NES, Famicom, Dendy on FRANK - QuickNES port for RP2350.",
+  "highlights": [
+   "QuickNES core ported to the RP2350.",
+   "PSRAM-backed PPU with broad mapper coverage and VRC6/VRC7/FME-7/Namco 163 expansion audio.",
+   "HDMI (PIO and HSTX), VGA, and composite TV video outputs.",
+   "NES and SNES gamepads direct, USB HID gamepad and PS/2 keyboard.",
+   "Six-slot save states with thumbnails, runtime palette tweaks, CRT scanlines."
+  ],
+  "audio": [
+   "PWM",
+   "I2S"
+  ],
+  "releases": "https://github.com/rh1tech/frank-nes/releases",
+  "page": "consoles",
+  "title": "frank-nes",
+  "developer": "Mikhail Matveev"
+ },
+ {
+  "id": "frank-netcard",
+  "name": "FRANK Netcard",
+  "description": "FRANK Netcard. AT modem firmware for ESP-01S WiFi module. Pairs with frank-manul for internet access.",
+  "category": "os",
+  "compat": [
+   "ESP-01S"
+  ],
+  "video": [],
+  "psram": "none",
+  "features": [],
+  "repo": "https://github.com/rh1tech/frank-netcard",
+  "page": "os",
+  "title": "frank-netcard",
+  "developer": "Mikhail Matveev",
+  "audio": [],
+  "releases": ""
+ },
+ {
+  "id": "frank-os",
+  "name": "FRANK OS",
+  "description": "Full desktop OS for FRANK boards with Windows 95-style GUI, file manager, terminal and built-in apps. Requires 8MB PSRAM.",
+  "category": "os",
+  "compat": [
+   "M2"
+  ],
+  "video": [
+   "HDMI"
+  ],
+  "psram": "optional",
+  "features": [],
+  "repo": "https://github.com/rh1tech/frank-os",
+  "summary": "A desktop operating system for the RP2350 microcontroller. Windowed GUI with a mouse, terminal, file manager and apps - all running in 520 KB of SRAM. Window management, menus, dialogs, and preemptive multitasking, Windows 95-style, on a chip the size of a coin.",
+  "excerpt": "Desktop OS for the RP2350 - windowed GUI, file manager, terminal, built-in apps.",
+  "highlights": [
+   "Windowed desktop on the RP2350 (M2 only); HSTX HDMI 640x480 4bpp / 320x240 8bpp.",
+   "Preemptive multitasking on FreeRTOS; compositor, USB and input run as separate tasks.",
+   "File manager, terminal, taskbar, start menu, alt-tab, modal dialogs.",
+   "PS/2 keyboard and mouse plus USB HID keyboard and mouse.",
+   "I2S audio output.",
+   "PSRAM optional - used for ELF apps when present."
+  ],
+  "audio": [
+   "I2S"
+  ],
+  "releases": "https://github.com/rh1tech/frank-os/releases",
+  "page": "os",
+  "title": "frank-os",
+  "developer": "Mikhail Matveev"
+ },
+ {
+  "id": "frank-prince",
+  "name": "Prince of Persia",
+  "description": "Prince of Persia port. Requires 8MB PSRAM.",
+  "category": "game",
+  "compat": [
+   "M1",
+   "M2"
+  ],
+  "video": [
+   "HDMI"
+  ],
+  "psram": "required",
+  "features": [],
+  "repo": "https://github.com/rh1tech/frank-prince",
+  "summary": "A SDLPoP-based port of the DOS Prince of Persia for the RP2350. The original 320x200 framebuffer is letterboxed and scaled to a 640x480 HDMI output, with I2S audio.",
+  "excerpt": "Prince of Persia - the DOS version, on FRANK.",
+  "highlights": [
+   "SDLPoP-based engine (David Nagy); original gameplay and timing preserved.",
+   "HDMI 640x480 output via PIO; 320x200 game surface letterboxed and scaled.",
+   "I2S audio output.",
+   "PS/2 keyboard and USB HID keyboard.",
+   "Game data and save files held in PSRAM."
+  ],
+  "audio": [
+   "I2S"
+  ],
+  "releases": "https://github.com/rh1tech/frank-prince/releases",
+  "page": "games",
+  "title": "frank-prince",
+  "developer": "Mikhail Matveev"
+ },
+ {
+  "id": "frank-quest",
+  "name": "frank-quest",
+  "description": "ScummVM port. Plays King's Quest, Monkey Island, Day of the Tentacle, Full Throttle, Gobliiins, Kyrandia and many more (AGI, SCI, SCUMM v1-v7, GOB, KYRA engines). Runs its entire heap out of PSRAM via a custom dlmalloc. Requires 8MB PSRAM.",
+  "category": "game",
+  "compat": [
+   "M1",
+   "M2"
+  ],
+  "video": [
+   "HDMI"
+  ],
+  "psram": "required",
+  "features": [],
+  "repo": "https://github.com/rh1tech/frank-quest",
+  "summary": "A ScummVM port (Cabal branch) for FRANK. Plays adventure classics across AGI, SCI, SCUMM v1-v8, GOB and KYRA engines. Runs its entire heap out of PSRAM via a custom dlmalloc.",
+  "excerpt": "ScummVM (Cabal) port - King's Quest, Monkey Island, Day of the Tentacle, Full Throttle and more.",
+  "highlights": [
+   "AGI, SCI, SCUMM v1-v8, GOB, KYRA engines compiled in.",
+   "Custom dlmalloc redirects newlib heap to PSRAM (8 MB).",
+   "HDMI output (320x200 game surface, 320x240 scanout).",
+   "I2S audio output.",
+   "PS/2 keyboard and mouse, USB HID keyboard and mouse.",
+   "Original game data required (bring your own files on the SD card)."
+  ],
+  "audio": [
+   "I2S"
+  ],
+  "releases": "https://github.com/rh1tech/frank-quest/releases",
+  "page": "games",
+  "title": "frank-quest",
+  "developer": "Mikhail Matveev"
+ },
+ {
+  "id": "frank-snes",
+  "name": "SNES / Super Famicom",
+  "description": "SNES / Super Famicom emulator with HDMI output, native to RP2350 (Pico 2). Requires 8MB PSRAM.",
+  "category": "console",
+  "compat": [
+   "M1",
+   "M2"
+  ],
+  "video": [
+   "HDMI"
+  ],
+  "psram": "required",
+  "features": [],
+  "repo": "https://github.com/rh1tech/frank-snes",
+  "summary": "A SNES / Super Famicom emulator built on Snes9x for FRANK. Native 640x480 HDMI output, I2S audio, and a PSRAM-backed ROM cache.",
+  "excerpt": "SNES / Super Famicom emulator for RP2350.",
+  "highlights": [
+   "640x480 HDMI output, doubled from native SNES resolution.",
+   "I2S audio (SPC700 + DSP via Snes9x).",
+   "NES and SNES gamepads direct, USB HID and XInput controllers, SNES Mouse over PS/2 or USB.",
+   "Configurable frameskip, layer toggles, and CRT scanlines.",
+   "Six-slot save states; SuperFX, C4, OBC1, S-RTC compiled in."
+  ],
+  "audio": [
+   "I2S"
+  ],
+  "releases": "https://github.com/rh1tech/frank-snes/releases",
+  "page": "consoles",
+  "title": "frank-snes",
+  "developer": "Mikhail Matveev"
+ },
+ {
+  "id": "frank-video",
+  "name": "frank-video",
+  "description": "",
+  "category": "os",
+  "compat": [
+   "M1",
+   "M2"
+  ],
+  "video": [
+   "HDMI"
+  ],
+  "psram": "required",
+  "features": [],
+  "repo": "https://github.com/rh1tech/frank-video",
+  "summary": "A pl_mpeg-based MPEG-1 video player for the RP2350. Plays 320x240 MPEG-1 video with stereo MPEG-1 Layer-II audio in real time, with HDMI output (PIO or HSTX with HDMI audio over Data Islands) and SD-card streaming through an 8 MB PSRAM ring buffer.",
+  "excerpt": "MPEG-1 video player for FRANK - plays video from an SD card.",
+  "highlights": [
+   "pl_mpeg MPEG-1 decoder; 320x240 video line-doubled to HDMI 640x480.",
+   "MPEG-1 Layer-II stereo audio decoded to PCM, output via I2S DAC or HDMI Data Islands (HSTX build).",
+   "Wall-clock-paced decode with frame skipping and audio drift compensation - playback stays in sync over hours.",
+   "8 MB QSPI PSRAM hosts the streaming ring buffer and pl_mpeg decoder state.",
+   "6x6x6 sRGB-correct paletted output with 4x4 Bayer ordered dither.",
+   "File browser with self-contained 5x7 font; PS/2 and USB HID keyboard supported.",
+   "All-I-frame MPEG-1 conversion script ('tools/convert_video.sh') tuned for the RP2350 decode budget."
+  ],
+  "audio": [
+   "I2S"
+  ],
+  "releases": "https://github.com/rh1tech/frank-video/releases"
+ },
+ {
+  "id": "frank-wolf3d",
+  "name": "Wolfenstein 3D",
+  "description": "Wolfenstein 3D port. Requires 8MB PSRAM.",
+  "category": "game",
+  "compat": [
+   "M1",
+   "M2"
+  ],
+  "video": [
+   "HDMI"
+  ],
+  "psram": "required",
+  "features": [],
+  "repo": "https://github.com/rh1tech/frank-wolf3d",
+  "summary": "A Wolf4SDL-based Wolfenstein 3D port for the RP2350. Native 320x200 HDMI output, I2S audio with MAME YM3812 OPL emulation, PS/2 and USB input plus a NES gamepad.",
+  "excerpt": "Wolfenstein 3D port for FRANK.",
+  "highlights": [
+   "Wolf4SDL-based engine; runs full WL6, WL3 and WL1 (shareware) data with auto-detect.",
+   "Native 320x200 HDMI output with triple-buffered vsync.",
+   "MAME YM3812 OPL music plus PC-speaker and digitised sound.",
+   "I2S audio output with PIO + DMA ping-pong.",
+   "PS/2 keyboard input, USB HID keyboard, NES gamepad direct."
+  ],
+  "audio": [
+   "I2S"
+  ],
+  "releases": "https://github.com/rh1tech/frank-wolf3d/releases",
+  "page": "games",
+  "title": "frank-wolf3d",
+  "developer": "Mikhail Matveev"
+ },
+ {
+  "id": "gamate",
+  "name": "Gamate",
+  "description": "Bit Corporation Gamate handheld console emulator.",
+  "category": "console",
+  "compat": [
+   "M1P1"
+  ],
+  "video": [
+   "HDMI",
+   "VGA"
+  ],
+  "psram": "none",
+  "features": [],
+  "repo": ""
+ },
+ {
+  "id": "gameboy",
+  "name": "Game Boy / Game Boy Color",
+  "description": "Nintendo's Game Boy (1989) - one of the most popular handheld consoles ever made. Emulates the original DMG only (no Game Boy Color or Advance). VGA output via the Murmulator devboard.",
+  "category": "console",
+  "compat": [
+   "M1P1",
+   "M1P2"
+  ],
+  "video": [
+   "HDMI",
+   "VGA"
+  ],
+  "psram": "none",
+  "features": [],
+  "repo": "https://github.com/DnCraptor/pico-gameboy",
+  "page": "consoles",
+  "title": "Gameboy",
+  "developer": "DnCraptor",
+  "audio": [
+   "PWM",
+   "I2S"
+  ],
+  "releases": "https://github.com/DnCraptor/pico-gameboy/releases"
+ },
+ {
+  "id": "murmulator-os",
+  "name": "Murmulator OS",
+  "description": "FreeRTOS-based OS for the Murmulator board with Norton Commander-style file manager (Murmulator Commander). Select and flash firmware images, run native apps, edit configs, browse files, play WAV. Core 0 runs the FreeRTOS scheduler; core 1 drives the video output.",
+  "category": "misc",
+  "compat": [
+   "M1P1"
+  ],
+  "video": [
+   "VGA",
+   "HDMI",
+   "TFT",
+   "COMPOSITE"
+  ],
+  "psram": "none",
+  "features": [],
+  "repo": "https://github.com/DnCraptor/murmulator-os",
+  "page": "misc",
+  "title": "Murmulator OS",
+  "developer": "DnCraptor",
+  "audio": [
+   "PWM",
+   "I2S"
+  ],
+  "releases": "https://github.com/DnCraptor/murmulator-os/releases"
+ },
+ {
+  "id": "neogeo-pocket",
+  "name": "Neo Geo Pocket Color",
+  "description": "Handheld game console released in 1998 by SNK. The firmware emulates the Neo Geo Pocket Color variant. VGA output via the Murmulator devboard.",
+  "category": "console",
+  "compat": [
+   "M1P1"
+  ],
+  "video": [
+   "VGA"
+  ],
+  "psram": "none",
+  "features": [],
+  "repo": "https://github.com/xrip/pico-neogeo-pocket",
+  "page": "consoles",
+  "title": "NeoGeo Pocket",
+  "developer": "xrip_ru",
+  "audio": [
+   "PWM"
+  ],
+  "releases": "https://file.murmulator.ru/data/flash-cross/pico-neogeo-pocket/ngpc-VGA.uf2"
+ },
+ {
+  "id": "pico-286",
+  "name": "pico-286",
+  "description": "Successor to pico-xt. Emulates Intel CPUs up to the 80286 with CGA / HGC / EGA / VGA / TGA graphics and Sound Blaster, AdLib, MPU-401, Tandy, Game Blaster, Covox / DSS audio. Runs DOS, Windows 3.x and Linux. PSRAM strongly recommended for performance.",
+  "category": "computer",
+  "compat": [
+   "M1P1",
+   "M1P2",
+   "M2P1",
+   "M2P2"
+  ],
+  "video": [
+   "VGA",
+   "HDMI",
+   "TFT",
+   "SOFTCOMPOSITE"
+  ],
+  "psram": "none",
+  "features": [],
+  "repo": "https://github.com/xrip/pico-286",
+  "page": "ibmpc",
+  "title": "pico-286",
+  "developer": "xrip_ru",
+  "audio": [
+   "PWM",
+   "I2S"
+  ],
+  "releases": "https://github.com/xrip/pico-286/releases"
+ },
+ {
+  "id": "pico-infonesplus",
+  "name": "pico-infonesPlus",
+  "description": "A NES emulator for the Raspberry Pi Pico and Pico 2 with SD card and menu support. A menu is added to the emulator that reads ROMs from the SD card and shows them on screen for the user to select, flash, and play. Auto-detects PSRAM when present (e.g. Adafruit Fruit Jam).",
+  "category": "console",
+  "compat": [
+   "M1P1",
+   "M1P2"
+  ],
+  "video": [
+   "HDMI"
+  ],
+  "psram": "none",
+  "features": [],
+  "repo": "https://github.com/javavi/pico-infonesPlus",
+  "page": "consoles",
+  "title": "pico-infonesPlus",
+  "developer": "fhoedemakers, javavi",
+  "audio": [
+   "HDMI"
+  ],
+  "releases": "https://github.com/javavi/pico-infonesPlus/releases"
+ },
+ {
+  "id": "pico-mac",
+  "name": "Macintosh 128K",
+  "description": "Macintosh 128K emulator based on umac (a simplified Mini vMac), embedded into a Raspberry Pi Pico. Outputs VGA 640x480@60 Hz monochrome via three resistors. USB HID keyboard/mouse, optional SD card for disk images.",
+  "category": "computer",
+  "compat": [
+   "M1P1",
+   "M1P2"
+  ],
+  "video": [
+   "VGA"
+  ],
+  "psram": "none",
+  "features": [],
+  "repo": "https://github.com/DnCraptor/pico-mac",
+  "page": "misc",
+  "title": "pico-mac",
+  "developer": "evansm7, DnCraptor",
+  "audio": [],
+  "releases": "https://github.com/DnCraptor/pico-mac/releases"
+ },
+ {
+  "id": "pico-megadrive",
+  "name": "pico-megadrive",
+  "description": "Emulator of the 16-bit Sega Mega Drive / Sega Genesis console. Supports Mega Drive / Genesis ROMs, NES gamepad, and uses the \"megadrive\" folder on the SD card. VGA output via the Murmulator devboard.",
+  "category": "console",
+  "compat": [
+   "M1P1"
+  ],
+  "video": [
+   "VGA"
+  ],
+  "psram": "none",
+  "features": [],
+  "repo": "https://github.com/xrip/pico-megadrive",
+  "page": "consoles",
+  "title": "pico-megadrive",
+  "developer": "xrip_ru",
+  "audio": [
+   "PWM",
+   "I2S"
+  ],
+  "releases": "https://github.com/xrip/pico-megadrive/releases"
+ },
+ {
+  "id": "pico-nes",
+  "name": "NES / Famicom / Dendy (Murmulator)",
+  "description": "NES, Dendy, and Famicom emulator for Raspberry Pi Pico. Loads games from SD card with folder navigation. Supports NES gamepads, USB controllers, and PS/2 keyboards. Outputs video via VGA on the Murmulator devboard. Has save states, customizable palettes, 60 FPS gameplay, and multiplayer support.",
+  "category": "console",
+  "compat": [
+   "M1P1"
+  ],
+  "video": [
+   "HDMI",
+   "VGA"
+  ],
+  "psram": "none",
+  "features": [],
+  "repo": "https://github.com/xrip/pico-nes",
+  "page": "consoles",
+  "title": "pico-nes",
+  "developer": "xrip_ru",
+  "audio": [
+   "PWM",
+   "I2S"
+  ],
+  "releases": "https://github.com/xrip/pico-nes/releases"
+ },
+ {
+  "id": "pico-pce",
+  "name": "NEC PC Engine / TurboGrafx-16",
+  "description": "NEC PC Engine / Turbografx 16 emulator. Runs *.pce ROMs, supports NES gamepad, save/load, and searches the \"pce\" folder on the SD card. VGA output via the Murmulator devboard.",
+  "category": "console",
+  "compat": [
+   "M1P1"
+  ],
+  "video": [
+   "HDMI",
+   "VGA"
+  ],
+  "psram": "none",
+  "features": [],
+  "repo": "https://github.com/xrip/pico-pce",
+  "page": "consoles",
+  "title": "pico-pce",
+  "developer": "xrip_ru",
+  "audio": [
+   "PWM",
+   "I2S"
+  ],
+  "releases": "https://github.com/xrip/pico-pce/releases"
+ },
+ {
+  "id": "pico-sms",
+  "name": "Sega Master System / Game Gear",
+  "description": "Emulator of the 8-bit Sega Master System console and the 8-bit Sega Game Gear handheld. Supports Sega Master System (*.sms) and Game Gear (*.gg) ROMs, NES gamepads, and uses the \"sms\" folder on the SD card. VGA output via the Murmulator devboard.",
+  "category": "console",
+  "compat": [
+   "M1P1"
+  ],
+  "video": [
+   "HDMI",
+   "VGA"
+  ],
+  "psram": "none",
+  "features": [],
+  "repo": "https://github.com/xrip/pico-sms",
+  "page": "consoles",
+  "title": "pico-sms",
+  "developer": "xrip_ru",
+  "audio": [
+   "PWM",
+   "I2S"
+  ],
+  "releases": "https://github.com/xrip/pico-sms/releases"
+ },
+ {
+  "id": "pico-xt",
+  "name": "IBM PC XT (pico-xt)",
+  "description": "IBM PC XT (8086/8088) emulator for the Murmulator devboard. Archived - see pico-286 for the active successor. PSRAM strongly recommended.",
+  "category": "computer",
+  "compat": [
+   "M1P1"
+  ],
+  "video": [
+   "VGA"
+  ],
+  "psram": "none",
+  "features": [],
+  "repo": "https://github.com/xrip/pico-xt",
+  "page": "ibmpc",
+  "title": "pico-xt",
+  "developer": "xrip_ru",
+  "audio": [
+   "PWM",
+   "I2S"
+  ],
+  "releases": "https://github.com/xrip/pico-xt/releases"
+ },
+ {
+  "id": "pico-xt-286",
+  "name": "IBM PC 286 (pico-xt)",
+  "description": "80286 IBM PC emulator. Requires RP2350A and PSRAM.",
+  "category": "computer",
+  "compat": [
+   "M2P2"
+  ],
+  "video": [
+   "VGA"
+  ],
+  "psram": "required",
+  "features": [],
+  "repo": ""
+ },
+ {
+  "id": "picomite",
+  "name": "PicoMite (MMBasic)",
+  "description": "Boots straight into an MMBasic prompt over VGA, HDMI, or SPI TFT/LCD. MMBasic is a Microsoft BASIC-compatible language with floating point, 64-bit integers, multi-dimensional arrays, string handling, and user-defined functions. Runs about 100,000 lines per second. Embedded C programs can be used for higher performance.",
+  "category": "misc",
+  "compat": [
+   "M1P1",
+   "M2P2"
+  ],
+  "video": [
+   "VGA",
+   "HDMI"
+  ],
+  "psram": "none",
+  "features": [],
+  "repo": "https://github.com/UKTailwind/PicoMiteAllVersions",
+  "page": "misc",
+  "title": "PicoMite",
+  "developer": "Geoof, javavi",
+  "audio": [
+   "PWM",
+   "I2S"
+  ],
+  "releases": "https://file.murmulator.ru/data/flash-cross/picomitevga/"
+ },
+ {
+  "id": "speccy-p",
+  "name": "ZX Speccy P",
+  "description": "ZX Spectrum emulator for RP2040 and RP2350A boards. Emulates Spectrum 128, Pentagon 512/1024, and Scorpion GMX 2048. Supports USB keyboards/mice, PS/2, and PSRAM. Has hardware and software TurboSound, I2S audio, auto-start, quick file loading, a disassembler, and save/load states. VGA, HDMI (60Hz), and TFT (ILI9341, ST7789) output. F12 for settings, F11 for file manager, Scroll Lock for firmware update mode.",
+  "category": "computer",
+  "compat": [
+   "M1P1",
+   "M1P2"
+  ],
+  "video": [
+   "HDMI",
+   "VGA",
+   "TFT"
+  ],
+  "psram": "none",
+  "features": [
+   "OTG USB",
+   "PSRAM",
+   "TurboSound"
+  ],
+  "repo": "https://github.com/billgilbert7000/SpeccyP",
+  "page": "zxspectrum",
+  "title": "ZX Speccy P",
+  "developer": "const_bill",
+  "audio": [
+   "PWM",
+   "I2S",
+   "TURBOSOUND"
+  ],
+  "releases": "https://github.com/billgilbert7000/SpeccyP/releases"
+ },
+ {
+  "id": "versaterm",
+  "name": "VersaTerm",
+  "description": "A versatile DIY serial terminal.",
+  "category": "misc",
+  "compat": [
+   "M1P1"
+  ],
+  "video": [
+   "VGA",
+   "HDMI"
+  ],
+  "psram": "none",
+  "features": [],
+  "repo": "https://github.com/javavi/VersaTerm",
+  "page": "misc",
+  "title": "VersaTerm",
+  "developer": "dhansel, javavi",
+  "audio": [],
+  "releases": "https://file.murmulator.ru/data/flash-cross/versaterm/VersaTerm_1M.uf2"
+ },
+ {
+  "id": "watara-supervision",
+  "name": "Watara Supervision",
+  "description": "Handheld game console released in 1992 by Watara - competed with the Game Boy. VGA output via the Murmulator devboard.",
+  "category": "console",
+  "compat": [
+   "M1P1"
+  ],
+  "video": [
+   "HDMI",
+   "VGA"
+  ],
+  "psram": "none",
+  "features": [],
+  "repo": "https://github.com/xrip/pico-watara",
+  "page": "consoles",
+  "title": "Watara Supervision",
+  "developer": "xrip_ru",
+  "audio": [
+   "PWM",
+   "I2S"
+  ],
+  "releases": "https://github.com/xrip/pico-watara/releases"
+ },
+ {
+  "id": "wonderswan",
+  "name": "Bandai WonderSwan / Color",
+  "description": "Handheld game console released in 1999 by Bandai. The firmware emulates the WonderSwan Color variant. VGA output via the Murmulator devboard.",
+  "category": "console",
+  "compat": [
+   "M1P1"
+  ],
+  "video": [
+   "VGA"
+  ],
+  "psram": "none",
+  "features": [],
+  "repo": "https://github.com/xrip/pico-wonderswan",
+  "page": "consoles",
+  "title": "Bandai Wonderswan/Color",
+  "developer": "xrip_ru",
+  "audio": [
+   "PWM"
+  ],
+  "releases": "https://file.murmulator.ru/data/flash-cross/pico-wonderswan/wonderswan-VGA.uf2"
+ },
+ {
+  "id": "zx-spectrum-pico-spec",
+  "name": "ZX Spectrum (pico-spec)",
+  "description": "ZX Spectrum emulator - port of the ESPectrum emulator (v.1.2) from ESP32 to Raspberry Pi Pico (RP2040) and Pico 2 (RP2350). Builds for Murmulator-1 and Murmulator-2 (both Pico/Pico 2 variants), Pico PC, Pico DV, Zero, and Zero 2.",
+  "category": "computer",
+  "compat": [
+   "M1P1",
+   "M1P2",
+   "M2P2"
+  ],
+  "video": [
+   "HDMI",
+   "VGA",
+   "Composite",
+   "TFT"
+  ],
+  "psram": "none",
+  "features": [],
+  "repo": "https://github.com/DnCraptor/pico-spec",
+  "page": "zxspectrum",
+  "title": "pico-spec",
+  "developer": "Mike",
+  "audio": [
+   "PWM",
+   "I2S"
+  ],
+  "releases": "https://github.com/DnCraptor/pico-spec/releases"
+ },
+ {
+  "id": "zx-spectrum-pico-zxspectrum",
+  "name": "ZX Spectrum (pico-zxspectrum)",
+  "description": "48k / 128k ZX Spectrum emulator for Raspberry Pi Pico (RP2040) and Pico 2 (RP2350). Outputs to DVI/HDMI, VGA (RGB332/222/Y1111), or ST7789/ILI9341 LCD. Audio over PWM, I2S DAC, or HDMI data-island channels.",
+  "category": "computer",
+  "compat": [
+   "M1P1",
+   "M2P2"
+  ],
+  "video": [
+   "HDMI"
+  ],
+  "psram": "none",
+  "features": [],
+  "repo": "https://github.com/fruit-bat/pico-zxspectrum",
+  "page": "zxspectrum",
+  "title": "pico-zxspectrum",
+  "developer": "fruit-bat",
+  "audio": [
+   "PWM",
+   "I2S",
+   "HDMI"
+  ],
+  "releases": "https://github.com/fruit-bat/pico-zxspectrum/blob/main/docs/MURMULATOR.md"
+ },
+ {
+  "id": "zx-spectrum-tecnocat",
+  "name": "ZX Spectrum (tecnocat)",
+  "description": "ZX Spectrum 48/128 BASIC firmware for the Murmulator board. Supports TR-DOS, SD card operation, a file manager with file preview, TAP and Z80 formats, TurboSound, and more. Builds for both Murmulator-1 and Murmulator-2 with VGA, HDMI, TFT, and composite TV output (compile-time selectable).",
+  "category": "computer",
+  "compat": [
+   "M1P1"
+  ],
+  "video": [
+   "HDMI",
+   "VGA",
+   "Composite",
+   "TFT"
+  ],
+  "psram": "none",
+  "features": [
+   "48K/128K modes",
+   "TR-DOS",
+   "SD card",
+   "File manager"
+  ],
+  "repo": "https://github.com/MadedCat/Murmulator_rp2040",
+  "page": "zxspectrum",
+  "title": "tecnocat",
+  "developer": "tecnocat",
+  "audio": [
+   "PWM",
+   "I2S",
+   "TURBOSOUND"
+  ],
+  "releases": "https://github.com/MadedCat/Murmulator_rp2040/releases"
+ }
+]

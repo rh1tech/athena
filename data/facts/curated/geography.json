@@ -1,0 +1,925 @@
+[
+ {
+  "q": "how many continents are there",
+  "a": "seven",
+  "alt": [
+   "7"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "what are the seven continents",
+  "a": "Africa, Antarctica, Asia, Australia, Europe, North America and South America",
+  "alt": [],
+  "topic": "geography"
+ },
+ {
+  "q": "what is the biggest continent",
+  "a": "Asia",
+  "alt": [],
+  "topic": "geography"
+ },
+ {
+  "q": "what is the smallest continent",
+  "a": "Australia",
+  "alt": [
+   "Oceania"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "which continent has the most countries",
+  "a": "Africa",
+  "alt": [],
+  "topic": "geography"
+ },
+ {
+  "q": "which continent is the coldest",
+  "a": "Antarctica",
+  "alt": [],
+  "topic": "geography"
+ },
+ {
+  "q": "on which continent is egypt",
+  "a": "Africa",
+  "alt": [],
+  "topic": "geography"
+ },
+ {
+  "q": "how many oceans are there",
+  "a": "five",
+  "alt": [
+   "5"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "what are the five oceans",
+  "a": "Pacific, Atlantic, Indian, Southern and Arctic",
+  "alt": [],
+  "topic": "geography"
+ },
+ {
+  "q": "what is the biggest ocean",
+  "a": "the Pacific Ocean",
+  "alt": [
+   "Pacific"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "what is the smallest ocean",
+  "a": "the Arctic Ocean",
+  "alt": [
+   "Arctic"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "what is the second biggest ocean",
+  "a": "the Atlantic Ocean",
+  "alt": [
+   "Atlantic"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "what is the deepest point in the ocean",
+  "a": "the Mariana Trench",
+  "alt": [
+   "Challenger Deep",
+   "Mariana Trench"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "in which ocean is the mariana trench",
+  "a": "the Pacific Ocean",
+  "alt": [
+   "Pacific"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "what is the longest river in the world",
+  "a": "the Nile, though some say the Amazon",
+  "alt": [
+   "Nile",
+   "Amazon"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "what is the biggest river by amount of water",
+  "a": "the Amazon",
+  "alt": [
+   "Amazon"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "what is the longest river in europe",
+  "a": "the Volga",
+  "alt": [
+   "Volga"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "what is the longest river in the united states",
+  "a": "the Missouri",
+  "alt": [
+   "Missouri",
+   "Mississippi"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "what is the longest river in asia",
+  "a": "the Yangtze",
+  "alt": [
+   "Yangtze"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "what river flows through egypt",
+  "a": "the Nile",
+  "alt": [
+   "Nile"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "what river flows through london",
+  "a": "the Thames",
+  "alt": [
+   "Thames"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "what river flows through paris",
+  "a": "the Seine",
+  "alt": [
+   "Seine"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "what river flows through rome",
+  "a": "the Tiber",
+  "alt": [
+   "Tiber"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "what river flows through vienna and budapest",
+  "a": "the Danube",
+  "alt": [
+   "Danube"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "what river flows through baghdad",
+  "a": "the Tigris",
+  "alt": [
+   "Tigris"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "what is the highest mountain in the world",
+  "a": "Mount Everest",
+  "alt": [
+   "Everest"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "how high is mount everest",
+  "a": "about 8,849 meters",
+  "alt": [
+   "8849 meters",
+   "8,848 meters",
+   "about 29,000 feet"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "where is mount everest",
+  "a": "on the border of Nepal and China",
+  "alt": [
+   "Nepal",
+   "the Himalayas"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "what is the second highest mountain",
+  "a": "K2",
+  "alt": [],
+  "topic": "geography"
+ },
+ {
+  "q": "what is the highest mountain in africa",
+  "a": "Mount Kilimanjaro",
+  "alt": [
+   "Kilimanjaro"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "what is the highest mountain in europe",
+  "a": "Mount Elbrus",
+  "alt": [
+   "Elbrus",
+   "Mont Blanc"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "what is the highest mountain in western europe",
+  "a": "Mont Blanc",
+  "alt": [],
+  "topic": "geography"
+ },
+ {
+  "q": "what is the highest mountain in north america",
+  "a": "Denali",
+  "alt": [
+   "Mount McKinley"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "what is the highest mountain in south america",
+  "a": "Aconcagua",
+  "alt": [],
+  "topic": "geography"
+ },
+ {
+  "q": "what is the highest mountain in japan",
+  "a": "Mount Fuji",
+  "alt": [
+   "Fuji"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "what is the longest mountain range",
+  "a": "the Andes",
+  "alt": [
+   "Andes"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "what mountains is everest in",
+  "a": "the Himalayas",
+  "alt": [
+   "Himalayas"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "what mountains separate europe and asia",
+  "a": "the Ural Mountains",
+  "alt": [
+   "Urals"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "what is the biggest desert in the world",
+  "a": "Antarctica, if cold deserts count; otherwise the Sahara",
+  "alt": [
+   "Antarctica",
+   "Sahara"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "what is the biggest hot desert in the world",
+  "a": "the Sahara",
+  "alt": [
+   "Sahara"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "where is the sahara desert",
+  "a": "North Africa",
+  "alt": [
+   "Africa"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "what is the driest desert",
+  "a": "the Atacama Desert",
+  "alt": [
+   "Atacama"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "where is the gobi desert",
+  "a": "Mongolia and China",
+  "alt": [
+   "Mongolia",
+   "China"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "what is the biggest country in the world",
+  "a": "Russia",
+  "alt": [],
+  "topic": "geography"
+ },
+ {
+  "q": "what is the smallest country in the world",
+  "a": "Vatican City",
+  "alt": [
+   "the Vatican"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "what is the biggest island in the world",
+  "a": "Greenland",
+  "alt": [],
+  "topic": "geography"
+ },
+ {
+  "q": "what is the biggest lake in the world",
+  "a": "the Caspian Sea",
+  "alt": [
+   "Caspian Sea"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "what is the biggest freshwater lake by area",
+  "a": "Lake Superior",
+  "alt": [
+   "Superior"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "what is the deepest lake in the world",
+  "a": "Lake Baikal",
+  "alt": [
+   "Baikal"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "where is lake baikal",
+  "a": "Russia",
+  "alt": [
+   "Siberia"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "what is the biggest lake in africa",
+  "a": "Lake Victoria",
+  "alt": [
+   "Victoria"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "what are the five great lakes",
+  "a": "Superior, Michigan, Huron, Erie and Ontario",
+  "alt": [],
+  "topic": "geography"
+ },
+ {
+  "q": "what is the highest waterfall in the world",
+  "a": "Angel Falls",
+  "alt": [],
+  "topic": "geography"
+ },
+ {
+  "q": "where is angel falls",
+  "a": "Venezuela",
+  "alt": [],
+  "topic": "geography"
+ },
+ {
+  "q": "where is niagara falls",
+  "a": "on the border of Canada and the United States",
+  "alt": [
+   "Canada and the USA"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "where is victoria falls",
+  "a": "on the border of Zambia and Zimbabwe",
+  "alt": [
+   "Zambia and Zimbabwe"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "what is the saltiest big body of water",
+  "a": "the Dead Sea",
+  "alt": [
+   "Dead Sea"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "what is the lowest place on land",
+  "a": "the shore of the Dead Sea",
+  "alt": [
+   "Dead Sea"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "what is the equator",
+  "a": "an imaginary line around the middle of the Earth",
+  "alt": [],
+  "topic": "geography"
+ },
+ {
+  "q": "what is the north pole",
+  "a": "the most northern point on Earth",
+  "alt": [],
+  "topic": "geography"
+ },
+ {
+  "q": "what is the south pole",
+  "a": "the most southern point on Earth",
+  "alt": [],
+  "topic": "geography"
+ },
+ {
+  "q": "on which continent is the south pole",
+  "a": "Antarctica",
+  "alt": [],
+  "topic": "geography"
+ },
+ {
+  "q": "what is the biggest rainforest in the world",
+  "a": "the Amazon rainforest",
+  "alt": [
+   "Amazon"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "where is the amazon rainforest",
+  "a": "South America, mostly in Brazil",
+  "alt": [
+   "Brazil",
+   "South America"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "what sea is between europe and africa",
+  "a": "the Mediterranean Sea",
+  "alt": [
+   "Mediterranean"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "what sea lies between saudi arabia and africa",
+  "a": "the Red Sea",
+  "alt": [
+   "Red Sea"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "what channel lies between england and france",
+  "a": "the English Channel",
+  "alt": [
+   "English Channel"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "what canal joins the atlantic and pacific oceans",
+  "a": "the Panama Canal",
+  "alt": [
+   "Panama Canal"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "what canal joins the mediterranean and red seas",
+  "a": "the Suez Canal",
+  "alt": [
+   "Suez Canal"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "what strait separates asia and north america",
+  "a": "the Bering Strait",
+  "alt": [
+   "Bering Strait"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "which country is shaped like a boot",
+  "a": "Italy",
+  "alt": [],
+  "topic": "geography"
+ },
+ {
+  "q": "which country has a maple leaf on its flag",
+  "a": "Canada",
+  "alt": [],
+  "topic": "geography"
+ },
+ {
+  "q": "which country has a red circle on a white flag",
+  "a": "Japan",
+  "alt": [],
+  "topic": "geography"
+ },
+ {
+  "q": "which country is also a continent",
+  "a": "Australia",
+  "alt": [],
+  "topic": "geography"
+ },
+ {
+  "q": "which two countries share the longest border",
+  "a": "Canada and the United States",
+  "alt": [
+   "Canada and the USA"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "where is the eiffel tower",
+  "a": "Paris, France",
+  "alt": [
+   "Paris"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "where is the statue of liberty",
+  "a": "New York, United States",
+  "alt": [
+   "New York"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "where is big ben",
+  "a": "London, England",
+  "alt": [
+   "London"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "where is the colosseum",
+  "a": "Rome, Italy",
+  "alt": [
+   "Rome"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "where is the leaning tower of pisa",
+  "a": "Pisa, Italy",
+  "alt": [
+   "Pisa",
+   "Italy"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "where is the taj mahal",
+  "a": "Agra, India",
+  "alt": [
+   "India",
+   "Agra"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "where are the pyramids of giza",
+  "a": "Egypt, near Cairo",
+  "alt": [
+   "Egypt",
+   "Giza"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "where is the great wall",
+  "a": "China",
+  "alt": [],
+  "topic": "geography"
+ },
+ {
+  "q": "where is machu picchu",
+  "a": "Peru",
+  "alt": [],
+  "topic": "geography"
+ },
+ {
+  "q": "where is the sydney opera house",
+  "a": "Sydney, Australia",
+  "alt": [
+   "Sydney"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "where is the acropolis",
+  "a": "Athens, Greece",
+  "alt": [
+   "Athens"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "where is the kremlin",
+  "a": "Moscow, Russia",
+  "alt": [
+   "Moscow"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "where is red square",
+  "a": "Moscow, Russia",
+  "alt": [
+   "Moscow"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "where is the brandenburg gate",
+  "a": "Berlin, Germany",
+  "alt": [
+   "Berlin"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "where is the sagrada familia",
+  "a": "Barcelona, Spain",
+  "alt": [
+   "Barcelona"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "where is stonehenge",
+  "a": "England",
+  "alt": [
+   "Wiltshire, England"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "where is christ the redeemer statue",
+  "a": "Rio de Janeiro, Brazil",
+  "alt": [
+   "Rio de Janeiro"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "where is petra",
+  "a": "Jordan",
+  "alt": [],
+  "topic": "geography"
+ },
+ {
+  "q": "where is angkor wat",
+  "a": "Cambodia",
+  "alt": [],
+  "topic": "geography"
+ },
+ {
+  "q": "where is the golden gate bridge",
+  "a": "San Francisco, United States",
+  "alt": [
+   "San Francisco"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "where is mount rushmore",
+  "a": "South Dakota, United States",
+  "alt": [
+   "South Dakota"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "where is the grand canyon",
+  "a": "Arizona, United States",
+  "alt": [
+   "Arizona"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "where is buckingham palace",
+  "a": "London, England",
+  "alt": [
+   "London"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "where is the louvre",
+  "a": "Paris, France",
+  "alt": [
+   "Paris"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "where is the forbidden city",
+  "a": "Beijing, China",
+  "alt": [
+   "Beijing"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "where is hollywood",
+  "a": "Los Angeles, United States",
+  "alt": [
+   "Los Angeles"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "where is times square",
+  "a": "New York, United States",
+  "alt": [
+   "New York"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "where is the alhambra",
+  "a": "Granada, Spain",
+  "alt": [
+   "Granada"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "where is the parthenon",
+  "a": "Athens, Greece",
+  "alt": [
+   "Athens"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "where is the matterhorn",
+  "a": "on the border of Switzerland and Italy",
+  "alt": [
+   "Switzerland"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "where is chichen itza",
+  "a": "Mexico",
+  "alt": [],
+  "topic": "geography"
+ },
+ {
+  "q": "where is easter island",
+  "a": "in the Pacific Ocean; it belongs to Chile",
+  "alt": [
+   "Chile"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "what are the moai",
+  "a": "giant stone heads on Easter Island",
+  "alt": [],
+  "topic": "geography"
+ },
+ {
+  "q": "where is uluru",
+  "a": "Australia",
+  "alt": [],
+  "topic": "geography"
+ },
+ {
+  "q": "what city is called the big apple",
+  "a": "New York City",
+  "alt": [
+   "New York"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "what city is called the eternal city",
+  "a": "Rome",
+  "alt": [],
+  "topic": "geography"
+ },
+ {
+  "q": "what city is called the city of light",
+  "a": "Paris",
+  "alt": [],
+  "topic": "geography"
+ },
+ {
+  "q": "what city has canals instead of roads",
+  "a": "Venice",
+  "alt": [],
+  "topic": "geography"
+ },
+ {
+  "q": "which city has the most famous canals in the netherlands",
+  "a": "Amsterdam",
+  "alt": [],
+  "topic": "geography"
+ },
+ {
+  "q": "what is the capital of england",
+  "a": "London",
+  "alt": [],
+  "topic": "geography"
+ },
+ {
+  "q": "what is the capital of scotland",
+  "a": "Edinburgh",
+  "alt": [],
+  "topic": "geography"
+ },
+ {
+  "q": "what is the capital of wales",
+  "a": "Cardiff",
+  "alt": [],
+  "topic": "geography"
+ },
+ {
+  "q": "what is the capital of northern ireland",
+  "a": "Belfast",
+  "alt": [],
+  "topic": "geography"
+ },
+ {
+  "q": "what countries make up the united kingdom",
+  "a": "England, Scotland, Wales and Northern Ireland",
+  "alt": [],
+  "topic": "geography"
+ },
+ {
+  "q": "what is the hottest continent",
+  "a": "Africa",
+  "alt": [],
+  "topic": "geography"
+ },
+ {
+  "q": "what line divides the earth into north and south",
+  "a": "the equator",
+  "alt": [
+   "equator"
+  ],
+  "topic": "geography"
+ },
+ {
+  "q": "what are lines of latitude",
+  "a": "imaginary lines that run east to west around the Earth",
+  "alt": [],
+  "topic": "geography"
+ },
+ {
+  "q": "what are lines of longitude",
+  "a": "imaginary lines that run from the North Pole to the South Pole",
+  "alt": [],
+  "topic": "geography"
+ },
+ {
+  "q": "where is the prime meridian",
+  "a": "Greenwich, London",
+  "alt": [
+   "Greenwich"
+  ],
+  "topic": "geography"
+ }
+]

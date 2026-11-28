@@ -1,0 +1,454 @@
+[
+ {
+  "q": "what is bread made from",
+  "a": "flour, water and yeast",
+  "alt": [
+   "flour"
+  ],
+  "topic": "food"
+ },
+ {
+  "q": "what makes bread rise",
+  "a": "yeast",
+  "alt": [],
+  "topic": "food"
+ },
+ {
+  "q": "what is cheese made from",
+  "a": "milk",
+  "alt": [],
+  "topic": "food"
+ },
+ {
+  "q": "what is butter made from",
+  "a": "cream",
+  "alt": [
+   "milk"
+  ],
+  "topic": "food"
+ },
+ {
+  "q": "what is yogurt made from",
+  "a": "milk",
+  "alt": [],
+  "topic": "food"
+ },
+ {
+  "q": "what are french fries made from",
+  "a": "potatoes",
+  "alt": [
+   "potato"
+  ],
+  "topic": "food"
+ },
+ {
+  "q": "what are chips made from",
+  "a": "potatoes",
+  "alt": [
+   "potato"
+  ],
+  "topic": "food"
+ },
+ {
+  "q": "what is popcorn made from",
+  "a": "corn",
+  "alt": [
+   "maize"
+  ],
+  "topic": "food"
+ },
+ {
+  "q": "what is chocolate made from",
+  "a": "cocoa beans",
+  "alt": [
+   "cocoa"
+  ],
+  "topic": "food"
+ },
+ {
+  "q": "where does honey come from",
+  "a": "bees",
+  "alt": [],
+  "topic": "food"
+ },
+ {
+  "q": "what is jam made from",
+  "a": "fruit and sugar",
+  "alt": [
+   "fruit"
+  ],
+  "topic": "food"
+ },
+ {
+  "q": "what is pasta made from",
+  "a": "wheat flour and water, sometimes eggs",
+  "alt": [
+   "flour"
+  ],
+  "topic": "food"
+ },
+ {
+  "q": "what is tofu made from",
+  "a": "soybeans",
+  "alt": [
+   "soy"
+  ],
+  "topic": "food"
+ },
+ {
+  "q": "what is rice",
+  "a": "the seed of a grass plant",
+  "alt": [
+   "a grain"
+  ],
+  "topic": "food"
+ },
+ {
+  "q": "what is ketchup made from",
+  "a": "tomatoes",
+  "alt": [
+   "tomato"
+  ],
+  "topic": "food"
+ },
+ {
+  "q": "what is guacamole made from",
+  "a": "avocados",
+  "alt": [
+   "avocado"
+  ],
+  "topic": "food"
+ },
+ {
+  "q": "what is hummus made from",
+  "a": "chickpeas",
+  "alt": [
+   "chickpea"
+  ],
+  "topic": "food"
+ },
+ {
+  "q": "what is sushi",
+  "a": "a Japanese food of rice with fish or vegetables",
+  "alt": [],
+  "topic": "food"
+ },
+ {
+  "q": "where does pizza come from",
+  "a": "Italy",
+  "alt": [],
+  "topic": "food"
+ },
+ {
+  "q": "where does sushi come from",
+  "a": "Japan",
+  "alt": [],
+  "topic": "food"
+ },
+ {
+  "q": "where do tacos come from",
+  "a": "Mexico",
+  "alt": [],
+  "topic": "food"
+ },
+ {
+  "q": "where does paella come from",
+  "a": "Spain",
+  "alt": [],
+  "topic": "food"
+ },
+ {
+  "q": "where does curry come from",
+  "a": "India",
+  "alt": [],
+  "topic": "food"
+ },
+ {
+  "q": "where do croissants come from",
+  "a": "France",
+  "alt": [],
+  "topic": "food"
+ },
+ {
+  "q": "what is the main ingredient in an omelette",
+  "a": "eggs",
+  "alt": [
+   "egg"
+  ],
+  "topic": "food"
+ },
+ {
+  "q": "what fruit is yellow and curved",
+  "a": "a banana",
+  "alt": [
+   "banana"
+  ],
+  "topic": "food"
+ },
+ {
+  "q": "what fruit keeps the doctor away",
+  "a": "an apple a day",
+  "alt": [
+   "apple"
+  ],
+  "topic": "food"
+ },
+ {
+  "q": "what fruit is a raisin",
+  "a": "a dried grape",
+  "alt": [
+   "grape"
+  ],
+  "topic": "food"
+ },
+ {
+  "q": "what is a prune",
+  "a": "a dried plum",
+  "alt": [
+   "plum"
+  ],
+  "topic": "food"
+ },
+ {
+  "q": "what fruit is wine made from",
+  "a": "grapes",
+  "alt": [
+   "grape"
+  ],
+  "topic": "food"
+ },
+ {
+  "q": "what drink is made from apples",
+  "a": "apple juice or cider",
+  "alt": [
+   "cider"
+  ],
+  "topic": "food"
+ },
+ {
+  "q": "what is lemonade made from",
+  "a": "lemons, water and sugar",
+  "alt": [
+   "lemons"
+  ],
+  "topic": "food"
+ },
+ {
+  "q": "what color is the inside of a watermelon",
+  "a": "red",
+  "alt": [
+   "pink"
+  ],
+  "topic": "food"
+ },
+ {
+  "q": "is a tomato a fruit or a vegetable",
+  "a": "a fruit, though we cook it like a vegetable",
+  "alt": [
+   "fruit"
+  ],
+  "topic": "food"
+ },
+ {
+  "q": "is a strawberry a berry",
+  "a": "No, not in the botanical sense.",
+  "alt": [
+   "no"
+  ],
+  "topic": "food"
+ },
+ {
+  "q": "is a banana a berry",
+  "a": "Yes, in the botanical sense.",
+  "alt": [
+   "yes"
+  ],
+  "topic": "food"
+ },
+ {
+  "q": "which vegetable makes you cry when you cut it",
+  "a": "the onion",
+  "alt": [
+   "onion"
+  ],
+  "topic": "food"
+ },
+ {
+  "q": "which orange vegetable do rabbits like",
+  "a": "the carrot",
+  "alt": [
+   "carrot"
+  ],
+  "topic": "food"
+ },
+ {
+  "q": "what vegetable is a pickle made from",
+  "a": "a cucumber",
+  "alt": [
+   "cucumber"
+  ],
+  "topic": "food"
+ },
+ {
+  "q": "which nut grows in a shell inside a hairy brown fruit",
+  "a": "the coconut",
+  "alt": [
+   "coconut"
+  ],
+  "topic": "food"
+ },
+ {
+  "q": "what are peanuts",
+  "a": "legumes, related to peas and beans",
+  "alt": [
+   "legumes"
+  ],
+  "topic": "food"
+ },
+ {
+  "q": "what food gives you the most protein",
+  "a": "meat, fish, eggs, beans and nuts",
+  "alt": [],
+  "topic": "food"
+ },
+ {
+  "q": "what food has a lot of vitamin c",
+  "a": "oranges and other citrus fruit",
+  "alt": [
+   "oranges"
+  ],
+  "topic": "food"
+ },
+ {
+  "q": "what vitamin do carrots have a lot of",
+  "a": "vitamin A",
+  "alt": [],
+  "topic": "food"
+ },
+ {
+  "q": "what is coffee made from",
+  "a": "roasted coffee beans",
+  "alt": [
+   "coffee beans"
+  ],
+  "topic": "food"
+ },
+ {
+  "q": "what is tea made from",
+  "a": "the leaves of the tea plant",
+  "alt": [
+   "tea leaves"
+  ],
+  "topic": "food"
+ },
+ {
+  "q": "what are the three main meals of the day",
+  "a": "breakfast, lunch and dinner",
+  "alt": [],
+  "topic": "food"
+ },
+ {
+  "q": "what is a vegetarian",
+  "a": "a person who does not eat meat",
+  "alt": [],
+  "topic": "food"
+ },
+ {
+  "q": "what is a vegan",
+  "a": "a person who does not eat any animal products",
+  "alt": [],
+  "topic": "food"
+ },
+ {
+  "q": "what is a chef",
+  "a": "a person who cooks food as a job",
+  "alt": [
+   "cook"
+  ],
+  "topic": "food"
+ },
+ {
+  "q": "what is a baker",
+  "a": "a person who bakes bread and cakes",
+  "alt": [],
+  "topic": "food"
+ },
+ {
+  "q": "what do you call a person who sells meat",
+  "a": "a butcher",
+  "alt": [
+   "butcher"
+  ],
+  "topic": "food"
+ },
+ {
+  "q": "what is the sweet course at the end of a meal",
+  "a": "dessert",
+  "alt": [
+   "pudding"
+  ],
+  "topic": "food"
+ },
+ {
+  "q": "what is salt made of",
+  "a": "sodium chloride",
+  "alt": [
+   "sodium and chlorine"
+  ],
+  "topic": "food"
+ },
+ {
+  "q": "what gives chili peppers their heat",
+  "a": "capsaicin",
+  "alt": [],
+  "topic": "food"
+ },
+ {
+  "q": "what nut is used to make marzipan",
+  "a": "almonds",
+  "alt": [
+   "almond"
+  ],
+  "topic": "food"
+ },
+ {
+  "q": "what food do pandas eat",
+  "a": "bamboo",
+  "alt": [],
+  "topic": "food"
+ },
+ {
+  "q": "what is a hamburger made of",
+  "a": "a beef patty in a bun",
+  "alt": [
+   "beef"
+  ],
+  "topic": "food"
+ },
+ {
+  "q": "what is a hot dog",
+  "a": "a sausage in a long bun",
+  "alt": [],
+  "topic": "food"
+ },
+ {
+  "q": "what spice is made from crocus flowers",
+  "a": "saffron",
+  "alt": [],
+  "topic": "food"
+ },
+ {
+  "q": "what is the most expensive spice",
+  "a": "saffron",
+  "alt": [],
+  "topic": "food"
+ },
+ {
+  "q": "what grain is used to make popcorn",
+  "a": "corn",
+  "alt": [
+   "maize"
+  ],
+  "topic": "food"
+ }
+]

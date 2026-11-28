@@ -1,0 +1,417 @@
+[
+ {
+  "q": "how many players are on a soccer team",
+  "a": "eleven",
+  "alt": [
+   "11"
+  ],
+  "topic": "sport"
+ },
+ {
+  "q": "how many players are on a basketball team on court",
+  "a": "five",
+  "alt": [
+   "5"
+  ],
+  "topic": "sport"
+ },
+ {
+  "q": "how many players are on a volleyball team on court",
+  "a": "six",
+  "alt": [
+   "6"
+  ],
+  "topic": "sport"
+ },
+ {
+  "q": "how many players are on a baseball team on the field",
+  "a": "nine",
+  "alt": [
+   "9"
+  ],
+  "topic": "sport"
+ },
+ {
+  "q": "how many players are on a rugby union team",
+  "a": "fifteen",
+  "alt": [
+   "15"
+  ],
+  "topic": "sport"
+ },
+ {
+  "q": "how many players are on an ice hockey team on the ice",
+  "a": "six",
+  "alt": [
+   "6"
+  ],
+  "topic": "sport"
+ },
+ {
+  "q": "how many players are on a cricket team",
+  "a": "eleven",
+  "alt": [
+   "11"
+  ],
+  "topic": "sport"
+ },
+ {
+  "q": "how often are the summer olympics held",
+  "a": "every four years",
+  "alt": [
+   "4 years",
+   "four years"
+  ],
+  "topic": "sport"
+ },
+ {
+  "q": "how many rings are on the olympic flag",
+  "a": "five",
+  "alt": [
+   "5"
+  ],
+  "topic": "sport"
+ },
+ {
+  "q": "what colors are the olympic rings",
+  "a": "blue, yellow, black, green and red",
+  "alt": [],
+  "topic": "sport"
+ },
+ {
+  "q": "in which sport do you hit a shuttlecock",
+  "a": "badminton",
+  "alt": [],
+  "topic": "sport"
+ },
+ {
+  "q": "in which sport do you score a touchdown",
+  "a": "American football",
+  "alt": [
+   "football"
+  ],
+  "topic": "sport"
+ },
+ {
+  "q": "in which sport do you score a home run",
+  "a": "baseball",
+  "alt": [],
+  "topic": "sport"
+ },
+ {
+  "q": "in which sport do you hit a hole in one",
+  "a": "golf",
+  "alt": [],
+  "topic": "sport"
+ },
+ {
+  "q": "in which sport do you use a cue",
+  "a": "snooker or pool",
+  "alt": [
+   "snooker",
+   "pool",
+   "billiards"
+  ],
+  "topic": "sport"
+ },
+ {
+  "q": "in which sport is there a slam dunk",
+  "a": "basketball",
+  "alt": [],
+  "topic": "sport"
+ },
+ {
+  "q": "in which sport can you score a try",
+  "a": "rugby",
+  "alt": [],
+  "topic": "sport"
+ },
+ {
+  "q": "in which sport do you serve an ace",
+  "a": "tennis",
+  "alt": [],
+  "topic": "sport"
+ },
+ {
+  "q": "in which sport can you get a strike",
+  "a": "bowling",
+  "alt": [
+   "ten-pin bowling"
+  ],
+  "topic": "sport"
+ },
+ {
+  "q": "what is the score of zero called in tennis",
+  "a": "love",
+  "alt": [],
+  "topic": "sport"
+ },
+ {
+  "q": "what do you call three goals by one player in a game",
+  "a": "a hat trick",
+  "alt": [
+   "hat trick"
+  ],
+  "topic": "sport"
+ },
+ {
+  "q": "how long is a marathon",
+  "a": "about 42 kilometers",
+  "alt": [
+   "42.195 kilometers",
+   "26.2 miles"
+  ],
+  "topic": "sport"
+ },
+ {
+  "q": "how many holes are on a golf course",
+  "a": "eighteen",
+  "alt": [
+   "18"
+  ],
+  "topic": "sport"
+ },
+ {
+  "q": "how many points is a touchdown worth",
+  "a": "six",
+  "alt": [
+   "6"
+  ],
+  "topic": "sport"
+ },
+ {
+  "q": "how many points is a basket from far away worth in basketball",
+  "a": "three",
+  "alt": [
+   "3"
+  ],
+  "topic": "sport"
+ },
+ {
+  "q": "how many pins are there in ten-pin bowling",
+  "a": "ten",
+  "alt": [
+   "10"
+  ],
+  "topic": "sport"
+ },
+ {
+  "q": "how many squares are on a chess board",
+  "a": "64",
+  "alt": [
+   "sixty-four"
+  ],
+  "topic": "sport"
+ },
+ {
+  "q": "how many pieces does each player start with in chess",
+  "a": "sixteen",
+  "alt": [
+   "16"
+  ],
+  "topic": "sport"
+ },
+ {
+  "q": "which chess piece can only move diagonally",
+  "a": "the bishop",
+  "alt": [
+   "bishop"
+  ],
+  "topic": "sport"
+ },
+ {
+  "q": "which chess piece moves in an L shape",
+  "a": "the knight",
+  "alt": [
+   "knight"
+  ],
+  "topic": "sport"
+ },
+ {
+  "q": "what is the most powerful chess piece",
+  "a": "the queen",
+  "alt": [
+   "queen"
+  ],
+  "topic": "sport"
+ },
+ {
+  "q": "what is it called when the king cannot escape in chess",
+  "a": "checkmate",
+  "alt": [],
+  "topic": "sport"
+ },
+ {
+  "q": "how many dots are on a dice altogether",
+  "a": "21",
+  "alt": [
+   "twenty-one"
+  ],
+  "topic": "sport"
+ },
+ {
+  "q": "how many cards are in a deck without jokers",
+  "a": "52",
+  "alt": [
+   "fifty-two"
+  ],
+  "topic": "sport"
+ },
+ {
+  "q": "how many suits are in a deck of cards",
+  "a": "four",
+  "alt": [
+   "4"
+  ],
+  "topic": "sport"
+ },
+ {
+  "q": "what are the four suits of cards",
+  "a": "hearts, diamonds, clubs and spades",
+  "alt": [],
+  "topic": "sport"
+ },
+ {
+  "q": "what is the world cup",
+  "a": "the biggest international soccer tournament",
+  "alt": [],
+  "topic": "sport"
+ },
+ {
+  "q": "how often is the soccer world cup held",
+  "a": "every four years",
+  "alt": [
+   "four years"
+  ],
+  "topic": "sport"
+ },
+ {
+  "q": "what sport is wimbledon famous for",
+  "a": "tennis",
+  "alt": [],
+  "topic": "sport"
+ },
+ {
+  "q": "what race is the tour de france",
+  "a": "a bicycle race",
+  "alt": [
+   "cycling"
+  ],
+  "topic": "sport"
+ },
+ {
+  "q": "what sport does a jockey do",
+  "a": "horse racing",
+  "alt": [],
+  "topic": "sport"
+ },
+ {
+  "q": "in which sport do you use a puck",
+  "a": "ice hockey",
+  "alt": [
+   "hockey"
+  ],
+  "topic": "sport"
+ },
+ {
+  "q": "what is the ring in boxing shaped like",
+  "a": "a square",
+  "alt": [
+   "square"
+  ],
+  "topic": "sport"
+ },
+ {
+  "q": "how high is a basketball hoop",
+  "a": "10 feet, about 3 meters",
+  "alt": [
+   "10 feet",
+   "3 meters"
+  ],
+  "topic": "sport"
+ },
+ {
+  "q": "what is judo",
+  "a": "a Japanese martial art",
+  "alt": [],
+  "topic": "sport"
+ },
+ {
+  "q": "what is sumo",
+  "a": "a Japanese wrestling sport",
+  "alt": [],
+  "topic": "sport"
+ },
+ {
+  "q": "what is the national sport of japan",
+  "a": "sumo",
+  "alt": [],
+  "topic": "sport"
+ },
+ {
+  "q": "which country invented soccer as we know it",
+  "a": "England",
+  "alt": [],
+  "topic": "sport"
+ },
+ {
+  "q": "in which country did the olympic games begin",
+  "a": "Greece",
+  "alt": [],
+  "topic": "sport"
+ },
+ {
+  "q": "what does a referee do",
+  "a": "makes sure players follow the rules",
+  "alt": [],
+  "topic": "sport"
+ },
+ {
+  "q": "how many minutes is a soccer match",
+  "a": "90 minutes",
+  "alt": [
+   "90",
+   "ninety"
+  ],
+  "topic": "sport"
+ },
+ {
+  "q": "how many periods are in an ice hockey game",
+  "a": "three",
+  "alt": [
+   "3"
+  ],
+  "topic": "sport"
+ },
+ {
+  "q": "how many innings are in a baseball game",
+  "a": "nine",
+  "alt": [
+   "9"
+  ],
+  "topic": "sport"
+ },
+ {
+  "q": "how many sets do men play at most in grand slam tennis",
+  "a": "five",
+  "alt": [
+   "5"
+  ],
+  "topic": "sport"
+ },
+ {
+  "q": "what is a decathlon",
+  "a": "an athletics contest with ten events",
+  "alt": [],
+  "topic": "sport"
+ },
+ {
+  "q": "how many events are in a triathlon",
+  "a": "three: swimming, cycling and running",
+  "alt": [
+   "three",
+   "3"
+  ],
+  "topic": "sport"
+ }
+]

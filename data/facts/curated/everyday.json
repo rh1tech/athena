@@ -1,0 +1,1600 @@
+[
+ {
+  "q": "how many seconds are in a minute",
+  "a": "60",
+  "alt": [
+   "sixty"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many minutes are in an hour",
+  "a": "60",
+  "alt": [
+   "sixty"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many hours are in a day",
+  "a": "24",
+  "alt": [
+   "twenty-four"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many days are in a week",
+  "a": "seven",
+  "alt": [
+   "7"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many days are in a year",
+  "a": "365, or 366 in a leap year",
+  "alt": [
+   "365"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many days are in a leap year",
+  "a": "366",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "how often is there a leap year",
+  "a": "every four years",
+  "alt": [
+   "4 years"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many weeks are in a year",
+  "a": "52",
+  "alt": [
+   "fifty-two"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many months are in a year",
+  "a": "twelve",
+  "alt": [
+   "12"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many days are in january",
+  "a": "31",
+  "alt": [
+   "thirty-one"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many days are in february",
+  "a": "28, or 29 in a leap year",
+  "alt": [
+   "28"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many days are in march",
+  "a": "31",
+  "alt": [
+   "thirty-one"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many days are in april",
+  "a": "30",
+  "alt": [
+   "thirty"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many days are in may",
+  "a": "31",
+  "alt": [
+   "thirty-one"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many days are in june",
+  "a": "30",
+  "alt": [
+   "thirty"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many days are in july",
+  "a": "31",
+  "alt": [
+   "thirty-one"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many days are in august",
+  "a": "31",
+  "alt": [
+   "thirty-one"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many days are in september",
+  "a": "30",
+  "alt": [
+   "thirty"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many days are in october",
+  "a": "31",
+  "alt": [
+   "thirty-one"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many days are in november",
+  "a": "30",
+  "alt": [
+   "thirty"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many days are in december",
+  "a": "31",
+  "alt": [
+   "thirty-one"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what is the first month of the year",
+  "a": "January",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what is the last month of the year",
+  "a": "December",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what is the shortest month",
+  "a": "February",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what month comes after january",
+  "a": "February",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what month comes after february",
+  "a": "March",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what month comes after march",
+  "a": "April",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what month comes after april",
+  "a": "May",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what month comes after may",
+  "a": "June",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what month comes after june",
+  "a": "July",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what month comes after july",
+  "a": "August",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what month comes after august",
+  "a": "September",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what month comes after september",
+  "a": "October",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what month comes after october",
+  "a": "November",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what month comes after november",
+  "a": "December",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what month comes after december",
+  "a": "January",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what day comes after monday",
+  "a": "Tuesday",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what day comes after tuesday",
+  "a": "Wednesday",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what day comes after wednesday",
+  "a": "Thursday",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what day comes after thursday",
+  "a": "Friday",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what day comes after friday",
+  "a": "Saturday",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what day comes after saturday",
+  "a": "Sunday",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what day comes after sunday",
+  "a": "Monday",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what day comes before monday",
+  "a": "Sunday",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what day comes before friday",
+  "a": "Thursday",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what are the days of the weekend",
+  "a": "Saturday and Sunday",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what are the days of the week",
+  "a": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday and Sunday",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what are the months of the year",
+  "a": "January, February, March, April, May, June, July, August, September, October, November and December",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what is a decade",
+  "a": "ten years",
+  "alt": [
+   "10 years"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what is a century",
+  "a": "one hundred years",
+  "alt": [
+   "100 years"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what is a millennium",
+  "a": "one thousand years",
+  "alt": [
+   "1000 years"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what is a fortnight",
+  "a": "two weeks",
+  "alt": [
+   "14 days"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many years are in a century",
+  "a": "100",
+  "alt": [
+   "one hundred"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many years are in a decade",
+  "a": "10",
+  "alt": [
+   "ten"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what is noon",
+  "a": "twelve o'clock in the middle of the day",
+  "alt": [
+   "12 o'clock midday"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what is midnight",
+  "a": "twelve o'clock at night",
+  "alt": [
+   "12 o'clock at night"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what does am mean on a clock",
+  "a": "before noon",
+  "alt": [
+   "morning"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what does pm mean on a clock",
+  "a": "after noon",
+  "alt": [
+   "afternoon and evening"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many sides does a triangle have",
+  "a": "three",
+  "alt": [
+   "3"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many sides does a square have",
+  "a": "four",
+  "alt": [
+   "4"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many sides does a rectangle have",
+  "a": "four",
+  "alt": [
+   "4"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many sides does a pentagon have",
+  "a": "five",
+  "alt": [
+   "5"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many sides does a hexagon have",
+  "a": "six",
+  "alt": [
+   "6"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many sides does a heptagon have",
+  "a": "seven",
+  "alt": [
+   "7"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many sides does an octagon have",
+  "a": "eight",
+  "alt": [
+   "8"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many sides does a nonagon have",
+  "a": "nine",
+  "alt": [
+   "9"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many sides does a decagon have",
+  "a": "ten",
+  "alt": [
+   "10"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many sides does a circle have",
+  "a": "none; it is one curved line",
+  "alt": [
+   "0",
+   "zero"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what shape has three sides",
+  "a": "a triangle",
+  "alt": [
+   "triangle"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what shape has four equal sides and four right angles",
+  "a": "a square",
+  "alt": [
+   "square"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what shape has six sides",
+  "a": "a hexagon",
+  "alt": [
+   "hexagon"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what shape has eight sides",
+  "a": "an octagon",
+  "alt": [
+   "octagon"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what shape is a stop sign",
+  "a": "an octagon",
+  "alt": [
+   "octagon"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what shape is a honeycomb cell",
+  "a": "a hexagon",
+  "alt": [
+   "hexagon"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what shape is a ball",
+  "a": "a sphere",
+  "alt": [
+   "sphere"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what shape is a dice",
+  "a": "a cube",
+  "alt": [
+   "cube"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many faces does a cube have",
+  "a": "six",
+  "alt": [
+   "6"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many edges does a cube have",
+  "a": "twelve",
+  "alt": [
+   "12"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many corners does a cube have",
+  "a": "eight",
+  "alt": [
+   "8"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many degrees are in a right angle",
+  "a": "90",
+  "alt": [
+   "ninety"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many degrees are in a circle",
+  "a": "360",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many degrees do the angles of a triangle add up to",
+  "a": "180",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what is a right angle",
+  "a": "an angle of 90 degrees, like the corner of a square",
+  "alt": [
+   "90 degrees"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what is the distance across a circle through the middle called",
+  "a": "the diameter",
+  "alt": [
+   "diameter"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what is the distance around a circle called",
+  "a": "the circumference",
+  "alt": [
+   "circumference"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what is the distance from the center of a circle to its edge called",
+  "a": "the radius",
+  "alt": [
+   "radius"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what is pi",
+  "a": "about 3.14, the circumference of a circle divided by its diameter",
+  "alt": [
+   "3.14"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what are the colors of a traffic light",
+  "a": "red, amber and green",
+  "alt": [
+   "red, yellow and green"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what does a red traffic light mean",
+  "a": "stop",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what does a green traffic light mean",
+  "a": "go",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what does an amber traffic light mean",
+  "a": "get ready to stop",
+  "alt": [
+   "slow down"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what color do you get if you mix all the colors of light",
+  "a": "white",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what color is the sky on a clear day",
+  "a": "blue",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what color is grass",
+  "a": "green",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what color is snow",
+  "a": "white",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what color is a banana",
+  "a": "yellow",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what color is a strawberry",
+  "a": "red",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what color is coal",
+  "a": "black",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what color is a carrot",
+  "a": "orange",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what color is an emerald",
+  "a": "green",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what color is a ruby",
+  "a": "red",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what color is a sapphire",
+  "a": "blue",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what color is chlorophyll",
+  "a": "green",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what colors are a zebra",
+  "a": "black and white",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many letters are in the english alphabet",
+  "a": "26",
+  "alt": [
+   "twenty-six"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many vowels are in the english alphabet",
+  "a": "five: a, e, i, o and u",
+  "alt": [
+   "five",
+   "5"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what are the vowels",
+  "a": "a, e, i, o and u",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what is the first letter of the alphabet",
+  "a": "A",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what is the last letter of the alphabet",
+  "a": "Z",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many centimeters are in a meter",
+  "a": "100",
+  "alt": [
+   "one hundred"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many millimeters are in a centimeter",
+  "a": "10",
+  "alt": [
+   "ten"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many meters are in a kilometer",
+  "a": "1000",
+  "alt": [
+   "one thousand"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many grams are in a kilogram",
+  "a": "1000",
+  "alt": [
+   "one thousand"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many milliliters are in a liter",
+  "a": "1000",
+  "alt": [
+   "one thousand"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many inches are in a foot",
+  "a": "12",
+  "alt": [
+   "twelve"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many feet are in a yard",
+  "a": "three",
+  "alt": [
+   "3"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many feet are in a mile",
+  "a": "5280",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many centimeters are in an inch",
+  "a": "about 2.54",
+  "alt": [
+   "2.54"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many kilometers are in a mile",
+  "a": "about 1.6",
+  "alt": [
+   "1.6"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many ounces are in a pound",
+  "a": "16",
+  "alt": [
+   "sixteen"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many pounds are in a kilogram",
+  "a": "about 2.2",
+  "alt": [
+   "2.2"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many cents are in a dollar",
+  "a": "100",
+  "alt": [
+   "one hundred"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many pence are in a british pound",
+  "a": "100",
+  "alt": [
+   "one hundred"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many cents are in a euro",
+  "a": "100",
+  "alt": [
+   "one hundred"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many sides does a coin have",
+  "a": "two",
+  "alt": [
+   "2"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many things are in a dozen",
+  "a": "twelve",
+  "alt": [
+   "12"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many is a baker's dozen",
+  "a": "thirteen",
+  "alt": [
+   "13"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many is a pair",
+  "a": "two",
+  "alt": [
+   "2"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many is a score",
+  "a": "twenty",
+  "alt": [
+   "20"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many is a gross",
+  "a": "144",
+  "alt": [
+   "a dozen dozens"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many players are needed to play chess",
+  "a": "two",
+  "alt": [
+   "2"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what number do you call in an emergency in the united states",
+  "a": "911",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what number do you call in an emergency in europe",
+  "a": "112",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what number do you call in an emergency in the united kingdom",
+  "a": "999",
+  "alt": [
+   "112"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "who should you call if there is a fire",
+  "a": "the fire brigade",
+  "alt": [
+   "firefighters",
+   "the fire department"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what should you do if your clothes catch fire",
+  "a": "stop, drop and roll",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what should you do before crossing the road",
+  "a": "stop, look both ways and listen",
+  "alt": [
+   "look both ways"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "why should you wear a helmet on a bike",
+  "a": "to protect your head if you fall",
+  "alt": [
+   "to protect your head"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "why should you brush your teeth",
+  "a": "to keep them clean and stop holes",
+  "alt": [
+   "to keep them healthy"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "how many times a day should you brush your teeth",
+  "a": "twice",
+  "alt": [
+   "two times",
+   "2"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what do you say when someone gives you something",
+  "a": "thank you",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what do you say when you want something",
+  "a": "please",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what do you say when you bump into someone",
+  "a": "sorry",
+  "alt": [
+   "excuse me"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what is the freezing point of water",
+  "a": "0 degrees Celsius",
+  "alt": [
+   "0 degrees",
+   "32 degrees Fahrenheit"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what do cows give us",
+  "a": "milk",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what do hens give us",
+  "a": "eggs",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what do sheep give us",
+  "a": "wool",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what do we get from trees",
+  "a": "wood, fruit and oxygen",
+  "alt": [
+   "wood"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what is the opposite of north",
+  "a": "south",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what is the opposite of east",
+  "a": "west",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "where does the sun rise",
+  "a": "in the east",
+  "alt": [
+   "east"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "where does the sun set",
+  "a": "in the west",
+  "alt": [
+   "west"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what are the four directions on a compass",
+  "a": "north, south, east and west",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what holiday is on december 25",
+  "a": "Christmas",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what holiday is on january 1",
+  "a": "New Year's Day",
+  "alt": [
+   "New Year"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what holiday is on october 31",
+  "a": "Halloween",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what holiday is on february 14",
+  "a": "Valentine's Day",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "when is christmas",
+  "a": "December 25",
+  "alt": [
+   "the twenty-fifth of December"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "when is halloween",
+  "a": "October 31",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "when is new year's day",
+  "a": "January 1",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what do people carve at halloween",
+  "a": "pumpkins",
+  "alt": [
+   "pumpkin"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "who brings presents at christmas in stories",
+  "a": "Santa Claus",
+  "alt": [
+   "Santa",
+   "Father Christmas"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what do you call a baby's bed",
+  "a": "a crib or a cot",
+  "alt": [
+   "crib",
+   "cot"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what do you write a letter with",
+  "a": "a pen or pencil",
+  "alt": [
+   "pen",
+   "pencil"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what do you cut paper with",
+  "a": "scissors",
+  "alt": [],
+  "topic": "everyday"
+ },
+ {
+  "q": "what do you use to dig a hole",
+  "a": "a spade or shovel",
+  "alt": [
+   "spade",
+   "shovel"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what do you use to hit a nail",
+  "a": "a hammer",
+  "alt": [
+   "hammer"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what do you use to turn a screw",
+  "a": "a screwdriver",
+  "alt": [
+   "screwdriver"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what do you use to cut wood",
+  "a": "a saw",
+  "alt": [
+   "saw"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what do you use to see things far away",
+  "a": "a telescope or binoculars",
+  "alt": [
+   "telescope",
+   "binoculars"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what do you use to see tiny things",
+  "a": "a microscope or magnifying glass",
+  "alt": [
+   "microscope"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what do you use to tell the time",
+  "a": "a clock or watch",
+  "alt": [
+   "clock",
+   "watch"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what do you use to find your way",
+  "a": "a map or compass",
+  "alt": [
+   "map",
+   "compass"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what do you use to keep dry in the rain",
+  "a": "an umbrella",
+  "alt": [
+   "umbrella"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what do you wear on your feet",
+  "a": "shoes and socks",
+  "alt": [
+   "shoes"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what do you wear on your hands in winter",
+  "a": "gloves or mittens",
+  "alt": [
+   "gloves"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "where do you go to borrow books",
+  "a": "a library",
+  "alt": [
+   "library"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "where do you go to see a doctor",
+  "a": "a hospital or clinic",
+  "alt": [
+   "hospital",
+   "doctor's office"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "where do you go to buy medicine",
+  "a": "a pharmacy",
+  "alt": [
+   "pharmacy",
+   "chemist"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "where do you go to post a letter",
+  "a": "a post office",
+  "alt": [
+   "post office"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "where do you go to see animals",
+  "a": "a zoo",
+  "alt": [
+   "zoo"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "where do you go to see a film",
+  "a": "a cinema",
+  "alt": [
+   "cinema",
+   "movie theater"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "where do you keep food cold",
+  "a": "in a fridge",
+  "alt": [
+   "fridge",
+   "refrigerator"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "where do planes take off and land",
+  "a": "at an airport",
+  "alt": [
+   "airport"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "where do trains stop",
+  "a": "at a station",
+  "alt": [
+   "station",
+   "train station"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "where do ships stop",
+  "a": "at a port",
+  "alt": [
+   "port",
+   "harbor"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "where do bees live",
+  "a": "in a hive",
+  "alt": [
+   "hive",
+   "beehive"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "where do birds live",
+  "a": "in nests",
+  "alt": [
+   "nest"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "where do fish live",
+  "a": "in water",
+  "alt": [
+   "water"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "where do penguins live",
+  "a": "mostly in the Southern Hemisphere, many in Antarctica",
+  "alt": [
+   "Antarctica"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "where do polar bears live",
+  "a": "in the Arctic",
+  "alt": [
+   "Arctic"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what do you call a person who flies a plane",
+  "a": "a pilot",
+  "alt": [
+   "pilot"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what do you call a person who fixes teeth",
+  "a": "a dentist",
+  "alt": [
+   "dentist"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what do you call a person who fixes pipes",
+  "a": "a plumber",
+  "alt": [
+   "plumber"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what do you call a person who fixes wires",
+  "a": "an electrician",
+  "alt": [
+   "electrician"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what do you call a person who cuts hair",
+  "a": "a hairdresser or barber",
+  "alt": [
+   "hairdresser",
+   "barber"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what do you call a person who grows food",
+  "a": "a farmer",
+  "alt": [
+   "farmer"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what do you call a person who writes books",
+  "a": "an author or writer",
+  "alt": [
+   "author",
+   "writer"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what do you call a person who paints pictures",
+  "a": "an artist or painter",
+  "alt": [
+   "artist",
+   "painter"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what do you call a person who makes bread",
+  "a": "a baker",
+  "alt": [
+   "baker"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what do you call a person who looks after sick animals",
+  "a": "a vet",
+  "alt": [
+   "vet",
+   "veterinarian"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what do you call a person who studies the stars",
+  "a": "an astronomer",
+  "alt": [
+   "astronomer"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what do you call a person who brings letters",
+  "a": "a mail carrier or postman",
+  "alt": [
+   "postman",
+   "mail carrier"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what do you call a person who works in a library",
+  "a": "a librarian",
+  "alt": [
+   "librarian"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what do you call a person who designs buildings",
+  "a": "an architect",
+  "alt": [
+   "architect"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what do you call a person who plays music",
+  "a": "a musician",
+  "alt": [
+   "musician"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what do you call a person who acts in films",
+  "a": "an actor",
+  "alt": [
+   "actor"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what do you call a person who sells flowers",
+  "a": "a florist",
+  "alt": [
+   "florist"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what do you call a person who catches fish",
+  "a": "a fisherman",
+  "alt": [
+   "fisher",
+   "fisherman"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what do you call a person who makes clothes",
+  "a": "a tailor",
+  "alt": [
+   "tailor",
+   "dressmaker"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what do you call a person who puts out fires",
+  "a": "a firefighter",
+  "alt": [
+   "firefighter"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what do you call a person who keeps law and order",
+  "a": "a police officer",
+  "alt": [
+   "police officer"
+  ],
+  "topic": "everyday"
+ },
+ {
+  "q": "what goes up when the rain comes down",
+  "a": "an umbrella",
+  "alt": [
+   "umbrella"
+  ],
+  "topic": "everyday"
+ }
+]

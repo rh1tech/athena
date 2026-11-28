@@ -1,0 +1,9612 @@
+[
+{
+"s": "computer",
+"qid": "Q68",
+"v": [
+"1945"
+],
+"vq": [
+null
+]
+},
+{
+"s": "rings of Saturn",
+"qid": "Q194",
+"v": [
+"1656"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Big Bang",
+"qid": "Q323",
+"v": [
+"1931"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Uranus",
+"qid": "Q324",
+"v": [
+"1781"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Neptune",
+"qid": "Q332",
+"v": [
+"1846"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Higgs boson",
+"qid": "Q402",
+"v": [
+"2012"
+],
+"vq": [
+null
+]
+},
+{
+"s": "World Wide Web",
+"qid": "Q466",
+"v": [
+"1989"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Ijiraq",
+"qid": "Q17971",
+"v": [
+"2000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Paaliaq",
+"qid": "Q17979",
+"v": [
+"2000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Ceres",
+"qid": "Q596",
+"v": [
+"1801"
+],
+"vq": [
+null
+]
+},
+{
+"s": "carbon",
+"qid": "Q623",
+"v": [
+"1789"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Suttungr",
+"qid": "Q18214",
+"v": [
+"2000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Thrymr",
+"qid": "Q18223",
+"v": [
+"2000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Skathi",
+"qid": "Q17982",
+"v": [
+"2000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Erriapus",
+"qid": "Q18004",
+"v": [
+"2000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "fluorine",
+"qid": "Q650",
+"v": [
+"1810"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Caliban",
+"qid": "Q18481",
+"v": [
+"1997"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Stephano",
+"qid": "Q18488",
+"v": [
+"1999"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Siarnaq",
+"qid": "Q18024",
+"v": [
+"2000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Tarvos",
+"qid": "Q18039",
+"v": [
+"2000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Mundilfari",
+"qid": "Q18183",
+"v": [
+"2000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Ymir",
+"qid": "Q18238",
+"v": [
+"2000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Francisco",
+"qid": "Q18465",
+"v": [
+"2001"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Galatea",
+"qid": "Q19464",
+"v": [
+"1989"
+],
+"vq": [
+null
+]
+},
+{
+"s": "oxygen",
+"qid": "Q629",
+"v": [
+"1774"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Sycorax",
+"qid": "Q18495",
+"v": [
+"1997"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Prospero",
+"qid": "Q18497",
+"v": [
+"1999"
+],
+"vq": [
+null
+]
+},
+{
+"s": "sulfur",
+"qid": "Q682",
+"v": [
+"1777"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Al Shaheen Oil Field",
+"qid": "Q4704793",
+"v": [
+"1992"
+],
+"vq": [
+null
+]
+},
+{
+"s": "heat equation",
+"qid": "Q6510488",
+"v": [
+"1822"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 704",
+"qid": "Q10335057",
+"v": [
+"1786"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Kepler-62 f",
+"qid": "Q11394346",
+"v": [
+"2013"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Kepler-62 e",
+"qid": "Q11406005",
+"v": [
+"2013"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Kepler-62d",
+"qid": "Q11717218",
+"v": [
+"2013"
+],
+"vq": [
+null
+]
+},
+{
+"s": "electromagnetic radiation",
+"qid": "Q12969754",
+"v": [
+"1886"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 504",
+"qid": "Q1037033",
+"v": [
+"1827"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 507",
+"qid": "Q1037057",
+"v": [
+"1784"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 508",
+"qid": "Q1037063",
+"v": [
+"1784"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 553",
+"qid": "Q1037314",
+"v": [
+"1784"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 701",
+"qid": "Q1038372",
+"v": [
+"1785"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 702",
+"qid": "Q1038380",
+"v": [
+"1784"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 706",
+"qid": "Q1038426",
+"v": [
+"1786"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 712",
+"qid": "Q1038469",
+"v": [
+"1828"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 754",
+"qid": "Q1038842",
+"v": [
+"1834"
+],
+"vq": [
+null
+]
+},
+{
+"s": "IC 2118",
+"qid": "Q1079743",
+"v": [
+"1786"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 4479",
+"qid": "Q1111838",
+"v": [
+"1784"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 4578",
+"qid": "Q1112619",
+"v": [
+"1784"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 7840",
+"qid": "Q1133153",
+"v": [
+"1864"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 7090",
+"qid": "Q1149526",
+"v": [
+"1834"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 7302",
+"qid": "Q1166901",
+"v": [
+"1785"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Americas",
+"qid": "Q828",
+"v": [
+"1492"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Theobroma cacao",
+"qid": "Q42385",
+"v": [
+"1502"
+],
+"vq": [
+null
+]
+},
+{
+"s": "atoll",
+"qid": "Q42523",
+"v": [
+"1842"
+],
+"vq": [
+null
+]
+},
+{
+"s": "natural selection",
+"qid": "Q43478",
+"v": [
+"1858"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Russell's paradox",
+"qid": "Q33401",
+"v": [
+"1901"
+],
+"vq": [
+null
+]
+},
+{
+"s": "methane",
+"qid": "Q37129",
+"v": [
+"1777"
+],
+"vq": [
+null
+]
+},
+{
+"s": "South Pole",
+"qid": "Q933",
+"v": [
+"1911"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Larissa",
+"qid": "Q19471",
+"v": [
+"1981"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Saint Martin",
+"qid": "Q25596",
+"v": [
+"1493"
+],
+"vq": [
+null
+]
+},
+{
+"s": "meme",
+"qid": "Q978",
+"v": [
+"1976"
+],
+"vq": [
+null
+]
+},
+{
+"s": "polonium",
+"qid": "Q979",
+"v": [
+"1898"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Setebos",
+"qid": "Q18500",
+"v": [
+"1999"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Thalassa",
+"qid": "Q19447",
+"v": [
+"1989"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Kepler-69 b",
+"qid": "Q15114382",
+"v": [
+"2013"
+],
+"vq": [
+null
+]
+},
+{
+"s": "pasteurization",
+"qid": "Q58148",
+"v": [
+"1864"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 7538",
+"qid": "Q1167951",
+"v": [
+"1787"
+],
+"vq": [
+null
+]
+},
+{
+"s": "HAT-P-11 b",
+"qid": "Q1205949",
+"v": [
+"2009"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Coast Miwok",
+"qid": "Q1256820",
+"v": [
+"1579"
+],
+"vq": [
+null
+]
+},
+{
+"s": "HAT-P-7 b",
+"qid": "Q1328150",
+"v": [
+"2008"
+],
+"vq": [
+null
+]
+},
+{
+"s": "principle of double effect",
+"qid": "Q1423147",
+"v": [
+"1300"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Norfolk Island",
+"qid": "Q31057",
+"v": [
+"1774"
+],
+"vq": [
+null
+]
+},
+{
+"s": "aluminium",
+"qid": "Q663",
+"v": [
+"1825"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Despina",
+"qid": "Q19454",
+"v": [
+"1989"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Kepler-283 c",
+"qid": "Q20877161",
+"v": [
+"2014"
+],
+"vq": [
+null
+]
+},
+{
+"s": "K2-18 b",
+"qid": "Q22905924",
+"v": [
+"2015"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 718",
+"qid": "Q1038531",
+"v": [
+"1784"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 727",
+"qid": "Q1038603",
+"v": [
+"1834"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 731",
+"qid": "Q1038620",
+"v": [
+"1785"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 735",
+"qid": "Q1038657",
+"v": [
+"1784"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 736",
+"qid": "Q1038665",
+"v": [
+"1784"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 741",
+"qid": "Q1038720",
+"v": [
+"1784"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 742",
+"qid": "Q1038731",
+"v": [
+"1784"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 743",
+"qid": "Q1038739",
+"v": [
+"1829"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 745-1",
+"qid": "Q1038747",
+"v": [
+"1834"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 748",
+"qid": "Q1038790",
+"v": [
+"1784"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 749",
+"qid": "Q1038801",
+"v": [
+"1834"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 750",
+"qid": "Q1038811",
+"v": [
+"1784"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Kepler-186 f",
+"qid": "Q16389397",
+"v": [
+"2014"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Kepler-438 b",
+"qid": "Q17057997",
+"v": [
+"2015"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Kepler-442b",
+"qid": "Q18747892",
+"v": [
+"2015"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Kepler-69 c",
+"qid": "Q2908228",
+"v": [
+"2013"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Great Dark Spot",
+"qid": "Q3115080",
+"v": [
+"1989"
+],
+"vq": [
+null
+]
+},
+{
+"s": "TrES-2b",
+"qid": "Q4041588",
+"v": [
+"2006"
+],
+"vq": [
+null
+]
+},
+{
+"s": "chlorine",
+"qid": "Q688",
+"v": [
+"1774"
+],
+"vq": [
+null
+]
+},
+{
+"s": "UDFy-38135539",
+"qid": "Q841362",
+"v": [
+"2010"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Electromagnetic induction",
+"qid": "Q988780",
+"v": [
+"1831"
+],
+"vq": [
+null
+]
+},
+{
+"s": "dynamite",
+"qid": "Q80728",
+"v": [
+"1867"
+],
+"vq": [
+null
+]
+},
+{
+"s": "uncertainty principle",
+"qid": "Q44746",
+"v": [
+"1927"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Kepler-22 b",
+"qid": "Q47304",
+"v": [
+"2011"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Kepler-452b",
+"qid": "Q20726281",
+"v": [
+"2015"
+],
+"vq": [
+null
+]
+},
+{
+"s": "phonograph",
+"qid": "Q116434",
+"v": [
+"1877"
+],
+"vq": [
+null
+]
+},
+{
+"s": "molybdenum",
+"qid": "Q1053",
+"v": [
+"1778"
+],
+"vq": [
+null
+]
+},
+{
+"s": "pendulum clock",
+"qid": "Q41751",
+"v": [
+"1656"
+],
+"vq": [
+null
+]
+},
+{
+"s": "americium",
+"qid": "Q1872",
+"v": [
+"1944"
+],
+"vq": [
+null
+]
+},
+{
+"s": "cadmium",
+"qid": "Q1091",
+"v": [
+"1817"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Panama Papers",
+"qid": "Q23702848",
+"v": [
+"2015"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Planck constant",
+"qid": "Q122894",
+"v": [
+"1901"
+],
+"vq": [
+null
+]
+},
+{
+"s": "neptunium",
+"qid": "Q1105",
+"v": [
+"1940"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Nix",
+"qid": "Q102694",
+"v": [
+"2005"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Great Red Spot",
+"qid": "Q194256",
+"v": [
+"1831"
+],
+"vq": [
+null
+]
+},
+{
+"s": "plutonium",
+"qid": "Q1102",
+"v": [
+"1941"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Euler-Mascheroni constant",
+"qid": "Q273023",
+"v": [
+"1734"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Abu Simbel",
+"qid": "Q134140",
+"v": [
+"1813"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Fernando de Noronha",
+"qid": "Q175057",
+"v": [
+"1503"
+],
+"vq": [
+null
+]
+},
+{
+"s": "curium",
+"qid": "Q1876",
+"v": [
+"1944"
+],
+"vq": [
+null
+]
+},
+{
+"s": "berkelium",
+"qid": "Q1882",
+"v": [
+"1949"
+],
+"vq": [
+null
+]
+},
+{
+"s": "printing press",
+"qid": "Q144334",
+"v": [
+"1439"
+],
+"vq": [
+null
+]
+},
+{
+"s": "mendelevium",
+"qid": "Q1898",
+"v": [
+"1955"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Oedipus complex",
+"qid": "Q131246",
+"v": [
+"1899"
+],
+"vq": [
+null
+]
+},
+{
+"s": "classical conditioning",
+"qid": "Q212737",
+"v": [
+"1897"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Haber-Bosch process",
+"qid": "Q213669",
+"v": [
+"1909"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Sombrero Galaxy",
+"qid": "Q91461627",
+"v": [
+"1781"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Messier 84",
+"qid": "Q92258118",
+"v": [
+"1781"
+],
+"vq": [
+null
+]
+},
+{
+"s": "fermium",
+"qid": "Q1896",
+"v": [
+"1952"
+],
+"vq": [
+null
+]
+},
+{
+"s": "protactinium",
+"qid": "Q1109",
+"v": [
+"1917"
+],
+"vq": [
+null
+]
+},
+{
+"s": "radon",
+"qid": "Q1133",
+"v": [
+"1899"
+],
+"vq": [
+null
+]
+},
+{
+"s": "proton",
+"qid": "Q2294",
+"v": [
+"1920"
+],
+"vq": [
+null
+]
+},
+{
+"s": "proper motion",
+"qid": "Q193223",
+"v": [
+"1718"
+],
+"vq": [
+null
+]
+},
+{
+"s": "claw of Archimedes",
+"qid": "Q146938",
+"v": [
+"211 BC"
+],
+"vq": [
+null
+]
+},
+{
+"s": "2101 Adonis",
+"qid": "Q147561",
+"v": [
+"1936"
+],
+"vq": [
+null
+]
+},
+{
+"s": "quaternion",
+"qid": "Q173853",
+"v": [
+"1843"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Europa",
+"qid": "Q3143",
+"v": [
+"1610"
+],
+"vq": [
+null
+]
+},
+{
+"s": "galvanic cell",
+"qid": "Q209440",
+"v": [
+"1786"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Mice Galaxies",
+"qid": "Q211449",
+"v": [
+"1785"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Mercator projection",
+"qid": "Q309372",
+"v": [
+"1569"
+],
+"vq": [
+null
+]
+},
+{
+"s": "movie camera",
+"qid": "Q335095",
+"v": [
+"1889"
+],
+"vq": [
+null
+]
+},
+{
+"s": "standing wave",
+"qid": "Q123300",
+"v": [
+"1831"
+],
+"vq": [
+null
+]
+},
+{
+"s": "benzene",
+"qid": "Q2270",
+"v": [
+"1825"
+],
+"vq": [
+null
+]
+},
+{
+"s": "californium",
+"qid": "Q1888",
+"v": [
+"1950"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 4477",
+"qid": "Q664888",
+"v": [
+"1784"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Antennae Galaxies",
+"qid": "Q725595",
+"v": [
+"1785"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 728",
+"qid": "Q748299",
+"v": [
+"1827"
+],
+"vq": [
+null
+]
+},
+{
+"s": "radium",
+"qid": "Q1128",
+"v": [
+"1898"
+],
+"vq": [
+null
+]
+},
+{
+"s": "diesel engine",
+"qid": "Q174174",
+"v": [
+"1893"
+],
+"vq": [
+null
+]
+},
+{
+"s": "JADES-GS-z14-0",
+"qid": "Q126198109",
+"v": [
+"2024"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Hubble-Lemaitre law",
+"qid": "Q179916",
+"v": [
+"1927"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Titan",
+"qid": "Q2565",
+"v": [
+"1655"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Triangulum Australe",
+"qid": "Q10422",
+"v": [
+"1600"
+],
+"vq": [
+null
+]
+},
+{
+"s": "nobelium",
+"qid": "Q1901",
+"v": [
+"1958"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Virgo Cluster",
+"qid": "Q271818",
+"v": [
+"1781"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Ganymede",
+"qid": "Q3169",
+"v": [
+"1610"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 2736",
+"qid": "Q840805",
+"v": [
+"1835"
+],
+"vq": [
+null
+]
+},
+{
+"s": "electron",
+"qid": "Q2225",
+"v": [
+"1897"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 3109",
+"qid": "Q489940",
+"v": [
+"1835"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Flame Nebula",
+"qid": "Q490342",
+"v": [
+"1786"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Tesla coil",
+"qid": "Q622424",
+"v": [
+"1891"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 534",
+"qid": "Q636728",
+"v": [
+"1835"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Iris Nebula",
+"qid": "Q649379",
+"v": [
+"1794"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Kepler-16 b",
+"qid": "Q660787",
+"v": [
+"2011"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 2403",
+"qid": "Q493073",
+"v": [
+"1788"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Tycho's Supernova",
+"qid": "Q554280",
+"v": [
+"1572"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 1407",
+"qid": "Q568196",
+"v": [
+"1785"
+],
+"vq": [
+null
+]
+},
+{
+"s": "San Felipe",
+"qid": "Q586007",
+"v": [
+"1535"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Redonda",
+"qid": "Q457261",
+"v": [
+"1493"
+],
+"vq": [
+null
+]
+},
+{
+"s": "antihydrogen",
+"qid": "Q216121",
+"v": [
+"1995"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Cayman Islands",
+"qid": "Q5785",
+"v": [
+"1503"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Titania",
+"qid": "Q3322",
+"v": [
+"1787"
+],
+"vq": [
+null
+]
+},
+{
+"s": "einsteinium",
+"qid": "Q1892",
+"v": [
+"1952"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Messier 109",
+"qid": "Q4746",
+"v": [
+"1781"
+],
+"vq": [
+null
+]
+},
+{
+"s": "El Gordo",
+"qid": "Q769155",
+"v": [
+"2012"
+],
+"vq": [
+null
+]
+},
+{
+"s": "2,147,483,647",
+"qid": "Q773522",
+"v": [
+"1772"
+],
+"vq": [
+null
+]
+},
+{
+"s": "length contraction",
+"qid": "Q836595",
+"v": [
+"1889"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Cressida",
+"qid": "Q15633",
+"v": [
+"1986"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Desdemona",
+"qid": "Q15637",
+"v": [
+"1986"
+],
+"vq": [
+null
+]
+},
+{
+"s": "lightning rod",
+"qid": "Q7973",
+"v": [
+"1752"
+],
+"vq": [
+null
+]
+},
+{
+"s": "web browser",
+"qid": "Q6368",
+"v": [
+"1990"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Triangulum Galaxy",
+"qid": "Q13724",
+"v": [
+"1654"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Messier 49",
+"qid": "Q13952",
+"v": [
+"1771"
+],
+"vq": [
+null
+]
+},
+{
+"s": "special relativity",
+"qid": "Q11455",
+"v": [
+"1905"
+],
+"vq": [
+null
+]
+},
+{
+"s": "North America Nebula",
+"qid": "Q265515",
+"v": [
+"1786"
+],
+"vq": [
+null
+]
+},
+{
+"s": "battery",
+"qid": "Q267298",
+"v": [
+"1800"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Enceladus",
+"qid": "Q3303",
+"v": [
+"1789"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Euler's formula",
+"qid": "Q184871",
+"v": [
+"1748"
+],
+"vq": [
+null
+]
+},
+{
+"s": "merge sort",
+"qid": "Q189057",
+"v": [
+"1945"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Callisto",
+"qid": "Q3134",
+"v": [
+"1610"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Messier 80",
+"qid": "Q14021",
+"v": [
+"1781"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Messier 87",
+"qid": "Q14041",
+"v": [
+"1781"
+],
+"vq": [
+null
+]
+},
+{
+"s": "rings of Jupiter",
+"qid": "Q3060",
+"v": [
+"1979"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Belinda",
+"qid": "Q15658",
+"v": [
+"1986"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Ophelia",
+"qid": "Q15616",
+"v": [
+"1986"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Bianca",
+"qid": "Q15629",
+"v": [
+"1986"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Io",
+"qid": "Q3123",
+"v": [
+"1610"
+],
+"vq": [
+null
+]
+},
+{
+"s": "telephone",
+"qid": "Q11035",
+"v": [
+"1876"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Portia",
+"qid": "Q15644",
+"v": [
+"1986"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Rosalind",
+"qid": "Q15646",
+"v": [
+"1986"
+],
+"vq": [
+null
+]
+},
+{
+"s": "inductor",
+"qid": "Q5325",
+"v": [
+"1831"
+],
+"vq": [
+null
+]
+},
+{
+"s": "transformer",
+"qid": "Q11658",
+"v": [
+"1831"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Dijkstra's algorithm",
+"qid": "Q8548",
+"v": [
+"1959"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Oberon",
+"qid": "Q3332",
+"v": [
+"1787"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Dione",
+"qid": "Q15040",
+"v": [
+"1684"
+],
+"vq": [
+null
+]
+},
+{
+"s": "cesarean section",
+"qid": "Q228036",
+"v": [
+"320 BC"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Messier 7",
+"qid": "Q11234",
+"v": [
+"130"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Trifid Nebula",
+"qid": "Q11377",
+"v": [
+"1764"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Mimas",
+"qid": "Q15034",
+"v": [
+"1789"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Dumbbell Nebula",
+"qid": "Q13628",
+"v": [
+"1764"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Chomsky hierarchy",
+"qid": "Q190913",
+"v": [
+"1956"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Vinland",
+"qid": "Q192823",
+"v": [
+"1000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Whirlpool Galaxy",
+"qid": "Q13957",
+"v": [
+"1773"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Messier 54",
+"qid": "Q13962",
+"v": [
+"1778"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Juliet",
+"qid": "Q15643",
+"v": [
+"1986"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Tethys",
+"qid": "Q15047",
+"v": [
+"1684"
+],
+"vq": [
+null
+]
+},
+{
+"s": "penicillin",
+"qid": "Q12190",
+"v": [
+"1928"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Perdita",
+"qid": "Q15660",
+"v": [
+"1986"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Puck",
+"qid": "Q15662",
+"v": [
+"1985"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Carpo",
+"qid": "Q16870",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Cat's Eye Nebula",
+"qid": "Q15829",
+"v": [
+"1786"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Saturn Nebula",
+"qid": "Q15831",
+"v": [
+"1782"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Atlas",
+"qid": "Q17707",
+"v": [
+"1980"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Prometheus",
+"qid": "Q17739",
+"v": [
+"1980"
+],
+"vq": [
+null
+]
+},
+{
+"s": "internal combustion engine",
+"qid": "Q12757",
+"v": [
+"1924"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Pandora",
+"qid": "Q17746",
+"v": [
+"1980"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Pan",
+"qid": "Q17705",
+"v": [
+"1981"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Pallene",
+"qid": "Q17850",
+"v": [
+"1981"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Naiad",
+"qid": "Q16062",
+"v": [
+"1989"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Proteus",
+"qid": "Q16081",
+"v": [
+"1989"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Mneme",
+"qid": "Q16946",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Herse",
+"qid": "Q16968",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Rhea",
+"qid": "Q15050",
+"v": [
+"1672"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Iapetus",
+"qid": "Q17958",
+"v": [
+"1671"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Kiviuq",
+"qid": "Q17965",
+"v": [
+"2000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Cordelia",
+"qid": "Q15613",
+"v": [
+"1986"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Pluto",
+"qid": "Q339",
+"v": [
+"1930"
+],
+"vq": [
+null
+]
+},
+{
+"s": "helium",
+"qid": "Q560",
+"v": [
+"1868"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Antarctica",
+"qid": "Q51",
+"v": [
+"1820"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Brazil",
+"qid": "Q155",
+"v": [
+"1500"
+],
+"vq": [
+null
+]
+},
+{
+"s": "boron",
+"qid": "Q618",
+"v": [
+"1892"
+],
+"vq": [
+null
+]
+},
+{
+"s": "hydrogen",
+"qid": "Q556",
+"v": [
+"1766"
+],
+"vq": [
+null
+]
+},
+{
+"s": "sodium",
+"qid": "Q658",
+"v": [
+"1807"
+],
+"vq": [
+null
+]
+},
+{
+"s": "beryllium",
+"qid": "Q569",
+"v": [
+"1798"
+],
+"vq": [
+null
+]
+},
+{
+"s": "130 Elektra",
+"qid": "Q137756",
+"v": [
+"1873"
+],
+"vq": [
+null
+]
+},
+{
+"s": "1566 Icarus",
+"qid": "Q140874",
+"v": [
+"1949"
+],
+"vq": [
+null
+]
+},
+{
+"s": "argon",
+"qid": "Q696",
+"v": [
+"1894"
+],
+"vq": [
+null
+]
+},
+{
+"s": "phosphorus",
+"qid": "Q674",
+"v": [
+"1669"
+],
+"vq": [
+null
+]
+},
+{
+"s": "calcium",
+"qid": "Q706",
+"v": [
+"1808"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Delaware River",
+"qid": "Q143762",
+"v": [
+"1609"
+],
+"vq": [
+null
+]
+},
+{
+"s": "silicon",
+"qid": "Q670",
+"v": [
+"1823"
+],
+"vq": [
+null
+]
+},
+{
+"s": "titanium",
+"qid": "Q716",
+"v": [
+"1791"
+],
+"vq": [
+null
+]
+},
+{
+"s": "second law of thermodynamics",
+"qid": "Q177045",
+"v": [
+"1824"
+],
+"vq": [
+null
+]
+},
+{
+"s": "243 Ida",
+"qid": "Q149012",
+"v": [
+"1884"
+],
+"vq": [
+null
+]
+},
+{
+"s": "selenium",
+"qid": "Q876",
+"v": [
+"1817"
+],
+"vq": [
+null
+]
+},
+{
+"s": "daguerreotype process",
+"qid": "Q179744",
+"v": [
+"1839"
+],
+"vq": [
+null
+]
+},
+{
+"s": "kaleidoscope",
+"qid": "Q180049",
+"v": [
+"1816"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 4587",
+"qid": "Q1112676",
+"v": [
+"1882"
+],
+"vq": [
+null
+]
+},
+{
+"s": "regression toward the mean",
+"qid": "Q1135405",
+"v": [
+"1886"
+],
+"vq": [
+null
+]
+},
+{
+"s": "I Zwicky 18",
+"qid": "Q1152250",
+"v": [
+"1930"
+],
+"vq": [
+null
+]
+},
+{
+"s": "26858 Misterrogers",
+"qid": "Q1189803",
+"v": [
+"1993"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Bayes' theorem",
+"qid": "Q182505",
+"v": [
+"1763"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Brownian motion",
+"qid": "Q178036",
+"v": [
+"1827"
+],
+"vq": [
+null
+]
+},
+{
+"s": "85 Io",
+"qid": "Q157425",
+"v": [
+"1865"
+],
+"vq": [
+null
+]
+},
+{
+"s": "90 Antiope",
+"qid": "Q157735",
+"v": [
+"1866"
+],
+"vq": [
+null
+]
+},
+{
+"s": "citric acid",
+"qid": "Q159683",
+"v": [
+"1784"
+],
+"vq": [
+null
+]
+},
+{
+"s": "graphene",
+"qid": "Q169917",
+"v": [
+"2004"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Compton effect",
+"qid": "Q171516",
+"v": [
+"1922"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Darlington transistor",
+"qid": "Q176011",
+"v": [
+"1953"
+],
+"vq": [
+null
+]
+},
+{
+"s": "triode",
+"qid": "Q176129",
+"v": [
+"1906"
+],
+"vq": [
+null
+]
+},
+{
+"s": "279 Thule",
+"qid": "Q150087",
+"v": [
+"1888"
+],
+"vq": [
+null
+]
+},
+{
+"s": "287 Nephthys",
+"qid": "Q150256",
+"v": [
+"1889"
+],
+"vq": [
+null
+]
+},
+{
+"s": "rhenium",
+"qid": "Q737",
+"v": [
+"1925"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Hess's law",
+"qid": "Q220060",
+"v": [
+"1840"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Kantorovich theorem",
+"qid": "Q2226698",
+"v": [
+"1948"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Tutankhamun's trumpets",
+"qid": "Q2539852",
+"v": [
+"1922"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Geysers",
+"qid": "Q3109025",
+"v": [
+"1847"
+],
+"vq": [
+null
+]
+},
+{
+"s": "bromine",
+"qid": "Q879",
+"v": [
+"1825"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 502",
+"qid": "Q1037017",
+"v": [
+"1862"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 503",
+"qid": "Q1037026",
+"v": [
+"1863"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 509",
+"qid": "Q1037070",
+"v": [
+"1864"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 535",
+"qid": "Q1037199",
+"v": [
+"1864"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 707",
+"qid": "Q1038433",
+"v": [
+"1879"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 714",
+"qid": "Q1038493",
+"v": [
+"1850"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 717",
+"qid": "Q1038521",
+"v": [
+"1850"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 719",
+"qid": "Q1038541",
+"v": [
+"1861"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 721",
+"qid": "Q1038561",
+"v": [
+"1862"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 753",
+"qid": "Q1038833",
+"v": [
+"1865"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Kapteyn's Star",
+"qid": "Q1048535",
+"v": [
+"1897"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Cartwheel galaxy",
+"qid": "Q1208155",
+"v": [
+"1941"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Las Vegas algorithm",
+"qid": "Q1241487",
+"v": [
+"1979"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Sextans A",
+"qid": "Q1282228",
+"v": [
+"1942"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Double Cluster",
+"qid": "Q1327951",
+"v": [
+"130 BC"
+],
+"vq": [
+null
+]
+},
+{
+"s": "vulcanization",
+"qid": "Q188631",
+"v": [
+"1839"
+],
+"vq": [
+null
+]
+},
+{
+"s": "51 Pegasi b",
+"qid": "Q242309",
+"v": [
+"1995"
+],
+"vq": [
+null
+]
+},
+{
+"s": "time crystal",
+"qid": "Q7572183",
+"v": [
+"2012"
+],
+"vq": [
+null
+]
+},
+{
+"s": "phonograph record",
+"qid": "Q16629185",
+"v": [
+"1887"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Meissner effect",
+"qid": "Q220620",
+"v": [
+"1933"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Mobius strip",
+"qid": "Q226843",
+"v": [
+"1858"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Laki",
+"qid": "Q203726",
+"v": [
+"1783"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Apollo asteroid",
+"qid": "Q207391",
+"v": [
+"1930"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Yersinia pestis",
+"qid": "Q153875",
+"v": [
+"1894"
+],
+"vq": [
+null
+]
+},
+{
+"s": "45 Eugenia",
+"qid": "Q154334",
+"v": [
+"1857"
+],
+"vq": [
+null
+]
+},
+{
+"s": "germanium",
+"qid": "Q867",
+"v": [
+"1886"
+],
+"vq": [
+null
+]
+},
+{
+"s": "technetium",
+"qid": "Q1054",
+"v": [
+"1937"
+],
+"vq": [
+null
+]
+},
+{
+"s": "first law of thermodynamics",
+"qid": "Q179380",
+"v": [
+"1824"
+],
+"vq": [
+null
+]
+},
+{
+"s": "axiom of choice",
+"qid": "Q179692",
+"v": [
+"1904"
+],
+"vq": [
+null
+]
+},
+{
+"s": "490 Veritas",
+"qid": "Q154819",
+"v": [
+"1902"
+],
+"vq": [
+null
+]
+},
+{
+"s": "5145 Pholus",
+"qid": "Q155042",
+"v": [
+"1992"
+],
+"vq": [
+null
+]
+},
+{
+"s": "52 Europa",
+"qid": "Q155100",
+"v": [
+"1858"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Great American Interchange",
+"qid": "Q278170",
+"v": [
+"1876"
+],
+"vq": [
+null
+]
+},
+{
+"s": "AGA cooker",
+"qid": "Q292238",
+"v": [
+"1922"
+],
+"vq": [
+null
+]
+},
+{
+"s": "third normal form",
+"qid": "Q311585",
+"v": [
+"1971"
+],
+"vq": [
+null
+]
+},
+{
+"s": "532 Herculina",
+"qid": "Q155253",
+"v": [
+"1904"
+],
+"vq": [
+null
+]
+},
+{
+"s": "55565 Aya",
+"qid": "Q155527",
+"v": [
+"2002"
+],
+"vq": [
+null
+]
+},
+{
+"s": "588 Achilles",
+"qid": "Q155704",
+"v": [
+"1906"
+],
+"vq": [
+null
+]
+},
+{
+"s": "617 Patroclus",
+"qid": "Q155906",
+"v": [
+"1906"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Peter I Island",
+"qid": "Q202780",
+"v": [
+"1821"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Compton scattering",
+"qid": "Q25424022",
+"v": [
+"1922"
+],
+"vq": [
+null
+]
+},
+{
+"s": "stuffed crust pizza",
+"qid": "Q48767364",
+"v": [
+"1995"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Messier 81",
+"qid": "Q81102410",
+"v": [
+"1774"
+],
+"vq": [
+null
+]
+},
+{
+"s": "cloud chamber",
+"qid": "Q214634",
+"v": [
+"1911"
+],
+"vq": [
+null
+]
+},
+{
+"s": "comparative advantage",
+"qid": "Q215551",
+"v": [
+"1817"
+],
+"vq": [
+null
+]
+},
+{
+"s": "tungsten",
+"qid": "Q743",
+"v": [
+"1783"
+],
+"vq": [
+null
+]
+},
+{
+"s": "breadth-first search",
+"qid": "Q325904",
+"v": [
+"1945"
+],
+"vq": [
+null
+]
+},
+{
+"s": "law of definite proportions",
+"qid": "Q327158",
+"v": [
+"1794"
+],
+"vq": [
+null
+]
+},
+{
+"s": "potassium",
+"qid": "Q703",
+"v": [
+"1807"
+],
+"vq": [
+null
+]
+},
+{
+"s": "rubidium",
+"qid": "Q895",
+"v": [
+"1861"
+],
+"vq": [
+null
+]
+},
+{
+"s": "zirconium",
+"qid": "Q1038",
+"v": [
+"1789"
+],
+"vq": [
+null
+]
+},
+{
+"s": "cellophane",
+"qid": "Q193841",
+"v": [
+"1908"
+],
+"vq": [
+null
+]
+},
+{
+"s": "axiom schema of replacement",
+"qid": "Q1361825",
+"v": [
+"1921"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Rochechouart crater",
+"qid": "Q1786795",
+"v": [
+"1967"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 710",
+"qid": "Q1825616",
+"v": [
+"1850"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Revised Julian Calendar",
+"qid": "Q1930146",
+"v": [
+"1923"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Helix Nebula",
+"qid": "Q97017154",
+"v": [
+"1824"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Luyten 726-8",
+"qid": "Q494595",
+"v": [
+"1948"
+],
+"vq": [
+null
+]
+},
+{
+"s": "lidar",
+"qid": "Q504027",
+"v": [
+"1961"
+],
+"vq": [
+null
+]
+},
+{
+"s": "duralumin",
+"qid": "Q243558",
+"v": [
+"1908"
+],
+"vq": [
+null
+]
+},
+{
+"s": "HD 209458 b",
+"qid": "Q272085",
+"v": [
+"1999"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Higgs mechanism",
+"qid": "Q747702",
+"v": [
+"1964"
+],
+"vq": [
+null
+]
+},
+{
+"s": "relational model",
+"qid": "Q755662",
+"v": [
+"1969"
+],
+"vq": [
+null
+]
+},
+{
+"s": "624 Hektor",
+"qid": "Q155957",
+"v": [
+"1907"
+],
+"vq": [
+null
+]
+},
+{
+"s": "659 Nestor",
+"qid": "Q156259",
+"v": [
+"1908"
+],
+"vq": [
+null
+]
+},
+{
+"s": "7066 Nessus",
+"qid": "Q156664",
+"v": [
+"1993"
+],
+"vq": [
+null
+]
+},
+{
+"s": "barium",
+"qid": "Q1112",
+"v": [
+"1808"
+],
+"vq": [
+null
+]
+},
+{
+"s": "yttrium",
+"qid": "Q941",
+"v": [
+"1787"
+],
+"vq": [
+null
+]
+},
+{
+"s": "arsenic",
+"qid": "Q871",
+"v": [
+"1300"
+],
+"vq": [
+null
+]
+},
+{
+"s": "quicksort",
+"qid": "Q486598",
+"v": [
+"1961"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Minkowski spacetime",
+"qid": "Q464794",
+"v": [
+"1908"
+],
+"vq": [
+null
+]
+},
+{
+"s": "gyroscope",
+"qid": "Q483400",
+"v": [
+"1852"
+],
+"vq": [
+null
+]
+},
+{
+"s": "continuum hypothesis",
+"qid": "Q208416",
+"v": [
+"1877"
+],
+"vq": [
+null
+]
+},
+{
+"s": "72 Feronia",
+"qid": "Q156730",
+"v": [
+"1861"
+],
+"vq": [
+null
+]
+},
+{
+"s": "728 Leonisis",
+"qid": "Q156777",
+"v": [
+"1912"
+],
+"vq": [
+null
+]
+},
+{
+"s": "776 Berbericia",
+"qid": "Q157038",
+"v": [
+"1914"
+],
+"vq": [
+null
+]
+},
+{
+"s": "809 Lundia",
+"qid": "Q157203",
+"v": [
+"1915"
+],
+"vq": [
+null
+]
+},
+{
+"s": "astatine",
+"qid": "Q999",
+"v": [
+"1940"
+],
+"vq": [
+null
+]
+},
+{
+"s": "survival of the fittest",
+"qid": "Q721322",
+"v": [
+"1864"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Delaware Bay",
+"qid": "Q738808",
+"v": [
+"1609"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Pilsner Urquell",
+"qid": "Q331630",
+"v": [
+"1842"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Tempel 1",
+"qid": "Q334755",
+"v": [
+"1867"
+],
+"vq": [
+null
+]
+},
+{
+"s": "lutetium",
+"qid": "Q1857",
+"v": [
+"1906"
+],
+"vq": [
+null
+]
+},
+{
+"s": "hafnium",
+"qid": "Q1119",
+"v": [
+"1922"
+],
+"vq": [
+null
+]
+},
+{
+"s": "neutron",
+"qid": "Q2348",
+"v": [
+"1932"
+],
+"vq": [
+null
+]
+},
+{
+"s": "indium",
+"qid": "Q1094",
+"v": [
+"1863"
+],
+"vq": [
+null
+]
+},
+{
+"s": "thorium",
+"qid": "Q1115",
+"v": [
+"1828"
+],
+"vq": [
+null
+]
+},
+{
+"s": "caesium",
+"qid": "Q1108",
+"v": [
+"1860"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Triton",
+"qid": "Q3359",
+"v": [
+"1846"
+],
+"vq": [
+null
+]
+},
+{
+"s": "postfix notation",
+"qid": "Q379695",
+"v": [
+"1924"
+],
+"vq": [
+null
+]
+},
+{
+"s": "mauveine",
+"qid": "Q421898",
+"v": [
+"1856"
+],
+"vq": [
+null
+]
+},
+{
+"s": "thallium",
+"qid": "Q932",
+"v": [
+"1861"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Umbriel",
+"qid": "Q3338",
+"v": [
+"1851"
+],
+"vq": [
+null
+]
+},
+{
+"s": "holmium",
+"qid": "Q1846",
+"v": [
+"1878"
+],
+"vq": [
+null
+]
+},
+{
+"s": "cerium",
+"qid": "Q1385",
+"v": [
+"1804"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Dactyl",
+"qid": "Q510728",
+"v": [
+"1994"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Aristarchus",
+"qid": "Q542806",
+"v": [
+"1645"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Bernal sphere",
+"qid": "Q565368",
+"v": [
+"1929"
+],
+"vq": [
+null
+]
+},
+{
+"s": "tellurium",
+"qid": "Q1100",
+"v": [
+"1783"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Rett syndrome",
+"qid": "Q917357",
+"v": [
+"1966"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Phoenix Dwarf",
+"qid": "Q782095",
+"v": [
+"1976"
+],
+"vq": [
+null
+]
+},
+{
+"s": "graphical user interface",
+"qid": "Q782543",
+"v": [
+"1973"
+],
+"vq": [
+null
+]
+},
+{
+"s": "10 Hygiea",
+"qid": "Q2640",
+"v": [
+"1849"
+],
+"vq": [
+null
+]
+},
+{
+"s": "gadolinium",
+"qid": "Q1832",
+"v": [
+"1880"
+],
+"vq": [
+null
+]
+},
+{
+"s": "2 Pallas",
+"qid": "Q3002",
+"v": [
+"1802"
+],
+"vq": [
+null
+]
+},
+{
+"s": "3 Juno",
+"qid": "Q3009",
+"v": [
+"1804"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Sculptor Galaxy",
+"qid": "Q487221",
+"v": [
+"1783"
+],
+"vq": [
+null
+]
+},
+{
+"s": "maser",
+"qid": "Q487875",
+"v": [
+"1953"
+],
+"vq": [
+null
+]
+},
+{
+"s": "pulsar",
+"qid": "Q4360",
+"v": [
+"1967"
+],
+"vq": [
+null
+]
+},
+{
+"s": "basketball",
+"qid": "Q5372",
+"v": [
+"1891"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Boltzmann brain",
+"qid": "Q646419",
+"v": [
+"1896"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Lalande 21185",
+"qid": "Q683605",
+"v": [
+"1801"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Bernoulli number",
+"qid": "Q694114",
+"v": [
+"1710"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Vesta",
+"qid": "Q3030",
+"v": [
+"1807"
+],
+"vq": [
+null
+]
+},
+{
+"s": "muon",
+"qid": "Q3151",
+"v": [
+"1937"
+],
+"vq": [
+null
+]
+},
+{
+"s": "apophenia",
+"qid": "Q619675",
+"v": [
+"1958"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Cooper pair",
+"qid": "Q620057",
+"v": [
+"1956"
+],
+"vq": [
+null
+]
+},
+{
+"s": "online analytical processing",
+"qid": "Q642514",
+"v": [
+"1993"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Born rule",
+"qid": "Q894014",
+"v": [
+"1926"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Dobereiner's lamp",
+"qid": "Q902872",
+"v": [
+"1823"
+],
+"vq": [
+null
+]
+},
+{
+"s": "click chemistry",
+"qid": "Q912270",
+"v": [
+"2001"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Cape Morris Jesup",
+"qid": "Q917353",
+"v": [
+"1892"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Lynx",
+"qid": "Q10443",
+"v": [
+"1687"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Miranda",
+"qid": "Q3352",
+"v": [
+"1948"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Kaffeklubben Island",
+"qid": "Q826471",
+"v": [
+"1900"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Biela's Comet",
+"qid": "Q857320",
+"v": [
+"1772"
+],
+"vq": [
+null
+]
+},
+{
+"s": "positron",
+"qid": "Q3229",
+"v": [
+"1932"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Vulpecula",
+"qid": "Q10519",
+"v": [
+"1683"
+],
+"vq": [
+null
+]
+},
+{
+"s": "ytterbium",
+"qid": "Q1855",
+"v": [
+"1878"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Sextans",
+"qid": "Q10525",
+"v": [
+"1687"
+],
+"vq": [
+null
+]
+},
+{
+"s": "forgetting curve",
+"qid": "Q949167",
+"v": [
+"1885"
+],
+"vq": [
+null
+]
+},
+{
+"s": "neodymium",
+"qid": "Q1388",
+"v": [
+"1885"
+],
+"vq": [
+null
+]
+},
+{
+"s": "email",
+"qid": "Q9158",
+"v": [
+"1971"
+],
+"vq": [
+null
+]
+},
+{
+"s": "cosmic microwave background",
+"qid": "Q15605",
+"v": [
+"1964"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Ariel",
+"qid": "Q3343",
+"v": [
+"1851"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Messier 4",
+"qid": "Q11212",
+"v": [
+"1746"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Eagle Nebula",
+"qid": "Q11349",
+"v": [
+"1745"
+],
+"vq": [
+null
+]
+},
+{
+"s": "20000 Varuna",
+"qid": "Q15609",
+"v": [
+"2000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "433 Eros",
+"qid": "Q16711",
+"v": [
+"1898"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Themisto",
+"qid": "Q16829",
+"v": [
+"1975"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Lake Victoria",
+"qid": "Q5505",
+"v": [
+"1858"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Omega Nebula",
+"qid": "Q11357",
+"v": [
+"1745"
+],
+"vq": [
+null
+]
+},
+{
+"s": "judo",
+"qid": "Q11420",
+"v": [
+"1882"
+],
+"vq": [
+null
+]
+},
+{
+"s": "bicycle",
+"qid": "Q11442",
+"v": [
+"1885"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Leda",
+"qid": "Q16837",
+"v": [
+"1974"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Leo Minor",
+"qid": "Q10403",
+"v": [
+"1687"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Lacerta",
+"qid": "Q10430",
+"v": [
+"1687"
+],
+"vq": [
+null
+]
+},
+{
+"s": "prion",
+"qid": "Q47051",
+"v": [
+"1982"
+],
+"vq": [
+null
+]
+},
+{
+"s": "spinning jenny",
+"qid": "Q49015",
+"v": [
+"1764"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Hammond organ",
+"qid": "Q105891",
+"v": [
+"1930"
+],
+"vq": [
+null
+]
+},
+{
+"s": "6 Hebe",
+"qid": "Q107509",
+"v": [
+"1847"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Scutum",
+"qid": "Q10529",
+"v": [
+"1684"
+],
+"vq": [
+null
+]
+},
+{
+"s": "16 Psyche",
+"qid": "Q107517",
+"v": [
+"1852"
+],
+"vq": [
+null
+]
+},
+{
+"s": "20 Massalia",
+"qid": "Q107524",
+"v": [
+"1852"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Klein bottle",
+"qid": "Q23638",
+"v": [
+"1882"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Mira",
+"qid": "Q12965",
+"v": [
+"1596"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Messier 82",
+"qid": "Q14026",
+"v": [
+"1774"
+],
+"vq": [
+null
+]
+},
+{
+"s": "15 Eunomia",
+"qid": "Q107528",
+"v": [
+"1851"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Daphnis",
+"qid": "Q17706",
+"v": [
+"2005"
+],
+"vq": [
+null
+]
+},
+{
+"s": "lysergic acid diethylamide",
+"qid": "Q23118",
+"v": [
+"1948"
+],
+"vq": [
+null
+]
+},
+{
+"s": "barometer",
+"qid": "Q79757",
+"v": [
+"1643"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Phobos",
+"qid": "Q7547",
+"v": [
+"1877"
+],
+"vq": [
+null
+]
+},
+{
+"s": "gunpowder",
+"qid": "Q12861",
+"v": [
+"900"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Doppler effect",
+"qid": "Q76436",
+"v": [
+"1842"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Morse code",
+"qid": "Q79897",
+"v": [
+"1836"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Deimos",
+"qid": "Q7548",
+"v": [
+"1877"
+],
+"vq": [
+null
+]
+},
+{
+"s": "11 Parthenope",
+"qid": "Q107563",
+"v": [
+"1850"
+],
+"vq": [
+null
+]
+},
+{
+"s": "antiproton",
+"qid": "Q107575",
+"v": [
+"1955"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Venus of Willendorf",
+"qid": "Q131397",
+"v": [
+"1908"
+],
+"vq": [
+null
+]
+},
+{
+"s": "electron microscope",
+"qid": "Q132560",
+"v": [
+"1931"
+],
+"vq": [
+null
+]
+},
+{
+"s": "29 Amphitrite",
+"qid": "Q108343",
+"v": [
+"1854"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Hyperion",
+"qid": "Q15037",
+"v": [
+"1848"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Petri dish",
+"qid": "Q81714",
+"v": [
+"1880"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Coulomb's law",
+"qid": "Q83152",
+"v": [
+"1875"
+],
+"vq": [
+null
+]
+},
+{
+"s": "deuterium",
+"qid": "Q102296",
+"v": [
+"1931"
+],
+"vq": [
+null
+]
+},
+{
+"s": "semicolon",
+"qid": "Q104394",
+"v": [
+"1494"
+],
+"vq": [
+null
+]
+},
+{
+"s": "5 Astraea",
+"qid": "Q105328",
+"v": [
+"1845"
+],
+"vq": [
+null
+]
+},
+{
+"s": "lithium",
+"qid": "Q568",
+"v": [
+"1817"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Makemake",
+"qid": "Q604",
+"v": [
+"2005"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Eris",
+"qid": "Q611",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Kale",
+"qid": "Q17002",
+"v": [
+"2001"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Taygete",
+"qid": "Q17011",
+"v": [
+"2000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "nitrogen",
+"qid": "Q627",
+"v": [
+"1772"
+],
+"vq": [
+null
+]
+},
+{
+"s": "neon",
+"qid": "Q654",
+"v": [
+"1898"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Aoede",
+"qid": "Q17077",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Eurydome",
+"qid": "Q17406",
+"v": [
+"2001"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Kallichore",
+"qid": "Q17091",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Kalyke",
+"qid": "Q17109",
+"v": [
+"2000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "palladium",
+"qid": "Q1089",
+"v": [
+"1803"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Eukelade",
+"qid": "Q17421",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Hegemone",
+"qid": "Q17426",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "xenon",
+"qid": "Q1106",
+"v": [
+"1898"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Chaldene",
+"qid": "Q17035",
+"v": [
+"2000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Erinome",
+"qid": "Q17068",
+"v": [
+"2000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "krypton",
+"qid": "Q888",
+"v": [
+"1898"
+],
+"vq": [
+null
+]
+},
+{
+"s": "osmium",
+"qid": "Q751",
+"v": [
+"1804"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Bebhionn",
+"qid": "Q17999",
+"v": [
+"2004"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Skoll",
+"qid": "Q18001",
+"v": [
+"2006"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Tarqeq",
+"qid": "Q18010",
+"v": [
+"2006"
+],
+"vq": [
+null
+]
+},
+{
+"s": "niobium",
+"qid": "Q1046",
+"v": [
+"1801"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Kore",
+"qid": "Q17446",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Megaclite",
+"qid": "Q17448",
+"v": [
+"2000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "manganese",
+"qid": "Q731",
+"v": [
+"1774"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Arche",
+"qid": "Q17429",
+"v": [
+"2002"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Isonoe",
+"qid": "Q17432",
+"v": [
+"2000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "mobile phone",
+"qid": "Q17517",
+"v": [
+"1973"
+],
+"vq": [
+null
+]
+},
+{
+"s": "livermorium",
+"qid": "Q1304",
+"v": [
+"2000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Carme",
+"qid": "Q17111",
+"v": [
+"1938"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Callirrhoe",
+"qid": "Q17396",
+"v": [
+"1999"
+],
+"vq": [
+null
+]
+},
+{
+"s": "gallium",
+"qid": "Q861",
+"v": [
+"1875"
+],
+"vq": [
+null
+]
+},
+{
+"s": "magnesium",
+"qid": "Q660",
+"v": [
+"1755"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Greip",
+"qid": "Q18016",
+"v": [
+"2006"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Hyrrokkin",
+"qid": "Q18032",
+"v": [
+"2004"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Sinope",
+"qid": "Q17433",
+"v": [
+"1914"
+],
+"vq": [
+null
+]
+},
+{
+"s": "francium",
+"qid": "Q671",
+"v": [
+"1939"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Sponde",
+"qid": "Q17436",
+"v": [
+"2001"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Autonoe",
+"qid": "Q17439",
+"v": [
+"2001"
+],
+"vq": [
+null
+]
+},
+{
+"s": "moscovium",
+"qid": "Q1303",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "iridium",
+"qid": "Q877",
+"v": [
+"1803"
+],
+"vq": [
+null
+]
+},
+{
+"s": "dubnium",
+"qid": "Q1232",
+"v": [
+"1970"
+],
+"vq": [
+null
+]
+},
+{
+"s": "chromium",
+"qid": "Q725",
+"v": [
+"1797"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Pasithee",
+"qid": "Q17414",
+"v": [
+"2001"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Cyllene",
+"qid": "Q17420",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "rhodium",
+"qid": "Q1087",
+"v": [
+"1803"
+],
+"vq": [
+null
+]
+},
+{
+"s": "promethium",
+"qid": "Q1809",
+"v": [
+"1945"
+],
+"vq": [
+null
+]
+},
+{
+"s": "oganesson",
+"qid": "Q1307",
+"v": [
+"2002"
+],
+"vq": [
+null
+]
+},
+{
+"s": "nihonium",
+"qid": "Q1301",
+"v": [
+"2006"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Jarnsaxa",
+"qid": "Q18178",
+"v": [
+"2006"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Hati",
+"qid": "Q18220",
+"v": [
+"2004"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Fenrir",
+"qid": "Q18229",
+"v": [
+"2004"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Aegaeon",
+"qid": "Q17762",
+"v": [
+"2008"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Phoebe",
+"qid": "Q17975",
+"v": [
+"1898"
+],
+"vq": [
+null
+]
+},
+{
+"s": "car",
+"qid": "Q1420",
+"v": [
+"1884"
+],
+"vq": [
+null
+]
+},
+{
+"s": "thulium",
+"qid": "Q1853",
+"v": [
+"1879"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Eirene",
+"qid": "Q214002",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "flerovium",
+"qid": "Q1302",
+"v": [
+"1999"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Philophrosyne",
+"qid": "Q216770",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Halimede",
+"qid": "Q19507",
+"v": [
+"2002"
+],
+"vq": [
+null
+]
+},
+{
+"s": "lobotomy",
+"qid": "Q207684",
+"v": [
+"1930"
+],
+"vq": [
+null
+]
+},
+{
+"s": "385571 Otrera",
+"qid": "Q211465",
+"v": [
+"2004"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Bergelmir",
+"qid": "Q18195",
+"v": [
+"2004"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Albiorix",
+"qid": "Q17995",
+"v": [
+"2000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "miniskirt",
+"qid": "Q230823",
+"v": [
+"5001 BC"
+],
+"vq": [
+null
+]
+},
+{
+"s": "volleyball",
+"qid": "Q1734",
+"v": [
+"1895"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Aegir",
+"qid": "Q18201",
+"v": [
+"2004"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Narvi",
+"qid": "Q18207",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Camelopardalis",
+"qid": "Q8832",
+"v": [
+"1612"
+],
+"vq": [
+null
+]
+},
+{
+"s": "samarium",
+"qid": "Q1819",
+"v": [
+"1879"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Reaumur scale",
+"qid": "Q223061",
+"v": [
+"1731"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Tarantula Nebula",
+"qid": "Q224145",
+"v": [
+"1751"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Bessemer process",
+"qid": "Q334055",
+"v": [
+"1855"
+],
+"vq": [
+null
+]
+},
+{
+"s": "pyrophone",
+"qid": "Q365289",
+"v": [
+"1875"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Pound-Rebka experiment",
+"qid": "Q369865",
+"v": [
+"1959"
+],
+"vq": [
+null
+]
+},
+{
+"s": "semaphore line",
+"qid": "Q378499",
+"v": [
+"1792"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Amalthea",
+"qid": "Q3257",
+"v": [
+"1892"
+],
+"vq": [
+null
+]
+},
+{
+"s": "dysprosium",
+"qid": "Q1843",
+"v": [
+"1886"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Jupiter LXXIII",
+"qid": "Q214005",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Coma Berenices",
+"qid": "Q9285",
+"v": [
+"245 BC"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Fornjot",
+"qid": "Q18234",
+"v": [
+"2004"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Surtur",
+"qid": "Q18235",
+"v": [
+"2006"
+],
+"vq": [
+null
+]
+},
+{
+"s": "inner core",
+"qid": "Q394352",
+"v": [
+"1936"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Moog synthesizer",
+"qid": "Q426035",
+"v": [
+"1964"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Centaurus A",
+"qid": "Q487255",
+"v": [
+"1826"
+],
+"vq": [
+null
+]
+},
+{
+"s": "phenakistoscope",
+"qid": "Q490049",
+"v": [
+"1832"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Ferdinand",
+"qid": "Q18501",
+"v": [
+"2001"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Antlia",
+"qid": "Q10481",
+"v": [
+"1752"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Reticulum",
+"qid": "Q10498",
+"v": [
+"1750"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Octans",
+"qid": "Q10503",
+"v": [
+"1752"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Comet Shoemaker-Levy 9",
+"qid": "Q3076",
+"v": [
+"1993"
+],
+"vq": [
+null
+]
+},
+{
+"s": "cosmic inflation",
+"qid": "Q273508",
+"v": [
+"1981"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Hammurabi",
+"qid": "Q36359",
+"v": [
+"1853"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Volans",
+"qid": "Q10437",
+"v": [
+"1597"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Sao",
+"qid": "Q19517",
+"v": [
+"2002"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Laomedeia",
+"qid": "Q19527",
+"v": [
+"2002"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Fornax",
+"qid": "Q8913",
+"v": [
+"1756"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Trinculo",
+"qid": "Q18494",
+"v": [
+"2001"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Margaret",
+"qid": "Q18496",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Hydrus",
+"qid": "Q10416",
+"v": [
+"1597"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Monoceros",
+"qid": "Q10428",
+"v": [
+"1612"
+],
+"vq": [
+null
+]
+},
+{
+"s": "red blood cell",
+"qid": "Q37187",
+"v": [
+"1658"
+],
+"vq": [
+null
+]
+},
+{
+"s": "equals sign",
+"qid": "Q214796",
+"v": [
+"1557"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Charon",
+"qid": "Q6604",
+"v": [
+"1978"
+],
+"vq": [
+null
+]
+},
+{
+"s": "M-theory",
+"qid": "Q232184",
+"v": [
+"1995"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Tyndall effect",
+"qid": "Q244040",
+"v": [
+"1860"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Psamathe",
+"qid": "Q19535",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Neso",
+"qid": "Q19574",
+"v": [
+"2002"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Spirograph Nebula",
+"qid": "Q872204",
+"v": [
+"1891"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Okinotorishima",
+"qid": "Q908529",
+"v": [
+"1565"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Puppis",
+"qid": "Q9251",
+"v": [
+"1763"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Circinus",
+"qid": "Q10508",
+"v": [
+"1756"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Sculptor",
+"qid": "Q9286",
+"v": [
+"1752"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Mensa",
+"qid": "Q9289",
+"v": [
+"1760"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Stephan's Quintet",
+"qid": "Q5114",
+"v": [
+"1877"
+],
+"vq": [
+null
+]
+},
+{
+"s": "piano",
+"qid": "Q5994",
+"v": [
+"1700"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Comet Hale-Bopp",
+"qid": "Q69854",
+"v": [
+"1995"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Bouvet Island",
+"qid": "Q23408",
+"v": [
+"1739"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Pictor",
+"qid": "Q10486",
+"v": [
+"1756"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Phoenix",
+"qid": "Q10441",
+"v": [
+"1597"
+],
+"vq": [
+null
+]
+},
+{
+"s": "IC 10",
+"qid": "Q27994",
+"v": [
+"1887"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Arrow's impossibility theorem",
+"qid": "Q33481",
+"v": [
+"1950"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Galactic Center of Milky Way",
+"qid": "Q649112",
+"v": [
+"1918"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Yellowstone volcano",
+"qid": "Q650836",
+"v": [
+"1960"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Indus",
+"qid": "Q10450",
+"v": [
+"1597"
+],
+"vq": [
+null
+]
+},
+{
+"s": "paper",
+"qid": "Q11472",
+"v": [
+"141 BC"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Musca",
+"qid": "Q10435",
+"v": [
+"1756"
+],
+"vq": [
+null
+]
+},
+{
+"s": "many-worlds interpretation",
+"qid": "Q40590",
+"v": [
+"1957"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Carina Nebula",
+"qid": "Q50042",
+"v": [
+"1751"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Farbauti",
+"qid": "Q18217",
+"v": [
+"2004"
+],
+"vq": [
+null
+]
+},
+{
+"s": "vacuum cleaner",
+"qid": "Q101674",
+"v": [
+"1901"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Apus",
+"qid": "Q10506",
+"v": [
+"1598"
+],
+"vq": [
+null
+]
+},
+{
+"s": "secret sharing",
+"qid": "Q1386603",
+"v": [
+"1979"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Kordylewski cloud",
+"qid": "Q1430362",
+"v": [
+"1956"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Sobolev space",
+"qid": "Q1501536",
+"v": [
+"1938"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Penrose tiling",
+"qid": "Q585688",
+"v": [
+"1974"
+],
+"vq": [
+null
+]
+},
+{
+"s": "quantum foam",
+"qid": "Q616432",
+"v": [
+"1955"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Barnard's galaxy",
+"qid": "Q622789",
+"v": [
+"1884"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Duverger's law",
+"qid": "Q637376",
+"v": [
+"1950"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 300",
+"qid": "Q490599",
+"v": [
+"1826"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 4945",
+"qid": "Q530998",
+"v": [
+"1826"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Nordlinger Ries",
+"qid": "Q538553",
+"v": [
+"1960"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Norma",
+"qid": "Q10582",
+"v": [
+"1751"
+],
+"vq": [
+null
+]
+},
+{
+"s": "North Magnetic Pole",
+"qid": "Q842763",
+"v": [
+"1831"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Library of Ashurbanipal",
+"qid": "Q856544",
+"v": [
+"1849"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Thebe",
+"qid": "Q16765",
+"v": [
+"1979"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Caelum",
+"qid": "Q10488",
+"v": [
+"1750"
+],
+"vq": [
+null
+]
+},
+{
+"s": "87 Sylvia",
+"qid": "Q107673",
+"v": [
+"1866"
+],
+"vq": [
+null
+]
+},
+{
+"s": "107 Camilla",
+"qid": "Q107695",
+"v": [
+"1868"
+],
+"vq": [
+null
+]
+},
+{
+"s": "revised Hepburn romanization",
+"qid": "Q667558",
+"v": [
+"1886"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Plesiosaurus",
+"qid": "Q857081",
+"v": [
+"1823"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Comet West",
+"qid": "Q677840",
+"v": [
+"1975"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Messier 100",
+"qid": "Q14365",
+"v": [
+"1781"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Dysnomia",
+"qid": "Q102656",
+"v": [
+"2005"
+],
+"vq": [
+null
+]
+},
+{
+"s": "43 Ariadne",
+"qid": "Q107120",
+"v": [
+"1857"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Telescopium",
+"qid": "Q10546",
+"v": [
+"1751"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Vela",
+"qid": "Q10521",
+"v": [
+"1763"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Nimzo-Indian Defence",
+"qid": "Q921388",
+"v": [
+"1914"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Shor's algorithm",
+"qid": "Q940334",
+"v": [
+"1994"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Bakelite",
+"qid": "Q146578",
+"v": [
+"1907"
+],
+"vq": [
+null
+]
+},
+{
+"s": "22 Kalliope",
+"qid": "Q148106",
+"v": [
+"1852"
+],
+"vq": [
+null
+]
+},
+{
+"s": "10370 Hylonome",
+"qid": "Q121521",
+"v": [
+"1995"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Comet Swift-Tuttle",
+"qid": "Q126026",
+"v": [
+"1862"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Chamaeleon",
+"qid": "Q10457",
+"v": [
+"1597"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Carina",
+"qid": "Q10470",
+"v": [
+"1763"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Grus",
+"qid": "Q10563",
+"v": [
+"1597"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Tucana",
+"qid": "Q10567",
+"v": [
+"1597"
+],
+"vq": [
+null
+]
+},
+{
+"s": "CfA2 Great Wall",
+"qid": "Q1139177",
+"v": [
+"1989"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Cygnus A",
+"qid": "Q1147716",
+"v": [
+"1939"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 700",
+"qid": "Q1254882",
+"v": [
+"1850"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Hippodamian Plan",
+"qid": "Q1256511",
+"v": [
+"2600 BC"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Franz Josef Land",
+"qid": "Q185018",
+"v": [
+"1873"
+],
+"vq": [
+null
+]
+},
+{
+"s": "RSGC1",
+"qid": "Q5178051",
+"v": [
+"2005"
+],
+"vq": [
+null
+]
+},
+{
+"s": "2012 VP113",
+"qid": "Q15980607",
+"v": [
+"2012"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Planet Nine",
+"qid": "Q22133699",
+"v": [
+"2016"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Messier 74",
+"qid": "Q14013",
+"v": [
+"1780"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Jewel Box",
+"qid": "Q725477",
+"v": [
+"1751"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Taung Child",
+"qid": "Q762810",
+"v": [
+"1924"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Bird's Opening",
+"qid": "Q769253",
+"v": [
+"1497"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Euporie",
+"qid": "Q16884",
+"v": [
+"2001"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Thelxinoe",
+"qid": "Q16885",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Shapley Supercluster",
+"qid": "Q1513087",
+"v": [
+"1936"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Themis",
+"qid": "Q1753556",
+"v": [
+"1905"
+],
+"vq": [
+null
+]
+},
+{
+"s": "laminated glass",
+"qid": "Q2086307",
+"v": [
+"1903"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Pavo",
+"qid": "Q10515",
+"v": [
+"1597"
+],
+"vq": [
+null
+]
+},
+{
+"s": "65489 Ceto",
+"qid": "Q156206",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "nitroglycerin",
+"qid": "Q162867",
+"v": [
+"1847"
+],
+"vq": [
+null
+]
+},
+{
+"s": "New Britain",
+"qid": "Q59771",
+"v": [
+"1700"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Pinwheel Galaxy",
+"qid": "Q14371",
+"v": [
+"1781"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Horologium",
+"qid": "Q10574",
+"v": [
+"1752"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 746",
+"qid": "Q1038768",
+"v": [
+"1885"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 751",
+"qid": "Q1038823",
+"v": [
+"1850"
+],
+"vq": [
+null
+]
+},
+{
+"s": "chicken nugget",
+"qid": "Q1072190",
+"v": [
+"1950"
+],
+"vq": [
+null
+]
+},
+{
+"s": "cotton gin",
+"qid": "Q1136790",
+"v": [
+"1793"
+],
+"vq": [
+null
+]
+},
+{
+"s": "regular expression",
+"qid": "Q185612",
+"v": [
+"1951"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Stirling engine",
+"qid": "Q186212",
+"v": [
+"1816"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Pyxis",
+"qid": "Q10473",
+"v": [
+"1752"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Incomplete Scripture of Manichaeism",
+"qid": "Q28598779",
+"v": [
+"1907"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Ersa",
+"qid": "Q55594492",
+"v": [
+"2018"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Pandia",
+"qid": "Q55594494",
+"v": [
+"2017"
+],
+"vq": [
+null
+]
+},
+{
+"s": "541132 Leleakuhonua",
+"qid": "Q56855015",
+"v": [
+"2015"
+],
+"vq": [
+null
+]
+},
+{
+"s": "diode",
+"qid": "Q11656",
+"v": [
+"1901"
+],
+"vq": [
+null
+]
+},
+{
+"s": "King's Gambit",
+"qid": "Q194506",
+"v": [
+"1497"
+],
+"vq": [
+null
+]
+},
+{
+"s": "animation",
+"qid": "Q11425",
+"v": [
+"1888"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Orion Nebula",
+"qid": "Q13903",
+"v": [
+"1610"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 500",
+"qid": "Q1037001",
+"v": [
+"1850"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 501",
+"qid": "Q1037010",
+"v": [
+"1856"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 716",
+"qid": "Q1038511",
+"v": [
+"1886"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 737",
+"qid": "Q1038675",
+"v": [
+"1850"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 738",
+"qid": "Q1038687",
+"v": [
+"1850"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 740",
+"qid": "Q1038710",
+"v": [
+"1850"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Proxima Centauri",
+"qid": "Q14266",
+"v": [
+"1915"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Owl Nebula",
+"qid": "Q14359",
+"v": [
+"1781"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Dia",
+"qid": "Q190536",
+"v": [
+"2000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Sedna",
+"qid": "Q15610",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Nereid",
+"qid": "Q16076",
+"v": [
+"1949"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Microscopium",
+"qid": "Q10492",
+"v": [
+"1751"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Himalia",
+"qid": "Q16841",
+"v": [
+"1904"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Lysithea",
+"qid": "Q16863",
+"v": [
+"1938"
+],
+"vq": [
+null
+]
+},
+{
+"s": "298 Baptistina",
+"qid": "Q150478",
+"v": [
+"1890"
+],
+"vq": [
+null
+]
+},
+{
+"s": "307261 Mani",
+"qid": "Q150802",
+"v": [
+"2002"
+],
+"vq": [
+null
+]
+},
+{
+"s": "38 Leda",
+"qid": "Q152183",
+"v": [
+"1856"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Iocaste",
+"qid": "Q16913",
+"v": [
+"2000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Praxidike",
+"qid": "Q16936",
+"v": [
+"2000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Metis",
+"qid": "Q16755",
+"v": [
+"1979"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Coriolis force",
+"qid": "Q169973",
+"v": [
+"1835"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Harpalyke",
+"qid": "Q16942",
+"v": [
+"2000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Adrastea",
+"qid": "Q16757",
+"v": [
+"1979"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Ichthyosaurus",
+"qid": "Q131565",
+"v": [
+"1811"
+],
+"vq": [
+null
+]
+},
+{
+"s": "121 Hermione",
+"qid": "Q137019",
+"v": [
+"1872"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Euanthe",
+"qid": "Q16886",
+"v": [
+"2001"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Ananke",
+"qid": "Q16960",
+"v": [
+"1951"
+],
+"vq": [
+null
+]
+},
+{
+"s": "grapheme",
+"qid": "Q2545446",
+"v": [
+"1912"
+],
+"vq": [
+null
+]
+},
+{
+"s": "8 Flora",
+"qid": "Q107486",
+"v": [
+"1847"
+],
+"vq": [
+null
+]
+},
+{
+"s": "7 Iris",
+"qid": "Q107495",
+"v": [
+"1847"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Aitne",
+"qid": "Q16974",
+"v": [
+"2001"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Orcus",
+"qid": "Q15603",
+"v": [
+"2004"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Elara",
+"qid": "Q16865",
+"v": [
+"1905"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Hiiaka",
+"qid": "Q141799",
+"v": [
+"2005"
+],
+"vq": [
+null
+]
+},
+{
+"s": "19 Fortuna",
+"qid": "Q145557",
+"v": [
+"1852"
+],
+"vq": [
+null
+]
+},
+{
+"s": "neuro-linguistic programming",
+"qid": "Q202745",
+"v": [
+"1976"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Eupheme",
+"qid": "Q204283",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Helike",
+"qid": "Q16898",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Orthosie",
+"qid": "Q16904",
+"v": [
+"2001"
+],
+"vq": [
+null
+]
+},
+{
+"s": "intron",
+"qid": "Q207551",
+"v": [
+"1976"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Sunflower Galaxy",
+"qid": "Q13981",
+"v": [
+"1779"
+],
+"vq": [
+null
+]
+},
+{
+"s": "14 Irene",
+"qid": "Q107534",
+"v": [
+"1851"
+],
+"vq": [
+null
+]
+},
+{
+"s": "9 Metis",
+"qid": "Q107541",
+"v": [
+"1848"
+],
+"vq": [
+null
+]
+},
+{
+"s": "2018 VG18",
+"qid": "Q59825975",
+"v": [
+"2018"
+],
+"vq": [
+null
+]
+},
+{
+"s": "2018 AG37",
+"qid": "Q61896559",
+"v": [
+"2019"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Hermippe",
+"qid": "Q16949",
+"v": [
+"2001"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Thyone",
+"qid": "Q16956",
+"v": [
+"2001"
+],
+"vq": [
+null
+]
+},
+{
+"s": "cobalt",
+"qid": "Q740",
+"v": [
+"1735"
+],
+"vq": [
+null
+]
+},
+{
+"s": "scandium",
+"qid": "Q713",
+"v": [
+"1879"
+],
+"vq": [
+null
+]
+},
+{
+"s": "vanadium",
+"qid": "Q722",
+"v": [
+"1801"
+],
+"vq": [
+null
+]
+},
+{
+"s": "nickel",
+"qid": "Q744",
+"v": [
+"1751"
+],
+"vq": [
+null
+]
+},
+{
+"s": "actinium",
+"qid": "Q1121",
+"v": [
+"1899"
+],
+"vq": [
+null
+]
+},
+{
+"s": "rutherfordium",
+"qid": "Q1226",
+"v": [
+"1964"
+],
+"vq": [
+null
+]
+},
+{
+"s": "tantalum",
+"qid": "Q1123",
+"v": [
+"1802"
+],
+"vq": [
+null
+]
+},
+{
+"s": "hassium",
+"qid": "Q1252",
+"v": [
+"1984"
+],
+"vq": [
+null
+]
+},
+{
+"s": "ruthenium",
+"qid": "Q1086",
+"v": [
+"1844"
+],
+"vq": [
+null
+]
+},
+{
+"s": "meitnerium",
+"qid": "Q1258",
+"v": [
+"1982"
+],
+"vq": [
+null
+]
+},
+{
+"s": "seaborgium",
+"qid": "Q1234",
+"v": [
+"1974"
+],
+"vq": [
+null
+]
+},
+{
+"s": "darmstadtium",
+"qid": "Q1266",
+"v": [
+"1994"
+],
+"vq": [
+null
+]
+},
+{
+"s": "bohrium",
+"qid": "Q1249",
+"v": [
+"1976"
+],
+"vq": [
+null
+]
+},
+{
+"s": "platinum",
+"qid": "Q880",
+"v": [
+"1557"
+],
+"vq": [
+null
+]
+},
+{
+"s": "roentgenium",
+"qid": "Q1272",
+"v": [
+"1994"
+],
+"vq": [
+null
+]
+},
+{
+"s": "praseodymium",
+"qid": "Q1386",
+"v": [
+"1841"
+],
+"vq": [
+null
+]
+},
+{
+"s": "uranium",
+"qid": "Q1098",
+"v": [
+"1789"
+],
+"vq": [
+null
+]
+},
+{
+"s": "europium",
+"qid": "Q1396",
+"v": [
+"1901"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Dale-Chall readability formula",
+"qid": "Q5210828",
+"v": [
+"1948"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Thomasson",
+"qid": "Q11321390",
+"v": [
+"1980"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Hippocamp",
+"qid": "Q13938622",
+"v": [
+"2013"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Westerlund 1-26",
+"qid": "Q14914833",
+"v": [
+"1961"
+],
+"vq": [
+null
+]
+},
+{
+"s": "amplituhedron",
+"qid": "Q14928243",
+"v": [
+"2013"
+],
+"vq": [
+null
+]
+},
+{
+"s": "strontium",
+"qid": "Q938",
+"v": [
+"1787"
+],
+"vq": [
+null
+]
+},
+{
+"s": "hovercraft",
+"qid": "Q185757",
+"v": [
+"1955"
+],
+"vq": [
+null
+]
+},
+{
+"s": "pectin",
+"qid": "Q188154",
+"v": [
+"1825"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Vernier scale",
+"qid": "Q14946576",
+"v": [
+"1631"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Laniakea Supercluster",
+"qid": "Q17863945",
+"v": [
+"2014"
+],
+"vq": [
+null
+]
+},
+{
+"s": "copernicium",
+"qid": "Q1278",
+"v": [
+"1996"
+],
+"vq": [
+null
+]
+},
+{
+"s": "iodine",
+"qid": "Q1103",
+"v": [
+"1811"
+],
+"vq": [
+null
+]
+},
+{
+"s": "tennessine",
+"qid": "Q1306",
+"v": [
+"2009"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Stratego",
+"qid": "Q241538",
+"v": [
+"1942"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Lucy",
+"qid": "Q245388",
+"v": [
+"1974"
+],
+"vq": [
+null
+]
+},
+{
+"s": "486958 Arrokoth",
+"qid": "Q18325885",
+"v": [
+"2014"
+],
+"vq": [
+null
+]
+},
+{
+"s": "quantum suicide",
+"qid": "Q20077590",
+"v": [
+"1987"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Volkswagen emissions scandal",
+"qid": "Q21000630",
+"v": [
+"2015"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Sicilian Defence",
+"qid": "Q188566",
+"v": [
+"1594"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Huntington's disease",
+"qid": "Q190564",
+"v": [
+"1872"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Linux.Encoder.1",
+"qid": "Q22669996",
+"v": [
+"2015"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Dimorphos",
+"qid": "Q25387442",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Papyrus Jarf A and B",
+"qid": "Q39343893",
+"v": [
+"2013"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Sarco pod",
+"qid": "Q65059867",
+"v": [
+"2017"
+],
+"vq": [
+null
+]
+},
+{
+"s": "lanthanum",
+"qid": "Q1801",
+"v": [
+"1839"
+],
+"vq": [
+null
+]
+},
+{
+"s": "factitious disorder imposed on self",
+"qid": "Q642598",
+"v": [
+"1951"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Maillard reaction",
+"qid": "Q647574",
+"v": [
+"1912"
+],
+"vq": [
+null
+]
+},
+{
+"s": "aerogel",
+"qid": "Q381490",
+"v": [
+"1931"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Diego Ramirez Islands",
+"qid": "Q386111",
+"v": [
+"1619"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Lagoon Nebula",
+"qid": "Q11243",
+"v": [
+"1654"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Messier 15",
+"qid": "Q11332",
+"v": [
+"1746"
+],
+"vq": [
+null
+]
+},
+{
+"s": "autoclave",
+"qid": "Q188223",
+"v": [
+"1879"
+],
+"vq": [
+null
+]
+},
+{
+"s": "measuring cylinder",
+"qid": "Q213452",
+"v": [
+"1784"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Gliese 581g",
+"qid": "Q215921",
+"v": [
+"2010"
+],
+"vq": [
+null
+]
+},
+{
+"s": "gas turbine",
+"qid": "Q193470",
+"v": [
+"1791"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 6193",
+"qid": "Q731070",
+"v": [
+"1826"
+],
+"vq": [
+null
+]
+},
+{
+"s": "octonion",
+"qid": "Q743418",
+"v": [
+"1843"
+],
+"vq": [
+null
+]
+},
+{
+"s": "monster group",
+"qid": "Q392663",
+"v": [
+"1970"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Cyrus cylinder",
+"qid": "Q405008",
+"v": [
+"1879"
+],
+"vq": [
+null
+]
+},
+{
+"s": "oxycodone",
+"qid": "Q407535",
+"v": [
+"1916"
+],
+"vq": [
+null
+]
+},
+{
+"s": "chlorofluorocarbon",
+"qid": "Q960800",
+"v": [
+"1890"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 713",
+"qid": "Q1038488",
+"v": [
+"1886"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 715",
+"qid": "Q1038502",
+"v": [
+"1885"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 725",
+"qid": "Q1038583",
+"v": [
+"1885"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Pelton wheel",
+"qid": "Q745900",
+"v": [
+"1878"
+],
+"vq": [
+null
+]
+},
+{
+"s": "I2C bus",
+"qid": "Q750469",
+"v": [
+"1982"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Fujiwhara effect",
+"qid": "Q1376614",
+"v": [
+"1921"
+],
+"vq": [
+null
+]
+},
+{
+"s": "162173 Ryugu",
+"qid": "Q1385178",
+"v": [
+"1999"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Phaistos disc",
+"qid": "Q465338",
+"v": [
+"1908"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Cox's Orange Pippin",
+"qid": "Q492655",
+"v": [
+"1825"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Scoville scale",
+"qid": "Q207047",
+"v": [
+"1912"
+],
+"vq": [
+null
+]
+},
+{
+"s": "IC 1101",
+"qid": "Q754936",
+"v": [
+"1890"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Lazarus taxon",
+"qid": "Q763978",
+"v": [
+"1983"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Benty Grange helmet",
+"qid": "Q818353",
+"v": [
+"1848"
+],
+"vq": [
+null
+]
+},
+{
+"s": "pickleball",
+"qid": "Q866224",
+"v": [
+"1965"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Ferris wheel",
+"qid": "Q202570",
+"v": [
+"1893"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Upsilon Andromedae d",
+"qid": "Q552425",
+"v": [
+"1999"
+],
+"vq": [
+null
+]
+},
+{
+"s": "SN 1987A",
+"qid": "Q584905",
+"v": [
+"1987"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Ross 154",
+"qid": "Q611552",
+"v": [
+"1925"
+],
+"vq": [
+null
+]
+},
+{
+"s": "factitious disorder imposed on another",
+"qid": "Q1414765",
+"v": [
+"1977"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Great Comet of 1811",
+"qid": "Q1422215",
+"v": [
+"1811"
+],
+"vq": [
+null
+]
+},
+{
+"s": "11806 Thangjam",
+"qid": "Q1480184",
+"v": [
+"1981"
+],
+"vq": [
+null
+]
+},
+{
+"s": "concentric zone model",
+"qid": "Q219908",
+"v": [
+"1925"
+],
+"vq": [
+null
+]
+},
+{
+"s": "3C 273",
+"qid": "Q229318",
+"v": [
+"1963"
+],
+"vq": [
+null
+]
+},
+{
+"s": "two-source hypothesis",
+"qid": "Q233047",
+"v": [
+"1838"
+],
+"vq": [
+null
+]
+},
+{
+"s": "47 Ursae Majoris b",
+"qid": "Q236661",
+"v": [
+"1996"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Raven's Progressive Matrices",
+"qid": "Q1510887",
+"v": [
+"1936"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Sue",
+"qid": "Q1514294",
+"v": [
+"1990"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Tautavel Man",
+"qid": "Q1920746",
+"v": [
+"1971"
+],
+"vq": [
+null
+]
+},
+{
+"s": "O'Neill cylinder",
+"qid": "Q2043389",
+"v": [
+"1976"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 726",
+"qid": "Q1038593",
+"v": [
+"1886"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 734",
+"qid": "Q1038646",
+"v": [
+"1885"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 739",
+"qid": "Q1038699",
+"v": [
+"1874"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 747",
+"qid": "Q1038780",
+"v": [
+"1886"
+],
+"vq": [
+null
+]
+},
+{
+"s": "knitting machine",
+"qid": "Q1094365",
+"v": [
+"1589"
+],
+"vq": [
+null
+]
+},
+{
+"s": "ocean thermal energy conversion",
+"qid": "Q1125947",
+"v": [
+"1881"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 166",
+"qid": "Q258274",
+"v": [
+"1886"
+],
+"vq": [
+null
+]
+},
+{
+"s": "70 Virginis b",
+"qid": "Q262067",
+"v": [
+"1996"
+],
+"vq": [
+null
+]
+},
+{
+"s": "macadam",
+"qid": "Q301766",
+"v": [
+"1820"
+],
+"vq": [
+null
+]
+},
+{
+"s": "McIntosh",
+"qid": "Q1144556",
+"v": [
+"1796"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Tau Bootis b",
+"qid": "Q1153700",
+"v": [
+"1996"
+],
+"vq": [
+null
+]
+},
+{
+"s": "JSON",
+"qid": "Q2063",
+"v": [
+"2001"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Wade-Giles",
+"qid": "Q208442",
+"v": [
+"1892"
+],
+"vq": [
+null
+]
+},
+{
+"s": "W or Z boson",
+"qid": "Q211922",
+"v": [
+"1983"
+],
+"vq": [
+null
+]
+},
+{
+"s": "amylase",
+"qid": "Q17153",
+"v": [
+"1814"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Van Maanen's star",
+"qid": "Q868692",
+"v": [
+"1917"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Lyman series",
+"qid": "Q871413",
+"v": [
+"1906"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Hoag's Object",
+"qid": "Q872197",
+"v": [
+"1950"
+],
+"vq": [
+null
+]
+},
+{
+"s": "keto-D-fructose",
+"qid": "Q122043",
+"v": [
+"1847"
+],
+"vq": [
+null
+]
+},
+{
+"s": "flip book",
+"qid": "Q1172965",
+"v": [
+"1860"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Pollux b",
+"qid": "Q1205308",
+"v": [
+"2006"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Scott Island",
+"qid": "Q1345909",
+"v": [
+"1902"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Mogel-Dellinger effect",
+"qid": "Q1363945",
+"v": [
+"1930"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Robinson Crusoe Island",
+"qid": "Q329422",
+"v": [
+"1574"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Polydeuces",
+"qid": "Q17882",
+"v": [
+"2004"
+],
+"vq": [
+null
+]
+},
+{
+"s": "terbium",
+"qid": "Q1838",
+"v": [
+"1843"
+],
+"vq": [
+null
+]
+},
+{
+"s": "165659 Michaelhicks",
+"qid": "Q2085223",
+"v": [
+"2001"
+],
+"vq": [
+null
+]
+},
+{
+"s": "189930 Jeanneherbert",
+"qid": "Q2085262",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Comet Ikeya-Seki",
+"qid": "Q872242",
+"v": [
+"1965"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Myers-Briggs Type Indicator",
+"qid": "Q897939",
+"v": [
+"1944"
+],
+"vq": [
+null
+]
+},
+{
+"s": "3200 Phaethon",
+"qid": "Q18944",
+"v": [
+"1983"
+],
+"vq": [
+null
+]
+},
+{
+"s": "jackhammer",
+"qid": "Q19766",
+"v": [
+"1893"
+],
+"vq": [
+null
+]
+},
+{
+"s": "385695 Clete",
+"qid": "Q2230779",
+"v": [
+"2005"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Westerlund 1",
+"qid": "Q2296213",
+"v": [
+"1961"
+],
+"vq": [
+null
+]
+},
+{
+"s": "15385 Dallolmo",
+"qid": "Q2478868",
+"v": [
+"1997"
+],
+"vq": [
+null
+]
+},
+{
+"s": "28978 Ixion",
+"qid": "Q15591",
+"v": [
+"2001"
+],
+"vq": [
+null
+]
+},
+{
+"s": "38628 Huya",
+"qid": "Q15606",
+"v": [
+"2000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "erbium",
+"qid": "Q1849",
+"v": [
+"1843"
+],
+"vq": [
+null
+]
+},
+{
+"s": "hadron",
+"qid": "Q101667",
+"v": [
+"1962"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Leyden jar",
+"qid": "Q23645",
+"v": [
+"1745"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Gould Belt",
+"qid": "Q24469",
+"v": [
+"1879"
+],
+"vq": [
+null
+]
+},
+{
+"s": "101955 Bennu",
+"qid": "Q11558",
+"v": [
+"1999"
+],
+"vq": [
+null
+]
+},
+{
+"s": "photography",
+"qid": "Q11633",
+"v": [
+"1839"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Godwin's law",
+"qid": "Q154619",
+"v": [
+"1990"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Persepolis",
+"qid": "Q129072",
+"v": [
+"1621"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Crab Nebula",
+"qid": "Q10934",
+"v": [
+"1731"
+],
+"vq": [
+null
+]
+},
+{
+"s": "zipper",
+"qid": "Q101761",
+"v": [
+"1893"
+],
+"vq": [
+null
+]
+},
+{
+"s": "lawrencium",
+"qid": "Q1905",
+"v": [
+"1961"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Cross-polarization",
+"qid": "Q108913365",
+"v": [
+"1973"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Kingman Reef",
+"qid": "Q130895",
+"v": [
+"1798"
+],
+"vq": [
+null
+]
+},
+{
+"s": "5335 Damocles",
+"qid": "Q155278",
+"v": [
+"1991"
+],
+"vq": [
+null
+]
+},
+{
+"s": "antineutron",
+"qid": "Q156530",
+"v": [
+"1956"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Janus",
+"qid": "Q17754",
+"v": [
+"1966"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Anthe",
+"qid": "Q17788",
+"v": [
+"2004"
+],
+"vq": [
+null
+]
+},
+{
+"s": "stainless steel",
+"qid": "Q172587",
+"v": [
+"1872"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Seyfert's Sextet",
+"qid": "Q16025",
+"v": [
+"1951"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Comet Hyakutake",
+"qid": "Q16741",
+"v": [
+"1996"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Macquarie Island",
+"qid": "Q46650",
+"v": [
+"1810"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Allan Hills 84001",
+"qid": "Q47580",
+"v": [
+"1984"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Rosetta Stone",
+"qid": "Q48584",
+"v": [
+"1799"
+],
+"vq": [
+null
+]
+},
+{
+"s": "guillotine",
+"qid": "Q128015",
+"v": [
+"1792"
+],
+"vq": [
+null
+]
+},
+{
+"s": "916 America",
+"qid": "Q157989",
+"v": [
+"1915"
+],
+"vq": [
+null
+]
+},
+{
+"s": "ballpoint pen",
+"qid": "Q160137",
+"v": [
+"1888"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Pasiphae",
+"qid": "Q17425",
+"v": [
+"1908"
+],
+"vq": [
+null
+]
+},
+{
+"s": "sonnet",
+"qid": "Q80056",
+"v": [
+"1300"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Kerberos",
+"qid": "Q105636",
+"v": [
+"2011"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Styx",
+"qid": "Q105713",
+"v": [
+"2012"
+],
+"vq": [
+null
+]
+},
+{
+"s": "structured program theorem",
+"qid": "Q2635326",
+"v": [
+"1966"
+],
+"vq": [
+null
+]
+},
+{
+"s": "R Scuti",
+"qid": "Q2987424",
+"v": [
+"1795"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Tepexpan man",
+"qid": "Q3068249",
+"v": [
+"1947"
+],
+"vq": [
+null
+]
+},
+{
+"s": "plumbing",
+"qid": "Q3241671",
+"v": [
+"1840"
+],
+"vq": [
+null
+]
+},
+{
+"s": "212929 Satovski",
+"qid": "Q3305758",
+"v": [
+"2008"
+],
+"vq": [
+null
+]
+},
+{
+"s": "274301 Wikipedia",
+"qid": "Q3913001",
+"v": [
+"2008"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Clipperton Island",
+"qid": "Q161258",
+"v": [
+"1711"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Cupid",
+"qid": "Q15655",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Mab",
+"qid": "Q15667",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "reinforced concrete",
+"qid": "Q184190",
+"v": [
+"1853"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Ichthyostega",
+"qid": "Q131475",
+"v": [
+"1932"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Hydra",
+"qid": "Q102701",
+"v": [
+"2005"
+],
+"vq": [
+null
+]
+},
+{
+"s": "spaghetti-tree",
+"qid": "Q185736",
+"v": [
+"1957"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Eta Carinae",
+"qid": "Q12185",
+"v": [
+"1595"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Gliese 581 c",
+"qid": "Q170347",
+"v": [
+"2007"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Ommaya reservoir",
+"qid": "Q139032",
+"v": [
+"1963"
+],
+"vq": [
+null
+]
+},
+{
+"s": "19521 Chaos",
+"qid": "Q146337",
+"v": [
+"1998"
+],
+"vq": [
+null
+]
+},
+{
+"s": "31 Euphrosyne",
+"qid": "Q150863",
+"v": [
+"1854"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Palmyra Atoll",
+"qid": "Q123076",
+"v": [
+"1798"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Lord Howe Island",
+"qid": "Q104784",
+"v": [
+"1788"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Messier 32",
+"qid": "Q13720",
+"v": [
+"1749"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Black Eye Galaxy",
+"qid": "Q13983",
+"v": [
+"1779"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Santiago",
+"qid": "Q108448",
+"v": [
+"1460"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Pepsi",
+"qid": "Q47719",
+"v": [
+"1893"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Virgo Supercluster",
+"qid": "Q175760",
+"v": [
+"1953"
+],
+"vq": [
+null
+]
+},
+{
+"s": "electromagnet",
+"qid": "Q178032",
+"v": [
+"1825"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Spenserian stanza",
+"qid": "Q116518",
+"v": [
+"1589"
+],
+"vq": [
+null
+]
+},
+{
+"s": "99942 Apophis",
+"qid": "Q118931",
+"v": [
+"2004"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Cro-Magnon Man",
+"qid": "Q179234",
+"v": [
+"1868"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Greek fire",
+"qid": "Q179537",
+"v": [
+"672"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Lanzarote",
+"qid": "Q182432",
+"v": [
+"1312"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Pareto principle",
+"qid": "Q182667",
+"v": [
+"1941"
+],
+"vq": [
+null
+]
+},
+{
+"s": "iron",
+"qid": "Q677",
+"v": [
+"5001 BC"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Haumea",
+"qid": "Q601",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "gold",
+"qid": "Q897",
+"v": [
+"6001 BC"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Messier 38",
+"qid": "Q13880",
+"v": [
+"1654"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Epimetheus",
+"qid": "Q17751",
+"v": [
+"1966"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Telesto",
+"qid": "Q17857",
+"v": [
+"1980"
+],
+"vq": [
+null
+]
+},
+{
+"s": "sewing machine",
+"qid": "Q49013",
+"v": [
+"1790"
+],
+"vq": [
+null
+]
+},
+{
+"s": "47171 Lempo",
+"qid": "Q154593",
+"v": [
+"1999"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Lascaux",
+"qid": "Q172125",
+"v": [
+"1940"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Archaeopteryx",
+"qid": "Q100196",
+"v": [
+"1861"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Quetzalcoatlus",
+"qid": "Q131205",
+"v": [
+"1971"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Iwami Ginzan Silver Mine",
+"qid": "Q174139",
+"v": [
+"1526"
+],
+"vq": [
+null
+]
+},
+{
+"s": "jigsaw puzzle",
+"qid": "Q181008",
+"v": [
+"1760"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Wollemia nobilis",
+"qid": "Q190510",
+"v": [
+"1994"
+],
+"vq": [
+null
+]
+},
+{
+"s": "hydroponics",
+"qid": "Q191667",
+"v": [
+"304"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Lake Chuzenji",
+"qid": "Q117923",
+"v": [
+"782"
+],
+"vq": [
+null
+]
+},
+{
+"s": "microwave oven",
+"qid": "Q127956",
+"v": [
+"1945"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Chauvet Cave",
+"qid": "Q374096",
+"v": [
+"1994"
+],
+"vq": [
+null
+]
+},
+{
+"s": "heapsort",
+"qid": "Q474095",
+"v": [
+"1964"
+],
+"vq": [
+null
+]
+},
+{
+"s": "hh blood group",
+"qid": "Q545403",
+"v": [
+"1952"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Catalan number",
+"qid": "Q270513",
+"v": [
+"1800"
+],
+"vq": [
+null
+]
+},
+{
+"s": "stop-motion",
+"qid": "Q308876",
+"v": [
+"1895"
+],
+"vq": [
+null
+]
+},
+{
+"s": "CRISPR",
+"qid": "Q412563",
+"v": [
+"1987"
+],
+"vq": [
+null
+]
+},
+{
+"s": "interrobang",
+"qid": "Q427676",
+"v": [
+"1962"
+],
+"vq": [
+null
+]
+},
+{
+"s": "nachos",
+"qid": "Q466430",
+"v": [
+"1943"
+],
+"vq": [
+null
+]
+},
+{
+"s": "PSR B1620-26 b",
+"qid": "Q867906",
+"v": [
+"1993"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Worcestershire sauce",
+"qid": "Q842618",
+"v": [
+"1830"
+],
+"vq": [
+null
+]
+},
+{
+"s": "hair clipper",
+"qid": "Q925577",
+"v": [
+"1855"
+],
+"vq": [
+null
+]
+},
+{
+"s": "emoji",
+"qid": "Q1049294",
+"v": [
+"1999"
+],
+"vq": [
+null
+]
+},
+{
+"s": "anpan",
+"qid": "Q568347",
+"v": [
+"1874"
+],
+"vq": [
+null
+]
+},
+{
+"s": "credit default swap",
+"qid": "Q624028",
+"v": [
+"1994"
+],
+"vq": [
+null
+]
+},
+{
+"s": "goalball",
+"qid": "Q647559",
+"v": [
+"1946"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Alpha Persei Cluster",
+"qid": "Q1072618",
+"v": [
+"1654"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Renju",
+"qid": "Q1139103",
+"v": [
+"1899"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Bloody Mary",
+"qid": "Q207711",
+"v": [
+"1921"
+],
+"vq": [
+null
+]
+},
+{
+"s": "takoyaki",
+"qid": "Q905527",
+"v": [
+"1935"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Pando",
+"qid": "Q921090",
+"v": [
+"1976"
+],
+"vq": [
+null
+]
+},
+{
+"s": "disruptive innovation",
+"qid": "Q1192297",
+"v": [
+"1995"
+],
+"vq": [
+null
+]
+},
+{
+"s": "iron lung",
+"qid": "Q1313477",
+"v": [
+"1927"
+],
+"vq": [
+null
+]
+},
+{
+"s": "variational auto-encoder",
+"qid": "Q97311562",
+"v": [
+"2013"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Log4Shell",
+"qid": "Q110068433",
+"v": [
+"2021"
+],
+"vq": [
+null
+]
+},
+{
+"s": "tank car",
+"qid": "Q1146040",
+"v": [
+"1865"
+],
+"vq": [
+null
+]
+},
+{
+"s": "ice cream cone",
+"qid": "Q1156634",
+"v": [
+"1724"
+],
+"vq": [
+null
+]
+},
+{
+"s": "2x2 Rubik's Cube",
+"qid": "Q1166083",
+"v": [
+"1957"
+],
+"vq": [
+null
+]
+},
+{
+"s": "145452 Ritona",
+"qid": "Q1944501",
+"v": [
+"2005"
+],
+"vq": [
+null
+]
+},
+{
+"s": "cycle of abuse",
+"qid": "Q2054719",
+"v": [
+"1979"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Fettuccine Alfredo",
+"qid": "Q2915859",
+"v": [
+"1907"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Tylenol",
+"qid": "Q3245302",
+"v": [
+"1955"
+],
+"vq": [
+null
+]
+},
+{
+"s": "SARS-CoV-2",
+"qid": "Q82069695",
+"v": [
+"2019"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Scholz's Star",
+"qid": "Q19306194",
+"v": [
+"2013"
+],
+"vq": [
+null
+]
+},
+{
+"s": "VFTS 352",
+"qid": "Q21163380",
+"v": [
+"2015"
+],
+"vq": [
+null
+]
+},
+{
+"s": "raindrop cake",
+"qid": "Q24890727",
+"v": [
+"2012"
+],
+"vq": [
+null
+]
+},
+{
+"s": "bubblegum",
+"qid": "Q1318753",
+"v": [
+"1928"
+],
+"vq": [
+null
+]
+},
+{
+"s": "exercise ball",
+"qid": "Q1463093",
+"v": [
+"1963"
+],
+"vq": [
+null
+]
+},
+{
+"s": "processed cheese",
+"qid": "Q1570052",
+"v": [
+"1911"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NGC 709",
+"qid": "Q1825416",
+"v": [
+"1850"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Newcomb's problem",
+"qid": "Q1930546",
+"v": [
+"1960"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Kessler syndrome",
+"qid": "Q693564",
+"v": [
+"1978"
+],
+"vq": [
+null
+]
+},
+{
+"s": "backpropagation",
+"qid": "Q798503",
+"v": [
+"1970"
+],
+"vq": [
+null
+]
+},
+{
+"s": "XZ Utils backdoor",
+"qid": "Q125219823",
+"v": [
+"2024"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Postum",
+"qid": "Q3309124",
+"v": [
+"1895"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Lake Bonney SE",
+"qid": "Q4093352",
+"v": [
+"1839"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Far 3 kpc Arm",
+"qid": "Q5434489",
+"v": [
+"2008"
+],
+"vq": [
+null
+]
+},
+{
+"s": "death zone",
+"qid": "Q6171655",
+"v": [
+"1953"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Martha Mitchell effect",
+"qid": "Q6774499",
+"v": [
+"1988"
+],
+"vq": [
+null
+]
+},
+{
+"s": "RTS,S",
+"qid": "Q7277881",
+"v": [
+"1986"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Spache Readability Formula",
+"qid": "Q7572757",
+"v": [
+"1953"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Orthoebolavirus zairense",
+"qid": "Q10538943",
+"v": [
+"1976"
+],
+"vq": [
+null
+]
+},
+{
+"s": "convolutional neural network",
+"qid": "Q17084460",
+"v": [
+"1988"
+],
+"vq": [
+null
+]
+},
+{
+"s": "generative adversarial network",
+"qid": "Q25104379",
+"v": [
+"2014"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Xiangliu",
+"qid": "Q27496473",
+"v": [
+"2016"
+],
+"vq": [
+null
+]
+}
+]

@@ -1,0 +1,907 @@
+[
+ {
+  "q": "what is the tallest kind of tree",
+  "a": "the coast redwood",
+  "alt": [
+   "redwood"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what is the oldest kind of tree",
+  "a": "the bristlecone pine",
+  "alt": [
+   "bristlecone pine"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what do plants need to grow",
+  "a": "sunlight, water, air and soil",
+  "alt": [
+   "light and water"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what do plants make in their leaves",
+  "a": "food, using sunlight",
+  "alt": [
+   "sugar",
+   "food"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what is photosynthesis",
+  "a": "how plants make food from sunlight, water and carbon dioxide",
+  "alt": [],
+  "topic": "nature"
+ },
+ {
+  "q": "what gas do plants give out",
+  "a": "oxygen",
+  "alt": [],
+  "topic": "nature"
+ },
+ {
+  "q": "what gas do plants take in",
+  "a": "carbon dioxide",
+  "alt": [
+   "CO2"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what makes leaves green",
+  "a": "chlorophyll",
+  "alt": [],
+  "topic": "nature"
+ },
+ {
+  "q": "why do leaves fall in autumn",
+  "a": "to save water and energy for winter",
+  "alt": [],
+  "topic": "nature"
+ },
+ {
+  "q": "what are trees that lose their leaves called",
+  "a": "deciduous",
+  "alt": [
+   "deciduous trees"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what are trees that keep their leaves all year called",
+  "a": "evergreen",
+  "alt": [
+   "evergreen trees"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what is the part of a plant under the ground",
+  "a": "the roots",
+  "alt": [
+   "roots"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what part of a plant makes seeds",
+  "a": "the flower",
+  "alt": [
+   "flower"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what carries pollen from flower to flower",
+  "a": "bees and other insects",
+  "alt": [
+   "bees",
+   "insects"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what do bees make",
+  "a": "honey and wax",
+  "alt": [
+   "honey"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what does a caterpillar turn into",
+  "a": "a butterfly or moth",
+  "alt": [
+   "butterfly",
+   "a butterfly"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what is the case a caterpillar makes called",
+  "a": "a chrysalis or cocoon",
+  "alt": [
+   "chrysalis",
+   "cocoon"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what does a tadpole turn into",
+  "a": "a frog",
+  "alt": [
+   "frog"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what is a baby plant called",
+  "a": "a seedling",
+  "alt": [
+   "seedling"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what grows from an acorn",
+  "a": "an oak tree",
+  "alt": [
+   "oak",
+   "oak tree"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what tree do acorns come from",
+  "a": "the oak",
+  "alt": [
+   "oak"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what tree has leaves on the canadian flag",
+  "a": "the maple",
+  "alt": [
+   "maple"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what tree gives us maple syrup",
+  "a": "the maple",
+  "alt": [
+   "maple"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what tree do pine cones come from",
+  "a": "the pine",
+  "alt": [
+   "pine"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what plant is the fastest growing",
+  "a": "bamboo",
+  "alt": [],
+  "topic": "nature"
+ },
+ {
+  "q": "what is the biggest flower",
+  "a": "the rafflesia",
+  "alt": [
+   "rafflesia"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what flower follows the sun",
+  "a": "the sunflower",
+  "alt": [
+   "sunflower"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what are the main colors of the rainbow",
+  "a": "red, orange, yellow, green, blue, indigo and violet",
+  "alt": [],
+  "topic": "nature"
+ },
+ {
+  "q": "how many colors are in a rainbow",
+  "a": "seven",
+  "alt": [
+   "7"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what makes a rainbow",
+  "a": "sunlight shining through raindrops",
+  "alt": [],
+  "topic": "nature"
+ },
+ {
+  "q": "what is fog",
+  "a": "a cloud close to the ground",
+  "alt": [],
+  "topic": "nature"
+ },
+ {
+  "q": "what is hail",
+  "a": "balls of ice that fall from storm clouds",
+  "alt": [],
+  "topic": "nature"
+ },
+ {
+  "q": "what is a tornado",
+  "a": "a fast spinning column of air",
+  "alt": [],
+  "topic": "nature"
+ },
+ {
+  "q": "what is a hurricane",
+  "a": "a huge storm with very strong winds that forms over warm sea",
+  "alt": [],
+  "topic": "nature"
+ },
+ {
+  "q": "what is a drought",
+  "a": "a long time with no rain",
+  "alt": [],
+  "topic": "nature"
+ },
+ {
+  "q": "what is a flood",
+  "a": "when water covers land that is usually dry",
+  "alt": [],
+  "topic": "nature"
+ },
+ {
+  "q": "what is an earthquake",
+  "a": "a sudden shaking of the ground",
+  "alt": [],
+  "topic": "nature"
+ },
+ {
+  "q": "what comes out of a volcano",
+  "a": "lava, ash and gas",
+  "alt": [
+   "lava"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what is lava",
+  "a": "melted rock that comes out of a volcano",
+  "alt": [],
+  "topic": "nature"
+ },
+ {
+  "q": "what is magma",
+  "a": "melted rock under the ground",
+  "alt": [],
+  "topic": "nature"
+ },
+ {
+  "q": "what is a glacier",
+  "a": "a huge slow river of ice",
+  "alt": [],
+  "topic": "nature"
+ },
+ {
+  "q": "what is an iceberg",
+  "a": "a big piece of ice floating in the sea",
+  "alt": [],
+  "topic": "nature"
+ },
+ {
+  "q": "how much of an iceberg is under water",
+  "a": "about nine tenths",
+  "alt": [
+   "about 90 percent"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what is the water cycle",
+  "a": "water evaporating, forming clouds and falling as rain",
+  "alt": [],
+  "topic": "nature"
+ },
+ {
+  "q": "what do we call water falling from clouds",
+  "a": "rain",
+  "alt": [
+   "precipitation"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what are the four seasons",
+  "a": "spring, summer, autumn and winter",
+  "alt": [
+   "spring, summer, fall and winter"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what is the coldest place on earth",
+  "a": "Antarctica",
+  "alt": [],
+  "topic": "nature"
+ },
+ {
+  "q": "what is the biggest hot desert",
+  "a": "the Sahara",
+  "alt": [
+   "Sahara"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what is a coral reef made of",
+  "a": "the skeletons of tiny sea animals called corals",
+  "alt": [
+   "coral"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what is the biggest coral reef",
+  "a": "the Great Barrier Reef",
+  "alt": [
+   "Great Barrier Reef"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "where is the great barrier reef",
+  "a": "off the coast of Australia",
+  "alt": [
+   "Australia"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what is the biggest rainforest",
+  "a": "the Amazon",
+  "alt": [
+   "Amazon",
+   "the Amazon rainforest"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what is a food chain",
+  "a": "a list of who eats whom",
+  "alt": [],
+  "topic": "nature"
+ },
+ {
+  "q": "what do you call an animal that eats only plants",
+  "a": "a herbivore",
+  "alt": [
+   "herbivore"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what do you call an animal that eats only meat",
+  "a": "a carnivore",
+  "alt": [
+   "carnivore"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what do you call an animal that eats plants and meat",
+  "a": "an omnivore",
+  "alt": [
+   "omnivore"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what is an animal that hunts other animals called",
+  "a": "a predator",
+  "alt": [
+   "predator"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what is an animal that is hunted called",
+  "a": "prey",
+  "alt": [],
+  "topic": "nature"
+ },
+ {
+  "q": "what is hibernation",
+  "a": "a long deep sleep through the winter",
+  "alt": [],
+  "topic": "nature"
+ },
+ {
+  "q": "which animals hibernate",
+  "a": "bears, hedgehogs and bats",
+  "alt": [
+   "bears",
+   "hedgehogs"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what is migration",
+  "a": "when animals travel far each year to find food or warmth",
+  "alt": [],
+  "topic": "nature"
+ },
+ {
+  "q": "what is camouflage",
+  "a": "colors or patterns that help an animal hide",
+  "alt": [],
+  "topic": "nature"
+ },
+ {
+  "q": "what is an animal with a backbone called",
+  "a": "a vertebrate",
+  "alt": [
+   "vertebrate"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what is an animal without a backbone called",
+  "a": "an invertebrate",
+  "alt": [
+   "invertebrate"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what are the five groups of vertebrates",
+  "a": "mammals, birds, fish, reptiles and amphibians",
+  "alt": [],
+  "topic": "nature"
+ },
+ {
+  "q": "what is a mammal",
+  "a": "an animal with fur or hair that feeds its babies milk",
+  "alt": [],
+  "topic": "nature"
+ },
+ {
+  "q": "what is the largest mammal",
+  "a": "the blue whale",
+  "alt": [
+   "blue whale"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what is the largest land mammal",
+  "a": "the African elephant",
+  "alt": [
+   "African elephant",
+   "elephant"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what is the tallest animal",
+  "a": "the giraffe",
+  "alt": [
+   "giraffe"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what is the fastest land animal",
+  "a": "the cheetah",
+  "alt": [
+   "cheetah"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what is the fastest bird",
+  "a": "the peregrine falcon",
+  "alt": [
+   "peregrine falcon"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what is the biggest bird",
+  "a": "the ostrich",
+  "alt": [
+   "ostrich"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what is the smallest bird",
+  "a": "the bee hummingbird",
+  "alt": [
+   "bee hummingbird",
+   "hummingbird"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what is the biggest fish",
+  "a": "the whale shark",
+  "alt": [
+   "whale shark"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what is the biggest reptile",
+  "a": "the saltwater crocodile",
+  "alt": [
+   "saltwater crocodile"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what is the slowest mammal",
+  "a": "the sloth",
+  "alt": [
+   "sloth"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "which animal has the longest neck",
+  "a": "the giraffe",
+  "alt": [
+   "giraffe"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "which animal has a trunk",
+  "a": "the elephant",
+  "alt": [
+   "elephant"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "which animal can change color",
+  "a": "the chameleon",
+  "alt": [
+   "chameleon"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "which animal has black and white stripes",
+  "a": "the zebra",
+  "alt": [
+   "zebra"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "which bird cannot fly but swims",
+  "a": "the penguin",
+  "alt": [
+   "penguin"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "which mammal can fly",
+  "a": "the bat",
+  "alt": [
+   "bat"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "which mammal lays eggs",
+  "a": "the platypus and the echidna",
+  "alt": [
+   "platypus"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "which animal carries its baby in a pouch",
+  "a": "the kangaroo",
+  "alt": [
+   "kangaroo"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "which animal is known as the king of the jungle",
+  "a": "the lion",
+  "alt": [
+   "lion"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what is the national animal of australia",
+  "a": "the kangaroo",
+  "alt": [
+   "kangaroo"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what is the national bird of the united states",
+  "a": "the bald eagle",
+  "alt": [
+   "bald eagle"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what do pandas eat",
+  "a": "bamboo",
+  "alt": [],
+  "topic": "nature"
+ },
+ {
+  "q": "what do koalas eat",
+  "a": "eucalyptus leaves",
+  "alt": [
+   "eucalyptus"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what do cows eat",
+  "a": "grass",
+  "alt": [],
+  "topic": "nature"
+ },
+ {
+  "q": "what do spiders make",
+  "a": "webs",
+  "alt": [
+   "silk",
+   "a web"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "how many legs does an insect have",
+  "a": "six",
+  "alt": [
+   "6"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "how many legs does a spider have",
+  "a": "eight",
+  "alt": [
+   "8"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "is a spider an insect",
+  "a": "No, a spider is an arachnid.",
+  "alt": [
+   "no"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "is a whale a fish",
+  "a": "No, a whale is a mammal.",
+  "alt": [
+   "no"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "is a bat a bird",
+  "a": "No, a bat is a mammal.",
+  "alt": [
+   "no"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "is a dolphin a fish",
+  "a": "No, a dolphin is a mammal.",
+  "alt": [
+   "no"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "is a penguin a bird",
+  "a": "Yes, a penguin is a bird.",
+  "alt": [
+   "yes"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "is a shark a fish",
+  "a": "Yes, a shark is a fish.",
+  "alt": [
+   "yes"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "is a snake a reptile",
+  "a": "Yes.",
+  "alt": [
+   "yes"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "is a frog a reptile",
+  "a": "No, a frog is an amphibian.",
+  "alt": [
+   "no"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "is a turtle a reptile",
+  "a": "Yes.",
+  "alt": [
+   "yes"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "how many hearts does an octopus have",
+  "a": "three",
+  "alt": [
+   "3"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what color is an octopus's blood",
+  "a": "blue",
+  "alt": [],
+  "topic": "nature"
+ },
+ {
+  "q": "how do fish breathe",
+  "a": "with gills",
+  "alt": [
+   "gills"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "how do whales breathe",
+  "a": "through a blowhole on top of their head",
+  "alt": [
+   "blowhole",
+   "with lungs"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what is a baby frog called",
+  "a": "a tadpole",
+  "alt": [
+   "tadpole"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what is a group of fish called",
+  "a": "a school",
+  "alt": [
+   "school",
+   "shoal"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what is the study of plants called",
+  "a": "botany",
+  "alt": [],
+  "topic": "nature"
+ },
+ {
+  "q": "what is the study of animals called",
+  "a": "zoology",
+  "alt": [],
+  "topic": "nature"
+ },
+ {
+  "q": "what is the study of the weather called",
+  "a": "meteorology",
+  "alt": [],
+  "topic": "nature"
+ },
+ {
+  "q": "what is the study of rocks called",
+  "a": "geology",
+  "alt": [],
+  "topic": "nature"
+ },
+ {
+  "q": "what is the study of living things called",
+  "a": "biology",
+  "alt": [],
+  "topic": "nature"
+ },
+ {
+  "q": "what are dinosaurs",
+  "a": "reptiles that lived millions of years ago",
+  "alt": [],
+  "topic": "nature"
+ },
+ {
+  "q": "when did the dinosaurs die out",
+  "a": "about 66 million years ago",
+  "alt": [
+   "66 million years ago"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what is the most famous meat-eating dinosaur",
+  "a": "Tyrannosaurus rex",
+  "alt": [
+   "T. rex",
+   "Tyrannosaurus"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "which dinosaur had three horns",
+  "a": "the Triceratops",
+  "alt": [
+   "Triceratops"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "which dinosaur had plates on its back",
+  "a": "the Stegosaurus",
+  "alt": [
+   "Stegosaurus"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what do we call scientists who study fossils",
+  "a": "paleontologists",
+  "alt": [
+   "paleontologist"
+  ],
+  "topic": "nature"
+ },
+ {
+  "q": "what is a fossil",
+  "a": "the remains of a plant or animal from long ago, turned to stone",
+  "alt": [],
+  "topic": "nature"
+ },
+ {
+  "q": "which animals are closest relatives of dinosaurs alive today",
+  "a": "birds",
+  "alt": [],
+  "topic": "nature"
+ }
+]

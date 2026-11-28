@@ -1,0 +1,1567 @@
+[
+ {
+  "id": "frank_next",
+  "name": "FRANK Next",
+  "aliases": [
+   "next",
+   "the frank next"
+  ],
+  "tagline": "Two RP2350 dies, on-board WiFi",
+  "description": "The flagship. An RP2350B master and an RP2350A slave on one PCB, each with 16 MB flash and 8 MB PSRAM, so USB host, audio and housekeeping move off the emulation core. WiFi is a soldered ESP8266EX rather than a socketed module, with a CH343P USB console and three USB Type-A host ports behind a CH334F hub.",
+  "intro": [
+   "FRANK Next is the flagship. It is the first FRANK board with two RP2350 dies on one PCB: an RP2350B QFN-80 as the master and an RP2350A QFN-60 as the slave, each with its own 16 MB flash and 8 MB PSRAM. The slave takes over the work that used to steal cycles from a single core - USB host handling, audio, housekeeping - so the master can spend its time on emulation.",
+   "WiFi is no longer a socketed module. An ESP8266EX is soldered to the board with its own flash, 26 MHz crystal and a shielded 2.4 GHz antenna, multiplexed onto either RP2350 through a 74HC4052. A CH343P gives you a real USB-serial console without an external adapter. Three USB Type-A host ports sit behind a CH334F hub, each current-limited and ESD-protected. Video is HDMI only - no VGA, no composite, no PS/2, no DB9."
+  ],
+  "pcb": "99.0 x 53.98 mm",
+  "compute": "RP2350B + RP2350A, both on-board",
+  "best_for": "The most capable FRANK: dual RP2350, on-board WiFi, three USB host ports and a real serial console.",
+  "features": [
+   "RP2350B QFN-80 master + RP2350A QFN-60 slave",
+   "2 x W25Q128 (16 MB) flash + 2 x APS6404L (8 MB) PSRAM",
+   "On-board ESP8266EX WiFi with shielded chip antenna",
+   "CH343P USB-to-UART console",
+   "Three USB Type-A host ports behind a CH334F hub",
+   "CH217K current limiting and TPD4S012 ESD on every port",
+   "TLV320DAC3100 I2S codec, line out plus JST-GH speaker",
+   "DS3231MZ real-time clock with CR1220 backup",
+   "Tape input (3.5 mm)",
+   "Two USB-C, SY8089 buck, WS2812B status LED"
+  ],
+  "video": [
+   "HDMI"
+  ],
+  "psram": true,
+  "wifi": true,
+  "gamepad": false,
+  "ps2": false,
+  "category": "dual",
+  "parts": [
+   {
+    "subsystem": "Compute (master)",
+    "component": "RP2350B QFN-80",
+    "purpose": "Main emulation core"
+   },
+   {
+    "subsystem": "Compute (slave)",
+    "component": "RP2350A QFN-60",
+    "purpose": "USB host, audio and housekeeping"
+   },
+   {
+    "subsystem": "Flash",
+    "component": "W25Q128 x 2",
+    "purpose": "16 MB per die"
+   },
+   {
+    "subsystem": "PSRAM",
+    "component": "APS6404L x 2",
+    "purpose": "8 MB per die"
+   },
+   {
+    "subsystem": "WiFi",
+    "component": "ESP8266EX + W25Q16 + 26 MHz + chip antenna",
+    "purpose": "On-board WiFi, no module socket"
+   },
+   {
+    "subsystem": "WiFi routing",
+    "component": "74HC4052",
+    "purpose": "Multiplexes the ESP onto either RP2350"
+   },
+   {
+    "subsystem": "USB serial",
+    "component": "CH343P",
+    "purpose": "USB-to-UART console"
+   },
+   {
+    "subsystem": "Video",
+    "component": "HDMI Type A",
+    "purpose": "HDMI out (HDMI only)"
+   },
+   {
+    "subsystem": "USB host",
+    "component": "3 x USB Type-A behind CH334F hub",
+    "purpose": "Keyboards, mice, gamepads"
+   },
+   {
+    "subsystem": "USB protection",
+    "component": "CH217K x 3, TPD4S012 x 5",
+    "purpose": "Per-port current limit and ESD"
+   },
+   {
+    "subsystem": "USB (native)",
+    "component": "USB Type-C x 2",
+    "purpose": "Native USB for each die"
+   },
+   {
+    "subsystem": "Audio",
+    "component": "TLV320DAC3100",
+    "purpose": "I2S codec, line out plus speaker amp"
+   },
+   {
+    "subsystem": "Audio out",
+    "component": "3.5 mm jack, JST-GH 2-pin",
+    "purpose": "Line level and speaker"
+   },
+   {
+    "subsystem": "Tape in",
+    "component": "3.5 mm jack + BC850 pair",
+    "purpose": "Cassette / audio input"
+   },
+   {
+    "subsystem": "Clock",
+    "component": "DS3231MZ + CR1220",
+    "purpose": "Battery-backed real-time clock"
+   },
+   {
+    "subsystem": "Storage",
+    "component": "MicroSD slot",
+    "purpose": "ROMs, WADs, disk images"
+   },
+   {
+    "subsystem": "Power",
+    "component": "USB-C, SY8089AAAC buck, XC6206P182",
+    "purpose": "5 V in, 3.3 V and 1.8 V rails"
+   },
+   {
+    "subsystem": "Power path",
+    "component": "TPS2116, AO3401A",
+    "purpose": "Source selection and reverse protection"
+   },
+   {
+    "subsystem": "Indicator",
+    "component": "WS2812B-2020",
+    "purpose": "Addressable status LED"
+   },
+   {
+    "subsystem": "Switches",
+    "component": "SS12D00, SK12D07VG3NS, 2-pos DIP",
+    "purpose": "Power, mode, configuration"
+   },
+   {
+    "subsystem": "Mounting",
+    "component": "4 x O2.5 mm plated",
+    "purpose": "Plated and stitched"
+   }
+  ],
+  "first_boot": [
+   "Hold BOOT on the master, connect its USB-C, release, and copy a .uf2 to the drive that appears (or use picotool load).",
+   "Flash the slave the same way through its own USB-C.",
+   "Connect an HDMI display.",
+   "Plug a USB keyboard into any of the three Type-A ports.",
+   "Insert a MicroSD card with ROMs or disk images."
+  ],
+  "first_boot_text": "",
+  "firmware_compat": "FRANK Next has 16 MB flash and 8 MB PSRAM per die, so every PSRAM-requiring firmware runs without extra modules. The dual-die split is new, so firmware needs to be built for it - a single-core build will run on the master and simply leave the slave idle. Video is HDMI only, and input is USB only: there is no VGA, composite, hardware PS/2 or DB9 gamepad port.",
+  "cannot": ""
+ },
+ {
+  "id": "megafrank",
+  "name": "MegaFRANK",
+  "aliases": [
+   "mega frank"
+  ],
+  "tagline": "PGA2350 + everything",
+  "description": "The maximal FRANK: every output, every audio path and an on-board dual-AY TurboSound module on one full-size PCB. Built around the Pimoroni PGA2350 (RP2350B, on-module flash + 8 MB PSRAM), plus a DS3231 RTC, DS2401 silicon serial number and dual power input.",
+  "intro": [
+   "MegaFRANK is the maximal FRANK: every output, every audio path and an on-board TurboSound sound module on a single full-size PCB. Compute is the Pimoroni PGA2350 (RP2350B module with on-module flash and 8 MB PSRAM), so all PSRAM-requiring firmware runs without any extra modules. If you want one board that does literally everything FRANK can do, this is it.",
+   "It carries the complete output set - HDMI, VGA, composite/TFT paths, hardware PS/2, two DB9 gamepad ports - plus on-board dual YM2149 TurboSound, a DS3231 real-time clock, a DS2401 silicon serial number, ESP-01S WiFi, a MicroSD slot and dual power inputs. The M2 GPIO layout means any M2 firmware build runs on it."
+  ],
+  "pcb": "149.9 x 99.5 mm",
+  "compute": "Pimoroni PGA2350 (RP2350B module)",
+  "best_for": "One board that does everything FRANK can do, with on-board TurboSound, RTC and dual power input.",
+  "features": [
+   "HDMI, VGA, composite, TFT display header",
+   "Pimoroni PGA2350 (RP2350B) - on-module flash + 8 MB PSRAM",
+   "On-board dual YM2149 / AY-3-8910 TurboSound (DIP-40 sockets)",
+   "DS3231 real-time clock + DS2401 silicon serial number",
+   "Hardware PS/2 + two DB9 gamepad ports",
+   "Stacked USB Type-A host, MW7211A hub + 74HC4052D multiplexer",
+   "USBLC6 ESD protection",
+   "ESP-01S WiFi socket",
+   "TDA1387 DAC + PAM8403 speaker amp",
+   "Tape input (3.5 mm)",
+   "Dual DC barrel jack power, MP1584 buck + AMS1117 LDO"
+  ],
+  "video": [
+   "HDMI",
+   "VGA",
+   "Composite",
+   "TFT"
+  ],
+  "psram": true,
+  "wifi": true,
+  "gamepad": true,
+  "ps2": true,
+  "category": "fullsize",
+  "parts": [
+   {
+    "subsystem": "Compute",
+    "component": "Pimoroni PGA2350 (RP2350B)",
+    "purpose": "Module socket. On-module flash + 8 MB PSRAM."
+   },
+   {
+    "subsystem": "Sound module",
+    "component": "2 x YM2149 / AY-3-8910 (DIP-40 sockets)",
+    "purpose": "On-board TurboSound. Socketed so you can fit genuine or NOS chips."
+   },
+   {
+    "subsystem": "Sound clock",
+    "component": "HC49-S crystal + 74HCT74",
+    "purpose": "Clock source and divider for the sound chips"
+   },
+   {
+    "subsystem": "Audio DAC",
+    "component": "TDA1387T",
+    "purpose": "I2S line-level audio"
+   },
+   {
+    "subsystem": "Speaker amp",
+    "component": "PAM8403",
+    "purpose": "On-board speaker amplifier"
+   },
+   {
+    "subsystem": "Real-time clock",
+    "component": "DS3231",
+    "purpose": "Battery-backed RTC (coin cell)"
+   },
+   {
+    "subsystem": "Silicon serial",
+    "component": "DS2401",
+    "purpose": "1-Wire unique ID"
+   },
+   {
+    "subsystem": "Video",
+    "component": "HDMI Type A, VGA DE-15",
+    "purpose": "HDMI + VGA out"
+   },
+   {
+    "subsystem": "Keyboard / mouse",
+    "component": "PS/2 (mini-DIN-6)",
+    "purpose": "Hardware PS/2"
+   },
+   {
+    "subsystem": "Gamepad",
+    "component": "2 x DB9",
+    "purpose": "Two Famicom-style controller ports"
+   },
+   {
+    "subsystem": "USB host",
+    "component": "USB Type-A stacked + hub + multiplexer",
+    "purpose": "Stacked USB host for keyboards, mice and gamepads"
+   },
+   {
+    "subsystem": "USB power / data",
+    "component": "USB Type-C",
+    "purpose": "5 V input / data"
+   },
+   {
+    "subsystem": "Network",
+    "component": "ESP-01S socket",
+    "purpose": "Optional WiFi via frank-netcard"
+   },
+   {
+    "subsystem": "Storage",
+    "component": "MicroSD slot",
+    "purpose": "ROMs, WADs, disk images"
+   },
+   {
+    "subsystem": "Audio out / tape",
+    "component": "2 x 3.5 mm jacks",
+    "purpose": "Line-level audio out + cassette tape in"
+   },
+   {
+    "subsystem": "Power",
+    "component": "2 x DC barrel jack",
+    "purpose": "Dual power input"
+   },
+   {
+    "subsystem": "Buttons",
+    "component": "RP Reset, BOOT, ESP Reset",
+    "purpose": "Reset / bootsel buttons"
+   },
+   {
+    "subsystem": "Layout",
+    "component": "M2 GPIO",
+    "purpose": "Any M2 firmware build runs on it"
+   }
+  ],
+  "first_boot": [
+   "Fit the PGA2350 module and (optionally) the sound chips and ESP-01S.",
+   "Power the board from one of the DC barrel jacks.",
+   "Hold BOOT on the RP module, connect USB-C, release, and copy a .uf2 to the drive that appears (or use picotool load). frank-kickstart is a good first flash - it gives you an SD-card firmware launcher.",
+   "Connect a display (HDMI or VGA), a keyboard (PS/2 or USB) and a gamepad, and insert an SD card with ROMs."
+  ],
+  "first_boot_text": "",
+  "firmware_compat": "",
+  "cannot": ""
+ },
+ {
+  "id": "frank_pga",
+  "name": "FRANK PGA",
+  "aliases": [
+   "frank pga2350"
+  ],
+  "tagline": "PGA2350 socket",
+  "description": "Built around the Pimoroni PGA2350 module (RP2350B with on-module flash and 8 MB PSRAM). Native USB host with multiplexer, ESD-protected. Every output on one PCB.",
+  "intro": [
+   "FRANK PGA is a full-size board built around the Pimoroni PGA2350 module: an RP2350A with on-module flash and 8 MB PSRAM on a 47-pin grid. The recommended way to mount it is in a PGA socket so the module can be removed and replaced. Native USB runs through a multiplexer into the on-board USB hub, and there is ESD protection plus dedicated reset and boot buttons.",
+   "If you'd rather use a Pico-pinout module, FRANK has the same outline and feature set but uses a Raspberry Pi Pico / Pico 2 in a Pico-pinout socket."
+  ],
+  "pcb": "99.5 x 83.1 mm",
+  "compute": "Pimoroni PGA2350 (RP2350B module)",
+  "best_for": "Full-feature build. Every output on one PCB, native USB host with multiplexer, ESD-protected.",
+  "features": [
+   "HDMI, VGA, composite, TFT display header",
+   "8 MB PSRAM on-module",
+   "Hardware PS/2 + stacked USB Type-A host",
+   "MW7211A USB hub + 74HC4052D analog multiplexer",
+   "USBLC6 ESD protection",
+   "ESP-01S WiFi socket",
+   "TDA1387 DAC + PAM8403 speaker amp",
+   "Two DB9 gamepad ports",
+   "Tape input (3.5 mm)",
+   "DC barrel jack power, MP1584 buck + AMS1117 LDO",
+   "Dedicated RP BOOT, RP Reset, ESP Reset buttons"
+  ],
+  "video": [
+   "HDMI",
+   "VGA",
+   "Composite",
+   "TFT"
+  ],
+  "psram": true,
+  "wifi": true,
+  "gamepad": true,
+  "ps2": true,
+  "category": "fullsize",
+  "parts": [
+   {
+    "subsystem": "Compute",
+    "component": "Pimoroni PGA2350 (in a PGA socket)",
+    "purpose": "RP2350A module with flash and PSRAM"
+   },
+   {
+    "subsystem": "Power",
+    "component": "MP1584EN-LF-Z buck",
+    "purpose": "5-28V DC -> 5V"
+   },
+   {
+    "subsystem": "Power",
+    "component": "AMS1117-3.3",
+    "purpose": "5V -> 3.3V LDO"
+   },
+   {
+    "subsystem": "Video",
+    "component": "HDMI Type A, VGA DE-15, RCA composite, TFT header",
+    "purpose": "Three video outs plus a parallel TFT header"
+   },
+   {
+    "subsystem": "Audio out",
+    "component": "PJ-320D 3.5mm",
+    "purpose": "Line-level"
+   },
+   {
+    "subsystem": "Audio",
+    "component": "PAM8403D + LM358 + 2 x 74HC4052D",
+    "purpose": "Speaker amp, op-amp buffer, audio multiplexer"
+   },
+   {
+    "subsystem": "Audio DAC",
+    "component": "TDA1387T",
+    "purpose": "I2S DAC"
+   },
+   {
+    "subsystem": "Tape in",
+    "component": "PJ-320D + CD4069UBM",
+    "purpose": "Cassette load; CD4069UBM conditions the tape signal"
+   },
+   {
+    "subsystem": "Storage",
+    "component": "MicroSD slot 104031-0811",
+    "purpose": "ROMs, WADs, disk images etc."
+   },
+   {
+    "subsystem": "Keyboard / mouse",
+    "component": "PS/2 (DC3RX19JA2 mini-DIN)",
+    "purpose": "Hardware PS/2"
+   },
+   {
+    "subsystem": "USB host",
+    "component": "USB4215 stacked + MW7211A hub + 74HC4052D analog mux",
+    "purpose": "Stacked USB Type-A host. The hub fans out the RP2350's USB host port; the analog mux lets the same port swap between the PGA2350 and a flashing path."
+   },
+   {
+    "subsystem": "Gamepad",
+    "component": "2 x DB9 (104031-0811)",
+    "purpose": "Famicom-style controllers"
+   },
+   {
+    "subsystem": "Network",
+    "component": "ESP-01S socket",
+    "purpose": "Optional WiFi via frank-netcard"
+   },
+   {
+    "subsystem": "Level shifting",
+    "component": "TXS0104EDR",
+    "purpose": "3.3V 5V"
+   },
+   {
+    "subsystem": "ESD",
+    "component": "USBLC6-2SC6",
+    "purpose": "Protects the USB-D+/D- lines"
+   },
+   {
+    "subsystem": "Buttons",
+    "component": "RP BOOT, RP Reset, ESP Reset",
+    "purpose": "Tactile push-buttons"
+   },
+   {
+    "subsystem": "Configuration",
+    "component": "Switches",
+    "purpose": "TDA PWM audio source, tape-in enable, mouse-port pull-ups, mono mix, PAM8403D shutdown"
+   }
+  ],
+  "first_boot": [
+   "Connect a display to one of the video outputs: HDMI, VGA, or RCA composite. The firmware selects which output is active.",
+   "Connect a PS/2 or USB keyboard.",
+   "Insert a FAT32 SD card with ROMs / disk images. The card stores content the firmware reads at runtime - it does not flash the RP2350A.",
+   "To install or update firmware, hold RP BOOT while pressing RP Reset, then drag-and-drop a .uf2 file onto the RPI-RP2 mass-storage drive that the RP2350A presents over USB.",
+   "Power on."
+  ],
+  "first_boot_text": "",
+  "firmware_compat": "",
+  "cannot": ""
+ },
+ {
+  "id": "frank",
+  "name": "FRANK",
+  "aliases": [
+   "frank board",
+   "the frank board",
+   "original frank"
+  ],
+  "tagline": "Pico 2 socket",
+  "description": "Same outline as FRANK PGA, but uses a Raspberry Pi Pico / Pico 2 in a socket. Easiest to solder, swap Pico modules at will. On-board RP2040-Zero bridges USB keyboards onto the PS/2 lines.",
+  "intro": [
+   "FRANK is the socketed full-size board. The compute module sits in a socket, so you can swap a Raspberry Pi Pico, Pico 2, Pico Plus 2, Nyx, or any other Pico-pinout module without touching the iron. The hardware PS/2 port works directly, and an on-board RP2040-Zero (running Hecate) bridges USB keyboards and mice onto the PS/2 lines so the same port speaks both protocols. Components are 0805, so the whole board is hand-solderable with a basic iron and decent flux.",
+   "If you'd rather use a PGA2350 module on the same outline, FRANK PGA drops it into a PGA socket."
+  ],
+  "pcb": "99.5 x 83.1 mm",
+  "compute": "Raspberry Pi Pico / Pico 2 (socket) + RP2040-Zero",
+  "best_for": "Socketed alternative. Easiest to solder, swap Pico modules at will, USB-to-PS/2 helper on board.",
+  "features": [
+   "HDMI, VGA, composite, TFT display header",
+   "Raspberry Pi Pico / Pico 2 socket - swap modules at will",
+   "RP2040-Zero USB-to-PS/2 helper (Hecate firmware)",
+   "Hardware PS/2 + stacked USB Type-A host",
+   "MW7211A USB hub",
+   "ESP-01S WiFi socket",
+   "TDA1387 DAC + PAM8403 speaker amp",
+   "Two DB9 gamepad ports",
+   "Tape input (3.5 mm)",
+   "DC barrel jack power, MP1584 buck + AMS1117 LDO",
+   "PSRAM via Pico Plus 2 / Nyx / clone-with-PSRAM",
+   "0805 components - fully hand-solderable"
+  ],
+  "video": [
+   "HDMI",
+   "VGA",
+   "Composite",
+   "TFT"
+  ],
+  "psram": false,
+  "wifi": true,
+  "gamepad": true,
+  "ps2": true,
+  "category": "socketed",
+  "parts": [
+   {
+    "subsystem": "Compute",
+    "component": "Raspberry Pi Pico / Pico 2 (socket)",
+    "purpose": "Main MCU. Runs the firmware."
+   },
+   {
+    "subsystem": "Helper MCU",
+    "component": "RP2040-Zero",
+    "purpose": "Bridges USB keyboards and mice into the hardware PS/2 lines, so the same port can speak either protocol. This is in addition to the dedicated PS/2 mini-DIN connector."
+   },
+   {
+    "subsystem": "Power",
+    "component": "MP1584EN buck regulator",
+    "purpose": "5-28V DC input -> 5V rail"
+   },
+   {
+    "subsystem": "Power",
+    "component": "AMS1117-3.3",
+    "purpose": "5V -> 3.3V LDO for the ESP-01S and other 3.3V parts"
+   },
+   {
+    "subsystem": "Video",
+    "component": "HDMI (Type A)",
+    "purpose": "HDMI video output"
+   },
+   {
+    "subsystem": "Video",
+    "component": "VGA (DE-15)",
+    "purpose": "VGA video output"
+   },
+   {
+    "subsystem": "Video",
+    "component": "RCA composite",
+    "purpose": "Soft composite output"
+   },
+   {
+    "subsystem": "Video",
+    "component": "TFT display header",
+    "purpose": "For small parallel TFT panels (display.kicad_sch)"
+   },
+   {
+    "subsystem": "Audio out",
+    "component": "3.5mm jack (PJ-320D)",
+    "purpose": "Line-level audio"
+   },
+   {
+    "subsystem": "Audio amp",
+    "component": "PAM8403D",
+    "purpose": "Speaker driver with two PAM headers"
+   },
+   {
+    "subsystem": "Audio DAC",
+    "component": "TDA1387T",
+    "purpose": "I2S DAC"
+   },
+   {
+    "subsystem": "Audio routing",
+    "component": "74HC4052D + LM358",
+    "purpose": "Audio multiplexer and op-amp buffer"
+   },
+   {
+    "subsystem": "Tape",
+    "component": "3.5mm jack (PJ-320D) + CD4069UBM",
+    "purpose": "Cassette load input for ZX Spectrum and similar; CD4069UBM conditions the tape signal"
+   },
+   {
+    "subsystem": "Storage",
+    "component": "MicroSD slot (104031-0811)",
+    "purpose": "ROMs, WADs, disk images"
+   },
+   {
+    "subsystem": "Keyboard",
+    "component": "PS/2 (DC3RX19JA2 mini-DIN)",
+    "purpose": "Hardware PS/2 keyboard / mouse"
+   },
+   {
+    "subsystem": "Keyboard / mouse",
+    "component": "USB Type-A stacked (USB4215)",
+    "purpose": "Two stacked USB host ports, behind an MW7211A hub. USB devices can also be presented to the firmware as PS/2 via the RP2040-Zero."
+   },
+   {
+    "subsystem": "Gamepad",
+    "component": "2 x DB9 (104031-0811)",
+    "purpose": "Famicom-compatible controllers"
+   },
+   {
+    "subsystem": "Network",
+    "component": "ESP-01S header",
+    "purpose": "Optional WiFi via frank-netcard"
+   },
+   {
+    "subsystem": "Level shifting",
+    "component": "TXS0104EDR",
+    "purpose": "3.3V 5V for SD card and other 5V signals"
+   },
+   {
+    "subsystem": "Configuration",
+    "component": "Switches",
+    "purpose": "TDA PWM audio source, tape-in enable, mouse-port pull-ups, mono mix, PAM8403D shutdown"
+   }
+  ],
+  "first_boot": [
+   "Plug a Raspberry Pi Pico or Pico 2 into the socket. Mind the orientation - the silkscreen shows the USB end.",
+   "Connect a display to one of the video outputs: HDMI, VGA, or RCA composite. The firmware selects which output is active.",
+   "Connect a PS/2 or USB keyboard.",
+   "Insert a FAT32 SD card with ROMs / disk images. The card stores content the firmware reads at runtime - it does not flash the Pico.",
+   "To install firmware, hold BOOTSEL on the Pico while plugging it into a host PC, then drag-and-drop a .uf2 file onto the RPI-RP2 mass-storage drive. Repeat whenever you change firmware.",
+   "Power on the FRANK with the power switch."
+  ],
+  "first_boot_text": "",
+  "firmware_compat": "",
+  "cannot": ""
+ },
+ {
+  "id": "oldskool",
+  "name": "Old Skool FRANK",
+  "aliases": [
+   "old skool",
+   "oldskool frank"
+  ],
+  "tagline": "HDMI and VGA, PS/2 and DB9",
+  "description": "The retro-connector board and the only 2-layer design in the lineup. It is the one FRANK carrying HDMI and a real VGA DE-15 at the same time, alongside hardware PS/2 and a top-mounted DB9 gamepad port. Compute is a socketed Pimoroni PGA2350, and audio is a deliberately analogue TDA1545A and LM358 chain.",
+  "intro": [
+   "Old Skool FRANK is the board for people who want the ports their machines actually had. It is the only board in the lineup carrying HDMI and a real VGA DE-15 at the same time, alongside a hardware PS/2 mini-DIN and a top-mounted DB9 gamepad port. Compute is a socketed Pimoroni PGA2350 module, so the RP2350B can be pulled and replaced.",
+   "It is also the only 2-layer board here. That keeps fabrication cheap and makes it far friendlier to hand-assembly and rework than the 4-layer boards - there are no buried planes to fight. Audio is deliberately analogue: a TDA1545A DAC buffered by an LM358 into a green 3.5 mm jack, with a red jack for tape input through a CD4069UBE. Through-hole 6 mm tactile buttons rather than SMD."
+  ],
+  "pcb": "100.0 x 79.0 mm",
+  "compute": "Pimoroni PGA2350 (RP2350B module)",
+  "best_for": "Period-correct ports: HDMI and VGA together, hardware PS/2 and a DB9 gamepad, on an easy 2-layer board.",
+  "features": [
+   "Pimoroni PGA2350 module, socketed",
+   "Only 2-layer board in the repo - easiest to hand-assemble",
+   "HDMI Type A and VGA DE-15, both fitted",
+   "Hardware PS/2 mini-DIN-6",
+   "DB9 gamepad port, top-mount",
+   "Stacked USB Type-A host behind an MW7211A hub",
+   "USB-C and USB-B upstream",
+   "TDA1545A DAC with LM358 buffer, green line out",
+   "Tape input via CD4069UBE, red jack",
+   "ESP-01S WiFi socket, through-hole tactile buttons"
+  ],
+  "video": [
+   "HDMI",
+   "VGA"
+  ],
+  "psram": true,
+  "wifi": true,
+  "gamepad": true,
+  "ps2": true,
+  "category": "fullsize",
+  "parts": [
+   {
+    "subsystem": "Compute",
+    "component": "Pimoroni PGA2350 module",
+    "purpose": "Socketed RP2350B with flash and PSRAM"
+   },
+   {
+    "subsystem": "Video",
+    "component": "HDMI Type A and VGA DE-15",
+    "purpose": "Both outputs fitted"
+   },
+   {
+    "subsystem": "Keyboard / mouse",
+    "component": "PS/2 mini-DIN-6",
+    "purpose": "Hardware PS/2"
+   },
+   {
+    "subsystem": "Gamepad",
+    "component": "DB9 male, top-mount",
+    "purpose": "Atari / Sega style pad"
+   },
+   {
+    "subsystem": "USB host",
+    "component": "Stacked USB Type-A (2 ports)",
+    "purpose": "Behind MW7211A hub"
+   },
+   {
+    "subsystem": "USB routing",
+    "component": "74HC4052",
+    "purpose": "Host multiplexing"
+   },
+   {
+    "subsystem": "USB (upstream)",
+    "component": "USB Type-C and USB Type-B",
+    "purpose": "Two upstream options"
+   },
+   {
+    "subsystem": "Audio out",
+    "component": "TDA1545A + LM358 + 3.5 mm jack (green)",
+    "purpose": "Analogue DAC and buffer"
+   },
+   {
+    "subsystem": "Tape in",
+    "component": "3.5 mm jack (red) + CD4069UBE",
+    "purpose": "Cassette / audio input"
+   },
+   {
+    "subsystem": "WiFi",
+    "component": "ESP-01S module socket",
+    "purpose": "Socketed WiFi"
+   },
+   {
+    "subsystem": "Storage",
+    "component": "MicroSD slot",
+    "purpose": "ROMs, WADs, disk images"
+   },
+   {
+    "subsystem": "Power",
+    "component": "USB-C / USB-B, AMS1117-3.3",
+    "purpose": "5 V in, single 3.3 V LDO rail"
+   },
+   {
+    "subsystem": "Switches",
+    "component": "SK12D07VG3NS x 2",
+    "purpose": "Power and mode"
+   },
+   {
+    "subsystem": "Buttons",
+    "component": "6 mm through-hole tactile x 3",
+    "purpose": "Boot, reset, user"
+   },
+   {
+    "subsystem": "Mounting",
+    "component": "4 x O2.7 mm",
+    "purpose": "Plain, unplated"
+   }
+  ],
+  "first_boot": [
+   "Seat the PGA2350 module, observing pin 1.",
+   "Hold BOOT, connect USB-C (or USB-B), release, and copy a .uf2 to the drive that appears.",
+   "Connect either an HDMI display or a VGA monitor.",
+   "Plug in a PS/2 keyboard, a USB keyboard, or both.",
+   "Insert a MicroSD card with ROMs or disk images."
+  ],
+  "first_boot_text": "",
+  "firmware_compat": "Old Skool FRANK runs firmware that targets the FRANK I/O set with VGA, PS/2 and DB9 support - the same combination the full-size boards use. PSRAM comes from the PGA2350 module, so PSRAM-requiring firmware works as long as a PSRAM-equipped module is fitted. There is no real-time clock on this board.",
+  "cannot": ""
+ },
+ {
+  "id": "minifrank",
+  "name": "MiniFRANK",
+  "aliases": [
+   "mini frank"
+  ],
+  "tagline": "RP2350A on-board",
+  "description": "Compact full-feature board with RP2350A QFN soldered directly to the PCB. WiFi, VGA, HDMI and one gamepad port in a credit-card outline.",
+  "intro": [
+   "MiniFRANK is the credit-card-sized board. The RP2350A and the W25Q128 flash are soldered directly to the PCB, so there is no Pico socket. PSRAM (ESP-PSRAM64H, 8 MB) is also on-board, so emulators that need PSRAM work without any external modules.",
+   "It keeps most of full-size FRANK (HDMI, VGA, PS/2, ESP-01S WiFi, MicroSD, audio out, tape in) in a smaller outline. The trade-offs: only one DB9 gamepad port, no composite output, and no on-board speaker amp. Power comes in over USB-C; there is no DC barrel jack on this board."
+  ],
+  "pcb": "85.6 x 53.98 mm",
+  "compute": "RP2350A QFN, on-board",
+  "best_for": "Compact full-feature board with WiFi, VGA, HDMI and one gamepad port.",
+  "features": [
+   "RP2350A QFN-60 soldered directly to PCB",
+   "W25Q128 (16 MB) flash + ESP-PSRAM64 (8 MB) on-board",
+   "HDMI + VGA",
+   "Hardware PS/2 mini-DIN",
+   "Stacked USB Type-A host with hub + multiplexer",
+   "USBLC6 ESD protection",
+   "ESP-01S WiFi socket",
+   "TDA1387 DAC",
+   "One DB9 gamepad port",
+   "Tape input (3.5 mm)",
+   "USB-C power, AMS1117 LDO",
+   "0603 components"
+  ],
+  "video": [
+   "HDMI",
+   "VGA"
+  ],
+  "psram": true,
+  "wifi": true,
+  "gamepad": true,
+  "ps2": true,
+  "category": "compact",
+  "parts": [
+   {
+    "subsystem": "Compute",
+    "component": "RP2350A QFN-60",
+    "purpose": "Soldered directly to the PCB. The board is the Pico."
+   },
+   {
+    "subsystem": "Flash",
+    "component": "W25Q128JVS",
+    "purpose": "16 MB SPI flash"
+   },
+   {
+    "subsystem": "PSRAM",
+    "component": "ESP-PSRAM64H",
+    "purpose": "8 MB PSRAM"
+   },
+   {
+    "subsystem": "Crystal",
+    "component": "ASE-12 MHz",
+    "purpose": "RP2350A clock source"
+   },
+   {
+    "subsystem": "Power",
+    "component": "AMS1117-3.3",
+    "purpose": "LDO that drops the 5V USB-C rail to 3.3V"
+   },
+   {
+    "subsystem": "Video",
+    "component": "HDMI Type A, VGA DE-15",
+    "purpose": "Two video outs"
+   },
+   {
+    "subsystem": "Audio out",
+    "component": "PJ-320D 3.5mm",
+    "purpose": "Line-level via TDA1387T I2S DAC"
+   },
+   {
+    "subsystem": "Audio",
+    "component": "LM358",
+    "purpose": "Op-amp buffer (no on-board speaker amp)"
+   },
+   {
+    "subsystem": "Tape in",
+    "component": "PJ-320D + CD4069UBM",
+    "purpose": "Cassette load; CD4069UBM conditions the tape signal"
+   },
+   {
+    "subsystem": "Storage",
+    "component": "MicroSD slot",
+    "purpose": "ROMs, WADs, disk images"
+   },
+   {
+    "subsystem": "Keyboard / mouse",
+    "component": "PS/2 (DC3RX19JA2 mini-DIN)",
+    "purpose": "Hardware PS/2"
+   },
+   {
+    "subsystem": "USB host",
+    "component": "USB4215 stacked + MW7211A hub + TS3USB221 multiplexer",
+    "purpose": "Stacked USB Type-A host. The hub fans out the RP2350's single USB host port; the multiplexer lets the same port swap between RP2350-driven host mode and a flashing path."
+   },
+   {
+    "subsystem": "USB power input",
+    "component": "USB Type-C",
+    "purpose": "The board takes 5V over USB-C. There is no DC barrel jack on this board."
+   },
+   {
+    "subsystem": "Gamepad",
+    "component": "1 x DB9 (104031-0811)",
+    "purpose": "Famicom-style controller"
+   },
+   {
+    "subsystem": "Network",
+    "component": "ESP-01S socket",
+    "purpose": "Optional WiFi via frank-netcard"
+   },
+   {
+    "subsystem": "Level shifting",
+    "component": "TXS0104ERGYR",
+    "purpose": "3.3V 5V (5V signals: PS/2, gamepad)"
+   },
+   {
+    "subsystem": "ESD",
+    "component": "USBLC6-2SC6",
+    "purpose": "USB protection"
+   },
+   {
+    "subsystem": "Buttons",
+    "component": "4 x RP Reset, 1 x ESP Reset",
+    "purpose": "Multi-purpose reset buttons"
+   },
+   {
+    "subsystem": "Switches",
+    "component": "2 x SK12D07VG3NS",
+    "purpose": "Power + configuration (TDA PWM audio source, tape-in enable, mouse-port pull-ups, mono mix)"
+   }
+  ],
+  "first_boot": [
+   "Plug a USB-C cable into the power port to feed 5V.",
+   "Connect a display to either the HDMI or VGA output. The firmware selects which output is active.",
+   "Connect a PS/2 keyboard or a USB keyboard (use the stacked USB Type-A host port for USB).",
+   "Insert a FAT32 SD card with ROMs / disk images. The card stores content the firmware reads at runtime - it does not flash the RP2350A.",
+   "Slide the power switch on."
+  ],
+  "first_boot_text": "",
+  "firmware_compat": "",
+  "cannot": ""
+ },
+ {
+  "id": "frank_core2u",
+  "name": "FRANK Core 2U",
+  "aliases": [
+   "core 2u",
+   "frank core2u"
+  ],
+  "tagline": "Smallest dual-die board",
+  "description": "The most compact usable board with two RP2350 dies, stripped back to video, sound, storage and USB. It is the production form of Core 2 Proto: the same two dies, the same ESP-PSRAM64H memory and the same discrete TDA1387T audio chain, with 12 mm of extra width spent entirely on host connectivity - an MW7211A hub, two USB Type-A ports, a TS3USB221 multiplexer, a tape input and a power switch. Power is a plain AMS1117 LDO. No WiFi and no real-time clock.",
+  "intro": [
+   "FRANK Core 2U is the smallest dual-RP2350 board. It keeps the two-die architecture - an RP2350B master and an RP2350A slave, each with 16 MB flash and 8 MB PSRAM - in a 67 x 55 mm outline, and strips the board back to video, sound, storage and USB.",
+   "It is the production form of Core 2 Proto, which carries the same two dies, the same ESP-PSRAM64H memory, the same ASE oscillators and the same TDA1387T audio chain on a square 55 x 55 mm outline. Core 2U adds 12 mm of width and spends all of it on host connectivity: the MW7211A hub, two USB Type-A ports, the TS3USB221 multiplexer, a tape input and a power switch. Compared with FRANK Next this is a different and simpler subsystem generation - a plain AMS1117-3.3 rather than a switching buck, and a discrete DAC rather than a codec. There is no WiFi and no real-time clock on this board."
+  ],
+  "pcb": "67.0 x 55.0 mm",
+  "compute": "RP2350B + RP2350A, both on-board",
+  "best_for": "Dual-RP2350 compute in the smallest outline, when WiFi and a clock are not needed.",
+  "features": [
+   "RP2350B QFN-80 master + RP2350A QFN-60 slave",
+   "2 x W25Q128 (16 MB) flash + 2 x ESP-PSRAM64H (8 MB) PSRAM",
+   "ASE-12 MHz oscillators, one per die",
+   "Two USB Type-A host ports behind an MW7211A hub",
+   "TDA1387T DAC with LM358 buffer",
+   "Tape input via CD4069UBM",
+   "No WiFi, no real-time clock",
+   "Two USB-C, AMS1117-3.3 LDO, WS2812B status LED"
+  ],
+  "video": [
+   "HDMI"
+  ],
+  "psram": true,
+  "wifi": false,
+  "gamepad": false,
+  "ps2": false,
+  "category": "dual",
+  "parts": [
+   {
+    "subsystem": "Compute (master)",
+    "component": "RP2350B QFN-80",
+    "purpose": "Main emulation core"
+   },
+   {
+    "subsystem": "Compute (slave)",
+    "component": "RP2350A QFN-60",
+    "purpose": "USB host, audio and housekeeping"
+   },
+   {
+    "subsystem": "Flash",
+    "component": "W25Q128 x 2",
+    "purpose": "16 MB per die"
+   },
+   {
+    "subsystem": "PSRAM",
+    "component": "ESP-PSRAM64H x 2 (SO-8)",
+    "purpose": "8 MB per die"
+   },
+   {
+    "subsystem": "Clock source",
+    "component": "ASE-12 MHz oscillators",
+    "purpose": "One per die"
+   },
+   {
+    "subsystem": "Video",
+    "component": "HDMI Type A",
+    "purpose": "HDMI out (HDMI only)"
+   },
+   {
+    "subsystem": "USB host",
+    "component": "2 x USB Type-A behind MW7211A hub",
+    "purpose": "Keyboards, mice, gamepads"
+   },
+   {
+    "subsystem": "USB routing",
+    "component": "TS3USB221",
+    "purpose": "Host / device multiplexing"
+   },
+   {
+    "subsystem": "USB protection",
+    "component": "USBLC6 x 2",
+    "purpose": "ESD"
+   },
+   {
+    "subsystem": "USB (native)",
+    "component": "USB Type-C x 2",
+    "purpose": "Native USB for each die"
+   },
+   {
+    "subsystem": "Audio out",
+    "component": "TDA1387T + LM358 + 3.5 mm jack",
+    "purpose": "Discrete I2S DAC and buffer"
+   },
+   {
+    "subsystem": "Tape in",
+    "component": "3.5 mm jack + CD4069UBM",
+    "purpose": "Cassette / audio input"
+   },
+   {
+    "subsystem": "Storage",
+    "component": "MicroSD slot",
+    "purpose": "ROMs, WADs, disk images"
+   },
+   {
+    "subsystem": "Power",
+    "component": "USB-C, AMS1117-3.3 (SOT-89), SS34",
+    "purpose": "5 V in, 3.3 V LDO rail"
+   },
+   {
+    "subsystem": "Indicator",
+    "component": "WS2812B-2020",
+    "purpose": "Addressable status LED"
+   },
+   {
+    "subsystem": "Switches",
+    "component": "SS12D00 slide, KMR2 side tactiles",
+    "purpose": "Power, boot, reset"
+   },
+   {
+    "subsystem": "Mounting",
+    "component": "4 x O2.5 mm plated",
+    "purpose": "Plated and stitched"
+   }
+  ],
+  "first_boot": [
+   "Hold BOOT on the master, connect its USB-C, release, and copy a .uf2 to the drive that appears (or use picotool load).",
+   "Flash the slave the same way through its own USB-C.",
+   "Connect an HDMI display.",
+   "Plug a USB keyboard into either Type-A port.",
+   "Insert a MicroSD card with ROMs or disk images."
+  ],
+  "first_boot_text": "",
+  "firmware_compat": "Core 2U has 16 MB flash and 8 MB PSRAM per die, so PSRAM-requiring firmware runs. Compared with FRANK Next, firmware must not expect WiFi or a real-time clock - neither is fitted - and audio is a discrete TDA1387T I2S DAC rather than a TLV320DAC3100 codec, so the audio driver differs. Video is HDMI only; input is USB only.",
+  "cannot": ""
+ },
+ {
+  "id": "frank_core2_proto",
+  "name": "FRANK Core 2 Proto",
+  "aliases": [
+   "core 2 proto",
+   "frank core2 proto"
+  ],
+  "tagline": "The dual-die topology at its smallest",
+  "description": "The bring-up board for the subsystem generation that shipped as Core 2U. A square 55 mm board carrying an RP2350B master and an RP2350A slave, each with its own flash, PSRAM, oscillator and USB-C, plus HDMI, a discrete TDA1387T audio chain and a MicroSD slot. Core 2U is this board with 12 mm added for a USB hub, two Type-A ports, a tape input and a power switch. Published as a prototype, not as the board to build for everyday use.",
+  "intro": [
+   "FRANK Core 2 Proto is the bring-up board for the dual-RP2350 subsystem generation that later shipped as Core 2U. It is a square 55 x 55 mm, four-layer board carrying an RP2350B master and an RP2350A slave, each with its own 16 MB flash, 8 MB PSRAM, 12 MHz oscillator and USB-C - and nothing else beyond video, sound and storage.",
+   "Read it as Core 2U with the right-hand 12 mm removed. Core 2U adds the MW7211A hub, two USB Type-A host ports, the TS3USB221 host multiplexer, the CD4069 tape input and a slide switch; everything else - the two dies, the ESP-PSRAM64H memory, the ASE oscillators, the TDA1387T and LM358 audio chain, the AMS1117-3.3 rail - is the same design. There is no USB host, no WiFi, no real-time clock and no power switch on this board: it powers up as soon as USB-C is connected."
+  ],
+  "pcb": "55.00 x 55.00 mm",
+  "compute": "RP2350B + RP2350A, both on-board",
+  "best_for": "Studying or bringing up the dual-RP2350 topology with nothing else in the way.",
+  "features": [
+   "RP2350B QFN-80 master + RP2350A QFN-60 slave",
+   "2 x W25Q128JVPIQ (16 MB) flash + 2 x ESP-PSRAM64H (8 MB) PSRAM",
+   "Two ASE-12 MHz oscillators, one per die",
+   "HDMI out with R_Pack04 series termination",
+   "TDA1387T + LM358 discrete I2S DAC to a PJ-320D jack",
+   "MicroSD slot, four KMR221G side tactiles (boot and reset per die)",
+   "Two USB Type-C, one per die; AMS1117-3.3 LDO",
+   "No USB host, no WiFi, no RTC, no power switch"
+  ],
+  "video": [
+   "HDMI"
+  ],
+  "psram": true,
+  "wifi": false,
+  "gamepad": false,
+  "ps2": false,
+  "category": "dual",
+  "parts": [
+   {
+    "subsystem": "Compute (master)",
+    "component": "RP2350B QFN-80",
+    "purpose": "Main emulation core"
+   },
+   {
+    "subsystem": "Compute (slave)",
+    "component": "RP2350A QFN-60",
+    "purpose": "Audio and housekeeping"
+   },
+   {
+    "subsystem": "Flash",
+    "component": "W25Q128JVPIQ x 2",
+    "purpose": "16 MB per die"
+   },
+   {
+    "subsystem": "PSRAM",
+    "component": "ESP-PSRAM64H x 2 (SO-8)",
+    "purpose": "8 MB per die"
+   },
+   {
+    "subsystem": "Clock source",
+    "component": "ASE-12 MHz oscillators x 2",
+    "purpose": "One per die"
+   },
+   {
+    "subsystem": "Video",
+    "component": "DC3RX19JA2 HDMI Type A + 2 x R_Pack04 270 R",
+    "purpose": "HDMI out with series termination"
+   },
+   {
+    "subsystem": "Audio out",
+    "component": "TDA1387T + LM358 + PJ-320D 3.5 mm jack",
+    "purpose": "Discrete I2S DAC and buffer"
+   },
+   {
+    "subsystem": "Storage",
+    "component": "104031-0811 MicroSD slot",
+    "purpose": "ROMs, WADs, disk images"
+   },
+   {
+    "subsystem": "USB",
+    "component": "USB4215-03-A Type-C x 2",
+    "purpose": "Native USB, one per die"
+   },
+   {
+    "subsystem": "USB protection",
+    "component": "USBLC6-2SC6 x 2",
+    "purpose": "ESD"
+   },
+   {
+    "subsystem": "Power",
+    "component": "AMS1117-3.3, SS34, 1N5819WS x 2",
+    "purpose": "5 V in, 3.3 V LDO rail"
+   },
+   {
+    "subsystem": "Indicators",
+    "component": "WS2812B-2020 + green and blue 0603 LEDs",
+    "purpose": "Addressable status plus two discretes"
+   },
+   {
+    "subsystem": "Buttons",
+    "component": "4 x KMR221G side tactile",
+    "purpose": "Boot and reset, one pair per die"
+   },
+   {
+    "subsystem": "Mounting",
+    "component": "4 x O2.5 mm plated",
+    "purpose": "Plated and stitched"
+   }
+  ],
+  "first_boot": [
+   "Hold BOOT on the master (S1), connect its USB-C, release, and copy a .uf2 to the drive that appears (or use picotool load).",
+   "Flash the slave the same way through its own USB-C, using S3 for BOOT.",
+   "Connect an HDMI display.",
+   "Insert a MicroSD card with ROMs or disk images."
+  ],
+  "first_boot_text": "",
+  "firmware_compat": "Core 2 Proto has 16 MB flash and 8 MB PSRAM per die, so PSRAM-requiring firmware runs, and the audio path is the same discrete TDA1387T I2S DAC that Core 2U uses. What firmware must not expect is USB host, WiFi or a real-time clock - none of the three is fitted. Video is HDMI only.",
+  "cannot": ""
+ },
+ {
+  "id": "microfrank",
+  "name": "MicroFRANK",
+  "aliases": [
+   "micro frank"
+  ],
+  "tagline": "RP2350A on-board",
+  "description": "The smallest board. HDMI only, no hardware PS/2 or DB9 gamepad. Keyboards, mice and gamepads connect over the stacked USB host.",
+  "intro": [
+   "MicroFRANK is the smallest board in the family. It is a smaller version of FRANK with the RP2350A, flash, PSRAM and the stacked USB host on the PCB itself. There is no VGA, no hardware PS/2, no DB9 gamepad and no ESP-01S socket; keyboards, mice and gamepads connect over USB. Power comes in over USB-C.",
+   "If you want VGA, composite, the DB9 ports, or WiFi, build FRANK or MiniFRANK. Pick MicroFRANK when the size matters and HDMI plus USB is enough."
+  ],
+  "pcb": "32 x 74 mm",
+  "compute": "RP2350A QFN, on-board",
+  "best_for": "Smallest board. HDMI only. Keyboards, mice and gamepads connect over the stacked USB host.",
+  "features": [
+   "RP2350A QFN-60 soldered directly to PCB",
+   "W25Q128 (16 MB) flash + ESP-PSRAM64 (8 MB) on-board",
+   "HDMI output (HDMI only - no VGA, no composite)",
+   "Stacked USB Type-A host with hub + multiplexer",
+   "USBLC6 ESD protection",
+   "TDA1387 DAC + LM358 op-amp",
+   "MicroSD slot",
+   "USB-C power, ME6211 LDO",
+   "No PS/2, no DB9 gamepad, no WiFi, no tape input"
+  ],
+  "video": [
+   "HDMI"
+  ],
+  "psram": true,
+  "wifi": false,
+  "gamepad": false,
+  "ps2": false,
+  "category": "micro",
+  "parts": [
+   {
+    "subsystem": "Compute",
+    "component": "RP2350A QFN-60",
+    "purpose": "Soldered directly to the PCB."
+   },
+   {
+    "subsystem": "Flash",
+    "component": "W25Q128JVS",
+    "purpose": "16 MB SPI flash"
+   },
+   {
+    "subsystem": "PSRAM",
+    "component": "ESP-PSRAM64H",
+    "purpose": "8 MB PSRAM (SOIC-8)"
+   },
+   {
+    "subsystem": "Crystal",
+    "component": "ASE-12 MHz",
+    "purpose": "RP2350A clock"
+   },
+   {
+    "subsystem": "Power",
+    "component": "ME6211C33M5",
+    "purpose": "LDO from USB to 3.3V"
+   },
+   {
+    "subsystem": "Video",
+    "component": "HDMI Type A",
+    "purpose": "Single video output (HDMI only)"
+   },
+   {
+    "subsystem": "Audio",
+    "component": "TDA1387T I2S DAC + LM358 op-amp + PJ-320D 3.5mm",
+    "purpose": "Line-level audio"
+   },
+   {
+    "subsystem": "Storage",
+    "component": "MicroSD slot (Molex 0475710001)",
+    "purpose": "ROMs, WADs, disk images"
+   },
+   {
+    "subsystem": "USB host",
+    "component": "USB4215 stacked + MW7211A hub + TS3USB221 multiplexer + USBLC6-2SC6 ESD",
+    "purpose": "Stacked USB Type-A host. The hub fans out the RP2350's single USB host port; the multiplexer lets the same port swap between RP2350-driven host mode and a flashing path."
+   },
+   {
+    "subsystem": "USB power input",
+    "component": "USB Type-C",
+    "purpose": "The board takes 5V over USB-C."
+   },
+   {
+    "subsystem": "Buttons",
+    "component": "1 x tactile (RP Boot)",
+    "purpose": "For entering BOOTSEL"
+   },
+   {
+    "subsystem": "Switches",
+    "component": "SK12D07VG3NS, MSK12C02",
+    "purpose": "Power and configuration (TDA PWM audio source, mono mix)"
+   }
+  ],
+  "first_boot": [
+   "Plug USB-C into the power port to feed 5V.",
+   "Connect a display to the HDMI output (the only video output on this board).",
+   "Plug a USB keyboard into the stacked USB Type-A host port. There is no PS/2 on this board, so the keyboard has to be USB.",
+   "Insert a FAT32 SD card with ROMs / disk images. The card stores content the firmware reads at runtime - it does not flash the RP2350A.",
+   "Power on with the power switch."
+  ],
+  "first_boot_text": "",
+  "firmware_compat": "",
+  "cannot": "Things to know before ordering this board:"
+ },
+ {
+  "id": "zerofrank",
+  "name": "ZeroFRANK",
+  "aliases": [
+   "zero frank"
+  ],
+  "tagline": "RP2350A, HDMI only",
+  "description": "The minimalist FRANK: an RP2350A soldered to a tiny board with HDMI out, two USB-C ports (native + PIO-USB host) and a MicroSD slot. On-board W25Q128 (16 MB) flash, 8 MB PSRAM and I2S audio via a TDA1387 DAC - PSRAM firmware runs without extra modules. No VGA, PS/2, gamepad ports or WiFi - input goes over USB.",
+  "intro": [
+   "ZeroFRANK is the minimalist FRANK: an RP2350A soldered to a tiny board with HDMI out, two USB-C ports and a MicroSD slot. Despite its size it carries on-board W25Q128 (16 MB) flash and 8 MB PSRAM, plus I2S audio through a TDA1387 DAC - so PSRAM-requiring firmware runs without any extra modules. No VGA, no PS/2, no gamepad ports, no WiFi - keyboards, mice and gamepads all connect over USB. It is the smallest way to get a full FRANK-class RP2350A with PSRAM running HDMI video.",
+   "One USB-C carries the RP2350's native USB; the second is a PIO-USB host port for input devices. Audio comes out of the on-board TDA1387 I2S DAC to a 3.5 mm jack. A 3-pin JST-SH SWD port plus BOOT and RESET buttons round it out."
+  ],
+  "pcb": "65 x 25 mm",
+  "compute": "RP2350A QFN-60, on-board",
+  "best_for": "Smallest way to run a full FRANK-class RP2350A with PSRAM over HDMI. Input over USB.",
+  "features": [
+   "RP2350A QFN-60 soldered directly to PCB",
+   "W25Q128JVS (16 MB) flash + 8 MB PSRAM on-board",
+   "HDMI output (HDMI only - no VGA, no composite)",
+   "USB Type-C native + USB Type-C PIO-USB host",
+   "USBLC6 ESD protection",
+   "TDA1387 I2S DAC + 3.5 mm audio out",
+   "MicroSD slot",
+   "3-pin JST-SH SWD debug, BOOT + RESET buttons",
+   "USB-C power, AMS1117 LDO",
+   "No WiFi, no PS/2, no DB9 gamepad"
+  ],
+  "video": [
+   "HDMI"
+  ],
+  "psram": true,
+  "wifi": false,
+  "gamepad": false,
+  "ps2": false,
+  "category": "micro",
+  "parts": [
+   {
+    "subsystem": "Compute",
+    "component": "RP2350A QFN-60",
+    "purpose": "Soldered directly to the PCB"
+   },
+   {
+    "subsystem": "Flash",
+    "component": "W25Q128JVS",
+    "purpose": "16 MB SPI flash"
+   },
+   {
+    "subsystem": "PSRAM",
+    "component": "ESP-PSRAM",
+    "purpose": "8 MB PSRAM"
+   },
+   {
+    "subsystem": "Video",
+    "component": "HDMI Type A",
+    "purpose": "HDMI out (HDMI only - no VGA, no composite)"
+   },
+   {
+    "subsystem": "USB (native)",
+    "component": "USB Type-C",
+    "purpose": "RP2350 native USB"
+   },
+   {
+    "subsystem": "USB host",
+    "component": "USB Type-C (PIO-USB)",
+    "purpose": "Keyboards, mice and gamepads over USB"
+   },
+   {
+    "subsystem": "Audio out",
+    "component": "TDA1387T + 3.5 mm jack",
+    "purpose": "I2S line-level audio"
+   },
+   {
+    "subsystem": "Storage",
+    "component": "MicroSD slot",
+    "purpose": "ROMs, WADs, disk images"
+   },
+   {
+    "subsystem": "Debug",
+    "component": "3-pin JST-SH SWD",
+    "purpose": "Serial-wire debug"
+   },
+   {
+    "subsystem": "Buttons",
+    "component": "BOOT, RESET",
+    "purpose": "Bootsel + reset"
+   },
+   {
+    "subsystem": "Headers",
+    "component": "UART",
+    "purpose": "Debug serial"
+   }
+  ],
+  "first_boot": [
+   "Hold BOOT, connect the native USB-C, release, and copy a .uf2 to the drive that appears (or use picotool load).",
+   "Connect an HDMI display.",
+   "Plug a USB keyboard / mouse / gamepad into the PIO-USB host port.",
+   "Insert a MicroSD card with ROMs or disk images."
+  ],
+  "first_boot_text": "",
+  "firmware_compat": "ZeroFRANK has 16 MB flash and 8 MB PSRAM on-board, so PSRAM-requiring firmware (frank-os, frank-386, frank-snes, frank-genesis, frank-quest, the id Tech 1 ports and so on) runs without any extra modules. The only constraints are I/O: HDMI-only video and USB-only input (no VGA, PS/2, DB9 gamepad or WiFi).",
+  "cannot": ""
+ },
+ {
+  "id": "nyx",
+  "name": "Nyx",
+  "aliases": [
+   "the nyx module",
+   "nyx module"
+  ],
+  "tagline": "RP2350B Pico 2 clone",
+  "description": "Open-source Raspberry Pi Pico 2 clone based on the RP2350B (80-pin QFN). Pin-compatible with the Pico 2 form factor, includes 16 MB flash and 8 MB PSRAM on-board. Drop-in replacement for FRANK socket - all PSRAM-requiring firmware works out of the box.",
+  "intro": [
+   "Nyx is an open-source Raspberry Pi Pico 2 clone based on the RP2350B (80-pin QFN). It is pin-compatible with the Pico 2 form factor and includes 16 MB flash and 8 MB PSRAM on-board, so every FRANK firmware - including those that require PSRAM - works out of the box when you plug Nyx into the FRANK socket.",
+   "Think of it as a DIY equivalent of the Pimoroni Pico Plus 2: same RP2350B chip, same PSRAM, same dedicated USB D+/D- lines, same SWD debug connector - but fully open source and without the battery management circuitry."
+  ],
+  "pcb": "51 x 21 mm",
+  "compute": "RP2350B QFN-80, on-board",
+  "best_for": "Drop-in Pico 2 replacement with PSRAM. Plug into FRANK socket for full PSRAM support without extra modules.",
+  "features": [
+   "RP2350B QFN-80 (full 80-pin variant with extra GPIO)",
+   "W25Q128JVS 16 MB SPI flash",
+   "ESP-PSRAM64H 8 MB PSRAM (GPIO47)",
+   "USB Type-C with dedicated D+/D- lines",
+   "USBLC6-2SC6 ESD protection",
+   "ME6211C33M5 LDO (5 V -> 3.3 V)",
+   "3-pin JST-SH SWD debug port",
+   "Boot + Reset buttons",
+   "Power + user LEDs (0402)",
+   "2 x 20-pin headers (2.54 mm) - standard Pico 2 pinout",
+   "0402 passives - microscope or magnifier recommended"
+  ],
+  "video": [],
+  "psram": true,
+  "wifi": false,
+  "gamepad": false,
+  "ps2": false,
+  "category": "module",
+  "parts": [
+   {
+    "subsystem": "Compute",
+    "component": "RP2350B QFN-80",
+    "purpose": "The full 80-pin variant with extra GPIO (including GPIO47 for PSRAM)"
+   },
+   {
+    "subsystem": "Flash",
+    "component": "W25Q128JVS",
+    "purpose": "16 MB SPI flash"
+   },
+   {
+    "subsystem": "PSRAM",
+    "component": "ESP-PSRAM64H (on GPIO47)",
+    "purpose": "8 MB PSRAM"
+   },
+   {
+    "subsystem": "Crystal",
+    "component": "ASE-12 MHz",
+    "purpose": "RP2350B clock source"
+   },
+   {
+    "subsystem": "Power",
+    "component": "ME6211C33M5",
+    "purpose": "LDO that drops 5 V USB to 3.3 V"
+   },
+   {
+    "subsystem": "USB",
+    "component": "USB Type-C with dedicated D+/D-",
+    "purpose": "Native USB (not routed through GPIO)"
+   },
+   {
+    "subsystem": "ESD",
+    "component": "USBLC6-2SC6",
+    "purpose": "USB protection"
+   },
+   {
+    "subsystem": "Debug",
+    "component": "3-pin JST-SH (1 mm pitch)",
+    "purpose": "SWD debug port (same as Pimoroni Pico Plus 2)"
+   },
+   {
+    "subsystem": "Buttons",
+    "component": "Boot + RP Reset",
+    "purpose": "BOOTSEL entry and reset"
+   },
+   {
+    "subsystem": "LEDs",
+    "component": "2 x 0402",
+    "purpose": "Power indicator and user LED"
+   },
+   {
+    "subsystem": "Expansion",
+    "component": "2 x 20-pin headers (2.54 mm)",
+    "purpose": "Standard Pico 2 pinout"
+   }
+  ],
+  "first_boot": [
+   "Plug a USB-C cable into the Nyx board.",
+   "Hold the BOOT button while plugging in (or hold BOOT and press Reset).",
+   "The RP2350B should enumerate as RPI-RP2 mass storage.",
+   "Drag-and-drop a .uf2 file to flash firmware.",
+   "Plug Nyx into the Pico socket on FRANK.",
+   "Connect display, keyboard, SD card and power as described in the FRANK guide.",
+   "All firmware that requires PSRAM will work without any additional modules."
+  ],
+  "first_boot_text": "",
+  "firmware_compat": "",
+  "cannot": ""
+ },
+ {
+  "id": "turbosound",
+  "name": "TurboSound",
+  "aliases": [
+   "turbo sound",
+   "the turbosound module"
+  ],
+  "tagline": "Dual-AY sound module",
+  "description": "Sound-expansion module for FRANK: two YM2149 (AY-3-8910-compatible) PSG chips in DIP-40 sockets, giving the classic ZX Spectrum 128 dual-AY \"TurboSound\" setup - six square-wave channels plus noise. Currently supported only by MiniFRANK, via its expansion header.",
+  "intro": [
+   "TurboSound is a sound-expansion module for FRANK: two YM2149 (AY-3-8910-compatible) PSG chips on a single small board, giving you the classic ZX Spectrum 128 \"TurboSound\" dual-AY setup with six square-wave channels plus noise. The chips sit in DIP-40 sockets so you can fit genuine vintage or NOS parts."
+  ],
+  "pcb": "42 x 79.5 mm",
+  "compute": "2 x YM2149 / AY-3-8910 (DIP-40, socketed)",
+  "best_for": "Add dual-AY TurboSound to MiniFRANK for ZX Spectrum 128 audio.",
+  "features": [
+   "2 x YM2149 / AY-3-8910 in DIP-40 sockets",
+   "HC49-S crystal + 74HCT74 clock divider",
+   "2x5 IDC expansion header to the host board",
+   "Status LEDs",
+   "Currently supported only by MiniFRANK"
+  ],
+  "video": [],
+  "psram": false,
+  "wifi": false,
+  "gamepad": false,
+  "ps2": false,
+  "category": "accessory",
+  "parts": [
+   {
+    "subsystem": "Sound chips",
+    "component": "2 x YM2149 / AY-3-8910 (DIP-40 sockets)",
+    "purpose": "Dual-AY TurboSound PSG"
+   },
+   {
+    "subsystem": "Clock",
+    "component": "HC49-S crystal + 74HCT74",
+    "purpose": "Master clock and divider for both chips"
+   },
+   {
+    "subsystem": "Interface",
+    "component": "2x5 IDC header (2.54 mm)",
+    "purpose": "Connection to the host (MiniFRANK)"
+   },
+   {
+    "subsystem": "Buffering",
+    "component": "2 x SOP-16",
+    "purpose": "Bus/level buffering"
+   },
+   {
+    "subsystem": "Indicators",
+    "component": "2 x LED (0805)",
+    "purpose": "Status / activity"
+   },
+   {
+    "subsystem": "Mechanical",
+    "component": "4 x 2.7 mm mounting holes",
+    "purpose": "Standoff mounting"
+   }
+  ],
+  "first_boot": [
+   "Build MiniFRANK and the TurboSound module.",
+   "Connect the module to MiniFRANK's expansion header with a 2x5 IDC ribbon cable.",
+   "Run firmware that supports dual-AY / TurboSound output (for example the ZX Spectrum 128 cores). The two PSGs are addressed as the primary and secondary AY."
+  ],
+  "first_boot_text": "",
+  "firmware_compat": "",
+  "cannot": ""
+ },
+ {
+  "id": "hecate",
+  "name": "Hecate",
+  "aliases": [
+   "the hecate board"
+  ],
+  "tagline": "USB-to-PS/2 bridge",
+  "description": "Standalone RP2040 USB-to-PS/2 bridge board. Presents modern USB keyboards and mice to vintage hosts as PS/2 devices. Native USB Type-C plus stacked USB Type-A / PIO-USB host ports, all combined onto one PS/2 mini-DIN output. Runs the Hecate firmware.",
+  "intro": [
+   "Hecate is a standalone USB-to-PS/2 bridge board built around the RP2040. It takes modern USB keyboards and mice and presents them to a vintage host as PS/2 devices, so you can use current peripherals with anything that only speaks PS/2. The board is the hardware companion to the Hecate firmware; the same firmware that runs on FRANK's on-board RP2040-Zero runs here on a dedicated PCB.",
+   "It exposes a native USB Type-C host, a stacked USB Type-A host and PIO-USB ports, so you can connect several devices (directly or through a hub) and have them all appear on a single PS/2 mini-DIN output."
+  ],
+  "pcb": "53 x 29 mm",
+  "compute": "RP2040, on-board",
+  "best_for": "Use USB keyboards and mice with any PS/2-only host.",
+  "features": [
+   "RP2040 USB host + PS/2 emulation",
+   "Native USB Type-C host",
+   "Stacked USB Type-A + PIO-USB host ports",
+   "PS/2 mini-DIN-6 output (keyboard + mouse)",
+   "3-pin JST-SH SWD debug, BOOT + RESET buttons",
+   "Runs the Hecate firmware (github.com/rh1tech/hecate)"
+  ],
+  "video": [],
+  "psram": false,
+  "wifi": false,
+  "gamepad": false,
+  "ps2": true,
+  "category": "accessory",
+  "parts": [
+   {
+    "subsystem": "Compute",
+    "component": "RP2040 QFN",
+    "purpose": "USB host + PS/2 emulation"
+   },
+   {
+    "subsystem": "USB host (native)",
+    "component": "USB Type-C",
+    "purpose": "Native RP2040 USB host"
+   },
+   {
+    "subsystem": "USB host (PIO)",
+    "component": "USB Type-A stacked + PIO-USB",
+    "purpose": "Extra USB host ports for keyboard / mouse / hub"
+   },
+   {
+    "subsystem": "PS/2 output",
+    "component": "mini-DIN-6",
+    "purpose": "Combined keyboard + mouse PS/2 output"
+   },
+   {
+    "subsystem": "Debug",
+    "component": "3-pin JST-SH SWD",
+    "purpose": "Serial-wire debug"
+   },
+   {
+    "subsystem": "Buttons",
+    "component": "BOOT, RESET",
+    "purpose": "Bootsel + reset"
+   },
+   {
+    "subsystem": "Indicators",
+    "component": "2 x LED",
+    "purpose": "Connection / activity"
+   }
+  ],
+  "first_boot": [
+   "Flash the Hecate firmware: hold BOOT, connect USB-C, release, and copy hecate.uf2 to the drive that appears.",
+   "Connect your USB keyboard and/or mouse to a USB host port (Type-C, the stacked Type-A, or through a hub).",
+   "Wire the PS/2 mini-DIN to the vintage host. Once a device is connected, the status LED lights; it blinks on activity."
+  ],
+  "first_boot_text": "",
+  "firmware_compat": "",
+  "cannot": ""
+ }
+]

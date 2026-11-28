@@ -1,0 +1,1312 @@
+{
+ "commands": [
+  {
+   "cmd": "ls / dir",
+   "desc": "List directory contents. Use Ctrl+C to interrupt."
+  },
+  {
+   "cmd": "cd",
+   "desc": "Change current directory"
+  },
+  {
+   "cmd": "cat / type",
+   "desc": "Display file contents (-p to paginate). Ctrl+C to interrupt."
+  },
+  {
+   "cmd": "cp",
+   "desc": "Copy a file"
+  },
+  {
+   "cmd": "mv",
+   "desc": "Move/rename a file or directory"
+  },
+  {
+   "cmd": "rm / del",
+   "desc": "Remove a file or empty directory"
+  },
+  {
+   "cmd": "rmdir",
+   "desc": "Remove directory (recursive)"
+  },
+  {
+   "cmd": "mkdir",
+   "desc": "Create a directory"
+  },
+  {
+   "cmd": "hex",
+   "desc": "Hexdump of a file or RAM address (-p to paginate)"
+  },
+  {
+   "cmd": "cc",
+   "desc": "Compile and run a C source file"
+  },
+  {
+   "cmd": "vi",
+   "desc": "Edit files with vi"
+  },
+  {
+   "cmd": "tar",
+   "desc": "Manage tar archives"
+  },
+  {
+   "cmd": "clear / cls",
+   "desc": "Clear the terminal screen"
+  },
+  {
+   "cmd": "version",
+   "desc": "Display shell version"
+  },
+  {
+   "cmd": "news",
+   "desc": "What's new in this release"
+  }
+ ],
+ "mos2": [
+  {
+   "cmd": "mc",
+   "desc": "Murmulator Commander - dual-panel file manager. Ctrl+O to show console, Ctrl+Enter for fast path typing."
+  },
+  {
+   "cmd": "mcview",
+   "desc": "Murmulator Commander file viewer"
+  },
+  {
+   "cmd": "mcedit",
+   "desc": "Murmulator Commander text editor"
+  },
+  {
+   "cmd": "less",
+   "desc": "Paginated output for piped commands (e.g. ls | less). Ctrl+C to exit."
+  },
+  {
+   "cmd": "tail",
+   "desc": "Show last N lines of a file (tail -n 20 file). Default: 10 lines."
+  },
+  {
+   "cmd": "elfinfo",
+   "desc": "Display .elf file information"
+  },
+  {
+   "cmd": "psram",
+   "desc": "Show PSRAM information and status"
+  },
+  {
+   "cmd": "swap",
+   "desc": "Show swap memory information"
+  },
+  {
+   "cmd": "sram",
+   "desc": "Reference speed benchmark of SRAM"
+  },
+  {
+   "cmd": "cpu",
+   "desc": "Show current CPU frequency and dividers. cpu 378 to change frequency (MHz)."
+  },
+  {
+   "cmd": "mem",
+   "desc": "Show current memory state"
+  },
+  {
+   "cmd": "set",
+   "desc": "Show or set environment variables"
+  },
+  {
+   "cmd": "mode",
+   "desc": "Set video mode (0-8). Modes vary by output: VGA supports 53x30 to 640x480x4-bit, HDMI supports 53x30 to 320x240x4-bit."
+  },
+  {
+   "cmd": "font",
+   "desc": "Show or set font size for graphics modes (font 6 8)"
+  },
+  {
+   "cmd": "usb",
+   "desc": "Mount SD card as USB drive (usb on / usb off)"
+  },
+  {
+   "cmd": "wav",
+   "desc": "Play .wav files (tested on 8 kHz 1-channel 16-bit). Ctrl+C to stop."
+  },
+  {
+   "cmd": "basic",
+   "desc": "Tiny BASIC interpreter (by Stefan Lenz)"
+  },
+  {
+   "cmd": "ps",
+   "desc": "List running processes (FreeRTOS tasks)"
+  },
+  {
+   "cmd": "kill",
+   "desc": "Send SIGKILL to a process by task number from ps"
+  },
+  {
+   "cmd": "dhrystone",
+   "desc": "Dhrystone performance benchmark"
+  },
+  {
+   "cmd": "whetstone",
+   "desc": "Whetstone (MIPS) double-precision benchmark"
+  },
+  {
+   "cmd": "linpack",
+   "desc": "LINPACK single-precision Kflops benchmark"
+  },
+  {
+   "cmd": "blimp",
+   "desc": "Simple sound test"
+  },
+  {
+   "cmd": "gmode",
+   "desc": "Simple graphics mode test"
+  }
+ ],
+ "shortcuts": [
+  {
+   "keys": "Win (alone)",
+   "desc": "Toggle Start menu",
+   "group": "System"
+  },
+  {
+   "keys": "Win+T",
+   "desc": "Open new terminal",
+   "group": "System"
+  },
+  {
+   "keys": "Win+E",
+   "desc": "Open file manager",
+   "group": "System"
+  },
+  {
+   "keys": "Win+R",
+   "desc": "Open Run dialog",
+   "group": "System"
+  },
+  {
+   "keys": "Alt+Tab",
+   "desc": "Cycle between windows",
+   "group": "System"
+  },
+  {
+   "keys": "Alt+Space",
+   "desc": "System menu (Restore, Move, Size, Minimize, Maximize, Close)",
+   "group": "System"
+  },
+  {
+   "keys": "Alt+F4",
+   "desc": "Close focused window",
+   "group": "System"
+  },
+  {
+   "keys": "Alt+Enter",
+   "desc": "Toggle fullscreen (terminal)",
+   "group": "System"
+  },
+  {
+   "keys": "Alt+Letter",
+   "desc": "Open menu (e.g. Alt+F for File)",
+   "group": "System"
+  }
+ ],
+ "variables": [
+  {
+   "name": "BASE",
+   "desc": "Base directory with command implementations"
+  },
+  {
+   "name": "SWAP",
+   "desc": "Swap memory settings"
+  },
+  {
+   "name": "COMSPEC",
+   "desc": "Path to command interpreter"
+  },
+  {
+   "name": "PATH",
+   "desc": "List of directories to search for applications"
+  },
+  {
+   "name": "GMODE",
+   "desc": "Initial graphics mode"
+  },
+  {
+   "name": "TEMP",
+   "desc": "Path for temporary files"
+  },
+  {
+   "name": "CD",
+   "desc": "Default path for cd command"
+  }
+ ],
+ "terms": [
+  {
+   "term": "17",
+   "desc": "xTaskGetTickCount (FreeRTOS)",
+   "page": "api",
+   "section": "sys_table Index"
+  },
+  {
+   "term": "404",
+   "desc": "wm_create_window",
+   "page": "api",
+   "section": "sys_table Index"
+  },
+  {
+   "term": "405",
+   "desc": "wm_destroy_window",
+   "page": "api",
+   "section": "sys_table Index"
+  },
+  {
+   "term": "406",
+   "desc": "wm_show_window",
+   "page": "api",
+   "section": "sys_table Index"
+  },
+  {
+   "term": "407",
+   "desc": "wm_set_focus",
+   "page": "api",
+   "section": "sys_table Index"
+  },
+  {
+   "term": "408",
+   "desc": "wm_get_window",
+   "page": "api",
+   "section": "sys_table Index"
+  },
+  {
+   "term": "409",
+   "desc": "wm_set_window_rect",
+   "page": "api",
+   "section": "sys_table Index"
+  },
+  {
+   "term": "410",
+   "desc": "wm_invalidate",
+   "page": "api",
+   "section": "sys_table Index"
+  },
+  {
+   "term": "411",
+   "desc": "wm_post_event",
+   "page": "api",
+   "section": "sys_table Index"
+  },
+  {
+   "term": "412",
+   "desc": "wm_get_client_rect",
+   "page": "api",
+   "section": "sys_table Index"
+  },
+  {
+   "term": "413",
+   "desc": "wd_begin",
+   "page": "api",
+   "section": "sys_table Index"
+  },
+  {
+   "term": "414",
+   "desc": "wd_end",
+   "page": "api",
+   "section": "sys_table Index"
+  },
+  {
+   "term": "415",
+   "desc": "wd_pixel",
+   "page": "api",
+   "section": "sys_table Index"
+  },
+  {
+   "term": "416",
+   "desc": "wd_hline",
+   "page": "api",
+   "section": "sys_table Index"
+  },
+  {
+   "term": "417",
+   "desc": "wd_vline",
+   "page": "api",
+   "section": "sys_table Index"
+  },
+  {
+   "term": "418",
+   "desc": "wd_fill_rect",
+   "page": "api",
+   "section": "sys_table Index"
+  },
+  {
+   "term": "419",
+   "desc": "wd_clear",
+   "page": "api",
+   "section": "sys_table Index"
+  },
+  {
+   "term": "420",
+   "desc": "wd_rect",
+   "page": "api",
+   "section": "sys_table Index"
+  },
+  {
+   "term": "421",
+   "desc": "wd_bevel_rect",
+   "page": "api",
+   "section": "sys_table Index"
+  },
+  {
+   "term": "422",
+   "desc": "wd_char_ui",
+   "page": "api",
+   "section": "sys_table Index"
+  },
+  {
+   "term": "423",
+   "desc": "wd_text_ui",
+   "page": "api",
+   "section": "sys_table Index"
+  },
+  {
+   "term": "424-427",
+   "desc": "Menus, Dialogs, Taskbar, Timers",
+   "page": "api",
+   "section": "sys_table Index"
+  },
+  {
+   "term": "430-431",
+   "desc": "Task notifications",
+   "page": "api",
+   "section": "sys_table Index"
+  },
+  {
+   "term": "438",
+   "desc": "printf (serial debug)",
+   "page": "api",
+   "section": "sys_table Index"
+  },
+  {
+   "term": "439-442",
+   "desc": "File dialog, button, framebuffer pointer",
+   "page": "api",
+   "section": "sys_table Index"
+  },
+  {
+   "term": "443-450",
+   "desc": "MP3 decoding (Helix) and PCM audio",
+   "page": "api",
+   "section": "sys_table Index"
+  },
+  {
+   "term": "451-454",
+   "desc": "Clipboard operations",
+   "page": "api",
+   "section": "sys_table Index"
+  },
+  {
+   "term": "455-474",
+   "desc": "Scrollbar and Textarea controls",
+   "page": "api",
+   "section": "sys_table Index"
+  },
+  {
+   "term": "475-481",
+   "desc": "File save dialog, Find/Replace",
+   "page": "api",
+   "section": "sys_table Index"
+  },
+  {
+   "term": "482",
+   "desc": "wm_mark_dirty",
+   "page": "api",
+   "section": "sys_table Index"
+  },
+  {
+   "term": "483",
+   "desc": "snd_open",
+   "page": "api",
+   "section": "sys_table Index"
+  },
+  {
+   "term": "484",
+   "desc": "snd_write",
+   "page": "api",
+   "section": "sys_table Index"
+  },
+  {
+   "term": "485",
+   "desc": "snd_close",
+   "page": "api",
+   "section": "sys_table Index"
+  },
+  {
+   "term": "486-490",
+   "desc": "MOD playback (HxCMod)",
+   "page": "api",
+   "section": "sys_table Index"
+  },
+  {
+   "term": "491-493",
+   "desc": "PSRAM allocator",
+   "page": "api",
+   "section": "sys_table Index"
+  },
+  {
+   "term": "494-505",
+   "desc": "File associations, desktop shortcuts, fullscreen, deferred launch",
+   "page": "api",
+   "section": "sys_table Index"
+  },
+  {
+   "term": "506-511",
+   "desc": "MIDI/OPL audio",
+   "page": "api",
+   "section": "sys_table Index"
+  },
+  {
+   "term": "512-514",
+   "desc": "32x32 icons, ICO parsing",
+   "page": "api",
+   "section": "sys_table Index"
+  },
+  {
+   "term": "515-521",
+   "desc": "Video mode switching and display state",
+   "page": "api",
+   "section": "sys_table Index"
+  },
+  {
+   "term": "522-528",
+   "desc": "Direct framebuffer, keyboard polling (fullscreen)",
+   "page": "api",
+   "section": "sys_table Index"
+  },
+  {
+   "term": "529-535",
+   "desc": "SRAM allocator, display_request_mode, volume control",
+   "page": "api",
+   "section": "sys_table Index"
+  },
+  {
+   "term": "WF_ALIVE",
+   "desc": "bit 0",
+   "page": "api",
+   "section": "Window Flags (WF_*)"
+  },
+  {
+   "term": "WF_VISIBLE",
+   "desc": "bit 1",
+   "page": "api",
+   "section": "Window Flags (WF_*)"
+  },
+  {
+   "term": "WF_FOCUSED",
+   "desc": "bit 2",
+   "page": "api",
+   "section": "Window Flags (WF_*)"
+  },
+  {
+   "term": "WF_CLOSABLE",
+   "desc": "bit 3",
+   "page": "api",
+   "section": "Window Flags (WF_*)"
+  },
+  {
+   "term": "WF_RESIZABLE",
+   "desc": "bit 4",
+   "page": "api",
+   "section": "Window Flags (WF_*)"
+  },
+  {
+   "term": "WF_MOVABLE",
+   "desc": "bit 5",
+   "page": "api",
+   "section": "Window Flags (WF_*)"
+  },
+  {
+   "term": "WF_BORDER",
+   "desc": "bit 6",
+   "page": "api",
+   "section": "Window Flags (WF_*)"
+  },
+  {
+   "term": "WF_DIRTY",
+   "desc": "bit 7",
+   "page": "api",
+   "section": "Window Flags (WF_*)"
+  },
+  {
+   "term": "WF_MENUBAR",
+   "desc": "bit 8",
+   "page": "api",
+   "section": "Window Flags (WF_*)"
+  },
+  {
+   "term": "WF_FRAME_DIRTY",
+   "desc": "bit 9",
+   "page": "api",
+   "section": "Window Flags (WF_*)"
+  },
+  {
+   "term": "WF_FULLSCREENABLE",
+   "desc": "bit 11",
+   "page": "api",
+   "section": "Window Flags (WF_*)"
+  },
+  {
+   "term": "WS_NORMAL",
+   "desc": "0",
+   "page": "api",
+   "section": "Window States"
+  },
+  {
+   "term": "WS_MINIMIZED",
+   "desc": "1",
+   "page": "api",
+   "section": "Window States"
+  },
+  {
+   "term": "WS_MAXIMIZED",
+   "desc": "2",
+   "page": "api",
+   "section": "Window States"
+  },
+  {
+   "term": "KMOD_SHIFT",
+   "desc": "bit 0",
+   "page": "api",
+   "section": "Keyboard Modifiers"
+  },
+  {
+   "term": "KMOD_CTRL",
+   "desc": "bit 1",
+   "page": "api",
+   "section": "Keyboard Modifiers"
+  },
+  {
+   "term": "KMOD_ALT",
+   "desc": "bit 2",
+   "page": "api",
+   "section": "Keyboard Modifiers"
+  },
+  {
+   "term": "DIALOG_ICON_NONE",
+   "desc": "No icon",
+   "page": "api",
+   "section": "Dialog Constants"
+  },
+  {
+   "term": "DIALOG_ICON_INFO",
+   "desc": "Info icon",
+   "page": "api",
+   "section": "Dialog Constants"
+  },
+  {
+   "term": "DIALOG_ICON_WARNING",
+   "desc": "Warning icon",
+   "page": "api",
+   "section": "Dialog Constants"
+  },
+  {
+   "term": "DIALOG_ICON_ERROR",
+   "desc": "Error icon",
+   "page": "api",
+   "section": "Dialog Constants"
+  },
+  {
+   "term": "DIALOG_BTN_OK",
+   "desc": "OK button",
+   "page": "api",
+   "section": "Dialog Constants"
+  },
+  {
+   "term": "DIALOG_BTN_CANCEL",
+   "desc": "Cancel button",
+   "page": "api",
+   "section": "Dialog Constants"
+  },
+  {
+   "term": "DIALOG_BTN_YES",
+   "desc": "Yes button",
+   "page": "api",
+   "section": "Dialog Constants"
+  },
+  {
+   "term": "DIALOG_BTN_NO",
+   "desc": "No button",
+   "page": "api",
+   "section": "Dialog Constants"
+  },
+  {
+   "term": "DIALOG_RESULT_OK",
+   "desc": "0xFF01",
+   "page": "api",
+   "section": "Dialog Constants"
+  },
+  {
+   "term": "DIALOG_RESULT_CANCEL",
+   "desc": "0xFF02",
+   "page": "api",
+   "section": "Dialog Constants"
+  },
+  {
+   "term": "DIALOG_RESULT_YES",
+   "desc": "0xFF03",
+   "page": "api",
+   "section": "Dialog Constants"
+  },
+  {
+   "term": "DIALOG_RESULT_NO",
+   "desc": "0xFF04",
+   "page": "api",
+   "section": "Dialog Constants"
+  },
+  {
+   "term": "DIALOG_RESULT_INPUT",
+   "desc": "0xFF10",
+   "page": "api",
+   "section": "Dialog Constants"
+  },
+  {
+   "term": "DIALOG_RESULT_FILE",
+   "desc": "0xFF20",
+   "page": "api",
+   "section": "Dialog Constants"
+  },
+  {
+   "term": "DIALOG_RESULT_FILE_SAVE",
+   "desc": "0xFF21",
+   "page": "api",
+   "section": "Dialog Constants"
+  },
+  {
+   "term": "DIALOG_RESULT_FIND_NEXT",
+   "desc": "0xFF31",
+   "page": "api",
+   "section": "Dialog Constants"
+  },
+  {
+   "term": "DIALOG_RESULT_REPLACE",
+   "desc": "0xFF32",
+   "page": "api",
+   "section": "Dialog Constants"
+  },
+  {
+   "term": "DIALOG_RESULT_REPLACE_ALL",
+   "desc": "0xFF33",
+   "page": "api",
+   "section": "Dialog Constants"
+  },
+  {
+   "term": "DISPLAY_WIDTH",
+   "desc": "640",
+   "page": "api",
+   "section": "Display Constants"
+  },
+  {
+   "term": "DISPLAY_HEIGHT",
+   "desc": "480",
+   "page": "api",
+   "section": "Display Constants"
+  },
+  {
+   "term": "TASKBAR_HEIGHT",
+   "desc": "28",
+   "page": "api",
+   "section": "Display Constants"
+  },
+  {
+   "term": "FONT_UI_WIDTH",
+   "desc": "6",
+   "page": "api",
+   "section": "Display Constants"
+  },
+  {
+   "term": "FONT_UI_HEIGHT",
+   "desc": "12",
+   "page": "api",
+   "section": "Display Constants"
+  },
+  {
+   "term": "SCROLLBAR_WIDTH",
+   "desc": "16",
+   "page": "api",
+   "section": "Display Constants"
+  },
+  {
+   "term": "THEME_TITLE_HEIGHT",
+   "desc": "20",
+   "page": "api",
+   "section": "Theme Constants"
+  },
+  {
+   "term": "THEME_MENU_HEIGHT",
+   "desc": "20",
+   "page": "api",
+   "section": "Theme Constants"
+  },
+  {
+   "term": "THEME_BORDER_WIDTH",
+   "desc": "4",
+   "page": "api",
+   "section": "Theme Constants"
+  },
+  {
+   "term": "THEME_BUTTON_FACE",
+   "desc": "COLOR_LIGHT_GRAY",
+   "page": "api",
+   "section": "Theme Constants"
+  },
+  {
+   "term": "COLOR_BLACK",
+   "desc": "0",
+   "page": "api",
+   "section": "Colors"
+  },
+  {
+   "term": "COLOR_BLUE",
+   "desc": "1",
+   "page": "api",
+   "section": "Colors"
+  },
+  {
+   "term": "COLOR_GREEN",
+   "desc": "2",
+   "page": "api",
+   "section": "Colors"
+  },
+  {
+   "term": "COLOR_CYAN",
+   "desc": "3",
+   "page": "api",
+   "section": "Colors"
+  },
+  {
+   "term": "COLOR_RED",
+   "desc": "4",
+   "page": "api",
+   "section": "Colors"
+  },
+  {
+   "term": "COLOR_MAGENTA",
+   "desc": "5",
+   "page": "api",
+   "section": "Colors"
+  },
+  {
+   "term": "COLOR_BROWN",
+   "desc": "6",
+   "page": "api",
+   "section": "Colors"
+  },
+  {
+   "term": "COLOR_LIGHT_GRAY",
+   "desc": "7",
+   "page": "api",
+   "section": "Colors"
+  },
+  {
+   "term": "COLOR_DARK_GRAY",
+   "desc": "8",
+   "page": "api",
+   "section": "Colors"
+  },
+  {
+   "term": "COLOR_LIGHT_BLUE",
+   "desc": "9",
+   "page": "api",
+   "section": "Colors"
+  },
+  {
+   "term": "COLOR_LIGHT_GREEN",
+   "desc": "10",
+   "page": "api",
+   "section": "Colors"
+  },
+  {
+   "term": "COLOR_LIGHT_CYAN",
+   "desc": "11",
+   "page": "api",
+   "section": "Colors"
+  },
+  {
+   "term": "COLOR_LIGHT_RED",
+   "desc": "12",
+   "page": "api",
+   "section": "Colors"
+  },
+  {
+   "term": "COLOR_LIGHT_MAGENTA",
+   "desc": "13",
+   "page": "api",
+   "section": "Colors"
+  },
+  {
+   "term": "COLOR_YELLOW",
+   "desc": "14",
+   "page": "api",
+   "section": "Colors"
+  },
+  {
+   "term": "COLOR_WHITE",
+   "desc": "15",
+   "page": "api",
+   "section": "Colors"
+  },
+  {
+   "term": "wm_create_window(x,y,w,h,title,style,event_cb,paint_cb)",
+   "desc": "Create window, returns hwnd_t",
+   "page": "appdev",
+   "section": "Window Management API"
+  },
+  {
+   "term": "wm_destroy_window(hwnd)",
+   "desc": "Destroy and free",
+   "page": "appdev",
+   "section": "Window Management API"
+  },
+  {
+   "term": "wm_show_window(hwnd)",
+   "desc": "Make visible",
+   "page": "appdev",
+   "section": "Window Management API"
+  },
+  {
+   "term": "wm_set_focus(hwnd)",
+   "desc": "Set input focus",
+   "page": "appdev",
+   "section": "Window Management API"
+  },
+  {
+   "term": "wm_invalidate(hwnd)",
+   "desc": "Mark for repaint",
+   "page": "appdev",
+   "section": "Window Management API"
+  },
+  {
+   "term": "wm_toggle_fullscreen(hwnd)",
+   "desc": "Toggle fullscreen",
+   "page": "appdev",
+   "section": "Window Management API"
+  },
+  {
+   "term": "WSTYLE_DEFAULT",
+   "desc": "Closable, resizable, movable, bordered",
+   "page": "appdev",
+   "section": "Window Styles"
+  },
+  {
+   "term": "WSTYLE_DIALOG",
+   "desc": "Closable, movable, bordered (not resizable)",
+   "page": "appdev",
+   "section": "Window Styles"
+  },
+  {
+   "term": "WSTYLE_POPUP",
+   "desc": "No decorations",
+   "page": "appdev",
+   "section": "Window Styles"
+  },
+  {
+   "term": "wd_pixel(x,y,color)",
+   "desc": "Set pixel",
+   "page": "appdev",
+   "section": "Drawing Context"
+  },
+  {
+   "term": "wd_hline(x,y,w,color)",
+   "desc": "Horizontal line",
+   "page": "appdev",
+   "section": "Drawing Context"
+  },
+  {
+   "term": "wd_vline(x,y,h,color)",
+   "desc": "Vertical line",
+   "page": "appdev",
+   "section": "Drawing Context"
+  },
+  {
+   "term": "wd_fill_rect(x,y,w,h,color)",
+   "desc": "Filled rect",
+   "page": "appdev",
+   "section": "Drawing Context"
+  },
+  {
+   "term": "wd_clear(color)",
+   "desc": "Clear client area",
+   "page": "appdev",
+   "section": "Drawing Context"
+  },
+  {
+   "term": "wd_text_ui(x,y,str,fg,bg)",
+   "desc": "Draw text (6x12 font)",
+   "page": "appdev",
+   "section": "Drawing Context"
+  },
+  {
+   "term": "wd_button(x,y,w,h,label,focused,pressed)",
+   "desc": "Win95 button",
+   "page": "appdev",
+   "section": "Drawing Context"
+  },
+  {
+   "term": "WM_CREATE",
+   "desc": "Window created",
+   "page": "appdev",
+   "section": "Event Types"
+  },
+  {
+   "term": "WM_CLOSE",
+   "desc": "Close button clicked",
+   "page": "appdev",
+   "section": "Event Types"
+  },
+  {
+   "term": "WM_PAINT",
+   "desc": "Repaint needed",
+   "page": "appdev",
+   "section": "Event Types"
+  },
+  {
+   "term": "WM_KEYDOWN",
+   "desc": "Key pressed (scancode + modifiers)",
+   "page": "appdev",
+   "section": "Event Types"
+  },
+  {
+   "term": "WM_CHAR",
+   "desc": "Character input",
+   "page": "appdev",
+   "section": "Event Types"
+  },
+  {
+   "term": "WM_MOUSEMOVE",
+   "desc": "Mouse moved (x, y, buttons)",
+   "page": "appdev",
+   "section": "Event Types"
+  },
+  {
+   "term": "WM_LBUTTONDOWN",
+   "desc": "Left click",
+   "page": "appdev",
+   "section": "Event Types"
+  },
+  {
+   "term": "WM_RBUTTONDOWN",
+   "desc": "Right click",
+   "page": "appdev",
+   "section": "Event Types"
+  },
+  {
+   "term": "WM_TIMER",
+   "desc": "Timer fired",
+   "page": "appdev",
+   "section": "Event Types"
+  },
+  {
+   "term": "WM_COMMAND",
+   "desc": "Menu/dialog command (id)",
+   "page": "appdev",
+   "section": "Event Types"
+  },
+  {
+   "term": "WM_DROPFILES",
+   "desc": "File opened via association",
+   "page": "appdev",
+   "section": "Event Types"
+  },
+  {
+   "term": "APPFLAG_BACKGROUND",
+   "desc": "App keeps running when not focused",
+   "page": "appdev",
+   "section": "Application Flags"
+  },
+  {
+   "term": "APPFLAG_SINGLETON",
+   "desc": "Only one instance allowed",
+   "page": "appdev",
+   "section": "Application Flags"
+  },
+  {
+   "term": "USB (Highest)",
+   "desc": "TinyUSB CDC serial console",
+   "page": "architecture",
+   "section": "Task Priorities"
+  },
+  {
+   "term": "Input (3)",
+   "desc": "PS/2 keyboard/mouse polling & event routing",
+   "page": "architecture",
+   "section": "Task Priorities"
+  },
+  {
+   "term": "Compositor (2)",
+   "desc": "Window manager event dispatch & screen compositing",
+   "page": "architecture",
+   "section": "Task Priorities"
+  },
+  {
+   "term": "Heartbeat (1)",
+   "desc": "LED blink",
+   "page": "architecture",
+   "section": "Task Priorities"
+  },
+  {
+   "term": "Shell (per-terminal)",
+   "desc": "Command-line interpreter",
+   "page": "architecture",
+   "section": "Task Priorities"
+  },
+  {
+   "term": "App (per-app)",
+   "desc": "ELF binary execution context",
+   "page": "architecture",
+   "section": "Task Priorities"
+  },
+  {
+   "term": "Desktop",
+   "desc": "640x480 @ 60 Hz, 4-bit (16 colors), 2 px/byte",
+   "page": "architecture",
+   "section": "Video Modes"
+  },
+  {
+   "term": "Fullscreen",
+   "desc": "320x240 @ 60 Hz, 8-bit (256 colors), 1 px/byte (emulator apps)",
+   "page": "architecture",
+   "section": "Video Modes"
+  },
+  {
+   "term": "FreeRTOS-Kernel",
+   "desc": "RTOS kernel (Raspberry Pi fork with RP2350 port) in lib/FreeRTOS-Kernel",
+   "page": "building",
+   "section": "Required Libraries"
+  },
+  {
+   "term": "DispHSTX",
+   "desc": "DVI/VGA scanline renderer for RP2350 HSTX in lib/DispHSTX",
+   "page": "building",
+   "section": "Required Libraries"
+  },
+  {
+   "term": "PSRAM_SPEED",
+   "desc": "PSRAM max frequency in MHz (default: 166)",
+   "page": "building",
+   "section": "CMake Options"
+  },
+  {
+   "term": "FLASH_SPEED",
+   "desc": "Flash chip max frequency in MHz (default: 66)",
+   "page": "building",
+   "section": "CMake Options"
+  },
+  {
+   "term": "CPU_CLOCK_MHZ",
+   "desc": "CPU clock (default: 252)",
+   "page": "building",
+   "section": "CMake Options"
+  }
+ ],
+ "sections": [
+  {
+   "page": "api",
+   "header": "Data Types",
+   "text": "rect_t - { int16_t x, y, w, h } point_t - { int16_t x, y } hwnd_t - uint8_t (0 = HWND_NULL, 1-16 = valid) window_event_t - type + union of key, charev, mouse, move, size, command, timer, dropfiles window_t - flags, state, frame rect, restore_rect, bg_color, z_order, title[24], event_handler, paint_handler, user_data"
+  },
+  {
+   "page": "appdev",
+   "header": "Drawing Context",
+   "text": "All drawing in wd_begin()/wd_end(). Coordinates relative to client area. Key functions:"
+  },
+  {
+   "page": "appdev",
+   "header": "Menus",
+   "text": "The menu_bar_t struct supports up to 5 menus with 8 items each. Alt+letter accelerators are available for keyboard navigation. Selections arrive as WM_COMMAND events with the menu item id."
+  },
+  {
+   "page": "appdev",
+   "header": "Dialogs",
+   "text": "Message boxes (OK/Cancel/Yes/No) via dialog_show(). File Open dialog via file_dialog_open(). File Save dialog via file_dialog_save(). Input dialog via dialog_input_show(). Find/Replace dialogs (modeless)."
+  },
+  {
+   "page": "appdev",
+   "header": "Clipboard",
+   "text": "clipboard_set_text(text, len). clipboard_get_text(). clipboard_get_length(). clipboard_clear()."
+  },
+  {
+   "page": "appdev",
+   "header": "Sound",
+   "text": "snd_open(sample_rate) opens a mixer channel, snd_write(ch, samples, count) writes stereo 16-bit PCM, snd_close(ch) closes. 4 concurrent channels, resampled to 44100 Hz."
+  },
+  {
+   "page": "appdev",
+   "header": "PSRAM Allocator",
+   "text": "psram_is_available(), psram_alloc(size), psram_free(ptr). For large buffers that don't need SRAM speed."
+  },
+  {
+   "page": "appdev",
+   "header": "Fullscreen 8bpp Mode",
+   "text": "Apps request 320x240 8bpp exclusive mode via display_request_mode(). Set 256-color palette, render to display_draw_buffer_ptr, display_swap_buffers(). Poll keyboard directly. Restore with display_request_mode(640,480,4) + wm_force_full_repaint()."
+  },
+  {
+   "page": "appdev",
+   "header": "File Associations",
+   "text": "Apps register via .inf file (format: AppName\\next:txt,log,cfg). Users opening matching files launch the app with WM_DROPFILES."
+  },
+  {
+   "page": "appdev",
+   "header": "Deploying",
+   "text": "Place source in apps/source/myapp/. Create CMakeLists.txt. Add myapp.ico for icon. Add to tools/regen_inf.py APPS list. Run build_apps.sh. Copy sdcard/fos/ to SD card."
+  },
+  {
+   "page": "architecture",
+   "header": "Overview",
+   "text": "FreeRTOS-based desktop OS for RP2350. Single RP2350B chip with 520 KB SRAM, 16 MB flash, optional QSPI PSRAM, DVI output via HSTX."
+  },
+  {
+   "page": "architecture",
+   "header": "Core Architecture",
+   "text": "Dual-core. Core 0 runs FreeRTOS (UI, input, apps). Core 1 runs bare-metal DispHSTX DVI scanline renderer."
+  },
+  {
+   "page": "architecture",
+   "header": "Flash (16 MB)",
+   "text": "OS sits in top 1 MB (0x10F00000). Lower ~15 MB reserved for user firmware flashable from Start menu. sys_table at 0x10FFF000. Boot redirect: after flashing user firmware, OS reboots via watchdog; holding Space on PS/2 escapes back to OS."
+  },
+  {
+   "page": "architecture",
+   "header": "SRAM (520 KB)",
+   "text": "FreeRTOS heap (Heap4). Task stacks. Framebuffer (150 KB - 640x480 @ 4bpp, 2 pixels/byte, stride 320 bytes). Window manager state. Terminal buffers. Static BSS."
+  },
+  {
+   "page": "architecture",
+   "header": "PSRAM",
+   "text": "Optional, up to 16 MB. Used for ELF application memory. QSPI on CS1, auto-detected at boot."
+  },
+  {
+   "page": "architecture",
+   "header": "Display Pipeline",
+   "text": "App code -> display primitives (set_pixel, hline_fast, blit_glyph) -> Framebuffer (4bpp packed) -> DispHSTX (Core 1) -> HSTX peripheral -> DVI TMDS -> Monitor"
+  },
+  {
+   "page": "architecture",
+   "header": "Video Modes",
+   "text": "Palette is RGB565 from RGB888. Mode switch via display_request_mode() during vblank, no DVI restart. In fullscreen 8bpp, compositor and input tasks are bypassed."
+  },
+  {
+   "page": "architecture",
+   "header": "Window Manager",
+   "text": "Up to 16 simultaneous windows, Z-order stacking, each has outer frame rect, flags, title, event/paint callbacks. Client area = frame minus decorations."
+  },
+  {
+   "page": "architecture",
+   "header": "Compositing",
+   "text": "Dispatches queued input events to focused window. Repaints dirty windows back-to-front. Draws decorations (title bar, borders, buttons). Renders taskbar. Stamps mouse cursor overlay."
+  },
+  {
+   "page": "architecture",
+   "header": "Event Flow",
+   "text": "PS/2 interrupt -> Input task -> Event queue -> Compositor task -> window event_handler() -> App logic -> wm_invalidate() -> repaint"
+  },
+  {
+   "page": "architecture",
+   "header": "ELF Loading",
+   "text": "Standalone ARM ELF binaries from SD card. Compiled against apps/api/frankos-app.h. Call through sys_table at 0x10FFF000."
+  },
+  {
+   "page": "architecture",
+   "header": "sys_table",
+   "text": "Fixed-address array of 500+ function pointers. Apps don't depend on OS binary layout. Key ranges: 0-100 MOS2 core (fs, memory, tasks), 404-442 GUI (windows, drawing, menus), 443-450 MP3/audio, 451-454 clipboard, 455-490 controls (scrollbar, textarea, file dialogs, find/replace, MOD playback), 491-535 PSRAM, file assoc, video mode, direct FB, volume."
+  },
+  {
+   "page": "architecture",
+   "header": "App Lifecycle",
+   "text": "User launches app. OS creates FreeRTOS task + loads ELF into PSRAM. main() creates window via wm_create_window(). event_handler callback handles events. paint_handler paints client area. On close: wm_destroy_window() + task exits + memory freed."
+  },
+  {
+   "page": "architecture",
+   "header": "App Suspension",
+   "text": "Only foreground app runs on shared 8 KB stack. On focus switch, stack saved to PSRAM and next app's restored. Background-flagged apps (APPFLAG_BACKGROUND) keep running."
+  },
+  {
+   "page": "architecture",
+   "header": "Audio",
+   "text": "I2S output via PIO on GPIO 20-21. PWM beeper on GPIO 22. Mixer: 4 concurrent channels at 44100 Hz with linear interpolation. Codecs: Helix MP3 + HxCMod tracker + OPL FM synth (MIDI). Volume: 5 levels persisted in settings."
+  },
+  {
+   "page": "architecture",
+   "header": "Hard Fault Recovery",
+   "text": "Crash dumps saved to uninitialized SRAM survive warm resets for post-mortem debugging."
+  },
+  {
+   "page": "building",
+   "header": "Prerequisites",
+   "text": "Raspberry Pi Pico SDK (version 2.0+). ARM GCC toolchain (arm-none-eabi-gcc). CMake 3.13+. Python 3 (for icon tools). picotool (for flashing). Set the SDK path: export PICO_SDK_PATH=/path/to/pico-sdk"
+  },
+  {
+   "page": "building",
+   "header": "Required Libraries",
+   "text": "Two external libraries managed as git submodules: Fetched automatically with git clone --recursive. Bundled libs (helix, hxcmod, opl) don't need submodule init."
+  },
+  {
+   "page": "building",
+   "header": "Build Steps",
+   "text": "Output: build/frankos.elf (debug) and build/frankos.uf2 (flashable)."
+  },
+  {
+   "page": "building",
+   "header": "Building Applications",
+   "text": "Each app in apps/source/*/ is built independently. Compiled output goes to sdcard/fos/."
+  },
+  {
+   "page": "building",
+   "header": "Flashing",
+   "text": "Uses picotool. Hold BOOTSEL if picotool can't connect."
+  },
+  {
+   "page": "building",
+   "header": "Creating a Release",
+   "text": "./release.sh - prompts for version number, updates version.txt, builds, copies UF2 to release/."
+  },
+  {
+   "page": "getting_started",
+   "header": "Requirements",
+   "text": "FRANK M2 board (or any RP2350B board with matching M2 pinout). PS/2 keyboard and mouse. DVI monitor. FAT32-formatted SD card."
+  },
+  {
+   "page": "getting_started",
+   "header": "Quick Start",
+   "text": "Download the latest .uf2 from GitHub releases. Hold BOOTSEL, plug USB, release - copy .uf2 to the RPI-RP2 drive. Format SD card as FAT32, copy sdcard/ contents to root. Insert SD card, connect PS/2 keyboard/mouse, connect DVI display. Power on - desktop with Start menu appears."
+  },
+  {
+   "page": "getting_started",
+   "header": "SD Card Layout",
+   "text": "The SD card should have this structure: fos/ - App binaries, .inf files, .ico icons. mos2/ - MOS2 compatibility utilities. uf2/ - User firmware files (.uf2, .m2p2) flashable from Start > Firmware."
+  },
+  {
+   "page": "getting_started",
+   "header": "Firmware Updates",
+   "text": "Firmware can be flashed directly from the Start menu's Firmware submenu, which lists all .uf2 and .m2p2 files found in /uf2/ on the SD card. FRANK OS includes a built-in Kickstart app that lets you browse and flash firmware from SD without entering BOOTSEL mode."
+  },
+  {
+   "page": "shell",
+   "header": "MOS2 Commands",
+   "text": "The following commands are inherited from Murmulator OS 2 and are available in the FRANK OS shell:"
+  },
+  {
+   "page": "shell",
+   "header": "Shell Features",
+   "text": "Output redirection: command > file. Pipe: command | less. Tab completion for file and directory names. Ctrl+C to interrupt running commands. Ctrl+Shift to toggle Russian/Latin keyboard layout. Ctrl+Alt+Del to reset the system. Ctrl+Tab++/- to increase/decrease CPU frequency. Alt+number to enter character by decimal code (CP-866)."
+  },
+  {
+   "page": "shell",
+   "header": "Terminal Features",
+   "text": "VT100 emulation with 16-color text, cursor movement, and SGR escape sequences. 70x20 character grid (80x30 in fullscreen with Alt+Enter). Multiple concurrent terminal instances, each with its own shell session. Runs both built-in shell commands and MOS2-compatible console apps from SD card."
+  },
+  {
+   "page": "shortcuts",
+   "header": "Window Management",
+   "text": "Drag title bar to move windows. Drag edges/corners to resize. Double-click title bar to maximize/restore. Minimize/maximize/close buttons in title bar."
+  },
+  {
+   "page": "shortcuts",
+   "header": "Desktop",
+   "text": "Arrow keys to move between desktop icons. Enter to launch selected icon. Right-click for context menu."
+  }
+ ]
+}

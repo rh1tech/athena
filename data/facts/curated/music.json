@@ -1,0 +1,357 @@
+[
+ {
+  "q": "how many keys does a standard piano have",
+  "a": "88",
+  "alt": [
+   "eighty-eight"
+  ],
+  "topic": "music"
+ },
+ {
+  "q": "how many strings does a guitar have",
+  "a": "six",
+  "alt": [
+   "6"
+  ],
+  "topic": "music"
+ },
+ {
+  "q": "how many strings does a violin have",
+  "a": "four",
+  "alt": [
+   "4"
+  ],
+  "topic": "music"
+ },
+ {
+  "q": "how many strings does a bass guitar usually have",
+  "a": "four",
+  "alt": [
+   "4"
+  ],
+  "topic": "music"
+ },
+ {
+  "q": "how many strings does a ukulele have",
+  "a": "four",
+  "alt": [
+   "4"
+  ],
+  "topic": "music"
+ },
+ {
+  "q": "how many lines are in a music staff",
+  "a": "five",
+  "alt": [
+   "5"
+  ],
+  "topic": "music"
+ },
+ {
+  "q": "what are the notes of the scale",
+  "a": "do, re, mi, fa, so, la, ti",
+  "alt": [
+   "C D E F G A B"
+  ],
+  "topic": "music"
+ },
+ {
+  "q": "how many notes are in an octave scale",
+  "a": "seven, then the eighth repeats",
+  "alt": [
+   "seven"
+  ],
+  "topic": "music"
+ },
+ {
+  "q": "what instrument has black and white keys",
+  "a": "the piano",
+  "alt": [
+   "piano"
+  ],
+  "topic": "music"
+ },
+ {
+  "q": "what is the biggest instrument in the string family",
+  "a": "the double bass",
+  "alt": [
+   "double bass"
+  ],
+  "topic": "music"
+ },
+ {
+  "q": "what is the biggest brass instrument",
+  "a": "the tuba",
+  "alt": [
+   "tuba"
+  ],
+  "topic": "music"
+ },
+ {
+  "q": "which instrument does a drummer play",
+  "a": "drums",
+  "alt": [
+   "the drums"
+  ],
+  "topic": "music"
+ },
+ {
+  "q": "what do you call a group of four musicians",
+  "a": "a quartet",
+  "alt": [
+   "quartet"
+  ],
+  "topic": "music"
+ },
+ {
+  "q": "what do you call a group of three musicians",
+  "a": "a trio",
+  "alt": [
+   "trio"
+  ],
+  "topic": "music"
+ },
+ {
+  "q": "what do you call a big group of musicians who play classical music",
+  "a": "an orchestra",
+  "alt": [
+   "orchestra"
+  ],
+  "topic": "music"
+ },
+ {
+  "q": "what does a conductor do",
+  "a": "leads the orchestra",
+  "alt": [
+   "leads an orchestra"
+  ],
+  "topic": "music"
+ },
+ {
+  "q": "who wrote the moonlight sonata",
+  "a": "Ludwig van Beethoven",
+  "alt": [
+   "Beethoven"
+  ],
+  "topic": "music"
+ },
+ {
+  "q": "who wrote the magic flute",
+  "a": "Wolfgang Amadeus Mozart",
+  "alt": [
+   "Mozart"
+  ],
+  "topic": "music"
+ },
+ {
+  "q": "who wrote the four seasons",
+  "a": "Antonio Vivaldi",
+  "alt": [
+   "Vivaldi"
+  ],
+  "topic": "music"
+ },
+ {
+  "q": "who wrote the nutcracker",
+  "a": "Pyotr Ilyich Tchaikovsky",
+  "alt": [
+   "Tchaikovsky"
+  ],
+  "topic": "music"
+ },
+ {
+  "q": "who wrote swan lake",
+  "a": "Pyotr Ilyich Tchaikovsky",
+  "alt": [
+   "Tchaikovsky"
+  ],
+  "topic": "music"
+ },
+ {
+  "q": "who wrote the brandenburg concertos",
+  "a": "Johann Sebastian Bach",
+  "alt": [
+   "Bach"
+  ],
+  "topic": "music"
+ },
+ {
+  "q": "which famous composer became deaf",
+  "a": "Ludwig van Beethoven",
+  "alt": [
+   "Beethoven"
+  ],
+  "topic": "music"
+ },
+ {
+  "q": "how many symphonies did beethoven write",
+  "a": "nine",
+  "alt": [
+   "9"
+  ],
+  "topic": "music"
+ },
+ {
+  "q": "who wrote the blue danube waltz",
+  "a": "Johann Strauss II",
+  "alt": [
+   "Strauss"
+  ],
+  "topic": "music"
+ },
+ {
+  "q": "who wrote the planets suite",
+  "a": "Gustav Holst",
+  "alt": [
+   "Holst"
+  ],
+  "topic": "music"
+ },
+ {
+  "q": "what band were john, paul, george and ringo in",
+  "a": "the Beatles",
+  "alt": [
+   "Beatles"
+  ],
+  "topic": "music"
+ },
+ {
+  "q": "where were the beatles from",
+  "a": "Liverpool",
+  "alt": [
+   "Liverpool, England"
+  ],
+  "topic": "music"
+ },
+ {
+  "q": "who was called the king of rock and roll",
+  "a": "Elvis Presley",
+  "alt": [
+   "Elvis"
+  ],
+  "topic": "music"
+ },
+ {
+  "q": "who was called the king of pop",
+  "a": "Michael Jackson",
+  "alt": [],
+  "topic": "music"
+ },
+ {
+  "q": "what is a duet",
+  "a": "music for two performers",
+  "alt": [],
+  "topic": "music"
+ },
+ {
+  "q": "what instrument has pedals and pipes in a church",
+  "a": "the organ",
+  "alt": [
+   "organ"
+  ],
+  "topic": "music"
+ },
+ {
+  "q": "which instrument is a woodwind with a reed and a bell",
+  "a": "the clarinet or saxophone",
+  "alt": [
+   "clarinet",
+   "saxophone"
+  ],
+  "topic": "music"
+ },
+ {
+  "q": "who invented the saxophone",
+  "a": "Adolphe Sax",
+  "alt": [
+   "Sax"
+  ],
+  "topic": "music"
+ },
+ {
+  "q": "what is the loudness of music called",
+  "a": "volume",
+  "alt": [
+   "dynamics"
+  ],
+  "topic": "music"
+ },
+ {
+  "q": "what does forte mean in music",
+  "a": "loud",
+  "alt": [],
+  "topic": "music"
+ },
+ {
+  "q": "what does piano mean in music",
+  "a": "soft",
+  "alt": [
+   "quiet"
+  ],
+  "topic": "music"
+ },
+ {
+  "q": "what is the speed of music called",
+  "a": "tempo",
+  "alt": [],
+  "topic": "music"
+ },
+ {
+  "q": "what is a lullaby",
+  "a": "a gentle song to help a baby sleep",
+  "alt": [],
+  "topic": "music"
+ },
+ {
+  "q": "what is an opera",
+  "a": "a play in which the words are sung",
+  "alt": [],
+  "topic": "music"
+ },
+ {
+  "q": "what kind of instrument is a trumpet",
+  "a": "brass",
+  "alt": [
+   "a brass instrument"
+  ],
+  "topic": "music"
+ },
+ {
+  "q": "what kind of instrument is a flute",
+  "a": "woodwind",
+  "alt": [
+   "a woodwind instrument"
+  ],
+  "topic": "music"
+ },
+ {
+  "q": "what kind of instrument is a violin",
+  "a": "string",
+  "alt": [
+   "a string instrument"
+  ],
+  "topic": "music"
+ },
+ {
+  "q": "what kind of instrument is a drum",
+  "a": "percussion",
+  "alt": [
+   "a percussion instrument"
+  ],
+  "topic": "music"
+ },
+ {
+  "q": "what is a xylophone",
+  "a": "a percussion instrument with wooden bars",
+  "alt": [],
+  "topic": "music"
+ },
+ {
+  "q": "what is a harmonica",
+  "a": "a small instrument you blow into, also called a mouth organ",
+  "alt": [
+   "mouth organ"
+  ],
+  "topic": "music"
+ }
+]

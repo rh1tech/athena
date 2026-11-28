@@ -1,0 +1,904 @@
+[
+ {
+  "q": "what is a computer",
+  "a": "a machine that follows a list of instructions called a program",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what does cpu stand for",
+  "a": "central processing unit",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what does ram stand for",
+  "a": "random access memory",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what does rom stand for",
+  "a": "read-only memory",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what does usb stand for",
+  "a": "universal serial bus",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what does pc stand for",
+  "a": "personal computer",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what does www stand for",
+  "a": "world wide web",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what does html stand for",
+  "a": "HyperText Markup Language",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what does ai stand for",
+  "a": "artificial intelligence",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what does gpu stand for",
+  "a": "graphics processing unit",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what does led stand for",
+  "a": "light-emitting diode",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what does dos stand for",
+  "a": "disk operating system",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what does bios stand for",
+  "a": "basic input output system",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what does wifi let a computer do",
+  "a": "connect to a network without wires",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "how many bits are in a byte",
+  "a": "eight",
+  "alt": [
+   "8"
+  ],
+  "topic": "computers"
+ },
+ {
+  "q": "how many bytes are in a kilobyte",
+  "a": "1024",
+  "alt": [
+   "1000",
+   "1,024"
+  ],
+  "topic": "computers"
+ },
+ {
+  "q": "what is a bit",
+  "a": "the smallest piece of computer data, a 0 or a 1",
+  "alt": [
+   "a 0 or a 1"
+  ],
+  "topic": "computers"
+ },
+ {
+  "q": "what number system do computers use",
+  "a": "binary",
+  "alt": [
+   "base 2"
+  ],
+  "topic": "computers"
+ },
+ {
+  "q": "what is 10 in binary",
+  "a": "1010",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what is 5 in binary",
+  "a": "101",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what is 8 in binary",
+  "a": "1000",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what is 255 in hexadecimal",
+  "a": "FF",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what is binary",
+  "a": "a way of writing numbers using only 0 and 1",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what is a program",
+  "a": "a list of instructions for a computer",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what is a bug in a program",
+  "a": "a mistake that makes it go wrong",
+  "alt": [
+   "a mistake"
+  ],
+  "topic": "computers"
+ },
+ {
+  "q": "what is debugging",
+  "a": "finding and fixing mistakes in a program",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what is an operating system",
+  "a": "the main program that runs a computer",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what is the brain of a computer",
+  "a": "the CPU",
+  "alt": [
+   "the processor",
+   "CPU"
+  ],
+  "topic": "computers"
+ },
+ {
+  "q": "what does a keyboard do",
+  "a": "lets you type letters and commands",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what does a mouse do",
+  "a": "moves a pointer on the screen",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what does a printer do",
+  "a": "puts text and pictures on paper",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what is a pixel",
+  "a": "one tiny dot of a picture on a screen",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what is a file",
+  "a": "a named piece of stored information on a computer",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what is a folder",
+  "a": "a place on a computer to keep files together",
+  "alt": [
+   "directory"
+  ],
+  "topic": "computers"
+ },
+ {
+  "q": "what is a password",
+  "a": "a secret word that lets you log in",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "should you share your password",
+  "a": "No, keep your passwords secret.",
+  "alt": [
+   "no"
+  ],
+  "topic": "computers"
+ },
+ {
+  "q": "what is the internet",
+  "a": "a huge network that joins computers all over the world",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what is an email",
+  "a": "a message sent from one computer to another",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what is a virus on a computer",
+  "a": "a harmful program that spreads to other computers",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what is a microcontroller",
+  "a": "a tiny computer on one chip that controls a device",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what is a microprocessor",
+  "a": "the CPU of a computer on a single chip",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what was the first commercial microprocessor",
+  "a": "the Intel 4004",
+  "alt": [
+   "Intel 4004"
+  ],
+  "topic": "computers"
+ },
+ {
+  "q": "in what year did the intel 4004 come out",
+  "a": "1971",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what was one of the first electronic computers",
+  "a": "ENIAC",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "in what year was the ibm pc released",
+  "a": "1981",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what processor did the first ibm pc use",
+  "a": "the Intel 8088",
+  "alt": [
+   "Intel 8088",
+   "8088"
+  ],
+  "topic": "computers"
+ },
+ {
+  "q": "who made ms-dos",
+  "a": "Microsoft",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "in what year did ms-dos come out",
+  "a": "1981",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what is ms-dos",
+  "a": "a text-based operating system for PCs from Microsoft",
+  "alt": [
+   "a disk operating system"
+  ],
+  "topic": "computers"
+ },
+ {
+  "q": "what does the dos command dir do",
+  "a": "lists the files in a directory",
+  "alt": [
+   "lists files"
+  ],
+  "topic": "computers"
+ },
+ {
+  "q": "what does the dos command cd do",
+  "a": "changes the current directory",
+  "alt": [
+   "changes directory"
+  ],
+  "topic": "computers"
+ },
+ {
+  "q": "what does the dos command cls do",
+  "a": "clears the screen",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what does the dos command copy do",
+  "a": "copies files",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what does the dos command del do",
+  "a": "deletes files",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what does the dos command ren do",
+  "a": "renames a file",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what does the dos command md do",
+  "a": "makes a new directory",
+  "alt": [
+   "makes a directory"
+  ],
+  "topic": "computers"
+ },
+ {
+  "q": "what does the dos command rd do",
+  "a": "removes a directory",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what does the dos command type do",
+  "a": "shows what is inside a text file",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what does the dos command format do",
+  "a": "prepares a disk for use, erasing it",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what does the dos command ver do",
+  "a": "shows the version of DOS",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what does the dos command mem do",
+  "a": "shows how much memory is free",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what file does dos run when it starts",
+  "a": "AUTOEXEC.BAT",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what file sets up dos drivers at start",
+  "a": "CONFIG.SYS",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what is conventional memory in dos",
+  "a": "the first 640 kilobytes of memory",
+  "alt": [
+   "640 KB"
+  ],
+  "topic": "computers"
+ },
+ {
+  "q": "what is a floppy disk",
+  "a": "a thin flexible disk in a case for storing data",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "how much does a 3.5 inch high density floppy disk hold",
+  "a": "1.44 megabytes",
+  "alt": [
+   "1.44 MB"
+  ],
+  "topic": "computers"
+ },
+ {
+  "q": "what drive letter is the first floppy disk in dos",
+  "a": "A",
+  "alt": [
+   "A:"
+  ],
+  "topic": "computers"
+ },
+ {
+  "q": "what drive letter is the first hard disk in dos",
+  "a": "C",
+  "alt": [
+   "C:"
+  ],
+  "topic": "computers"
+ },
+ {
+  "q": "what is a bat file in dos",
+  "a": "a batch file, a list of commands to run",
+  "alt": [
+   "batch file"
+  ],
+  "topic": "computers"
+ },
+ {
+  "q": "what is an exe file",
+  "a": "a program file that you can run",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what is the zx spectrum",
+  "a": "a British home computer from 1982 made by Sinclair Research",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "in what year did the zx spectrum come out",
+  "a": "1982",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what processor does the zx spectrum use",
+  "a": "the Zilog Z80",
+  "alt": [
+   "Z80"
+  ],
+  "topic": "computers"
+ },
+ {
+  "q": "how fast is the zx spectrum's processor",
+  "a": "3.5 megahertz",
+  "alt": [
+   "3.5 MHz"
+  ],
+  "topic": "computers"
+ },
+ {
+  "q": "how much memory did the first zx spectrums have",
+  "a": "16 or 48 kilobytes",
+  "alt": [
+   "48K",
+   "16K"
+  ],
+  "topic": "computers"
+ },
+ {
+  "q": "who made the zx spectrum",
+  "a": "Sinclair Research",
+  "alt": [
+   "Sinclair"
+  ],
+  "topic": "computers"
+ },
+ {
+  "q": "what is the commodore 64",
+  "a": "a home computer from 1982 with 64 kilobytes of memory",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "in what year did the commodore 64 come out",
+  "a": "1982",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what is the best-selling single model of home computer",
+  "a": "the Commodore 64",
+  "alt": [
+   "Commodore 64",
+   "C64"
+  ],
+  "topic": "computers"
+ },
+ {
+  "q": "what processor does the commodore 64 use",
+  "a": "the MOS 6510",
+  "alt": [
+   "6510"
+  ],
+  "topic": "computers"
+ },
+ {
+  "q": "what is the sound chip of the commodore 64",
+  "a": "the SID",
+  "alt": [
+   "SID"
+  ],
+  "topic": "computers"
+ },
+ {
+  "q": "what processor family is the 6502",
+  "a": "an 8-bit processor family from MOS Technology",
+  "alt": [
+   "8-bit"
+  ],
+  "topic": "computers"
+ },
+ {
+  "q": "which computers used the 6502 processor",
+  "a": "the Apple II, the BBC Micro and the Commodore PET",
+  "alt": [
+   "Apple II"
+  ],
+  "topic": "computers"
+ },
+ {
+  "q": "what processor did the nes use",
+  "a": "a Ricoh 2A03, based on the 6502",
+  "alt": [
+   "6502"
+  ],
+  "topic": "computers"
+ },
+ {
+  "q": "in what year did the apple ii come out",
+  "a": "1977",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "who designed the apple ii",
+  "a": "Steve Wozniak",
+  "alt": [
+   "Wozniak"
+  ],
+  "topic": "computers"
+ },
+ {
+  "q": "in what year did the apple macintosh come out",
+  "a": "1984",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "in what year did the commodore amiga come out",
+  "a": "1985",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what is the bbc micro",
+  "a": "a British school computer from 1981 made by Acorn",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "who made the amstrad cpc",
+  "a": "Amstrad",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what processor does the amstrad cpc use",
+  "a": "the Zilog Z80",
+  "alt": [
+   "Z80"
+  ],
+  "topic": "computers"
+ },
+ {
+  "q": "what is msx",
+  "a": "a standard for home computers from 1983, popular in Japan",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "in what year did the game boy come out",
+  "a": "1989",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "who made the game boy",
+  "a": "Nintendo",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "in what year did space invaders come out",
+  "a": "1978",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "who made pac-man",
+  "a": "Namco",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "in what year did pac-man come out",
+  "a": "1980",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "in what year did tetris come out",
+  "a": "1984",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "in what year did super mario bros come out",
+  "a": "1985",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what is the raspberry pi",
+  "a": "a small cheap computer made to help people learn programming",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "in what year did the first raspberry pi come out",
+  "a": "2012",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "which country does the raspberry pi come from",
+  "a": "the United Kingdom",
+  "alt": [
+   "UK",
+   "Britain",
+   "United Kingdom"
+  ],
+  "topic": "computers"
+ },
+ {
+  "q": "what is the raspberry pi pico",
+  "a": "a small cheap microcontroller board from Raspberry Pi",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what chip is on the raspberry pi pico",
+  "a": "the RP2040",
+  "alt": [
+   "RP2040"
+  ],
+  "topic": "computers"
+ },
+ {
+  "q": "what chip is on the raspberry pi pico 2",
+  "a": "the RP2350",
+  "alt": [
+   "RP2350"
+  ],
+  "topic": "computers"
+ },
+ {
+  "q": "what is the rp2040",
+  "a": "Raspberry Pi's first microcontroller chip",
+  "alt": [
+   "a microcontroller"
+  ],
+  "topic": "computers"
+ },
+ {
+  "q": "in what year did the rp2040 come out",
+  "a": "2021",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what cores does the rp2040 have",
+  "a": "two ARM Cortex-M0+ cores",
+  "alt": [
+   "two Cortex-M0+ cores"
+  ],
+  "topic": "computers"
+ },
+ {
+  "q": "how much ram does the rp2040 have",
+  "a": "264 kilobytes",
+  "alt": [
+   "264 KB"
+  ],
+  "topic": "computers"
+ },
+ {
+  "q": "what is the rp2350",
+  "a": "a microcontroller from Raspberry Pi, the chip after the RP2040",
+  "alt": [
+   "a microcontroller"
+  ],
+  "topic": "computers"
+ },
+ {
+  "q": "in what year did the rp2350 come out",
+  "a": "2024",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what cores does the rp2350 have",
+  "a": "two ARM Cortex-M33 cores and two RISC-V Hazard3 cores, and you pick which to use",
+  "alt": [
+   "Cortex-M33",
+   "ARM Cortex-M33 and RISC-V"
+  ],
+  "topic": "computers"
+ },
+ {
+  "q": "how much ram does the rp2350 have",
+  "a": "520 kilobytes",
+  "alt": [
+   "520 KB"
+  ],
+  "topic": "computers"
+ },
+ {
+  "q": "what is pio on the rp2040",
+  "a": "programmable input output blocks that can make custom hardware interfaces",
+  "alt": [
+   "programmable I/O"
+  ],
+  "topic": "computers"
+ },
+ {
+  "q": "what is psram",
+  "a": "pseudo-static RAM, extra memory chip that can be added to a microcontroller",
+  "alt": [
+   "pseudo-static RAM"
+  ],
+  "topic": "computers"
+ },
+ {
+  "q": "what is risc-v",
+  "a": "an open instruction set for processors",
+  "alt": [
+   "an open processor design"
+  ],
+  "topic": "computers"
+ },
+ {
+  "q": "what is arm",
+  "a": "a company that designs processor cores used in phones and microcontrollers",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what is linux",
+  "a": "a free operating system kernel started by Linus Torvalds",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what is python",
+  "a": "a popular programming language",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what is basic",
+  "a": "a simple programming language used on many old home computers",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what language did most 8-bit home computers start up in",
+  "a": "BASIC",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what is c",
+  "a": "a programming language made by Dennis Ritchie",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what does hello world mean in programming",
+  "a": "a first program that prints hello world",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what is a robot",
+  "a": "a machine that can do jobs by itself",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what is a byte",
+  "a": "eight bits",
+  "alt": [
+   "8 bits"
+  ],
+  "topic": "computers"
+ },
+ {
+  "q": "how many kilobytes are in a megabyte",
+  "a": "1024",
+  "alt": [
+   "1000"
+  ],
+  "topic": "computers"
+ },
+ {
+  "q": "how many megabytes are in a gigabyte",
+  "a": "1024",
+  "alt": [
+   "1000"
+  ],
+  "topic": "computers"
+ },
+ {
+  "q": "what is a hard disk",
+  "a": "a device that stores data on spinning disks",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what is an ssd",
+  "a": "a solid state drive, storage with no moving parts",
+  "alt": [
+   "solid state drive"
+  ],
+  "topic": "computers"
+ },
+ {
+  "q": "what is a monitor",
+  "a": "a screen for a computer",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what is a modem",
+  "a": "a device that connects a computer to the internet over a line",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what is hdmi used for",
+  "a": "sending video and sound to a screen",
+  "alt": [],
+  "topic": "computers"
+ },
+ {
+  "q": "what is vga",
+  "a": "an old standard for sending video to a monitor",
+  "alt": [
+   "video graphics array"
+  ],
+  "topic": "computers"
+ }
+]

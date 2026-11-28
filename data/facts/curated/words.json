@@ -1,0 +1,9380 @@
+{
+ "opposites": [
+  {
+   "word": "hot",
+   "opposite": "cold"
+  },
+  {
+   "word": "big",
+   "opposite": "small"
+  },
+  {
+   "word": "tall",
+   "opposite": "short"
+  },
+  {
+   "word": "long",
+   "opposite": "short"
+  },
+  {
+   "word": "fast",
+   "opposite": "slow"
+  },
+  {
+   "word": "happy",
+   "opposite": "sad"
+  },
+  {
+   "word": "up",
+   "opposite": "down"
+  },
+  {
+   "word": "in",
+   "opposite": "out"
+  },
+  {
+   "word": "on",
+   "opposite": "off"
+  },
+  {
+   "word": "open",
+   "opposite": "closed"
+  },
+  {
+   "word": "day",
+   "opposite": "night"
+  },
+  {
+   "word": "black",
+   "opposite": "white"
+  },
+  {
+   "word": "light",
+   "opposite": "dark"
+  },
+  {
+   "word": "light",
+   "opposite": "heavy"
+  },
+  {
+   "word": "good",
+   "opposite": "bad"
+  },
+  {
+   "word": "old",
+   "opposite": "new"
+  },
+  {
+   "word": "old",
+   "opposite": "young"
+  },
+  {
+   "word": "rich",
+   "opposite": "poor"
+  },
+  {
+   "word": "full",
+   "opposite": "empty"
+  },
+  {
+   "word": "wet",
+   "opposite": "dry"
+  },
+  {
+   "word": "hard",
+   "opposite": "soft"
+  },
+  {
+   "word": "hard",
+   "opposite": "easy"
+  },
+  {
+   "word": "high",
+   "opposite": "low"
+  },
+  {
+   "word": "near",
+   "opposite": "far"
+  },
+  {
+   "word": "early",
+   "opposite": "late"
+  },
+  {
+   "word": "first",
+   "opposite": "last"
+  },
+  {
+   "word": "left",
+   "opposite": "right"
+  },
+  {
+   "word": "right",
+   "opposite": "wrong"
+  },
+  {
+   "word": "yes",
+   "opposite": "no"
+  },
+  {
+   "word": "true",
+   "opposite": "false"
+  },
+  {
+   "word": "win",
+   "opposite": "lose"
+  },
+  {
+   "word": "buy",
+   "opposite": "sell"
+  },
+  {
+   "word": "give",
+   "opposite": "take"
+  },
+  {
+   "word": "push",
+   "opposite": "pull"
+  },
+  {
+   "word": "come",
+   "opposite": "go"
+  },
+  {
+   "word": "arrive",
+   "opposite": "leave"
+  },
+  {
+   "word": "start",
+   "opposite": "finish"
+  },
+  {
+   "word": "begin",
+   "opposite": "end"
+  },
+  {
+   "word": "above",
+   "opposite": "below"
+  },
+  {
+   "word": "over",
+   "opposite": "under"
+  },
+  {
+   "word": "inside",
+   "opposite": "outside"
+  },
+  {
+   "word": "front",
+   "opposite": "back"
+  },
+  {
+   "word": "top",
+   "opposite": "bottom"
+  },
+  {
+   "word": "before",
+   "opposite": "after"
+  },
+  {
+   "word": "always",
+   "opposite": "never"
+  },
+  {
+   "word": "all",
+   "opposite": "none"
+  },
+  {
+   "word": "more",
+   "opposite": "less"
+  },
+  {
+   "word": "most",
+   "opposite": "least"
+  },
+  {
+   "word": "many",
+   "opposite": "few"
+  },
+  {
+   "word": "thick",
+   "opposite": "thin"
+  },
+  {
+   "word": "fat",
+   "opposite": "thin"
+  },
+  {
+   "word": "wide",
+   "opposite": "narrow"
+  },
+  {
+   "word": "deep",
+   "opposite": "shallow"
+  },
+  {
+   "word": "loud",
+   "opposite": "quiet"
+  },
+  {
+   "word": "noisy",
+   "opposite": "quiet"
+  },
+  {
+   "word": "clean",
+   "opposite": "dirty"
+  },
+  {
+   "word": "strong",
+   "opposite": "weak"
+  },
+  {
+   "word": "brave",
+   "opposite": "cowardly"
+  },
+  {
+   "word": "kind",
+   "opposite": "cruel"
+  },
+  {
+   "word": "polite",
+   "opposite": "rude"
+  },
+  {
+   "word": "friend",
+   "opposite": "enemy"
+  },
+  {
+   "word": "love",
+   "opposite": "hate"
+  },
+  {
+   "word": "laugh",
+   "opposite": "cry"
+  },
+  {
+   "word": "smile",
+   "opposite": "frown"
+  },
+  {
+   "word": "awake",
+   "opposite": "asleep"
+  },
+  {
+   "word": "alive",
+   "opposite": "dead"
+  },
+  {
+   "word": "sweet",
+   "opposite": "sour"
+  },
+  {
+   "word": "cheap",
+   "opposite": "expensive"
+  },
+  {
+   "word": "safe",
+   "opposite": "dangerous"
+  },
+  {
+   "word": "sharp",
+   "opposite": "blunt"
+  },
+  {
+   "word": "smooth",
+   "opposite": "rough"
+  },
+  {
+   "word": "tight",
+   "opposite": "loose"
+  },
+  {
+   "word": "straight",
+   "opposite": "crooked"
+  },
+  {
+   "word": "north",
+   "opposite": "south"
+  },
+  {
+   "word": "east",
+   "opposite": "west"
+  },
+  {
+   "word": "summer",
+   "opposite": "winter"
+  },
+  {
+   "word": "sunrise",
+   "opposite": "sunset"
+  },
+  {
+   "word": "morning",
+   "opposite": "evening"
+  },
+  {
+   "word": "boy",
+   "opposite": "girl"
+  },
+  {
+   "word": "man",
+   "opposite": "woman"
+  },
+  {
+   "word": "king",
+   "opposite": "queen"
+  },
+  {
+   "word": "husband",
+   "opposite": "wife"
+  },
+  {
+   "word": "brother",
+   "opposite": "sister"
+  },
+  {
+   "word": "son",
+   "opposite": "daughter"
+  },
+  {
+   "word": "uncle",
+   "opposite": "aunt"
+  },
+  {
+   "word": "nephew",
+   "opposite": "niece"
+  },
+  {
+   "word": "father",
+   "opposite": "mother"
+  },
+  {
+   "word": "male",
+   "opposite": "female"
+  },
+  {
+   "word": "question",
+   "opposite": "answer"
+  },
+  {
+   "word": "ask",
+   "opposite": "answer"
+  },
+  {
+   "word": "accept",
+   "opposite": "refuse"
+  },
+  {
+   "word": "add",
+   "opposite": "subtract"
+  },
+  {
+   "word": "agree",
+   "opposite": "disagree"
+  },
+  {
+   "word": "allow",
+   "opposite": "forbid"
+  },
+  {
+   "word": "appear",
+   "opposite": "disappear"
+  },
+  {
+   "word": "attack",
+   "opposite": "defend"
+  },
+  {
+   "word": "borrow",
+   "opposite": "lend"
+  },
+  {
+   "word": "build",
+   "opposite": "destroy"
+  },
+  {
+   "word": "catch",
+   "opposite": "throw"
+  },
+  {
+   "word": "close",
+   "opposite": "open"
+  },
+  {
+   "word": "remember",
+   "opposite": "forget"
+  },
+  {
+   "word": "find",
+   "opposite": "lose"
+  },
+  {
+   "word": "float",
+   "opposite": "sink"
+  },
+  {
+   "word": "freeze",
+   "opposite": "melt"
+  },
+  {
+   "word": "hide",
+   "opposite": "seek"
+  },
+  {
+   "word": "include",
+   "opposite": "exclude"
+  },
+  {
+   "word": "increase",
+   "opposite": "decrease"
+  },
+  {
+   "word": "enter",
+   "opposite": "exit"
+  },
+  {
+   "word": "import",
+   "opposite": "export"
+  },
+  {
+   "word": "inhale",
+   "opposite": "exhale"
+  },
+  {
+   "word": "lead",
+   "opposite": "follow"
+  },
+  {
+   "word": "lift",
+   "opposite": "drop"
+  },
+  {
+   "word": "live",
+   "opposite": "die"
+  },
+  {
+   "word": "marry",
+   "opposite": "divorce"
+  },
+  {
+   "word": "obey",
+   "opposite": "disobey"
+  },
+  {
+   "word": "pass",
+   "opposite": "fail"
+  },
+  {
+   "word": "praise",
+   "opposite": "blame"
+  },
+  {
+   "word": "raise",
+   "opposite": "lower"
+  },
+  {
+   "word": "rise",
+   "opposite": "fall"
+  },
+  {
+   "word": "save",
+   "opposite": "spend"
+  },
+  {
+   "word": "send",
+   "opposite": "receive"
+  },
+  {
+   "word": "shout",
+   "opposite": "whisper"
+  },
+  {
+   "word": "sit",
+   "opposite": "stand"
+  },
+  {
+   "word": "teach",
+   "opposite": "learn"
+  },
+  {
+   "word": "tie",
+   "opposite": "untie"
+  },
+  {
+   "word": "wake",
+   "opposite": "sleep"
+  },
+  {
+   "word": "work",
+   "opposite": "play"
+  },
+  {
+   "word": "walk",
+   "opposite": "run"
+  },
+  {
+   "word": "stop",
+   "opposite": "go"
+  },
+  {
+   "word": "lock",
+   "opposite": "unlock"
+  },
+  {
+   "word": "pack",
+   "opposite": "unpack"
+  },
+  {
+   "word": "cover",
+   "opposite": "uncover"
+  },
+  {
+   "word": "dress",
+   "opposite": "undress"
+  },
+  {
+   "word": "load",
+   "opposite": "unload"
+  },
+  {
+   "word": "fold",
+   "opposite": "unfold"
+  },
+  {
+   "word": "wrap",
+   "opposite": "unwrap"
+  },
+  {
+   "word": "able",
+   "opposite": "unable"
+  },
+  {
+   "word": "possible",
+   "opposite": "impossible"
+  },
+  {
+   "word": "correct",
+   "opposite": "incorrect"
+  },
+  {
+   "word": "happy",
+   "opposite": "unhappy"
+  },
+  {
+   "word": "kind",
+   "opposite": "unkind"
+  },
+  {
+   "word": "fair",
+   "opposite": "unfair"
+  },
+  {
+   "word": "lucky",
+   "opposite": "unlucky"
+  },
+  {
+   "word": "tidy",
+   "opposite": "untidy"
+  },
+  {
+   "word": "honest",
+   "opposite": "dishonest"
+  },
+  {
+   "word": "legal",
+   "opposite": "illegal"
+  },
+  {
+   "word": "visible",
+   "opposite": "invisible"
+  },
+  {
+   "word": "patient",
+   "opposite": "impatient"
+  },
+  {
+   "word": "perfect",
+   "opposite": "imperfect"
+  },
+  {
+   "word": "regular",
+   "opposite": "irregular"
+  },
+  {
+   "word": "known",
+   "opposite": "unknown"
+  },
+  {
+   "word": "common",
+   "opposite": "rare"
+  },
+  {
+   "word": "ordinary",
+   "opposite": "special"
+  },
+  {
+   "word": "simple",
+   "opposite": "complicated"
+  },
+  {
+   "word": "public",
+   "opposite": "private"
+  },
+  {
+   "word": "guilty",
+   "opposite": "innocent"
+  },
+  {
+   "word": "victory",
+   "opposite": "defeat"
+  },
+  {
+   "word": "success",
+   "opposite": "failure"
+  },
+  {
+   "word": "war",
+   "opposite": "peace"
+  },
+  {
+   "word": "joy",
+   "opposite": "sorrow"
+  },
+  {
+   "word": "beginning",
+   "opposite": "ending"
+  },
+  {
+   "word": "entrance",
+   "opposite": "exit"
+  },
+  {
+   "word": "arrival",
+   "opposite": "departure"
+  },
+  {
+   "word": "birth",
+   "opposite": "death"
+  },
+  {
+   "word": "heaven",
+   "opposite": "hell"
+  },
+  {
+   "word": "hero",
+   "opposite": "villain"
+  },
+  {
+   "word": "master",
+   "opposite": "servant"
+  },
+  {
+   "word": "teacher",
+   "opposite": "student"
+  },
+  {
+   "word": "parent",
+   "opposite": "child"
+  },
+  {
+   "word": "plus",
+   "opposite": "minus"
+  },
+  {
+   "word": "positive",
+   "opposite": "negative"
+  },
+  {
+   "word": "maximum",
+   "opposite": "minimum"
+  },
+  {
+   "word": "major",
+   "opposite": "minor"
+  },
+  {
+   "word": "multiply",
+   "opposite": "divide"
+  },
+  {
+   "word": "odd",
+   "opposite": "even"
+  },
+  {
+   "word": "whole",
+   "opposite": "part"
+  },
+  {
+   "word": "single",
+   "opposite": "double"
+  },
+  {
+   "word": "single",
+   "opposite": "married"
+  },
+  {
+   "word": "modern",
+   "opposite": "ancient"
+  },
+  {
+   "word": "future",
+   "opposite": "past"
+  },
+  {
+   "word": "present",
+   "opposite": "absent"
+  },
+  {
+   "word": "permanent",
+   "opposite": "temporary"
+  },
+  {
+   "word": "frequent",
+   "opposite": "rare"
+  },
+  {
+   "word": "wild",
+   "opposite": "tame"
+  },
+  {
+   "word": "raw",
+   "opposite": "cooked"
+  },
+  {
+   "word": "fresh",
+   "opposite": "stale"
+  },
+  {
+   "word": "ripe",
+   "opposite": "unripe"
+  },
+  {
+   "word": "sweet",
+   "opposite": "bitter"
+  },
+  {
+   "word": "solid",
+   "opposite": "liquid"
+  },
+  {
+   "word": "natural",
+   "opposite": "artificial"
+  },
+  {
+   "word": "real",
+   "opposite": "fake"
+  },
+  {
+   "word": "genuine",
+   "opposite": "fake"
+  },
+  {
+   "word": "quick",
+   "opposite": "slow"
+  },
+  {
+   "word": "bright",
+   "opposite": "dim"
+  },
+  {
+   "word": "shiny",
+   "opposite": "dull"
+  },
+  {
+   "word": "interesting",
+   "opposite": "boring"
+  },
+  {
+   "word": "exciting",
+   "opposite": "boring"
+  },
+  {
+   "word": "calm",
+   "opposite": "angry"
+  },
+  {
+   "word": "calm",
+   "opposite": "stormy"
+  },
+  {
+   "word": "cheerful",
+   "opposite": "gloomy"
+  },
+  {
+   "word": "clever",
+   "opposite": "stupid"
+  },
+  {
+   "word": "smart",
+   "opposite": "dumb"
+  },
+  {
+   "word": "wise",
+   "opposite": "foolish"
+  },
+  {
+   "word": "generous",
+   "opposite": "selfish"
+  },
+  {
+   "word": "humble",
+   "opposite": "proud"
+  },
+  {
+   "word": "careful",
+   "opposite": "careless"
+  },
+  {
+   "word": "busy",
+   "opposite": "free"
+  },
+  {
+   "word": "healthy",
+   "opposite": "sick"
+  },
+  {
+   "word": "well",
+   "opposite": "ill"
+  },
+  {
+   "word": "tired",
+   "opposite": "energetic"
+  },
+  {
+   "word": "hungry",
+   "opposite": "full"
+  },
+  {
+   "word": "ugly",
+   "opposite": "beautiful"
+  },
+  {
+   "word": "pretty",
+   "opposite": "ugly"
+  },
+  {
+   "word": "neat",
+   "opposite": "messy"
+  },
+  {
+   "word": "long",
+   "opposite": "brief"
+  },
+  {
+   "word": "huge",
+   "opposite": "tiny"
+  },
+  {
+   "word": "giant",
+   "opposite": "tiny"
+  },
+  {
+   "word": "enormous",
+   "opposite": "tiny"
+  },
+  {
+   "word": "large",
+   "opposite": "small"
+  },
+  {
+   "word": "little",
+   "opposite": "big"
+  },
+  {
+   "word": "shut",
+   "opposite": "open"
+  },
+  {
+   "word": "inner",
+   "opposite": "outer"
+  },
+  {
+   "word": "upper",
+   "opposite": "lower"
+  },
+  {
+   "word": "forward",
+   "opposite": "backward"
+  },
+  {
+   "word": "upstairs",
+   "opposite": "downstairs"
+  },
+  {
+   "word": "indoors",
+   "opposite": "outdoors"
+  },
+  {
+   "word": "here",
+   "opposite": "there"
+  },
+  {
+   "word": "this",
+   "opposite": "that"
+  },
+  {
+   "word": "these",
+   "opposite": "those"
+  },
+  {
+   "word": "sooner",
+   "opposite": "later"
+  },
+  {
+   "word": "now",
+   "opposite": "then"
+  },
+  {
+   "word": "cause",
+   "opposite": "effect"
+  },
+  {
+   "word": "input",
+   "opposite": "output"
+  },
+  {
+   "word": "income",
+   "opposite": "expense"
+  },
+  {
+   "word": "profit",
+   "opposite": "loss"
+  },
+  {
+   "word": "credit",
+   "opposite": "debit"
+  },
+  {
+   "word": "supply",
+   "opposite": "demand"
+  },
+  {
+   "word": "rural",
+   "opposite": "urban"
+  },
+  {
+   "word": "land",
+   "opposite": "sea"
+  },
+  {
+   "word": "sky",
+   "opposite": "ground"
+  },
+  {
+   "word": "sun",
+   "opposite": "moon"
+  },
+  {
+   "word": "spring",
+   "opposite": "autumn"
+  },
+  {
+   "word": "heat",
+   "opposite": "cold"
+  },
+  {
+   "word": "warm",
+   "opposite": "cool"
+  },
+  {
+   "word": "gain",
+   "opposite": "lose"
+  },
+  {
+   "word": "hit",
+   "opposite": "miss"
+  },
+  {
+   "word": "join",
+   "opposite": "separate"
+  },
+  {
+   "word": "connect",
+   "opposite": "disconnect"
+  },
+  {
+   "word": "like",
+   "opposite": "dislike"
+  },
+  {
+   "word": "trust",
+   "opposite": "distrust"
+  },
+  {
+   "word": "believe",
+   "opposite": "doubt"
+  },
+  {
+   "word": "admit",
+   "opposite": "deny"
+  },
+  {
+   "word": "reward",
+   "opposite": "punish"
+  },
+  {
+   "word": "attack",
+   "opposite": "retreat"
+  },
+  {
+   "word": "advance",
+   "opposite": "retreat"
+  },
+  {
+   "word": "offense",
+   "opposite": "defense"
+  },
+  {
+   "word": "head",
+   "opposite": "tail"
+  },
+  {
+   "word": "heads",
+   "opposite": "tails"
+  },
+  {
+   "word": "interior",
+   "opposite": "exterior"
+  },
+  {
+   "word": "vertical",
+   "opposite": "horizontal"
+  },
+  {
+   "word": "forwards",
+   "opposite": "backwards"
+  },
+  {
+   "word": "ally",
+   "opposite": "enemy"
+  },
+  {
+   "word": "amateur",
+   "opposite": "professional"
+  },
+  {
+   "word": "ancestor",
+   "opposite": "descendant"
+  },
+  {
+   "word": "cautious",
+   "opposite": "reckless"
+  },
+  {
+   "word": "ceiling",
+   "opposite": "floor"
+  },
+  {
+   "word": "compulsory",
+   "opposite": "optional"
+  },
+  {
+   "word": "comedy",
+   "opposite": "tragedy"
+  },
+  {
+   "word": "dawn",
+   "opposite": "dusk"
+  },
+  {
+   "word": "feast",
+   "opposite": "famine"
+  },
+  {
+   "word": "guest",
+   "opposite": "host"
+  },
+  {
+   "word": "hire",
+   "opposite": "fire"
+  },
+  {
+   "word": "obedient",
+   "opposite": "disobedient"
+  },
+  {
+   "word": "optimist",
+   "opposite": "pessimist"
+  },
+  {
+   "word": "predator",
+   "opposite": "prey"
+  }
+ ],
+ "synonyms": [
+  {
+   "word": "big",
+   "synonyms": [
+    "large",
+    "huge",
+    "great"
+   ]
+  },
+  {
+   "word": "small",
+   "synonyms": [
+    "little",
+    "tiny",
+    "minor"
+   ]
+  },
+  {
+   "word": "happy",
+   "synonyms": [
+    "glad",
+    "joyful",
+    "cheerful"
+   ]
+  },
+  {
+   "word": "sad",
+   "synonyms": [
+    "unhappy",
+    "gloomy",
+    "sorrowful"
+   ]
+  },
+  {
+   "word": "fast",
+   "synonyms": [
+    "quick",
+    "rapid",
+    "speedy"
+   ]
+  },
+  {
+   "word": "slow",
+   "synonyms": [
+    "unhurried",
+    "sluggish",
+    "leisurely"
+   ]
+  },
+  {
+   "word": "smart",
+   "synonyms": [
+    "clever",
+    "bright",
+    "intelligent"
+   ]
+  },
+  {
+   "word": "pretty",
+   "synonyms": [
+    "beautiful",
+    "lovely",
+    "attractive"
+   ]
+  },
+  {
+   "word": "ugly",
+   "synonyms": [
+    "unattractive",
+    "plain",
+    "hideous"
+   ]
+  },
+  {
+   "word": "angry",
+   "synonyms": [
+    "mad",
+    "cross",
+    "furious"
+   ]
+  },
+  {
+   "word": "scared",
+   "synonyms": [
+    "afraid",
+    "frightened",
+    "fearful"
+   ]
+  },
+  {
+   "word": "brave",
+   "synonyms": [
+    "bold",
+    "courageous",
+    "fearless"
+   ]
+  },
+  {
+   "word": "tired",
+   "synonyms": [
+    "sleepy",
+    "weary",
+    "exhausted"
+   ]
+  },
+  {
+   "word": "hungry",
+   "synonyms": [
+    "starving",
+    "famished",
+    "peckish"
+   ]
+  },
+  {
+   "word": "cold",
+   "synonyms": [
+    "chilly",
+    "cool",
+    "freezing"
+   ]
+  },
+  {
+   "word": "hot",
+   "synonyms": [
+    "warm",
+    "boiling",
+    "scorching"
+   ]
+  },
+  {
+   "word": "good",
+   "synonyms": [
+    "fine",
+    "great",
+    "excellent"
+   ]
+  },
+  {
+   "word": "bad",
+   "synonyms": [
+    "poor",
+    "awful",
+    "terrible"
+   ]
+  },
+  {
+   "word": "nice",
+   "synonyms": [
+    "pleasant",
+    "kind",
+    "lovely"
+   ]
+  },
+  {
+   "word": "funny",
+   "synonyms": [
+    "amusing",
+    "comic",
+    "hilarious"
+   ]
+  },
+  {
+   "word": "quiet",
+   "synonyms": [
+    "silent",
+    "calm",
+    "hushed"
+   ]
+  },
+  {
+   "word": "loud",
+   "synonyms": [
+    "noisy",
+    "booming",
+    "deafening"
+   ]
+  },
+  {
+   "word": "easy",
+   "synonyms": [
+    "simple",
+    "effortless",
+    "straightforward"
+   ]
+  },
+  {
+   "word": "hard",
+   "synonyms": [
+    "difficult",
+    "tough",
+    "tricky"
+   ]
+  },
+  {
+   "word": "old",
+   "synonyms": [
+    "ancient",
+    "aged",
+    "elderly"
+   ]
+  },
+  {
+   "word": "new",
+   "synonyms": [
+    "fresh",
+    "modern",
+    "recent"
+   ]
+  },
+  {
+   "word": "rich",
+   "synonyms": [
+    "wealthy",
+    "well-off",
+    "prosperous"
+   ]
+  },
+  {
+   "word": "poor",
+   "synonyms": [
+    "needy",
+    "penniless",
+    "broke"
+   ]
+  },
+  {
+   "word": "strong",
+   "synonyms": [
+    "powerful",
+    "mighty",
+    "sturdy"
+   ]
+  },
+  {
+   "word": "weak",
+   "synonyms": [
+    "feeble",
+    "frail",
+    "faint"
+   ]
+  },
+  {
+   "word": "start",
+   "synonyms": [
+    "begin",
+    "commence",
+    "launch"
+   ]
+  },
+  {
+   "word": "end",
+   "synonyms": [
+    "finish",
+    "stop",
+    "conclude"
+   ]
+  },
+  {
+   "word": "look",
+   "synonyms": [
+    "see",
+    "watch",
+    "observe"
+   ]
+  },
+  {
+   "word": "say",
+   "synonyms": [
+    "tell",
+    "speak",
+    "state"
+   ]
+  },
+  {
+   "word": "walk",
+   "synonyms": [
+    "stroll",
+    "march",
+    "wander"
+   ]
+  },
+  {
+   "word": "run",
+   "synonyms": [
+    "sprint",
+    "dash",
+    "race"
+   ]
+  },
+  {
+   "word": "jump",
+   "synonyms": [
+    "leap",
+    "hop",
+    "spring"
+   ]
+  },
+  {
+   "word": "eat",
+   "synonyms": [
+    "dine",
+    "munch",
+    "feed"
+   ]
+  },
+  {
+   "word": "talk",
+   "synonyms": [
+    "speak",
+    "chat",
+    "converse"
+   ]
+  },
+  {
+   "word": "help",
+   "synonyms": [
+    "aid",
+    "assist",
+    "support"
+   ]
+  },
+  {
+   "word": "make",
+   "synonyms": [
+    "build",
+    "create",
+    "produce"
+   ]
+  },
+  {
+   "word": "break",
+   "synonyms": [
+    "smash",
+    "crack",
+    "shatter"
+   ]
+  },
+  {
+   "word": "fix",
+   "synonyms": [
+    "repair",
+    "mend",
+    "restore"
+   ]
+  },
+  {
+   "word": "throw",
+   "synonyms": [
+    "toss",
+    "hurl",
+    "fling"
+   ]
+  },
+  {
+   "word": "shout",
+   "synonyms": [
+    "yell",
+    "scream",
+    "cry"
+   ]
+  },
+  {
+   "word": "laugh",
+   "synonyms": [
+    "giggle",
+    "chuckle",
+    "chortle"
+   ]
+  },
+  {
+   "word": "cry",
+   "synonyms": [
+    "weep",
+    "sob",
+    "wail"
+   ]
+  },
+  {
+   "word": "think",
+   "synonyms": [
+    "believe",
+    "consider",
+    "ponder"
+   ]
+  },
+  {
+   "word": "choose",
+   "synonyms": [
+    "pick",
+    "select",
+    "decide"
+   ]
+  },
+  {
+   "word": "keep",
+   "synonyms": [
+    "hold",
+    "save",
+    "retain"
+   ]
+  },
+  {
+   "word": "give",
+   "synonyms": [
+    "hand",
+    "offer",
+    "present"
+   ]
+  },
+  {
+   "word": "get",
+   "synonyms": [
+    "obtain",
+    "receive",
+    "gain"
+   ]
+  },
+  {
+   "word": "take",
+   "synonyms": [
+    "grab",
+    "seize",
+    "carry"
+   ]
+  },
+  {
+   "word": "show",
+   "synonyms": [
+    "display",
+    "reveal",
+    "present"
+   ]
+  },
+  {
+   "word": "hide",
+   "synonyms": [
+    "conceal",
+    "cover",
+    "mask"
+   ]
+  },
+  {
+   "word": "answer",
+   "synonyms": [
+    "reply",
+    "response",
+    "respond"
+   ]
+  },
+  {
+   "word": "ask",
+   "synonyms": [
+    "question",
+    "inquire",
+    "request"
+   ]
+  },
+  {
+   "word": "like",
+   "synonyms": [
+    "enjoy",
+    "love",
+    "adore"
+   ]
+  },
+  {
+   "word": "hate",
+   "synonyms": [
+    "dislike",
+    "detest",
+    "loathe"
+   ]
+  },
+  {
+   "word": "want",
+   "synonyms": [
+    "wish",
+    "desire",
+    "crave"
+   ]
+  },
+  {
+   "word": "need",
+   "synonyms": [
+    "require",
+    "lack",
+    "want"
+   ]
+  },
+  {
+   "word": "close",
+   "synonyms": [
+    "shut",
+    "seal",
+    "near"
+   ]
+  },
+  {
+   "word": "idea",
+   "synonyms": [
+    "thought",
+    "plan",
+    "notion"
+   ]
+  },
+  {
+   "word": "house",
+   "synonyms": [
+    "home",
+    "dwelling",
+    "residence"
+   ]
+  },
+  {
+   "word": "car",
+   "synonyms": [
+    "automobile",
+    "vehicle",
+    "auto"
+   ]
+  },
+  {
+   "word": "friend",
+   "synonyms": [
+    "pal",
+    "buddy",
+    "mate"
+   ]
+  },
+  {
+   "word": "job",
+   "synonyms": [
+    "work",
+    "task",
+    "occupation"
+   ]
+  },
+  {
+   "word": "trip",
+   "synonyms": [
+    "journey",
+    "voyage",
+    "tour"
+   ]
+  },
+  {
+   "word": "road",
+   "synonyms": [
+    "street",
+    "path",
+    "way"
+   ]
+  },
+  {
+   "word": "shop",
+   "synonyms": [
+    "store",
+    "market",
+    "boutique"
+   ]
+  },
+  {
+   "word": "gift",
+   "synonyms": [
+    "present",
+    "offering",
+    "donation"
+   ]
+  },
+  {
+   "word": "mistake",
+   "synonyms": [
+    "error",
+    "slip",
+    "blunder"
+   ]
+  },
+  {
+   "word": "problem",
+   "synonyms": [
+    "trouble",
+    "issue",
+    "difficulty"
+   ]
+  },
+  {
+   "word": "story",
+   "synonyms": [
+    "tale",
+    "account",
+    "narrative"
+   ]
+  },
+  {
+   "word": "noise",
+   "synonyms": [
+    "sound",
+    "din",
+    "racket"
+   ]
+  },
+  {
+   "word": "fear",
+   "synonyms": [
+    "fright",
+    "dread",
+    "terror"
+   ]
+  },
+  {
+   "word": "joy",
+   "synonyms": [
+    "delight",
+    "happiness",
+    "glee"
+   ]
+  },
+  {
+   "word": "anger",
+   "synonyms": [
+    "rage",
+    "fury",
+    "temper"
+   ]
+  },
+  {
+   "word": "child",
+   "synonyms": [
+    "kid",
+    "youngster",
+    "youth"
+   ]
+  },
+  {
+   "word": "woman",
+   "synonyms": [
+    "lady",
+    "female",
+    "madam"
+   ]
+  },
+  {
+   "word": "man",
+   "synonyms": [
+    "gentleman",
+    "male",
+    "guy"
+   ]
+  },
+  {
+   "word": "picture",
+   "synonyms": [
+    "image",
+    "photo",
+    "drawing"
+   ]
+  },
+  {
+   "word": "rock",
+   "synonyms": [
+    "stone",
+    "boulder",
+    "pebble"
+   ]
+  },
+  {
+   "word": "smell",
+   "synonyms": [
+    "scent",
+    "odor",
+    "aroma"
+   ]
+  },
+  {
+   "word": "part",
+   "synonyms": [
+    "piece",
+    "portion",
+    "section"
+   ]
+  },
+  {
+   "word": "whole",
+   "synonyms": [
+    "entire",
+    "complete",
+    "total"
+   ]
+  },
+  {
+   "word": "correct",
+   "synonyms": [
+    "right",
+    "accurate",
+    "true"
+   ]
+  },
+  {
+   "word": "wrong",
+   "synonyms": [
+    "incorrect",
+    "false",
+    "mistaken"
+   ]
+  },
+  {
+   "word": "dirty",
+   "synonyms": [
+    "filthy",
+    "grubby",
+    "messy"
+   ]
+  },
+  {
+   "word": "clean",
+   "synonyms": [
+    "spotless",
+    "tidy",
+    "washed"
+   ]
+  },
+  {
+   "word": "wet",
+   "synonyms": [
+    "damp",
+    "soaked",
+    "moist"
+   ]
+  },
+  {
+   "word": "dry",
+   "synonyms": [
+    "arid",
+    "parched",
+    "bone-dry"
+   ]
+  },
+  {
+   "word": "bright",
+   "synonyms": [
+    "shiny",
+    "brilliant",
+    "vivid"
+   ]
+  },
+  {
+   "word": "dark",
+   "synonyms": [
+    "dim",
+    "gloomy",
+    "shadowy"
+   ]
+  },
+  {
+   "word": "huge",
+   "synonyms": [
+    "enormous",
+    "giant",
+    "massive"
+   ]
+  },
+  {
+   "word": "tiny",
+   "synonyms": [
+    "minute",
+    "little",
+    "miniature"
+   ]
+  },
+  {
+   "word": "calm",
+   "synonyms": [
+    "peaceful",
+    "still",
+    "tranquil"
+   ]
+  },
+  {
+   "word": "kind",
+   "synonyms": [
+    "caring",
+    "gentle",
+    "friendly"
+   ]
+  },
+  {
+   "word": "mean",
+   "synonyms": [
+    "nasty",
+    "unkind",
+    "cruel"
+   ]
+  },
+  {
+   "word": "silly",
+   "synonyms": [
+    "foolish",
+    "daft",
+    "goofy"
+   ]
+  },
+  {
+   "word": "strange",
+   "synonyms": [
+    "odd",
+    "weird",
+    "peculiar"
+   ]
+  },
+  {
+   "word": "important",
+   "synonyms": [
+    "key",
+    "vital",
+    "major"
+   ]
+  },
+  {
+   "word": "interesting",
+   "synonyms": [
+    "fascinating",
+    "absorbing",
+    "gripping"
+   ]
+  },
+  {
+   "word": "boring",
+   "synonyms": [
+    "dull",
+    "tedious",
+    "tiresome"
+   ]
+  },
+  {
+   "word": "great",
+   "synonyms": [
+    "wonderful",
+    "excellent",
+    "superb"
+   ]
+  },
+  {
+   "word": "quick",
+   "synonyms": [
+    "fast",
+    "swift",
+    "speedy"
+   ]
+  },
+  {
+   "word": "sure",
+   "synonyms": [
+    "certain",
+    "positive",
+    "confident"
+   ]
+  },
+  {
+   "word": "ready",
+   "synonyms": [
+    "prepared",
+    "set",
+    "willing"
+   ]
+  },
+  {
+   "word": "busy",
+   "synonyms": [
+    "occupied",
+    "active",
+    "engaged"
+   ]
+  },
+  {
+   "word": "lazy",
+   "synonyms": [
+    "idle",
+    "sluggish",
+    "inactive"
+   ]
+  },
+  {
+   "word": "sleepy",
+   "synonyms": [
+    "drowsy",
+    "tired",
+    "dozy"
+   ]
+  },
+  {
+   "word": "afraid",
+   "synonyms": [
+    "scared",
+    "frightened",
+    "fearful"
+   ]
+  },
+  {
+   "word": "sick",
+   "synonyms": [
+    "ill",
+    "unwell",
+    "poorly"
+   ]
+  },
+  {
+   "word": "well",
+   "synonyms": [
+    "healthy",
+    "fit",
+    "fine"
+   ]
+  },
+  {
+   "word": "glad",
+   "synonyms": [
+    "happy",
+    "pleased",
+    "delighted"
+   ]
+  },
+  {
+   "word": "crazy",
+   "synonyms": [
+    "mad",
+    "wild",
+    "insane"
+   ]
+  },
+  {
+   "word": "honest",
+   "synonyms": [
+    "truthful",
+    "sincere",
+    "frank"
+   ]
+  },
+  {
+   "word": "polite",
+   "synonyms": [
+    "courteous",
+    "well-mannered",
+    "respectful"
+   ]
+  },
+  {
+   "word": "rude",
+   "synonyms": [
+    "impolite",
+    "cheeky",
+    "insolent"
+   ]
+  },
+  {
+   "word": "proud",
+   "synonyms": [
+    "pleased",
+    "satisfied",
+    "honored"
+   ]
+  },
+  {
+   "word": "shy",
+   "synonyms": [
+    "timid",
+    "bashful",
+    "reserved"
+   ]
+  },
+  {
+   "word": "famous",
+   "synonyms": [
+    "well-known",
+    "celebrated",
+    "renowned"
+   ]
+  },
+  {
+   "word": "fat",
+   "synonyms": [
+    "plump",
+    "chubby",
+    "stout"
+   ]
+  },
+  {
+   "word": "thin",
+   "synonyms": [
+    "slim",
+    "slender",
+    "skinny"
+   ]
+  },
+  {
+   "word": "tall",
+   "synonyms": [
+    "high",
+    "lofty",
+    "towering"
+   ]
+  },
+  {
+   "word": "short",
+   "synonyms": [
+    "brief",
+    "small",
+    "little"
+   ]
+  },
+  {
+   "word": "fair",
+   "synonyms": [
+    "just",
+    "equal",
+    "even"
+   ]
+  },
+  {
+   "word": "wise",
+   "synonyms": [
+    "sensible",
+    "clever",
+    "learned"
+   ]
+  },
+  {
+   "word": "gentle",
+   "synonyms": [
+    "soft",
+    "mild",
+    "tender"
+   ]
+  },
+  {
+   "word": "rough",
+   "synonyms": [
+    "coarse",
+    "bumpy",
+    "harsh"
+   ]
+  },
+  {
+   "word": "smooth",
+   "synonyms": [
+    "even",
+    "flat",
+    "sleek"
+   ]
+  },
+  {
+   "word": "sharp",
+   "synonyms": [
+    "pointed",
+    "keen",
+    "cutting"
+   ]
+  },
+  {
+   "word": "neat",
+   "synonyms": [
+    "tidy",
+    "orderly",
+    "trim"
+   ]
+  },
+  {
+   "word": "messy",
+   "synonyms": [
+    "untidy",
+    "cluttered",
+    "sloppy"
+   ]
+  },
+  {
+   "word": "cheap",
+   "synonyms": [
+    "inexpensive",
+    "low-cost",
+    "cut-price"
+   ]
+  },
+  {
+   "word": "expensive",
+   "synonyms": [
+    "costly",
+    "dear",
+    "pricey"
+   ]
+  },
+  {
+   "word": "safe",
+   "synonyms": [
+    "secure",
+    "protected",
+    "unharmed"
+   ]
+  },
+  {
+   "word": "dangerous",
+   "synonyms": [
+    "risky",
+    "unsafe",
+    "perilous"
+   ]
+  },
+  {
+   "word": "beautiful",
+   "synonyms": [
+    "lovely",
+    "pretty",
+    "gorgeous"
+   ]
+  },
+  {
+   "word": "delicious",
+   "synonyms": [
+    "tasty",
+    "yummy",
+    "scrumptious"
+   ]
+  },
+  {
+   "word": "wonderful",
+   "synonyms": [
+    "marvelous",
+    "amazing",
+    "fantastic"
+   ]
+  },
+  {
+   "word": "terrible",
+   "synonyms": [
+    "awful",
+    "dreadful",
+    "horrible"
+   ]
+  },
+  {
+   "word": "excited",
+   "synonyms": [
+    "thrilled",
+    "eager",
+    "keen"
+   ]
+  },
+  {
+   "word": "worried",
+   "synonyms": [
+    "anxious",
+    "nervous",
+    "uneasy"
+   ]
+  },
+  {
+   "word": "surprised",
+   "synonyms": [
+    "amazed",
+    "astonished",
+    "shocked"
+   ]
+  },
+  {
+   "word": "lucky",
+   "synonyms": [
+    "fortunate",
+    "blessed",
+    "charmed"
+   ]
+  },
+  {
+   "word": "alone",
+   "synonyms": [
+    "lonely",
+    "solo",
+    "by yourself"
+   ]
+  },
+  {
+   "word": "begin",
+   "synonyms": [
+    "start",
+    "commence",
+    "open"
+   ]
+  },
+  {
+   "word": "finish",
+   "synonyms": [
+    "end",
+    "complete",
+    "conclude"
+   ]
+  },
+  {
+   "word": "build",
+   "synonyms": [
+    "make",
+    "construct",
+    "assemble"
+   ]
+  },
+  {
+   "word": "destroy",
+   "synonyms": [
+    "wreck",
+    "ruin",
+    "demolish"
+   ]
+  },
+  {
+   "word": "gather",
+   "synonyms": [
+    "collect",
+    "assemble",
+    "group"
+   ]
+  },
+  {
+   "word": "hurry",
+   "synonyms": [
+    "rush",
+    "hasten",
+    "dash"
+   ]
+  },
+  {
+   "word": "grab",
+   "synonyms": [
+    "snatch",
+    "seize",
+    "grip"
+   ]
+  },
+  {
+   "word": "shake",
+   "synonyms": [
+    "tremble",
+    "shiver",
+    "quiver"
+   ]
+  },
+  {
+   "word": "yell",
+   "synonyms": [
+    "shout",
+    "scream",
+    "holler"
+   ]
+  },
+  {
+   "word": "stop",
+   "synonyms": [
+    "halt",
+    "cease",
+    "quit"
+   ]
+  },
+  {
+   "word": "move",
+   "synonyms": [
+    "shift",
+    "go",
+    "travel"
+   ]
+  },
+  {
+   "word": "learn",
+   "synonyms": [
+    "study",
+    "discover",
+    "find out"
+   ]
+  },
+  {
+   "word": "try",
+   "synonyms": [
+    "attempt",
+    "test",
+    "have a go"
+   ]
+  },
+  {
+   "word": "win",
+   "synonyms": [
+    "triumph",
+    "succeed",
+    "beat"
+   ]
+  },
+  {
+   "word": "lose",
+   "synonyms": [
+    "misplace",
+    "forfeit",
+    "drop"
+   ]
+  },
+  {
+   "word": "fall",
+   "synonyms": [
+    "drop",
+    "tumble",
+    "trip"
+   ]
+  },
+  {
+   "word": "cut",
+   "synonyms": [
+    "slice",
+    "chop",
+    "trim"
+   ]
+  },
+  {
+   "word": "mix",
+   "synonyms": [
+    "blend",
+    "stir",
+    "combine"
+   ]
+  },
+  {
+   "word": "join",
+   "synonyms": [
+    "connect",
+    "link",
+    "unite"
+   ]
+  },
+  {
+   "word": "own",
+   "synonyms": [
+    "have",
+    "possess",
+    "hold"
+   ]
+  },
+  {
+   "word": "allow",
+   "synonyms": [
+    "let",
+    "permit",
+    "enable"
+   ]
+  },
+  {
+   "word": "stay",
+   "synonyms": [
+    "remain",
+    "wait",
+    "linger"
+   ]
+  },
+  {
+   "word": "leave",
+   "synonyms": [
+    "go",
+    "depart",
+    "exit"
+   ]
+  },
+  {
+   "word": "arrive",
+   "synonyms": [
+    "come",
+    "reach",
+    "get to"
+   ]
+  },
+  {
+   "word": "buy",
+   "synonyms": [
+    "purchase",
+    "get",
+    "pay for"
+   ]
+  },
+  {
+   "word": "sell",
+   "synonyms": [
+    "trade",
+    "market",
+    "offer"
+   ]
+  },
+  {
+   "word": "tell",
+   "synonyms": [
+    "inform",
+    "notify",
+    "say"
+   ]
+  },
+  {
+   "word": "watch",
+   "synonyms": [
+    "observe",
+    "view",
+    "look at"
+   ]
+  },
+  {
+   "word": "listen",
+   "synonyms": [
+    "hear",
+    "attend",
+    "pay attention"
+   ]
+  },
+  {
+   "word": "smile",
+   "synonyms": [
+    "grin",
+    "beam",
+    "smirk"
+   ]
+  },
+  {
+   "word": "sleep",
+   "synonyms": [
+    "doze",
+    "nap",
+    "rest"
+   ]
+  },
+  {
+   "word": "wake",
+   "synonyms": [
+    "rouse",
+    "waken",
+    "stir"
+   ]
+  },
+  {
+   "word": "shine",
+   "synonyms": [
+    "glow",
+    "gleam",
+    "glitter"
+   ]
+  },
+  {
+   "word": "burn",
+   "synonyms": [
+    "blaze",
+    "scorch",
+    "char"
+   ]
+  },
+  {
+   "word": "freeze",
+   "synonyms": [
+    "chill",
+    "ice",
+    "harden"
+   ]
+  },
+  {
+   "word": "call",
+   "synonyms": [
+    "phone",
+    "ring",
+    "name"
+   ]
+  },
+  {
+   "word": "bring",
+   "synonyms": [
+    "fetch",
+    "carry",
+    "deliver"
+   ]
+  },
+  {
+   "word": "send",
+   "synonyms": [
+    "post",
+    "mail",
+    "dispatch"
+   ]
+  },
+  {
+   "word": "hit",
+   "synonyms": [
+    "strike",
+    "punch",
+    "knock"
+   ]
+  },
+  {
+   "word": "kick",
+   "synonyms": [
+    "boot",
+    "punt",
+    "strike"
+   ]
+  },
+  {
+   "word": "push",
+   "synonyms": [
+    "shove",
+    "press",
+    "nudge"
+   ]
+  },
+  {
+   "word": "pull",
+   "synonyms": [
+    "tug",
+    "drag",
+    "haul"
+   ]
+  },
+  {
+   "word": "carry",
+   "synonyms": [
+    "hold",
+    "bear",
+    "transport"
+   ]
+  },
+  {
+   "word": "drop",
+   "synonyms": [
+    "fall",
+    "let go",
+    "release"
+   ]
+  },
+  {
+   "word": "climb",
+   "synonyms": [
+    "scale",
+    "ascend",
+    "clamber"
+   ]
+  },
+  {
+   "word": "dig",
+   "synonyms": [
+    "burrow",
+    "excavate",
+    "scoop"
+   ]
+  },
+  {
+   "word": "draw",
+   "synonyms": [
+    "sketch",
+    "trace",
+    "illustrate"
+   ]
+  },
+  {
+   "word": "paint",
+   "synonyms": [
+    "color",
+    "coat",
+    "decorate"
+   ]
+  },
+  {
+   "word": "write",
+   "synonyms": [
+    "note",
+    "scribble",
+    "record"
+   ]
+  },
+  {
+   "word": "read",
+   "synonyms": [
+    "study",
+    "scan",
+    "look over"
+   ]
+  },
+  {
+   "word": "sing",
+   "synonyms": [
+    "chant",
+    "hum",
+    "croon"
+   ]
+  },
+  {
+   "word": "dance",
+   "synonyms": [
+    "sway",
+    "twirl",
+    "boogie"
+   ]
+  },
+  {
+   "word": "play",
+   "synonyms": [
+    "have fun",
+    "frolic",
+    "romp"
+   ]
+  },
+  {
+   "word": "work",
+   "synonyms": [
+    "labor",
+    "toil",
+    "job"
+   ]
+  },
+  {
+   "word": "rest",
+   "synonyms": [
+    "relax",
+    "pause",
+    "break"
+   ]
+  },
+  {
+   "word": "fight",
+   "synonyms": [
+    "battle",
+    "clash",
+    "quarrel"
+   ]
+  },
+  {
+   "word": "argue",
+   "synonyms": [
+    "quarrel",
+    "disagree",
+    "bicker"
+   ]
+  },
+  {
+   "word": "agree",
+   "synonyms": [
+    "accept",
+    "consent",
+    "concur"
+   ]
+  },
+  {
+   "word": "worry",
+   "synonyms": [
+    "fret",
+    "fuss",
+    "be anxious"
+   ]
+  },
+  {
+   "word": "hope",
+   "synonyms": [
+    "wish",
+    "dream",
+    "expect"
+   ]
+  },
+  {
+   "word": "dream",
+   "synonyms": [
+    "imagine",
+    "fantasize",
+    "daydream"
+   ]
+  },
+  {
+   "word": "guess",
+   "synonyms": [
+    "estimate",
+    "suppose",
+    "predict"
+   ]
+  },
+  {
+   "word": "explain",
+   "synonyms": [
+    "describe",
+    "clarify",
+    "tell"
+   ]
+  },
+  {
+   "word": "describe",
+   "synonyms": [
+    "explain",
+    "portray",
+    "depict"
+   ]
+  },
+  {
+   "word": "discover",
+   "synonyms": [
+    "find",
+    "uncover",
+    "detect"
+   ]
+  },
+  {
+   "word": "invent",
+   "synonyms": [
+    "create",
+    "devise",
+    "design"
+   ]
+  },
+  {
+   "word": "protect",
+   "synonyms": [
+    "guard",
+    "defend",
+    "shield"
+   ]
+  },
+  {
+   "word": "attack",
+   "synonyms": [
+    "assault",
+    "charge",
+    "strike"
+   ]
+  },
+  {
+   "word": "escape",
+   "synonyms": [
+    "flee",
+    "get away",
+    "break out"
+   ]
+  },
+  {
+   "word": "follow",
+   "synonyms": [
+    "chase",
+    "pursue",
+    "trail"
+   ]
+  },
+  {
+   "word": "lead",
+   "synonyms": [
+    "guide",
+    "direct",
+    "head"
+   ]
+  },
+  {
+   "word": "seem",
+   "synonyms": [
+    "appear",
+    "look",
+    "feel"
+   ]
+  },
+  {
+   "word": "grow",
+   "synonyms": [
+    "expand",
+    "increase",
+    "develop"
+   ]
+  },
+  {
+   "word": "shrink",
+   "synonyms": [
+    "reduce",
+    "decrease",
+    "contract"
+   ]
+  },
+  {
+   "word": "change",
+   "synonyms": [
+    "alter",
+    "adjust",
+    "modify"
+   ]
+  },
+  {
+   "word": "fill",
+   "synonyms": [
+    "pack",
+    "load",
+    "stuff"
+   ]
+  },
+  {
+   "word": "empty",
+   "synonyms": [
+    "vacant",
+    "bare",
+    "hollow"
+   ]
+  },
+  {
+   "word": "full",
+   "synonyms": [
+    "filled",
+    "packed",
+    "crammed"
+   ]
+  },
+  {
+   "word": "rapid",
+   "synonyms": [
+    "quick",
+    "swift",
+    "fast"
+   ]
+  },
+  {
+   "word": "ancient",
+   "synonyms": [
+    "very old",
+    "antique",
+    "prehistoric"
+   ]
+  },
+  {
+   "word": "modern",
+   "synonyms": [
+    "new",
+    "current",
+    "up-to-date"
+   ]
+  },
+  {
+   "word": "enormous",
+   "synonyms": [
+    "huge",
+    "gigantic",
+    "vast"
+   ]
+  },
+  {
+   "word": "mighty",
+   "synonyms": [
+    "strong",
+    "powerful",
+    "great"
+   ]
+  },
+  {
+   "word": "furious",
+   "synonyms": [
+    "very angry",
+    "enraged",
+    "livid"
+   ]
+  },
+  {
+   "word": "frightened",
+   "synonyms": [
+    "scared",
+    "afraid",
+    "terrified"
+   ]
+  },
+  {
+   "word": "cheerful",
+   "synonyms": [
+    "happy",
+    "bright",
+    "merry"
+   ]
+  },
+  {
+   "word": "gloomy",
+   "synonyms": [
+    "dark",
+    "dull",
+    "miserable"
+   ]
+  },
+  {
+   "word": "clever",
+   "synonyms": [
+    "smart",
+    "bright",
+    "intelligent"
+   ]
+  },
+  {
+   "word": "stupid",
+   "synonyms": [
+    "foolish",
+    "dim",
+    "dumb"
+   ]
+  },
+  {
+   "word": "gorgeous",
+   "synonyms": [
+    "beautiful",
+    "stunning",
+    "lovely"
+   ]
+  },
+  {
+   "word": "awful",
+   "synonyms": [
+    "terrible",
+    "bad",
+    "dreadful"
+   ]
+  },
+  {
+   "word": "nervous",
+   "synonyms": [
+    "anxious",
+    "jumpy",
+    "tense"
+   ]
+  },
+  {
+   "word": "kindness",
+   "synonyms": [
+    "care",
+    "goodness",
+    "warmth"
+   ]
+  },
+  {
+   "word": "courage",
+   "synonyms": [
+    "bravery",
+    "nerve",
+    "valour"
+   ]
+  },
+  {
+   "word": "speed",
+   "synonyms": [
+    "pace",
+    "rate",
+    "velocity"
+   ]
+  }
+ ],
+ "plurals": [
+  {
+   "singular": "child",
+   "plural": "children",
+   "irregular": true
+  },
+  {
+   "singular": "man",
+   "plural": "men",
+   "irregular": true
+  },
+  {
+   "singular": "woman",
+   "plural": "women",
+   "irregular": true
+  },
+  {
+   "singular": "person",
+   "plural": "people",
+   "irregular": true
+  },
+  {
+   "singular": "mouse",
+   "plural": "mice",
+   "irregular": true
+  },
+  {
+   "singular": "goose",
+   "plural": "geese",
+   "irregular": true
+  },
+  {
+   "singular": "tooth",
+   "plural": "teeth",
+   "irregular": true
+  },
+  {
+   "singular": "foot",
+   "plural": "feet",
+   "irregular": true
+  },
+  {
+   "singular": "ox",
+   "plural": "oxen",
+   "irregular": true
+  },
+  {
+   "singular": "louse",
+   "plural": "lice",
+   "irregular": true
+  },
+  {
+   "singular": "sheep",
+   "plural": "sheep",
+   "irregular": true
+  },
+  {
+   "singular": "deer",
+   "plural": "deer",
+   "irregular": true
+  },
+  {
+   "singular": "fish",
+   "plural": "fish",
+   "irregular": true,
+   "alt": [
+    "fishes"
+   ]
+  },
+  {
+   "singular": "moose",
+   "plural": "moose",
+   "irregular": true
+  },
+  {
+   "singular": "salmon",
+   "plural": "salmon",
+   "irregular": true
+  },
+  {
+   "singular": "trout",
+   "plural": "trout",
+   "irregular": true
+  },
+  {
+   "singular": "cod",
+   "plural": "cod",
+   "irregular": true
+  },
+  {
+   "singular": "squid",
+   "plural": "squid",
+   "irregular": true
+  },
+  {
+   "singular": "bison",
+   "plural": "bison",
+   "irregular": true
+  },
+  {
+   "singular": "aircraft",
+   "plural": "aircraft",
+   "irregular": true
+  },
+  {
+   "singular": "spacecraft",
+   "plural": "spacecraft",
+   "irregular": true
+  },
+  {
+   "singular": "series",
+   "plural": "series",
+   "irregular": true
+  },
+  {
+   "singular": "species",
+   "plural": "species",
+   "irregular": true
+  },
+  {
+   "singular": "cactus",
+   "plural": "cacti",
+   "irregular": true,
+   "alt": [
+    "cactuses"
+   ]
+  },
+  {
+   "singular": "fungus",
+   "plural": "fungi",
+   "irregular": true
+  },
+  {
+   "singular": "nucleus",
+   "plural": "nuclei",
+   "irregular": true
+  },
+  {
+   "singular": "radius",
+   "plural": "radii",
+   "irregular": true
+  },
+  {
+   "singular": "stimulus",
+   "plural": "stimuli",
+   "irregular": true
+  },
+  {
+   "singular": "alumnus",
+   "plural": "alumni",
+   "irregular": true
+  },
+  {
+   "singular": "octopus",
+   "plural": "octopuses",
+   "irregular": true,
+   "alt": [
+    "octopi"
+   ]
+  },
+  {
+   "singular": "analysis",
+   "plural": "analyses",
+   "irregular": true
+  },
+  {
+   "singular": "basis",
+   "plural": "bases",
+   "irregular": true
+  },
+  {
+   "singular": "crisis",
+   "plural": "crises",
+   "irregular": true
+  },
+  {
+   "singular": "thesis",
+   "plural": "theses",
+   "irregular": true
+  },
+  {
+   "singular": "oasis",
+   "plural": "oases",
+   "irregular": true
+  },
+  {
+   "singular": "diagnosis",
+   "plural": "diagnoses",
+   "irregular": true
+  },
+  {
+   "singular": "axis",
+   "plural": "axes",
+   "irregular": true
+  },
+  {
+   "singular": "hypothesis",
+   "plural": "hypotheses",
+   "irregular": true
+  },
+  {
+   "singular": "parenthesis",
+   "plural": "parentheses",
+   "irregular": true
+  },
+  {
+   "singular": "phenomenon",
+   "plural": "phenomena",
+   "irregular": true
+  },
+  {
+   "singular": "criterion",
+   "plural": "criteria",
+   "irregular": true
+  },
+  {
+   "singular": "datum",
+   "plural": "data",
+   "irregular": true
+  },
+  {
+   "singular": "medium",
+   "plural": "media",
+   "irregular": true
+  },
+  {
+   "singular": "bacterium",
+   "plural": "bacteria",
+   "irregular": true
+  },
+  {
+   "singular": "curriculum",
+   "plural": "curricula",
+   "irregular": true
+  },
+  {
+   "singular": "memorandum",
+   "plural": "memoranda",
+   "irregular": true
+  },
+  {
+   "singular": "appendix",
+   "plural": "appendices",
+   "irregular": true,
+   "alt": [
+    "appendixes"
+   ]
+  },
+  {
+   "singular": "index",
+   "plural": "indices",
+   "irregular": true,
+   "alt": [
+    "indexes"
+   ]
+  },
+  {
+   "singular": "matrix",
+   "plural": "matrices",
+   "irregular": true
+  },
+  {
+   "singular": "vertex",
+   "plural": "vertices",
+   "irregular": true
+  },
+  {
+   "singular": "larva",
+   "plural": "larvae",
+   "irregular": true
+  },
+  {
+   "singular": "antenna",
+   "plural": "antennae",
+   "irregular": true
+  },
+  {
+   "singular": "formula",
+   "plural": "formulas",
+   "irregular": true
+  },
+  {
+   "singular": "knife",
+   "plural": "knives",
+   "irregular": true
+  },
+  {
+   "singular": "wife",
+   "plural": "wives",
+   "irregular": true
+  },
+  {
+   "singular": "life",
+   "plural": "lives",
+   "irregular": true
+  },
+  {
+   "singular": "leaf",
+   "plural": "leaves",
+   "irregular": true
+  },
+  {
+   "singular": "loaf",
+   "plural": "loaves",
+   "irregular": true
+  },
+  {
+   "singular": "half",
+   "plural": "halves",
+   "irregular": true
+  },
+  {
+   "singular": "wolf",
+   "plural": "wolves",
+   "irregular": true
+  },
+  {
+   "singular": "calf",
+   "plural": "calves",
+   "irregular": true
+  },
+  {
+   "singular": "shelf",
+   "plural": "shelves",
+   "irregular": true
+  },
+  {
+   "singular": "elf",
+   "plural": "elves",
+   "irregular": true
+  },
+  {
+   "singular": "self",
+   "plural": "selves",
+   "irregular": true
+  },
+  {
+   "singular": "thief",
+   "plural": "thieves",
+   "irregular": true
+  },
+  {
+   "singular": "scarf",
+   "plural": "scarves",
+   "irregular": true,
+   "alt": [
+    "scarfs"
+   ]
+  },
+  {
+   "singular": "hoof",
+   "plural": "hooves",
+   "irregular": true,
+   "alt": [
+    "hoofs"
+   ]
+  },
+  {
+   "singular": "wharf",
+   "plural": "wharves",
+   "irregular": true
+  },
+  {
+   "singular": "roof",
+   "plural": "roofs",
+   "irregular": true
+  },
+  {
+   "singular": "chief",
+   "plural": "chiefs",
+   "irregular": true
+  },
+  {
+   "singular": "cliff",
+   "plural": "cliffs",
+   "irregular": true
+  },
+  {
+   "singular": "belief",
+   "plural": "beliefs",
+   "irregular": true
+  },
+  {
+   "singular": "chef",
+   "plural": "chefs",
+   "irregular": true
+  },
+  {
+   "singular": "proof",
+   "plural": "proofs",
+   "irregular": true
+  },
+  {
+   "singular": "giraffe",
+   "plural": "giraffes",
+   "irregular": true
+  },
+  {
+   "singular": "potato",
+   "plural": "potatoes",
+   "irregular": true
+  },
+  {
+   "singular": "tomato",
+   "plural": "tomatoes",
+   "irregular": true
+  },
+  {
+   "singular": "hero",
+   "plural": "heroes",
+   "irregular": true
+  },
+  {
+   "singular": "echo",
+   "plural": "echoes",
+   "irregular": true
+  },
+  {
+   "singular": "volcano",
+   "plural": "volcanoes",
+   "irregular": true
+  },
+  {
+   "singular": "torpedo",
+   "plural": "torpedoes",
+   "irregular": true
+  },
+  {
+   "singular": "veto",
+   "plural": "vetoes",
+   "irregular": true
+  },
+  {
+   "singular": "mosquito",
+   "plural": "mosquitoes",
+   "irregular": true
+  },
+  {
+   "singular": "domino",
+   "plural": "dominoes",
+   "irregular": true
+  },
+  {
+   "singular": "buffalo",
+   "plural": "buffaloes",
+   "irregular": true,
+   "alt": [
+    "buffalo"
+   ]
+  },
+  {
+   "singular": "mango",
+   "plural": "mangoes",
+   "irregular": true
+  },
+  {
+   "singular": "tornado",
+   "plural": "tornadoes",
+   "irregular": true
+  },
+  {
+   "singular": "photo",
+   "plural": "photos",
+   "irregular": true
+  },
+  {
+   "singular": "piano",
+   "plural": "pianos",
+   "irregular": true
+  },
+  {
+   "singular": "radio",
+   "plural": "radios",
+   "irregular": true
+  },
+  {
+   "singular": "video",
+   "plural": "videos",
+   "irregular": true
+  },
+  {
+   "singular": "zoo",
+   "plural": "zoos",
+   "irregular": true
+  },
+  {
+   "singular": "kangaroo",
+   "plural": "kangaroos",
+   "irregular": true
+  },
+  {
+   "singular": "kilo",
+   "plural": "kilos",
+   "irregular": true
+  },
+  {
+   "singular": "memo",
+   "plural": "memos",
+   "irregular": true
+  },
+  {
+   "singular": "studio",
+   "plural": "studios",
+   "irregular": true
+  },
+  {
+   "singular": "avocado",
+   "plural": "avocados",
+   "irregular": true
+  },
+  {
+   "singular": "cello",
+   "plural": "cellos",
+   "irregular": true
+  },
+  {
+   "singular": "solo",
+   "plural": "solos",
+   "irregular": true
+  },
+  {
+   "singular": "igloo",
+   "plural": "igloos",
+   "irregular": true
+  },
+  {
+   "singular": "logo",
+   "plural": "logos",
+   "irregular": true
+  },
+  {
+   "singular": "die",
+   "plural": "dice",
+   "irregular": true
+  },
+  {
+   "singular": "passerby",
+   "plural": "passersby",
+   "irregular": true
+  },
+  {
+   "singular": "mother-in-law",
+   "plural": "mothers-in-law",
+   "irregular": true
+  },
+  {
+   "singular": "son-in-law",
+   "plural": "sons-in-law",
+   "irregular": true
+  },
+  {
+   "singular": "dwarf",
+   "plural": "dwarfs",
+   "irregular": true,
+   "alt": [
+    "dwarves"
+   ]
+  },
+  {
+   "singular": "hippopotamus",
+   "plural": "hippopotamuses",
+   "irregular": true
+  },
+  {
+   "singular": "quiz",
+   "plural": "quizzes",
+   "irregular": true
+  },
+  {
+   "singular": "bus",
+   "plural": "buses",
+   "irregular": true
+  },
+  {
+   "singular": "gas",
+   "plural": "gases",
+   "irregular": true
+  },
+  {
+   "singular": "fez",
+   "plural": "fezzes",
+   "irregular": true
+  },
+  {
+   "singular": "cat",
+   "plural": "cats",
+   "irregular": false
+  },
+  {
+   "singular": "dog",
+   "plural": "dogs",
+   "irregular": false
+  },
+  {
+   "singular": "book",
+   "plural": "books",
+   "irregular": false
+  },
+  {
+   "singular": "car",
+   "plural": "cars",
+   "irregular": false
+  },
+  {
+   "singular": "tree",
+   "plural": "trees",
+   "irregular": false
+  },
+  {
+   "singular": "house",
+   "plural": "houses",
+   "irregular": false
+  },
+  {
+   "singular": "apple",
+   "plural": "apples",
+   "irregular": false
+  },
+  {
+   "singular": "bird",
+   "plural": "birds",
+   "irregular": false
+  },
+  {
+   "singular": "girl",
+   "plural": "girls",
+   "irregular": false
+  },
+  {
+   "singular": "boy",
+   "plural": "boys",
+   "irregular": false
+  },
+  {
+   "singular": "day",
+   "plural": "days",
+   "irregular": false
+  },
+  {
+   "singular": "toy",
+   "plural": "toys",
+   "irregular": false
+  },
+  {
+   "singular": "key",
+   "plural": "keys",
+   "irregular": false
+  },
+  {
+   "singular": "monkey",
+   "plural": "monkeys",
+   "irregular": false
+  },
+  {
+   "singular": "donkey",
+   "plural": "donkeys",
+   "irregular": false
+  },
+  {
+   "singular": "valley",
+   "plural": "valleys",
+   "irregular": false
+  },
+  {
+   "singular": "chimney",
+   "plural": "chimneys",
+   "irregular": false
+  },
+  {
+   "singular": "turkey",
+   "plural": "turkeys",
+   "irregular": false
+  },
+  {
+   "singular": "journey",
+   "plural": "journeys",
+   "irregular": false
+  },
+  {
+   "singular": "play",
+   "plural": "plays",
+   "irregular": false
+  },
+  {
+   "singular": "ray",
+   "plural": "rays",
+   "irregular": false
+  },
+  {
+   "singular": "tray",
+   "plural": "trays",
+   "irregular": false
+  },
+  {
+   "singular": "guy",
+   "plural": "guys",
+   "irregular": false
+  },
+  {
+   "singular": "baby",
+   "plural": "babies",
+   "irregular": false
+  },
+  {
+   "singular": "city",
+   "plural": "cities",
+   "irregular": false
+  },
+  {
+   "singular": "lady",
+   "plural": "ladies",
+   "irregular": false
+  },
+  {
+   "singular": "party",
+   "plural": "parties",
+   "irregular": false
+  },
+  {
+   "singular": "story",
+   "plural": "stories",
+   "irregular": false
+  },
+  {
+   "singular": "puppy",
+   "plural": "puppies",
+   "irregular": false
+  },
+  {
+   "singular": "family",
+   "plural": "families",
+   "irregular": false
+  },
+  {
+   "singular": "country",
+   "plural": "countries",
+   "irregular": false
+  },
+  {
+   "singular": "body",
+   "plural": "bodies",
+   "irregular": false
+  },
+  {
+   "singular": "cherry",
+   "plural": "cherries",
+   "irregular": false
+  },
+  {
+   "singular": "berry",
+   "plural": "berries",
+   "irregular": false
+  },
+  {
+   "singular": "fly",
+   "plural": "flies",
+   "irregular": false
+  },
+  {
+   "singular": "sky",
+   "plural": "skies",
+   "irregular": false
+  },
+  {
+   "singular": "spy",
+   "plural": "spies",
+   "irregular": false
+  },
+  {
+   "singular": "army",
+   "plural": "armies",
+   "irregular": false
+  },
+  {
+   "singular": "penny",
+   "plural": "pennies",
+   "irregular": false
+  },
+  {
+   "singular": "pony",
+   "plural": "ponies",
+   "irregular": false
+  },
+  {
+   "singular": "lorry",
+   "plural": "lorries",
+   "irregular": false
+  },
+  {
+   "singular": "library",
+   "plural": "libraries",
+   "irregular": false
+  },
+  {
+   "singular": "factory",
+   "plural": "factories",
+   "irregular": false
+  },
+  {
+   "singular": "butterfly",
+   "plural": "butterflies",
+   "irregular": false
+  },
+  {
+   "singular": "strawberry",
+   "plural": "strawberries",
+   "irregular": false
+  },
+  {
+   "singular": "dictionary",
+   "plural": "dictionaries",
+   "irregular": false
+  },
+  {
+   "singular": "battery",
+   "plural": "batteries",
+   "irregular": false
+  },
+  {
+   "singular": "box",
+   "plural": "boxes",
+   "irregular": false
+  },
+  {
+   "singular": "fox",
+   "plural": "foxes",
+   "irregular": false
+  },
+  {
+   "singular": "tax",
+   "plural": "taxes",
+   "irregular": false
+  },
+  {
+   "singular": "wax",
+   "plural": "waxes",
+   "irregular": false
+  },
+  {
+   "singular": "bush",
+   "plural": "bushes",
+   "irregular": false
+  },
+  {
+   "singular": "dish",
+   "plural": "dishes",
+   "irregular": false
+  },
+  {
+   "singular": "wish",
+   "plural": "wishes",
+   "irregular": false
+  },
+  {
+   "singular": "brush",
+   "plural": "brushes",
+   "irregular": false
+  },
+  {
+   "singular": "church",
+   "plural": "churches",
+   "irregular": false
+  },
+  {
+   "singular": "watch",
+   "plural": "watches",
+   "irregular": false
+  },
+  {
+   "singular": "match",
+   "plural": "matches",
+   "irregular": false
+  },
+  {
+   "singular": "beach",
+   "plural": "beaches",
+   "irregular": false
+  },
+  {
+   "singular": "bench",
+   "plural": "benches",
+   "irregular": false
+  },
+  {
+   "singular": "lunch",
+   "plural": "lunches",
+   "irregular": false
+  },
+  {
+   "singular": "peach",
+   "plural": "peaches",
+   "irregular": false
+  },
+  {
+   "singular": "witch",
+   "plural": "witches",
+   "irregular": false
+  },
+  {
+   "singular": "switch",
+   "plural": "switches",
+   "irregular": false
+  },
+  {
+   "singular": "sandwich",
+   "plural": "sandwiches",
+   "irregular": false
+  },
+  {
+   "singular": "inch",
+   "plural": "inches",
+   "irregular": false
+  },
+  {
+   "singular": "branch",
+   "plural": "branches",
+   "irregular": false
+  },
+  {
+   "singular": "coach",
+   "plural": "coaches",
+   "irregular": false
+  },
+  {
+   "singular": "glass",
+   "plural": "glasses",
+   "irregular": false
+  },
+  {
+   "singular": "class",
+   "plural": "classes",
+   "irregular": false
+  },
+  {
+   "singular": "dress",
+   "plural": "dresses",
+   "irregular": false
+  },
+  {
+   "singular": "kiss",
+   "plural": "kisses",
+   "irregular": false
+  },
+  {
+   "singular": "boss",
+   "plural": "bosses",
+   "irregular": false
+  },
+  {
+   "singular": "address",
+   "plural": "addresses",
+   "irregular": false
+  },
+  {
+   "singular": "princess",
+   "plural": "princesses",
+   "irregular": false
+  },
+  {
+   "singular": "waitress",
+   "plural": "waitresses",
+   "irregular": false
+  },
+  {
+   "singular": "actress",
+   "plural": "actresses",
+   "irregular": false
+  },
+  {
+   "singular": "business",
+   "plural": "businesses",
+   "irregular": false
+  },
+  {
+   "singular": "lens",
+   "plural": "lenses",
+   "irregular": false
+  },
+  {
+   "singular": "plus",
+   "plural": "pluses",
+   "irregular": false
+  },
+  {
+   "singular": "virus",
+   "plural": "viruses",
+   "irregular": false
+  },
+  {
+   "singular": "bonus",
+   "plural": "bonuses",
+   "irregular": false
+  },
+  {
+   "singular": "circus",
+   "plural": "circuses",
+   "irregular": false
+  },
+  {
+   "singular": "campus",
+   "plural": "campuses",
+   "irregular": false
+  },
+  {
+   "singular": "chorus",
+   "plural": "choruses",
+   "irregular": false
+  },
+  {
+   "singular": "iris",
+   "plural": "irises",
+   "irregular": false
+  },
+  {
+   "singular": "atlas",
+   "plural": "atlases",
+   "irregular": false
+  },
+  {
+   "singular": "pen",
+   "plural": "pens",
+   "irregular": false
+  },
+  {
+   "singular": "cup",
+   "plural": "cups",
+   "irregular": false
+  },
+  {
+   "singular": "hat",
+   "plural": "hats",
+   "irregular": false
+  },
+  {
+   "singular": "bed",
+   "plural": "beds",
+   "irregular": false
+  },
+  {
+   "singular": "door",
+   "plural": "doors",
+   "irregular": false
+  },
+  {
+   "singular": "window",
+   "plural": "windows",
+   "irregular": false
+  },
+  {
+   "singular": "chair",
+   "plural": "chairs",
+   "irregular": false
+  },
+  {
+   "singular": "table",
+   "plural": "tables",
+   "irregular": false
+  },
+  {
+   "singular": "lamp",
+   "plural": "lamps",
+   "irregular": false
+  },
+  {
+   "singular": "clock",
+   "plural": "clocks",
+   "irregular": false
+  },
+  {
+   "singular": "phone",
+   "plural": "phones",
+   "irregular": false
+  },
+  {
+   "singular": "shoe",
+   "plural": "shoes",
+   "irregular": false
+  },
+  {
+   "singular": "sock",
+   "plural": "socks",
+   "irregular": false
+  },
+  {
+   "singular": "shirt",
+   "plural": "shirts",
+   "irregular": false
+  },
+  {
+   "singular": "coat",
+   "plural": "coats",
+   "irregular": false
+  },
+  {
+   "singular": "bag",
+   "plural": "bags",
+   "irregular": false
+  },
+  {
+   "singular": "ball",
+   "plural": "balls",
+   "irregular": false
+  },
+  {
+   "singular": "game",
+   "plural": "games",
+   "irregular": false
+  },
+  {
+   "singular": "bike",
+   "plural": "bikes",
+   "irregular": false
+  },
+  {
+   "singular": "train",
+   "plural": "trains",
+   "irregular": false
+  },
+  {
+   "singular": "plane",
+   "plural": "planes",
+   "irregular": false
+  },
+  {
+   "singular": "boat",
+   "plural": "boats",
+   "irregular": false
+  },
+  {
+   "singular": "ship",
+   "plural": "ships",
+   "irregular": false
+  },
+  {
+   "singular": "truck",
+   "plural": "trucks",
+   "irregular": false
+  },
+  {
+   "singular": "road",
+   "plural": "roads",
+   "irregular": false
+  },
+  {
+   "singular": "bridge",
+   "plural": "bridges",
+   "irregular": false
+  },
+  {
+   "singular": "river",
+   "plural": "rivers",
+   "irregular": false
+  },
+  {
+   "singular": "lake",
+   "plural": "lakes",
+   "irregular": false
+  },
+  {
+   "singular": "hill",
+   "plural": "hills",
+   "irregular": false
+  },
+  {
+   "singular": "mountain",
+   "plural": "mountains",
+   "irregular": false
+  },
+  {
+   "singular": "island",
+   "plural": "islands",
+   "irregular": false
+  },
+  {
+   "singular": "star",
+   "plural": "stars",
+   "irregular": false
+  },
+  {
+   "singular": "planet",
+   "plural": "planets",
+   "irregular": false
+  },
+  {
+   "singular": "moon",
+   "plural": "moons",
+   "irregular": false
+  },
+  {
+   "singular": "cloud",
+   "plural": "clouds",
+   "irregular": false
+  },
+  {
+   "singular": "flower",
+   "plural": "flowers",
+   "irregular": false
+  },
+  {
+   "singular": "plant",
+   "plural": "plants",
+   "irregular": false
+  },
+  {
+   "singular": "seed",
+   "plural": "seeds",
+   "irregular": false
+  },
+  {
+   "singular": "egg",
+   "plural": "eggs",
+   "irregular": false
+  },
+  {
+   "singular": "cake",
+   "plural": "cakes",
+   "irregular": false
+  },
+  {
+   "singular": "cookie",
+   "plural": "cookies",
+   "irregular": false
+  },
+  {
+   "singular": "banana",
+   "plural": "bananas",
+   "irregular": false
+  },
+  {
+   "singular": "orange",
+   "plural": "oranges",
+   "irregular": false
+  },
+  {
+   "singular": "lemon",
+   "plural": "lemons",
+   "irregular": false
+  },
+  {
+   "singular": "grape",
+   "plural": "grapes",
+   "irregular": false
+  },
+  {
+   "singular": "carrot",
+   "plural": "carrots",
+   "irregular": false
+  },
+  {
+   "singular": "onion",
+   "plural": "onions",
+   "irregular": false
+  },
+  {
+   "singular": "bean",
+   "plural": "beans",
+   "irregular": false
+  },
+  {
+   "singular": "pea",
+   "plural": "peas",
+   "irregular": false
+  },
+  {
+   "singular": "nut",
+   "plural": "nuts",
+   "irregular": false
+  },
+  {
+   "singular": "pie",
+   "plural": "pies",
+   "irregular": false
+  },
+  {
+   "singular": "pizza",
+   "plural": "pizzas",
+   "irregular": false
+  },
+  {
+   "singular": "bottle",
+   "plural": "bottles",
+   "irregular": false
+  },
+  {
+   "singular": "friend",
+   "plural": "friends",
+   "irregular": false
+  },
+  {
+   "singular": "teacher",
+   "plural": "teachers",
+   "irregular": false
+  },
+  {
+   "singular": "doctor",
+   "plural": "doctors",
+   "irregular": false
+  },
+  {
+   "singular": "nurse",
+   "plural": "nurses",
+   "irregular": false
+  },
+  {
+   "singular": "farmer",
+   "plural": "farmers",
+   "irregular": false
+  },
+  {
+   "singular": "king",
+   "plural": "kings",
+   "irregular": false
+  },
+  {
+   "singular": "queen",
+   "plural": "queens",
+   "irregular": false
+  },
+  {
+   "singular": "prince",
+   "plural": "princes",
+   "irregular": false
+  },
+  {
+   "singular": "brother",
+   "plural": "brothers",
+   "irregular": false
+  },
+  {
+   "singular": "sister",
+   "plural": "sisters",
+   "irregular": false
+  },
+  {
+   "singular": "uncle",
+   "plural": "uncles",
+   "irregular": false
+  },
+  {
+   "singular": "aunt",
+   "plural": "aunts",
+   "irregular": false
+  },
+  {
+   "singular": "cousin",
+   "plural": "cousins",
+   "irregular": false
+  },
+  {
+   "singular": "parent",
+   "plural": "parents",
+   "irregular": false
+  },
+  {
+   "singular": "hand",
+   "plural": "hands",
+   "irregular": false
+  },
+  {
+   "singular": "arm",
+   "plural": "arms",
+   "irregular": false
+  },
+  {
+   "singular": "leg",
+   "plural": "legs",
+   "irregular": false
+  },
+  {
+   "singular": "eye",
+   "plural": "eyes",
+   "irregular": false
+  },
+  {
+   "singular": "ear",
+   "plural": "ears",
+   "irregular": false
+  },
+  {
+   "singular": "nose",
+   "plural": "noses",
+   "irregular": false
+  },
+  {
+   "singular": "finger",
+   "plural": "fingers",
+   "irregular": false
+  },
+  {
+   "singular": "toe",
+   "plural": "toes",
+   "irregular": false
+  },
+  {
+   "singular": "head",
+   "plural": "heads",
+   "irregular": false
+  },
+  {
+   "singular": "heart",
+   "plural": "hearts",
+   "irregular": false
+  },
+  {
+   "singular": "bone",
+   "plural": "bones",
+   "irregular": false
+  },
+  {
+   "singular": "cow",
+   "plural": "cows",
+   "irregular": false
+  },
+  {
+   "singular": "horse",
+   "plural": "horses",
+   "irregular": false
+  },
+  {
+   "singular": "pig",
+   "plural": "pigs",
+   "irregular": false
+  },
+  {
+   "singular": "duck",
+   "plural": "ducks",
+   "irregular": false
+  },
+  {
+   "singular": "frog",
+   "plural": "frogs",
+   "irregular": false
+  },
+  {
+   "singular": "snake",
+   "plural": "snakes",
+   "irregular": false
+  },
+  {
+   "singular": "lion",
+   "plural": "lions",
+   "irregular": false
+  },
+  {
+   "singular": "tiger",
+   "plural": "tigers",
+   "irregular": false
+  },
+  {
+   "singular": "bear",
+   "plural": "bears",
+   "irregular": false
+  },
+  {
+   "singular": "elephant",
+   "plural": "elephants",
+   "irregular": false
+  },
+  {
+   "singular": "zebra",
+   "plural": "zebras",
+   "irregular": false
+  },
+  {
+   "singular": "camel",
+   "plural": "camels",
+   "irregular": false
+  },
+  {
+   "singular": "rabbit",
+   "plural": "rabbits",
+   "irregular": false
+  },
+  {
+   "singular": "bee",
+   "plural": "bees",
+   "irregular": false
+  },
+  {
+   "singular": "ant",
+   "plural": "ants",
+   "irregular": false
+  },
+  {
+   "singular": "spider",
+   "plural": "spiders",
+   "irregular": false
+  },
+  {
+   "singular": "shark",
+   "plural": "sharks",
+   "irregular": false
+  },
+  {
+   "singular": "whale",
+   "plural": "whales",
+   "irregular": false
+  },
+  {
+   "singular": "word",
+   "plural": "words",
+   "irregular": false
+  },
+  {
+   "singular": "letter",
+   "plural": "letters",
+   "irregular": false
+  },
+  {
+   "singular": "number",
+   "plural": "numbers",
+   "irregular": false
+  },
+  {
+   "singular": "song",
+   "plural": "songs",
+   "irregular": false
+  },
+  {
+   "singular": "picture",
+   "plural": "pictures",
+   "irregular": false
+  },
+  {
+   "singular": "idea",
+   "plural": "ideas",
+   "irregular": false
+  },
+  {
+   "singular": "question",
+   "plural": "questions",
+   "irregular": false
+  },
+  {
+   "singular": "answer",
+   "plural": "answers",
+   "irregular": false
+  },
+  {
+   "singular": "problem",
+   "plural": "problems",
+   "irregular": false
+  },
+  {
+   "singular": "school",
+   "plural": "schools",
+   "irregular": false
+  },
+  {
+   "singular": "shop",
+   "plural": "shops",
+   "irregular": false
+  },
+  {
+   "singular": "park",
+   "plural": "parks",
+   "irregular": false
+  },
+  {
+   "singular": "garden",
+   "plural": "gardens",
+   "irregular": false
+  },
+  {
+   "singular": "farm",
+   "plural": "farms",
+   "irregular": false
+  },
+  {
+   "singular": "town",
+   "plural": "towns",
+   "irregular": false
+  },
+  {
+   "singular": "street",
+   "plural": "streets",
+   "irregular": false
+  },
+  {
+   "singular": "computer",
+   "plural": "computers",
+   "irregular": false
+  },
+  {
+   "singular": "robot",
+   "plural": "robots",
+   "irregular": false
+  },
+  {
+   "singular": "dream",
+   "plural": "dreams",
+   "irregular": false
+  },
+  {
+   "singular": "minute",
+   "plural": "minutes",
+   "irregular": false
+  },
+  {
+   "singular": "hour",
+   "plural": "hours",
+   "irregular": false
+  },
+  {
+   "singular": "week",
+   "plural": "weeks",
+   "irregular": false
+  },
+  {
+   "singular": "month",
+   "plural": "months",
+   "irregular": false
+  },
+  {
+   "singular": "year",
+   "plural": "years",
+   "irregular": false
+  },
+  {
+   "singular": "name",
+   "plural": "names",
+   "irregular": false
+  },
+  {
+   "singular": "color",
+   "plural": "colors",
+   "irregular": false
+  },
+  {
+   "singular": "shape",
+   "plural": "shapes",
+   "irregular": false
+  },
+  {
+   "singular": "circle",
+   "plural": "circles",
+   "irregular": false
+  },
+  {
+   "singular": "square",
+   "plural": "squares",
+   "irregular": false
+  },
+  {
+   "singular": "triangle",
+   "plural": "triangles",
+   "irregular": false
+  },
+  {
+   "singular": "line",
+   "plural": "lines",
+   "irregular": false
+  },
+  {
+   "singular": "dot",
+   "plural": "dots",
+   "irregular": false
+  },
+  {
+   "singular": "page",
+   "plural": "pages",
+   "irregular": false
+  },
+  {
+   "singular": "map",
+   "plural": "maps",
+   "irregular": false
+  },
+  {
+   "singular": "flag",
+   "plural": "flags",
+   "irregular": false
+  },
+  {
+   "singular": "coin",
+   "plural": "coins",
+   "irregular": false
+  },
+  {
+   "singular": "gift",
+   "plural": "gifts",
+   "irregular": false
+  },
+  {
+   "singular": "candle",
+   "plural": "candles",
+   "irregular": false
+  },
+  {
+   "singular": "stone",
+   "plural": "stones",
+   "irregular": false
+  },
+  {
+   "singular": "rock",
+   "plural": "rocks",
+   "irregular": false
+  },
+  {
+   "singular": "shell",
+   "plural": "shells",
+   "irregular": false
+  },
+  {
+   "singular": "wave",
+   "plural": "waves",
+   "irregular": false
+  },
+  {
+   "singular": "wing",
+   "plural": "wings",
+   "irregular": false
+  },
+  {
+   "singular": "tail",
+   "plural": "tails",
+   "irregular": false
+  },
+  {
+   "singular": "nest",
+   "plural": "nests",
+   "irregular": false
+  },
+  {
+   "singular": "toothbrush",
+   "plural": "toothbrushes",
+   "irregular": false
+  },
+  {
+   "singular": "rainbow",
+   "plural": "rainbows",
+   "irregular": false
+  },
+  {
+   "singular": "castle",
+   "plural": "castles",
+   "irregular": false
+  },
+  {
+   "singular": "dragon",
+   "plural": "dragons",
+   "irregular": false
+  },
+  {
+   "singular": "giant",
+   "plural": "giants",
+   "irregular": false
+  },
+  {
+   "singular": "fairy",
+   "plural": "fairies",
+   "irregular": false
+  },
+  {
+   "singular": "ghost",
+   "plural": "ghosts",
+   "irregular": false
+  },
+  {
+   "singular": "pirate",
+   "plural": "pirates",
+   "irregular": false
+  },
+  {
+   "singular": "treasure",
+   "plural": "treasures",
+   "irregular": false
+  },
+  {
+   "singular": "jewel",
+   "plural": "jewels",
+   "irregular": false
+  },
+  {
+   "singular": "crown",
+   "plural": "crowns",
+   "irregular": false
+  },
+  {
+   "singular": "sword",
+   "plural": "swords",
+   "irregular": false
+  },
+  {
+   "singular": "shield",
+   "plural": "shields",
+   "irregular": false
+  },
+  {
+   "singular": "knight",
+   "plural": "knights",
+   "irregular": false
+  }
+ ],
+ "verbs": [
+  {
+   "base": "be",
+   "past": [
+    "was",
+    "were"
+   ],
+   "past_participle": "been",
+   "irregular": true
+  },
+  {
+   "base": "have",
+   "past": "had",
+   "past_participle": "had",
+   "irregular": true
+  },
+  {
+   "base": "do",
+   "past": "did",
+   "past_participle": "done",
+   "irregular": true
+  },
+  {
+   "base": "say",
+   "past": "said",
+   "past_participle": "said",
+   "irregular": true
+  },
+  {
+   "base": "go",
+   "past": "went",
+   "past_participle": "gone",
+   "irregular": true
+  },
+  {
+   "base": "get",
+   "past": "got",
+   "past_participle": "got",
+   "irregular": true,
+   "alt": {
+    "pp": [
+     "gotten"
+    ]
+   }
+  },
+  {
+   "base": "make",
+   "past": "made",
+   "past_participle": "made",
+   "irregular": true
+  },
+  {
+   "base": "know",
+   "past": "knew",
+   "past_participle": "known",
+   "irregular": true
+  },
+  {
+   "base": "think",
+   "past": "thought",
+   "past_participle": "thought",
+   "irregular": true
+  },
+  {
+   "base": "take",
+   "past": "took",
+   "past_participle": "taken",
+   "irregular": true
+  },
+  {
+   "base": "see",
+   "past": "saw",
+   "past_participle": "seen",
+   "irregular": true
+  },
+  {
+   "base": "come",
+   "past": "came",
+   "past_participle": "come",
+   "irregular": true
+  },
+  {
+   "base": "want",
+   "past": "wanted",
+   "past_participle": "wanted",
+   "irregular": false
+  },
+  {
+   "base": "look",
+   "past": "looked",
+   "past_participle": "looked",
+   "irregular": false
+  },
+  {
+   "base": "use",
+   "past": "used",
+   "past_participle": "used",
+   "irregular": false
+  },
+  {
+   "base": "find",
+   "past": "found",
+   "past_participle": "found",
+   "irregular": true
+  },
+  {
+   "base": "give",
+   "past": "gave",
+   "past_participle": "given",
+   "irregular": true
+  },
+  {
+   "base": "tell",
+   "past": "told",
+   "past_participle": "told",
+   "irregular": true
+  },
+  {
+   "base": "work",
+   "past": "worked",
+   "past_participle": "worked",
+   "irregular": false
+  },
+  {
+   "base": "call",
+   "past": "called",
+   "past_participle": "called",
+   "irregular": false
+  },
+  {
+   "base": "try",
+   "past": "tried",
+   "past_participle": "tried",
+   "irregular": false
+  },
+  {
+   "base": "ask",
+   "past": "asked",
+   "past_participle": "asked",
+   "irregular": false
+  },
+  {
+   "base": "need",
+   "past": "needed",
+   "past_participle": "needed",
+   "irregular": false
+  },
+  {
+   "base": "feel",
+   "past": "felt",
+   "past_participle": "felt",
+   "irregular": true
+  },
+  {
+   "base": "become",
+   "past": "became",
+   "past_participle": "become",
+   "irregular": true
+  },
+  {
+   "base": "leave",
+   "past": "left",
+   "past_participle": "left",
+   "irregular": true
+  },
+  {
+   "base": "put",
+   "past": "put",
+   "past_participle": "put",
+   "irregular": true
+  },
+  {
+   "base": "mean",
+   "past": "meant",
+   "past_participle": "meant",
+   "irregular": true
+  },
+  {
+   "base": "keep",
+   "past": "kept",
+   "past_participle": "kept",
+   "irregular": true
+  },
+  {
+   "base": "let",
+   "past": "let",
+   "past_participle": "let",
+   "irregular": true
+  },
+  {
+   "base": "begin",
+   "past": "began",
+   "past_participle": "begun",
+   "irregular": true
+  },
+  {
+   "base": "seem",
+   "past": "seemed",
+   "past_participle": "seemed",
+   "irregular": false
+  },
+  {
+   "base": "help",
+   "past": "helped",
+   "past_participle": "helped",
+   "irregular": false
+  },
+  {
+   "base": "talk",
+   "past": "talked",
+   "past_participle": "talked",
+   "irregular": false
+  },
+  {
+   "base": "turn",
+   "past": "turned",
+   "past_participle": "turned",
+   "irregular": false
+  },
+  {
+   "base": "start",
+   "past": "started",
+   "past_participle": "started",
+   "irregular": false
+  },
+  {
+   "base": "show",
+   "past": "showed",
+   "past_participle": "shown",
+   "irregular": true
+  },
+  {
+   "base": "hear",
+   "past": "heard",
+   "past_participle": "heard",
+   "irregular": true
+  },
+  {
+   "base": "play",
+   "past": "played",
+   "past_participle": "played",
+   "irregular": false
+  },
+  {
+   "base": "run",
+   "past": "ran",
+   "past_participle": "run",
+   "irregular": true
+  },
+  {
+   "base": "move",
+   "past": "moved",
+   "past_participle": "moved",
+   "irregular": false
+  },
+  {
+   "base": "like",
+   "past": "liked",
+   "past_participle": "liked",
+   "irregular": false
+  },
+  {
+   "base": "live",
+   "past": "lived",
+   "past_participle": "lived",
+   "irregular": false
+  },
+  {
+   "base": "believe",
+   "past": "believed",
+   "past_participle": "believed",
+   "irregular": false
+  },
+  {
+   "base": "hold",
+   "past": "held",
+   "past_participle": "held",
+   "irregular": true
+  },
+  {
+   "base": "bring",
+   "past": "brought",
+   "past_participle": "brought",
+   "irregular": true
+  },
+  {
+   "base": "happen",
+   "past": "happened",
+   "past_participle": "happened",
+   "irregular": false
+  },
+  {
+   "base": "write",
+   "past": "wrote",
+   "past_participle": "written",
+   "irregular": true
+  },
+  {
+   "base": "sit",
+   "past": "sat",
+   "past_participle": "sat",
+   "irregular": true
+  },
+  {
+   "base": "stand",
+   "past": "stood",
+   "past_participle": "stood",
+   "irregular": true
+  },
+  {
+   "base": "lose",
+   "past": "lost",
+   "past_participle": "lost",
+   "irregular": true
+  },
+  {
+   "base": "pay",
+   "past": "paid",
+   "past_participle": "paid",
+   "irregular": true
+  },
+  {
+   "base": "meet",
+   "past": "met",
+   "past_participle": "met",
+   "irregular": true
+  },
+  {
+   "base": "include",
+   "past": "included",
+   "past_participle": "included",
+   "irregular": false
+  },
+  {
+   "base": "continue",
+   "past": "continued",
+   "past_participle": "continued",
+   "irregular": false
+  },
+  {
+   "base": "set",
+   "past": "set",
+   "past_participle": "set",
+   "irregular": true
+  },
+  {
+   "base": "learn",
+   "past": "learned",
+   "past_participle": "learned",
+   "irregular": false,
+   "alt": {
+    "past": [
+     "learnt"
+    ],
+    "pp": [
+     "learnt"
+    ]
+   }
+  },
+  {
+   "base": "change",
+   "past": "changed",
+   "past_participle": "changed",
+   "irregular": false
+  },
+  {
+   "base": "lead",
+   "past": "led",
+   "past_participle": "led",
+   "irregular": false
+  },
+  {
+   "base": "understand",
+   "past": "understood",
+   "past_participle": "understood",
+   "irregular": true
+  },
+  {
+   "base": "watch",
+   "past": "watched",
+   "past_participle": "watched",
+   "irregular": false
+  },
+  {
+   "base": "follow",
+   "past": "followed",
+   "past_participle": "followed",
+   "irregular": false
+  },
+  {
+   "base": "stop",
+   "past": "stopped",
+   "past_participle": "stopped",
+   "irregular": false
+  },
+  {
+   "base": "create",
+   "past": "created",
+   "past_participle": "created",
+   "irregular": false
+  },
+  {
+   "base": "speak",
+   "past": "spoke",
+   "past_participle": "spoken",
+   "irregular": true
+  },
+  {
+   "base": "read",
+   "past": "read",
+   "past_participle": "read",
+   "irregular": true
+  },
+  {
+   "base": "spend",
+   "past": "spent",
+   "past_participle": "spent",
+   "irregular": true
+  },
+  {
+   "base": "grow",
+   "past": "grew",
+   "past_participle": "grown",
+   "irregular": true
+  },
+  {
+   "base": "open",
+   "past": "opened",
+   "past_participle": "opened",
+   "irregular": false
+  },
+  {
+   "base": "walk",
+   "past": "walked",
+   "past_participle": "walked",
+   "irregular": false
+  },
+  {
+   "base": "win",
+   "past": "won",
+   "past_participle": "won",
+   "irregular": true
+  },
+  {
+   "base": "offer",
+   "past": "offered",
+   "past_participle": "offered",
+   "irregular": false
+  },
+  {
+   "base": "remember",
+   "past": "remembered",
+   "past_participle": "remembered",
+   "irregular": false
+  },
+  {
+   "base": "love",
+   "past": "loved",
+   "past_participle": "loved",
+   "irregular": false
+  },
+  {
+   "base": "consider",
+   "past": "considered",
+   "past_participle": "considered",
+   "irregular": false
+  },
+  {
+   "base": "appear",
+   "past": "appeared",
+   "past_participle": "appeared",
+   "irregular": false
+  },
+  {
+   "base": "buy",
+   "past": "bought",
+   "past_participle": "bought",
+   "irregular": true
+  },
+  {
+   "base": "wait",
+   "past": "waited",
+   "past_participle": "waited",
+   "irregular": false
+  },
+  {
+   "base": "serve",
+   "past": "served",
+   "past_participle": "served",
+   "irregular": false
+  },
+  {
+   "base": "die",
+   "past": "died",
+   "past_participle": "died",
+   "irregular": false
+  },
+  {
+   "base": "send",
+   "past": "sent",
+   "past_participle": "sent",
+   "irregular": true
+  },
+  {
+   "base": "expect",
+   "past": "expected",
+   "past_participle": "expected",
+   "irregular": false
+  },
+  {
+   "base": "build",
+   "past": "built",
+   "past_participle": "built",
+   "irregular": true
+  },
+  {
+   "base": "stay",
+   "past": "stayed",
+   "past_participle": "stayed",
+   "irregular": false
+  },
+  {
+   "base": "fall",
+   "past": "fell",
+   "past_participle": "fallen",
+   "irregular": true
+  },
+  {
+   "base": "cut",
+   "past": "cut",
+   "past_participle": "cut",
+   "irregular": true
+  },
+  {
+   "base": "reach",
+   "past": "reached",
+   "past_participle": "reached",
+   "irregular": false
+  },
+  {
+   "base": "kill",
+   "past": "killed",
+   "past_participle": "killed",
+   "irregular": false
+  },
+  {
+   "base": "remain",
+   "past": "remained",
+   "past_participle": "remained",
+   "irregular": false
+  },
+  {
+   "base": "suggest",
+   "past": "suggested",
+   "past_participle": "suggested",
+   "irregular": false
+  },
+  {
+   "base": "raise",
+   "past": "raised",
+   "past_participle": "raised",
+   "irregular": false
+  },
+  {
+   "base": "pass",
+   "past": "passed",
+   "past_participle": "passed",
+   "irregular": false
+  },
+  {
+   "base": "sell",
+   "past": "sold",
+   "past_participle": "sold",
+   "irregular": true
+  },
+  {
+   "base": "require",
+   "past": "required",
+   "past_participle": "required",
+   "irregular": false
+  },
+  {
+   "base": "report",
+   "past": "reported",
+   "past_participle": "reported",
+   "irregular": false
+  },
+  {
+   "base": "decide",
+   "past": "decided",
+   "past_participle": "decided",
+   "irregular": false
+  },
+  {
+   "base": "pull",
+   "past": "pulled",
+   "past_participle": "pulled",
+   "irregular": false
+  },
+  {
+   "base": "break",
+   "past": "broke",
+   "past_participle": "broken",
+   "irregular": true
+  },
+  {
+   "base": "eat",
+   "past": "ate",
+   "past_participle": "eaten",
+   "irregular": true
+  },
+  {
+   "base": "drink",
+   "past": "drank",
+   "past_participle": "drunk",
+   "irregular": true
+  },
+  {
+   "base": "swim",
+   "past": "swam",
+   "past_participle": "swum",
+   "irregular": true
+  },
+  {
+   "base": "sing",
+   "past": "sang",
+   "past_participle": "sung",
+   "irregular": true
+  },
+  {
+   "base": "ring",
+   "past": "rang",
+   "past_participle": "rung",
+   "irregular": true
+  },
+  {
+   "base": "sink",
+   "past": "sank",
+   "past_participle": "sunk",
+   "irregular": true
+  },
+  {
+   "base": "drive",
+   "past": "drove",
+   "past_participle": "driven",
+   "irregular": true
+  },
+  {
+   "base": "ride",
+   "past": "rode",
+   "past_participle": "ridden",
+   "irregular": true
+  },
+  {
+   "base": "rise",
+   "past": "rose",
+   "past_participle": "risen",
+   "irregular": true
+  },
+  {
+   "base": "fly",
+   "past": "flew",
+   "past_participle": "flown",
+   "irregular": true
+  },
+  {
+   "base": "draw",
+   "past": "drew",
+   "past_participle": "drawn",
+   "irregular": true
+  },
+  {
+   "base": "throw",
+   "past": "threw",
+   "past_participle": "thrown",
+   "irregular": true
+  },
+  {
+   "base": "blow",
+   "past": "blew",
+   "past_participle": "blown",
+   "irregular": true
+  },
+  {
+   "base": "wear",
+   "past": "wore",
+   "past_participle": "worn",
+   "irregular": true
+  },
+  {
+   "base": "tear",
+   "past": "tore",
+   "past_participle": "torn",
+   "irregular": true
+  },
+  {
+   "base": "bear",
+   "past": "bore",
+   "past_participle": "borne",
+   "irregular": true
+  },
+  {
+   "base": "swear",
+   "past": "swore",
+   "past_participle": "sworn",
+   "irregular": true
+  },
+  {
+   "base": "steal",
+   "past": "stole",
+   "past_participle": "stolen",
+   "irregular": true
+  },
+  {
+   "base": "choose",
+   "past": "chose",
+   "past_participle": "chosen",
+   "irregular": true
+  },
+  {
+   "base": "freeze",
+   "past": "froze",
+   "past_participle": "frozen",
+   "irregular": true
+  },
+  {
+   "base": "wake",
+   "past": "woke",
+   "past_participle": "woken",
+   "irregular": true
+  },
+  {
+   "base": "forget",
+   "past": "forgot",
+   "past_participle": "forgotten",
+   "irregular": true
+  },
+  {
+   "base": "forgive",
+   "past": "forgave",
+   "past_participle": "forgiven",
+   "irregular": true
+  },
+  {
+   "base": "hide",
+   "past": "hid",
+   "past_participle": "hidden",
+   "irregular": true
+  },
+  {
+   "base": "bite",
+   "past": "bit",
+   "past_participle": "bitten",
+   "irregular": true
+  },
+  {
+   "base": "shake",
+   "past": "shook",
+   "past_participle": "shaken",
+   "irregular": true
+  },
+  {
+   "base": "fight",
+   "past": "fought",
+   "past_participle": "fought",
+   "irregular": true
+  },
+  {
+   "base": "catch",
+   "past": "caught",
+   "past_participle": "caught",
+   "irregular": true
+  },
+  {
+   "base": "teach",
+   "past": "taught",
+   "past_participle": "taught",
+   "irregular": true
+  },
+  {
+   "base": "seek",
+   "past": "sought",
+   "past_participle": "sought",
+   "irregular": true
+  },
+  {
+   "base": "sleep",
+   "past": "slept",
+   "past_participle": "slept",
+   "irregular": true
+  },
+  {
+   "base": "sweep",
+   "past": "swept",
+   "past_participle": "swept",
+   "irregular": true
+  },
+  {
+   "base": "weep",
+   "past": "wept",
+   "past_participle": "wept",
+   "irregular": true
+  },
+  {
+   "base": "creep",
+   "past": "crept",
+   "past_participle": "crept",
+   "irregular": true
+  },
+  {
+   "base": "kneel",
+   "past": "knelt",
+   "past_participle": "knelt",
+   "irregular": true,
+   "alt": {
+    "past": [
+     "kneeled"
+    ],
+    "pp": [
+     "kneeled"
+    ]
+   }
+  },
+  {
+   "base": "feed",
+   "past": "fed",
+   "past_participle": "fed",
+   "irregular": true
+  },
+  {
+   "base": "bleed",
+   "past": "bled",
+   "past_participle": "bled",
+   "irregular": true
+  },
+  {
+   "base": "breed",
+   "past": "bred",
+   "past_participle": "bred",
+   "irregular": true
+  },
+  {
+   "base": "flee",
+   "past": "fled",
+   "past_participle": "fled",
+   "irregular": false
+  },
+  {
+   "base": "lend",
+   "past": "lent",
+   "past_participle": "lent",
+   "irregular": true
+  },
+  {
+   "base": "bend",
+   "past": "bent",
+   "past_participle": "bent",
+   "irregular": true
+  },
+  {
+   "base": "shoot",
+   "past": "shot",
+   "past_participle": "shot",
+   "irregular": true
+  },
+  {
+   "base": "light",
+   "past": "lit",
+   "past_participle": "lit",
+   "irregular": true,
+   "alt": {
+    "past": [
+     "lighted"
+    ],
+    "pp": [
+     "lighted"
+    ]
+   }
+  },
+  {
+   "base": "slide",
+   "past": "slid",
+   "past_participle": "slid",
+   "irregular": true
+  },
+  {
+   "base": "hang",
+   "past": "hung",
+   "past_participle": "hung",
+   "irregular": true
+  },
+  {
+   "base": "dig",
+   "past": "dug",
+   "past_participle": "dug",
+   "irregular": true
+  },
+  {
+   "base": "stick",
+   "past": "stuck",
+   "past_participle": "stuck",
+   "irregular": true
+  },
+  {
+   "base": "sting",
+   "past": "stung",
+   "past_participle": "stung",
+   "irregular": true
+  },
+  {
+   "base": "swing",
+   "past": "swung",
+   "past_participle": "swung",
+   "irregular": true
+  },
+  {
+   "base": "spin",
+   "past": "spun",
+   "past_participle": "spun",
+   "irregular": true
+  },
+  {
+   "base": "cling",
+   "past": "clung",
+   "past_participle": "clung",
+   "irregular": true
+  },
+  {
+   "base": "wring",
+   "past": "wrung",
+   "past_participle": "wrung",
+   "irregular": true
+  },
+  {
+   "base": "strike",
+   "past": "struck",
+   "past_participle": "struck",
+   "irregular": true
+  },
+  {
+   "base": "hit",
+   "past": "hit",
+   "past_participle": "hit",
+   "irregular": true
+  },
+  {
+   "base": "hurt",
+   "past": "hurt",
+   "past_participle": "hurt",
+   "irregular": true
+  },
+  {
+   "base": "cost",
+   "past": "cost",
+   "past_participle": "cost",
+   "irregular": true
+  },
+  {
+   "base": "shut",
+   "past": "shut",
+   "past_participle": "shut",
+   "irregular": true
+  },
+  {
+   "base": "spread",
+   "past": "spread",
+   "past_participle": "spread",
+   "irregular": true
+  },
+  {
+   "base": "burst",
+   "past": "burst",
+   "past_participle": "burst",
+   "irregular": true
+  },
+  {
+   "base": "quit",
+   "past": "quit",
+   "past_participle": "quit",
+   "irregular": true
+  },
+  {
+   "base": "bet",
+   "past": "bet",
+   "past_participle": "bet",
+   "irregular": true
+  },
+  {
+   "base": "split",
+   "past": "split",
+   "past_participle": "split",
+   "irregular": true
+  },
+  {
+   "base": "fit",
+   "past": "fit",
+   "past_participle": "fit",
+   "irregular": true,
+   "alt": {
+    "past": [
+     "fitted"
+    ],
+    "pp": [
+     "fitted"
+    ]
+   }
+  },
+  {
+   "base": "beat",
+   "past": "beat",
+   "past_participle": "beaten",
+   "irregular": true
+  },
+  {
+   "base": "lie",
+   "past": "lay",
+   "past_participle": "lain",
+   "irregular": true
+  },
+  {
+   "base": "lay",
+   "past": "laid",
+   "past_participle": "laid",
+   "irregular": true
+  },
+  {
+   "base": "tread",
+   "past": "trod",
+   "past_participle": "trodden",
+   "irregular": true
+  },
+  {
+   "base": "mistake",
+   "past": "mistook",
+   "past_participle": "mistaken",
+   "irregular": true
+  },
+  {
+   "base": "undo",
+   "past": "undid",
+   "past_participle": "undone",
+   "irregular": true
+  },
+  {
+   "base": "overcome",
+   "past": "overcame",
+   "past_participle": "overcome",
+   "irregular": true
+  },
+  {
+   "base": "withdraw",
+   "past": "withdrew",
+   "past_participle": "withdrawn",
+   "irregular": true
+  },
+  {
+   "base": "forbid",
+   "past": "forbade",
+   "past_participle": "forbidden",
+   "irregular": true
+  },
+  {
+   "base": "arise",
+   "past": "arose",
+   "past_participle": "arisen",
+   "irregular": true
+  },
+  {
+   "base": "dive",
+   "past": "dove",
+   "past_participle": "dived",
+   "irregular": true,
+   "alt": {
+    "past": [
+     "dived"
+    ]
+   }
+  },
+  {
+   "base": "shine",
+   "past": "shone",
+   "past_participle": "shone",
+   "irregular": true,
+   "alt": {
+    "past": [
+     "shined"
+    ],
+    "pp": [
+     "shined"
+    ]
+   }
+  },
+  {
+   "base": "deal",
+   "past": "dealt",
+   "past_participle": "dealt",
+   "irregular": true
+  },
+  {
+   "base": "dream",
+   "past": "dreamed",
+   "past_participle": "dreamed",
+   "irregular": false,
+   "alt": {
+    "past": [
+     "dreamt"
+    ],
+    "pp": [
+     "dreamt"
+    ]
+   }
+  },
+  {
+   "base": "lean",
+   "past": "leaned",
+   "past_participle": "leaned",
+   "irregular": false,
+   "alt": {
+    "past": [
+     "leant"
+    ],
+    "pp": [
+     "leant"
+    ]
+   }
+  },
+  {
+   "base": "leap",
+   "past": "leaped",
+   "past_participle": "leaped",
+   "irregular": false,
+   "alt": {
+    "past": [
+     "leapt"
+    ],
+    "pp": [
+     "leapt"
+    ]
+   }
+  },
+  {
+   "base": "spell",
+   "past": "spelled",
+   "past_participle": "spelled",
+   "irregular": false,
+   "alt": {
+    "past": [
+     "spelt"
+    ],
+    "pp": [
+     "spelt"
+    ]
+   }
+  },
+  {
+   "base": "burn",
+   "past": "burned",
+   "past_participle": "burned",
+   "irregular": false,
+   "alt": {
+    "past": [
+     "burnt"
+    ],
+    "pp": [
+     "burnt"
+    ]
+   }
+  },
+  {
+   "base": "smell",
+   "past": "smelled",
+   "past_participle": "smelled",
+   "irregular": false,
+   "alt": {
+    "past": [
+     "smelt"
+    ],
+    "pp": [
+     "smelt"
+    ]
+   }
+  },
+  {
+   "base": "spill",
+   "past": "spilled",
+   "past_participle": "spilled",
+   "irregular": false,
+   "alt": {
+    "past": [
+     "spilt"
+    ],
+    "pp": [
+     "spilt"
+    ]
+   }
+  },
+  {
+   "base": "spoil",
+   "past": "spoiled",
+   "past_participle": "spoiled",
+   "irregular": false
+  },
+  {
+   "base": "grind",
+   "past": "ground",
+   "past_participle": "ground",
+   "irregular": true
+  },
+  {
+   "base": "wind",
+   "past": "wound",
+   "past_participle": "wound",
+   "irregular": true
+  },
+  {
+   "base": "bind",
+   "past": "bound",
+   "past_participle": "bound",
+   "irregular": true
+  },
+  {
+   "base": "add",
+   "past": "added",
+   "past_participle": "added",
+   "irregular": false
+  },
+  {
+   "base": "agree",
+   "past": "agreed",
+   "past_participle": "agreed",
+   "irregular": false
+  },
+  {
+   "base": "allow",
+   "past": "allowed",
+   "past_participle": "allowed",
+   "irregular": false
+  },
+  {
+   "base": "answer",
+   "past": "answered",
+   "past_participle": "answered",
+   "irregular": false
+  },
+  {
+   "base": "arrive",
+   "past": "arrived",
+   "past_participle": "arrived",
+   "irregular": false
+  },
+  {
+   "base": "bake",
+   "past": "baked",
+   "past_participle": "baked",
+   "irregular": false
+  },
+  {
+   "base": "borrow",
+   "past": "borrowed",
+   "past_participle": "borrowed",
+   "irregular": false
+  },
+  {
+   "base": "brush",
+   "past": "brushed",
+   "past_participle": "brushed",
+   "irregular": false
+  },
+  {
+   "base": "camp",
+   "past": "camped",
+   "past_participle": "camped",
+   "irregular": false
+  },
+  {
+   "base": "carry",
+   "past": "carried",
+   "past_participle": "carried",
+   "irregular": false
+  },
+  {
+   "base": "chase",
+   "past": "chased",
+   "past_participle": "chased",
+   "irregular": false
+  },
+  {
+   "base": "cheer",
+   "past": "cheered",
+   "past_participle": "cheered",
+   "irregular": false
+  },
+  {
+   "base": "clap",
+   "past": "clapped",
+   "past_participle": "clapped",
+   "irregular": false
+  },
+  {
+   "base": "clean",
+   "past": "cleaned",
+   "past_participle": "cleaned",
+   "irregular": false
+  },
+  {
+   "base": "climb",
+   "past": "climbed",
+   "past_participle": "climbed",
+   "irregular": false
+  },
+  {
+   "base": "close",
+   "past": "closed",
+   "past_participle": "closed",
+   "irregular": false
+  },
+  {
+   "base": "cook",
+   "past": "cooked",
+   "past_participle": "cooked",
+   "irregular": false
+  },
+  {
+   "base": "copy",
+   "past": "copied",
+   "past_participle": "copied",
+   "irregular": false
+  },
+  {
+   "base": "count",
+   "past": "counted",
+   "past_participle": "counted",
+   "irregular": false
+  },
+  {
+   "base": "cover",
+   "past": "covered",
+   "past_participle": "covered",
+   "irregular": false
+  },
+  {
+   "base": "cross",
+   "past": "crossed",
+   "past_participle": "crossed",
+   "irregular": false
+  },
+  {
+   "base": "cry",
+   "past": "cried",
+   "past_participle": "cried",
+   "irregular": false
+  },
+  {
+   "base": "dance",
+   "past": "danced",
+   "past_participle": "danced",
+   "irregular": false
+  },
+  {
+   "base": "delay",
+   "past": "delayed",
+   "past_participle": "delayed",
+   "irregular": false
+  },
+  {
+   "base": "destroy",
+   "past": "destroyed",
+   "past_participle": "destroyed",
+   "irregular": false
+  },
+  {
+   "base": "drop",
+   "past": "dropped",
+   "past_participle": "dropped",
+   "irregular": false
+  },
+  {
+   "base": "dress",
+   "past": "dressed",
+   "past_participle": "dressed",
+   "irregular": false
+  },
+  {
+   "base": "dry",
+   "past": "dried",
+   "past_participle": "dried",
+   "irregular": false
+  },
+  {
+   "base": "enjoy",
+   "past": "enjoyed",
+   "past_participle": "enjoyed",
+   "irregular": false
+  },
+  {
+   "base": "enter",
+   "past": "entered",
+   "past_participle": "entered",
+   "irregular": false
+  },
+  {
+   "base": "explain",
+   "past": "explained",
+   "past_participle": "explained",
+   "irregular": false
+  },
+  {
+   "base": "fill",
+   "past": "filled",
+   "past_participle": "filled",
+   "irregular": false
+  },
+  {
+   "base": "finish",
+   "past": "finished",
+   "past_participle": "finished",
+   "irregular": false
+  },
+  {
+   "base": "fix",
+   "past": "fixed",
+   "past_participle": "fixed",
+   "irregular": false
+  },
+  {
+   "base": "float",
+   "past": "floated",
+   "past_participle": "floated",
+   "irregular": false
+  },
+  {
+   "base": "fold",
+   "past": "folded",
+   "past_participle": "folded",
+   "irregular": false
+  },
+  {
+   "base": "fry",
+   "past": "fried",
+   "past_participle": "fried",
+   "irregular": false
+  },
+  {
+   "base": "hate",
+   "past": "hated",
+   "past_participle": "hated",
+   "irregular": false
+  },
+  {
+   "base": "hop",
+   "past": "hopped",
+   "past_participle": "hopped",
+   "irregular": false
+  },
+  {
+   "base": "hope",
+   "past": "hoped",
+   "past_participle": "hoped",
+   "irregular": false
+  },
+  {
+   "base": "hug",
+   "past": "hugged",
+   "past_participle": "hugged",
+   "irregular": false
+  },
+  {
+   "base": "hunt",
+   "past": "hunted",
+   "past_participle": "hunted",
+   "irregular": false
+  },
+  {
+   "base": "hurry",
+   "past": "hurried",
+   "past_participle": "hurried",
+   "irregular": false
+  },
+  {
+   "base": "invent",
+   "past": "invented",
+   "past_participle": "invented",
+   "irregular": false
+  },
+  {
+   "base": "invite",
+   "past": "invited",
+   "past_participle": "invited",
+   "irregular": false
+  },
+  {
+   "base": "join",
+   "past": "joined",
+   "past_participle": "joined",
+   "irregular": false
+  },
+  {
+   "base": "jump",
+   "past": "jumped",
+   "past_participle": "jumped",
+   "irregular": false
+  },
+  {
+   "base": "kick",
+   "past": "kicked",
+   "past_participle": "kicked",
+   "irregular": false
+  },
+  {
+   "base": "kiss",
+   "past": "kissed",
+   "past_participle": "kissed",
+   "irregular": false
+  },
+  {
+   "base": "knock",
+   "past": "knocked",
+   "past_participle": "knocked",
+   "irregular": false
+  },
+  {
+   "base": "laugh",
+   "past": "laughed",
+   "past_participle": "laughed",
+   "irregular": false
+  },
+  {
+   "base": "lift",
+   "past": "lifted",
+   "past_participle": "lifted",
+   "irregular": false
+  },
+  {
+   "base": "listen",
+   "past": "listened",
+   "past_participle": "listened",
+   "irregular": false
+  },
+  {
+   "base": "lock",
+   "past": "locked",
+   "past_participle": "locked",
+   "irregular": false
+  },
+  {
+   "base": "marry",
+   "past": "married",
+   "past_participle": "married",
+   "irregular": false
+  },
+  {
+   "base": "mix",
+   "past": "mixed",
+   "past_participle": "mixed",
+   "irregular": false
+  },
+  {
+   "base": "nod",
+   "past": "nodded",
+   "past_participle": "nodded",
+   "irregular": false
+  },
+  {
+   "base": "obey",
+   "past": "obeyed",
+   "past_participle": "obeyed",
+   "irregular": false
+  },
+  {
+   "base": "pack",
+   "past": "packed",
+   "past_participle": "packed",
+   "irregular": false
+  },
+  {
+   "base": "paint",
+   "past": "painted",
+   "past_participle": "painted",
+   "irregular": false
+  },
+  {
+   "base": "park",
+   "past": "parked",
+   "past_participle": "parked",
+   "irregular": false
+  },
+  {
+   "base": "pick",
+   "past": "picked",
+   "past_participle": "picked",
+   "irregular": false
+  },
+  {
+   "base": "plan",
+   "past": "planned",
+   "past_participle": "planned",
+   "irregular": false
+  },
+  {
+   "base": "plant",
+   "past": "planted",
+   "past_participle": "planted",
+   "irregular": false
+  },
+  {
+   "base": "pour",
+   "past": "poured",
+   "past_participle": "poured",
+   "irregular": false
+  },
+  {
+   "base": "pray",
+   "past": "prayed",
+   "past_participle": "prayed",
+   "irregular": false
+  },
+  {
+   "base": "prefer",
+   "past": "preferred",
+   "past_participle": "preferred",
+   "irregular": false
+  },
+  {
+   "base": "push",
+   "past": "pushed",
+   "past_participle": "pushed",
+   "irregular": false
+  },
+  {
+   "base": "rain",
+   "past": "rained",
+   "past_participle": "rained",
+   "irregular": false
+  },
+  {
+   "base": "relax",
+   "past": "relaxed",
+   "past_participle": "relaxed",
+   "irregular": false
+  },
+  {
+   "base": "reply",
+   "past": "replied",
+   "past_participle": "replied",
+   "irregular": false
+  },
+  {
+   "base": "rob",
+   "past": "robbed",
+   "past_participle": "robbed",
+   "irregular": false
+  },
+  {
+   "base": "rub",
+   "past": "rubbed",
+   "past_participle": "rubbed",
+   "irregular": false
+  },
+  {
+   "base": "rush",
+   "past": "rushed",
+   "past_participle": "rushed",
+   "irregular": false
+  },
+  {
+   "base": "save",
+   "past": "saved",
+   "past_participle": "saved",
+   "irregular": false
+  },
+  {
+   "base": "scream",
+   "past": "screamed",
+   "past_participle": "screamed",
+   "irregular": false
+  },
+  {
+   "base": "share",
+   "past": "shared",
+   "past_participle": "shared",
+   "irregular": false
+  },
+  {
+   "base": "shop",
+   "past": "shopped",
+   "past_participle": "shopped",
+   "irregular": false
+  },
+  {
+   "base": "shout",
+   "past": "shouted",
+   "past_participle": "shouted",
+   "irregular": false
+  },
+  {
+   "base": "skip",
+   "past": "skipped",
+   "past_participle": "skipped",
+   "irregular": false
+  },
+  {
+   "base": "smile",
+   "past": "smiled",
+   "past_participle": "smiled",
+   "irregular": false
+  },
+  {
+   "base": "snow",
+   "past": "snowed",
+   "past_participle": "snowed",
+   "irregular": false
+  },
+  {
+   "base": "sneeze",
+   "past": "sneezed",
+   "past_participle": "sneezed",
+   "irregular": false
+  },
+  {
+   "base": "spy",
+   "past": "spied",
+   "past_participle": "spied",
+   "irregular": false
+  },
+  {
+   "base": "step",
+   "past": "stepped",
+   "past_participle": "stepped",
+   "irregular": false
+  },
+  {
+   "base": "study",
+   "past": "studied",
+   "past_participle": "studied",
+   "irregular": false
+  },
+  {
+   "base": "swap",
+   "past": "swapped",
+   "past_participle": "swapped",
+   "irregular": false
+  },
+  {
+   "base": "taste",
+   "past": "tasted",
+   "past_participle": "tasted",
+   "irregular": false
+  },
+  {
+   "base": "thank",
+   "past": "thanked",
+   "past_participle": "thanked",
+   "irregular": false
+  },
+  {
+   "base": "touch",
+   "past": "touched",
+   "past_participle": "touched",
+   "irregular": false
+  },
+  {
+   "base": "travel",
+   "past": "traveled",
+   "past_participle": "traveled",
+   "irregular": false
+  },
+  {
+   "base": "trip",
+   "past": "tripped",
+   "past_participle": "tripped",
+   "irregular": false
+  },
+  {
+   "base": "tidy",
+   "past": "tidied",
+   "past_participle": "tidied",
+   "irregular": false
+  },
+  {
+   "base": "type",
+   "past": "typed",
+   "past_participle": "typed",
+   "irregular": false
+  },
+  {
+   "base": "visit",
+   "past": "visited",
+   "past_participle": "visited",
+   "irregular": false
+  },
+  {
+   "base": "wash",
+   "past": "washed",
+   "past_participle": "washed",
+   "irregular": false
+  },
+  {
+   "base": "wave",
+   "past": "waved",
+   "past_participle": "waved",
+   "irregular": false
+  },
+  {
+   "base": "whisper",
+   "past": "whispered",
+   "past_participle": "whispered",
+   "irregular": false
+  },
+  {
+   "base": "wish",
+   "past": "wished",
+   "past_participle": "wished",
+   "irregular": false
+  },
+  {
+   "base": "worry",
+   "past": "worried",
+   "past_participle": "worried",
+   "irregular": false
+  },
+  {
+   "base": "yell",
+   "past": "yelled",
+   "past_participle": "yelled",
+   "irregular": false
+  },
+  {
+   "base": "zip",
+   "past": "zipped",
+   "past_participle": "zipped",
+   "irregular": false
+  },
+  {
+   "base": "admit",
+   "past": "admitted",
+   "past_participle": "admitted",
+   "irregular": false
+  },
+  {
+   "base": "commit",
+   "past": "committed",
+   "past_participle": "committed",
+   "irregular": false
+  },
+  {
+   "base": "control",
+   "past": "controlled",
+   "past_participle": "controlled",
+   "irregular": false
+  },
+  {
+   "base": "occur",
+   "past": "occurred",
+   "past_participle": "occurred",
+   "irregular": false
+  },
+  {
+   "base": "refer",
+   "past": "referred",
+   "past_participle": "referred",
+   "irregular": false
+  },
+  {
+   "base": "regret",
+   "past": "regretted",
+   "past_participle": "regretted",
+   "irregular": false
+  },
+  {
+   "base": "permit",
+   "past": "permitted",
+   "past_participle": "permitted",
+   "irregular": false
+  },
+  {
+   "base": "beg",
+   "past": "begged",
+   "past_participle": "begged",
+   "irregular": false
+  },
+  {
+   "base": "grab",
+   "past": "grabbed",
+   "past_participle": "grabbed",
+   "irregular": false
+  },
+  {
+   "base": "hum",
+   "past": "hummed",
+   "past_participle": "hummed",
+   "irregular": false
+  },
+  {
+   "base": "jog",
+   "past": "jogged",
+   "past_participle": "jogged",
+   "irregular": false
+  },
+  {
+   "base": "pat",
+   "past": "patted",
+   "past_participle": "patted",
+   "irregular": false
+  },
+  {
+   "base": "pop",
+   "past": "popped",
+   "past_participle": "popped",
+   "irregular": false
+  },
+  {
+   "base": "rip",
+   "past": "ripped",
+   "past_participle": "ripped",
+   "irregular": false
+  },
+  {
+   "base": "shrug",
+   "past": "shrugged",
+   "past_participle": "shrugged",
+   "irregular": false
+  },
+  {
+   "base": "slip",
+   "past": "slipped",
+   "past_participle": "slipped",
+   "irregular": false
+  },
+  {
+   "base": "stir",
+   "past": "stirred",
+   "past_participle": "stirred",
+   "irregular": false
+  },
+  {
+   "base": "tap",
+   "past": "tapped",
+   "past_participle": "tapped",
+   "irregular": false
+  },
+  {
+   "base": "wrap",
+   "past": "wrapped",
+   "past_participle": "wrapped",
+   "irregular": false
+  },
+  {
+   "base": "bury",
+   "past": "buried",
+   "past_participle": "buried",
+   "irregular": false
+  },
+  {
+   "base": "apply",
+   "past": "applied",
+   "past_participle": "applied",
+   "irregular": false
+  },
+  {
+   "base": "deny",
+   "past": "denied",
+   "past_participle": "denied",
+   "irregular": false
+  },
+  {
+   "base": "rely",
+   "past": "relied",
+   "past_participle": "relied",
+   "irregular": false
+  },
+  {
+   "base": "supply",
+   "past": "supplied",
+   "past_participle": "supplied",
+   "irregular": false
+  },
+  {
+   "base": "multiply",
+   "past": "multiplied",
+   "past_participle": "multiplied",
+   "irregular": false
+  },
+  {
+   "base": "employ",
+   "past": "employed",
+   "past_participle": "employed",
+   "irregular": false
+  },
+  {
+   "base": "annoy",
+   "past": "annoyed",
+   "past_participle": "annoyed",
+   "irregular": false
+  },
+  {
+   "base": "argue",
+   "past": "argued",
+   "past_participle": "argued",
+   "irregular": false
+  },
+  {
+   "base": "fake",
+   "past": "faked",
+   "past_participle": "faked",
+   "irregular": false
+  },
+  {
+   "base": "joke",
+   "past": "joked",
+   "past_participle": "joked",
+   "irregular": false
+  },
+  {
+   "base": "smoke",
+   "past": "smoked",
+   "past_participle": "smoked",
+   "irregular": false
+  },
+  {
+   "base": "vote",
+   "past": "voted",
+   "past_participle": "voted",
+   "irregular": false
+  },
+  {
+   "base": "wipe",
+   "past": "wiped",
+   "past_participle": "wiped",
+   "irregular": false
+  },
+  {
+   "base": "tie",
+   "past": "tied",
+   "past_participle": "tied",
+   "irregular": false
+  },
+  {
+   "base": "sew",
+   "past": "sewed",
+   "past_participle": "sewn",
+   "irregular": true,
+   "alt": {
+    "pp": [
+     "sewed"
+    ]
+   }
+  },
+  {
+   "base": "mow",
+   "past": "mowed",
+   "past_participle": "mown",
+   "irregular": true,
+   "alt": {
+    "pp": [
+     "mowed"
+    ]
+   }
+  },
+  {
+   "base": "prove",
+   "past": "proved",
+   "past_participle": "proven",
+   "irregular": true,
+   "alt": {
+    "pp": [
+     "proved"
+    ]
+   }
+  },
+  {
+   "base": "melt",
+   "past": "melted",
+   "past_participle": "melted",
+   "irregular": false
+  },
+  {
+   "base": "boil",
+   "past": "boiled",
+   "past_participle": "boiled",
+   "irregular": false
+  },
+  {
+   "base": "heat",
+   "past": "heated",
+   "past_participle": "heated",
+   "irregular": false
+  },
+  {
+   "base": "warm",
+   "past": "warmed",
+   "past_participle": "warmed",
+   "irregular": false
+  },
+  {
+   "base": "cool",
+   "past": "cooled",
+   "past_participle": "cooled",
+   "irregular": false
+  },
+  {
+   "base": "fear",
+   "past": "feared",
+   "past_participle": "feared",
+   "irregular": false
+  },
+  {
+   "base": "trust",
+   "past": "trusted",
+   "past_participle": "trusted",
+   "irregular": false
+  },
+  {
+   "base": "guess",
+   "past": "guessed",
+   "past_participle": "guessed",
+   "irregular": false
+  }
+ ],
+ "adjectives": [
+  {
+   "word": "big",
+   "comparative": "bigger",
+   "superlative": "biggest"
+  },
+  {
+   "word": "small",
+   "comparative": "smaller",
+   "superlative": "smallest"
+  },
+  {
+   "word": "tall",
+   "comparative": "taller",
+   "superlative": "tallest"
+  },
+  {
+   "word": "short",
+   "comparative": "shorter",
+   "superlative": "shortest"
+  },
+  {
+   "word": "long",
+   "comparative": "longer",
+   "superlative": "longest"
+  },
+  {
+   "word": "fast",
+   "comparative": "faster",
+   "superlative": "fastest"
+  },
+  {
+   "word": "slow",
+   "comparative": "slower",
+   "superlative": "slowest"
+  },
+  {
+   "word": "old",
+   "comparative": "older",
+   "superlative": "oldest"
+  },
+  {
+   "word": "young",
+   "comparative": "younger",
+   "superlative": "youngest"
+  },
+  {
+   "word": "new",
+   "comparative": "newer",
+   "superlative": "newest"
+  },
+  {
+   "word": "good",
+   "comparative": "better",
+   "superlative": "best"
+  },
+  {
+   "word": "bad",
+   "comparative": "worse",
+   "superlative": "worst"
+  },
+  {
+   "word": "far",
+   "comparative": "farther",
+   "superlative": "farthest",
+   "alt": {
+    "comparative": [
+     "further"
+    ],
+    "superlative": [
+     "furthest"
+    ]
+   }
+  },
+  {
+   "word": "little",
+   "comparative": "less",
+   "superlative": "least"
+  },
+  {
+   "word": "many",
+   "comparative": "more",
+   "superlative": "most"
+  },
+  {
+   "word": "much",
+   "comparative": "more",
+   "superlative": "most"
+  },
+  {
+   "word": "hot",
+   "comparative": "hotter",
+   "superlative": "hottest"
+  },
+  {
+   "word": "cold",
+   "comparative": "colder",
+   "superlative": "coldest"
+  },
+  {
+   "word": "warm",
+   "comparative": "warmer",
+   "superlative": "warmest"
+  },
+  {
+   "word": "cool",
+   "comparative": "cooler",
+   "superlative": "coolest"
+  },
+  {
+   "word": "wet",
+   "comparative": "wetter",
+   "superlative": "wettest"
+  },
+  {
+   "word": "dry",
+   "comparative": "drier",
+   "superlative": "driest"
+  },
+  {
+   "word": "happy",
+   "comparative": "happier",
+   "superlative": "happiest"
+  },
+  {
+   "word": "sad",
+   "comparative": "sadder",
+   "superlative": "saddest"
+  },
+  {
+   "word": "easy",
+   "comparative": "easier",
+   "superlative": "easiest"
+  },
+  {
+   "word": "hard",
+   "comparative": "harder",
+   "superlative": "hardest"
+  },
+  {
+   "word": "heavy",
+   "comparative": "heavier",
+   "superlative": "heaviest"
+  },
+  {
+   "word": "light",
+   "comparative": "lighter",
+   "superlative": "lightest"
+  },
+  {
+   "word": "dark",
+   "comparative": "darker",
+   "superlative": "darkest"
+  },
+  {
+   "word": "bright",
+   "comparative": "brighter",
+   "superlative": "brightest"
+  },
+  {
+   "word": "strong",
+   "comparative": "stronger",
+   "superlative": "strongest"
+  },
+  {
+   "word": "weak",
+   "comparative": "weaker",
+   "superlative": "weakest"
+  },
+  {
+   "word": "rich",
+   "comparative": "richer",
+   "superlative": "richest"
+  },
+  {
+   "word": "poor",
+   "comparative": "poorer",
+   "superlative": "poorest"
+  },
+  {
+   "word": "high",
+   "comparative": "higher",
+   "superlative": "highest"
+  },
+  {
+   "word": "low",
+   "comparative": "lower",
+   "superlative": "lowest"
+  },
+  {
+   "word": "wide",
+   "comparative": "wider",
+   "superlative": "widest"
+  },
+  {
+   "word": "narrow",
+   "comparative": "narrower",
+   "superlative": "narrowest"
+  },
+  {
+   "word": "deep",
+   "comparative": "deeper",
+   "superlative": "deepest"
+  },
+  {
+   "word": "thick",
+   "comparative": "thicker",
+   "superlative": "thickest"
+  },
+  {
+   "word": "thin",
+   "comparative": "thinner",
+   "superlative": "thinnest"
+  },
+  {
+   "word": "fat",
+   "comparative": "fatter",
+   "superlative": "fattest"
+  },
+  {
+   "word": "large",
+   "comparative": "larger",
+   "superlative": "largest"
+  },
+  {
+   "word": "tiny",
+   "comparative": "tinier",
+   "superlative": "tiniest"
+  },
+  {
+   "word": "near",
+   "comparative": "nearer",
+   "superlative": "nearest"
+  },
+  {
+   "word": "early",
+   "comparative": "earlier",
+   "superlative": "earliest"
+  },
+  {
+   "word": "late",
+   "comparative": "later",
+   "superlative": "latest"
+  },
+  {
+   "word": "loud",
+   "comparative": "louder",
+   "superlative": "loudest"
+  },
+  {
+   "word": "quiet",
+   "comparative": "quieter",
+   "superlative": "quietest"
+  },
+  {
+   "word": "clean",
+   "comparative": "cleaner",
+   "superlative": "cleanest"
+  },
+  {
+   "word": "dirty",
+   "comparative": "dirtier",
+   "superlative": "dirtiest"
+  },
+  {
+   "word": "pretty",
+   "comparative": "prettier",
+   "superlative": "prettiest"
+  },
+  {
+   "word": "ugly",
+   "comparative": "uglier",
+   "superlative": "ugliest"
+  },
+  {
+   "word": "funny",
+   "comparative": "funnier",
+   "superlative": "funniest"
+  },
+  {
+   "word": "busy",
+   "comparative": "busier",
+   "superlative": "busiest"
+  },
+  {
+   "word": "lazy",
+   "comparative": "lazier",
+   "superlative": "laziest"
+  },
+  {
+   "word": "angry",
+   "comparative": "angrier",
+   "superlative": "angriest"
+  },
+  {
+   "word": "hungry",
+   "comparative": "hungrier",
+   "superlative": "hungriest"
+  },
+  {
+   "word": "noisy",
+   "comparative": "noisier",
+   "superlative": "noisiest"
+  },
+  {
+   "word": "tidy",
+   "comparative": "tidier",
+   "superlative": "tidiest"
+  },
+  {
+   "word": "lucky",
+   "comparative": "luckier",
+   "superlative": "luckiest"
+  },
+  {
+   "word": "silly",
+   "comparative": "sillier",
+   "superlative": "silliest"
+  },
+  {
+   "word": "sunny",
+   "comparative": "sunnier",
+   "superlative": "sunniest"
+  },
+  {
+   "word": "windy",
+   "comparative": "windier",
+   "superlative": "windiest"
+  },
+  {
+   "word": "rainy",
+   "comparative": "rainier",
+   "superlative": "rainiest"
+  },
+  {
+   "word": "cloudy",
+   "comparative": "cloudier",
+   "superlative": "cloudiest"
+  },
+  {
+   "word": "friendly",
+   "comparative": "friendlier",
+   "superlative": "friendliest",
+   "alt": {
+    "comparative": [
+     "more friendly"
+    ],
+    "superlative": [
+     "most friendly"
+    ]
+   }
+  },
+  {
+   "word": "simple",
+   "comparative": "simpler",
+   "superlative": "simplest"
+  },
+  {
+   "word": "gentle",
+   "comparative": "gentler",
+   "superlative": "gentlest"
+  },
+  {
+   "word": "clever",
+   "comparative": "cleverer",
+   "superlative": "cleverest",
+   "alt": {
+    "comparative": [
+     "more clever"
+    ],
+    "superlative": [
+     "most clever"
+    ]
+   }
+  },
+  {
+   "word": "kind",
+   "comparative": "kinder",
+   "superlative": "kindest"
+  },
+  {
+   "word": "nice",
+   "comparative": "nicer",
+   "superlative": "nicest"
+  },
+  {
+   "word": "brave",
+   "comparative": "braver",
+   "superlative": "bravest"
+  },
+  {
+   "word": "safe",
+   "comparative": "safer",
+   "superlative": "safest"
+  },
+  {
+   "word": "wise",
+   "comparative": "wiser",
+   "superlative": "wisest"
+  },
+  {
+   "word": "fine",
+   "comparative": "finer",
+   "superlative": "finest"
+  },
+  {
+   "word": "close",
+   "comparative": "closer",
+   "superlative": "closest"
+  },
+  {
+   "word": "strange",
+   "comparative": "stranger",
+   "superlative": "strangest"
+  },
+  {
+   "word": "cute",
+   "comparative": "cuter",
+   "superlative": "cutest"
+  },
+  {
+   "word": "sweet",
+   "comparative": "sweeter",
+   "superlative": "sweetest"
+  },
+  {
+   "word": "sour",
+   "comparative": "sourer",
+   "superlative": "sourest"
+  },
+  {
+   "word": "soft",
+   "comparative": "softer",
+   "superlative": "softest"
+  },
+  {
+   "word": "smooth",
+   "comparative": "smoother",
+   "superlative": "smoothest"
+  },
+  {
+   "word": "rough",
+   "comparative": "rougher",
+   "superlative": "roughest"
+  },
+  {
+   "word": "sharp",
+   "comparative": "sharper",
+   "superlative": "sharpest"
+  },
+  {
+   "word": "smart",
+   "comparative": "smarter",
+   "superlative": "smartest"
+  },
+  {
+   "word": "cheap",
+   "comparative": "cheaper",
+   "superlative": "cheapest"
+  },
+  {
+   "word": "full",
+   "comparative": "fuller",
+   "superlative": "fullest"
+  },
+  {
+   "word": "great",
+   "comparative": "greater",
+   "superlative": "greatest"
+  },
+  {
+   "word": "proud",
+   "comparative": "prouder",
+   "superlative": "proudest"
+  },
+  {
+   "word": "calm",
+   "comparative": "calmer",
+   "superlative": "calmest"
+  },
+  {
+   "word": "fresh",
+   "comparative": "fresher",
+   "superlative": "freshest"
+  },
+  {
+   "word": "clear",
+   "comparative": "clearer",
+   "superlative": "clearest"
+  },
+  {
+   "word": "plain",
+   "comparative": "plainer",
+   "superlative": "plainest"
+  },
+  {
+   "word": "red",
+   "comparative": "redder",
+   "superlative": "reddest"
+  },
+  {
+   "word": "mad",
+   "comparative": "madder",
+   "superlative": "maddest"
+  },
+  {
+   "word": "flat",
+   "comparative": "flatter",
+   "superlative": "flattest"
+  },
+  {
+   "word": "slim",
+   "comparative": "slimmer",
+   "superlative": "slimmest"
+  },
+  {
+   "word": "beautiful",
+   "comparative": "more beautiful",
+   "superlative": "most beautiful"
+  },
+  {
+   "word": "important",
+   "comparative": "more important",
+   "superlative": "most important"
+  },
+  {
+   "word": "expensive",
+   "comparative": "more expensive",
+   "superlative": "most expensive"
+  },
+  {
+   "word": "interesting",
+   "comparative": "more interesting",
+   "superlative": "most interesting"
+  },
+  {
+   "word": "dangerous",
+   "comparative": "more dangerous",
+   "superlative": "most dangerous"
+  },
+  {
+   "word": "difficult",
+   "comparative": "more difficult",
+   "superlative": "most difficult"
+  },
+  {
+   "word": "famous",
+   "comparative": "more famous",
+   "superlative": "most famous"
+  },
+  {
+   "word": "careful",
+   "comparative": "more careful",
+   "superlative": "most careful"
+  },
+  {
+   "word": "comfortable",
+   "comparative": "more comfortable",
+   "superlative": "most comfortable"
+  },
+  {
+   "word": "exciting",
+   "comparative": "more exciting",
+   "superlative": "most exciting"
+  },
+  {
+   "word": "boring",
+   "comparative": "more boring",
+   "superlative": "most boring"
+  },
+  {
+   "word": "delicious",
+   "comparative": "more delicious",
+   "superlative": "most delicious"
+  },
+  {
+   "word": "modern",
+   "comparative": "more modern",
+   "superlative": "most modern"
+  },
+  {
+   "word": "popular",
+   "comparative": "more popular",
+   "superlative": "most popular"
+  },
+  {
+   "word": "powerful",
+   "comparative": "more powerful",
+   "superlative": "most powerful"
+  },
+  {
+   "word": "useful",
+   "comparative": "more useful",
+   "superlative": "most useful"
+  },
+  {
+   "word": "helpful",
+   "comparative": "more helpful",
+   "superlative": "most helpful"
+  },
+  {
+   "word": "honest",
+   "comparative": "more honest",
+   "superlative": "most honest"
+  },
+  {
+   "word": "polite",
+   "comparative": "more polite",
+   "superlative": "most polite"
+  },
+  {
+   "word": "patient",
+   "comparative": "more patient",
+   "superlative": "most patient"
+  },
+  {
+   "word": "wonderful",
+   "comparative": "more wonderful",
+   "superlative": "most wonderful"
+  },
+  {
+   "word": "intelligent",
+   "comparative": "more intelligent",
+   "superlative": "most intelligent"
+  },
+  {
+   "word": "colorful",
+   "comparative": "more colorful",
+   "superlative": "most colorful"
+  },
+  {
+   "word": "peaceful",
+   "comparative": "more peaceful",
+   "superlative": "most peaceful"
+  },
+  {
+   "word": "handsome",
+   "comparative": "more handsome",
+   "superlative": "most handsome"
+  },
+  {
+   "word": "nervous",
+   "comparative": "more nervous",
+   "superlative": "most nervous"
+  }
+ ],
+ "rhymes": [
+  {
+   "word": "cat",
+   "rhymes": [
+    "hat",
+    "bat",
+    "mat"
+   ]
+  },
+  {
+   "word": "dog",
+   "rhymes": [
+    "log",
+    "frog",
+    "fog"
+   ]
+  },
+  {
+   "word": "sun",
+   "rhymes": [
+    "fun",
+    "run",
+    "bun"
+   ]
+  },
+  {
+   "word": "tree",
+   "rhymes": [
+    "bee",
+    "sea",
+    "key"
+   ]
+  },
+  {
+   "word": "cake",
+   "rhymes": [
+    "lake",
+    "make",
+    "bake"
+   ]
+  },
+  {
+   "word": "star",
+   "rhymes": [
+    "car",
+    "far",
+    "jar"
+   ]
+  },
+  {
+   "word": "moon",
+   "rhymes": [
+    "spoon",
+    "soon",
+    "noon"
+   ]
+  },
+  {
+   "word": "ball",
+   "rhymes": [
+    "tall",
+    "wall",
+    "fall"
+   ]
+  },
+  {
+   "word": "day",
+   "rhymes": [
+    "play",
+    "say",
+    "way"
+   ]
+  },
+  {
+   "word": "night",
+   "rhymes": [
+    "light",
+    "kite",
+    "bright"
+   ]
+  },
+  {
+   "word": "red",
+   "rhymes": [
+    "bed",
+    "head",
+    "bread"
+   ]
+  },
+  {
+   "word": "blue",
+   "rhymes": [
+    "shoe",
+    "glue",
+    "true"
+   ]
+  },
+  {
+   "word": "green",
+   "rhymes": [
+    "bean",
+    "queen",
+    "clean"
+   ]
+  },
+  {
+   "word": "book",
+   "rhymes": [
+    "look",
+    "cook",
+    "hook"
+   ]
+  },
+  {
+   "word": "bear",
+   "rhymes": [
+    "chair",
+    "hair",
+    "pear"
+   ]
+  },
+  {
+   "word": "fish",
+   "rhymes": [
+    "dish",
+    "wish",
+    "swish"
+   ]
+  },
+  {
+   "word": "mouse",
+   "rhymes": [
+    "house",
+    "blouse",
+    "spouse"
+   ]
+  },
+  {
+   "word": "boat",
+   "rhymes": [
+    "coat",
+    "goat",
+    "float"
+   ]
+  },
+  {
+   "word": "rain",
+   "rhymes": [
+    "train",
+    "chain",
+    "brain"
+   ]
+  },
+  {
+   "word": "snow",
+   "rhymes": [
+    "go",
+    "slow",
+    "grow"
+   ]
+  },
+  {
+   "word": "king",
+   "rhymes": [
+    "ring",
+    "sing",
+    "wing"
+   ]
+  },
+  {
+   "word": "bell",
+   "rhymes": [
+    "well",
+    "shell",
+    "smell"
+   ]
+  },
+  {
+   "word": "hop",
+   "rhymes": [
+    "top",
+    "mop",
+    "stop"
+   ]
+  },
+  {
+   "word": "bug",
+   "rhymes": [
+    "rug",
+    "mug",
+    "hug"
+   ]
+  },
+  {
+   "word": "pig",
+   "rhymes": [
+    "big",
+    "dig",
+    "wig"
+   ]
+  },
+  {
+   "word": "fox",
+   "rhymes": [
+    "box",
+    "socks",
+    "rocks"
+   ]
+  },
+  {
+   "word": "hen",
+   "rhymes": [
+    "pen",
+    "ten",
+    "men"
+   ]
+  },
+  {
+   "word": "bee",
+   "rhymes": [
+    "tree",
+    "see",
+    "free"
+   ]
+  },
+  {
+   "word": "cow",
+   "rhymes": [
+    "now",
+    "how",
+    "wow"
+   ]
+  },
+  {
+   "word": "duck",
+   "rhymes": [
+    "truck",
+    "luck",
+    "stuck"
+   ]
+  },
+  {
+   "word": "cheese",
+   "rhymes": [
+    "please",
+    "trees",
+    "knees"
+   ]
+  },
+  {
+   "word": "bread",
+   "rhymes": [
+    "red",
+    "head",
+    "bed"
+   ]
+  },
+  {
+   "word": "nose",
+   "rhymes": [
+    "rose",
+    "toes",
+    "goes"
+   ]
+  },
+  {
+   "word": "hand",
+   "rhymes": [
+    "sand",
+    "land",
+    "band"
+   ]
+  },
+  {
+   "word": "feet",
+   "rhymes": [
+    "sweet",
+    "seat",
+    "meet"
+   ]
+  },
+  {
+   "word": "fun",
+   "rhymes": [
+    "sun",
+    "run",
+    "bun"
+   ]
+  },
+  {
+   "word": "play",
+   "rhymes": [
+    "day",
+    "say",
+    "may"
+   ]
+  },
+  {
+   "word": "jump",
+   "rhymes": [
+    "bump",
+    "lump",
+    "pump"
+   ]
+  },
+  {
+   "word": "sad",
+   "rhymes": [
+    "glad",
+    "mad",
+    "dad"
+   ]
+  },
+  {
+   "word": "bright",
+   "rhymes": [
+    "night",
+    "light",
+    "sight"
+   ]
+  },
+  {
+   "word": "sky",
+   "rhymes": [
+    "fly",
+    "high",
+    "pie"
+   ]
+  },
+  {
+   "word": "hat",
+   "rhymes": [
+    "cat",
+    "bat",
+    "flat"
+   ]
+  },
+  {
+   "word": "door",
+   "rhymes": [
+    "floor",
+    "more",
+    "four"
+   ]
+  },
+  {
+   "word": "car",
+   "rhymes": [
+    "star",
+    "far",
+    "bar"
+   ]
+  },
+  {
+   "word": "ring",
+   "rhymes": [
+    "king",
+    "sing",
+    "thing"
+   ]
+  },
+  {
+   "word": "rose",
+   "rhymes": [
+    "nose",
+    "toes",
+    "close"
+   ]
+  },
+  {
+   "word": "ice",
+   "rhymes": [
+    "nice",
+    "mice",
+    "rice"
+   ]
+  },
+  {
+   "word": "game",
+   "rhymes": [
+    "name",
+    "same",
+    "came"
+   ]
+  },
+  {
+   "word": "pen",
+   "rhymes": [
+    "hen",
+    "ten",
+    "when"
+   ]
+  },
+  {
+   "word": "cup",
+   "rhymes": [
+    "up",
+    "pup",
+    "buttercup"
+   ]
+  },
+  {
+   "word": "lake",
+   "rhymes": [
+    "cake",
+    "make",
+    "snake"
+   ]
+  },
+  {
+   "word": "bat",
+   "rhymes": [
+    "cat",
+    "hat",
+    "rat"
+   ]
+  },
+  {
+   "word": "light",
+   "rhymes": [
+    "kite",
+    "bite",
+    "white"
+   ]
+  },
+  {
+   "word": "sleep",
+   "rhymes": [
+    "deep",
+    "keep",
+    "sheep"
+   ]
+  },
+  {
+   "word": "rock",
+   "rhymes": [
+    "sock",
+    "clock",
+    "lock"
+   ]
+  },
+  {
+   "word": "fair",
+   "rhymes": [
+    "chair",
+    "bear",
+    "hair"
+   ]
+  },
+  {
+   "word": "clown",
+   "rhymes": [
+    "crown",
+    "town",
+    "down"
+   ]
+  },
+  {
+   "word": "wing",
+   "rhymes": [
+    "sing",
+    "king",
+    "ring"
+   ]
+  },
+  {
+   "word": "tail",
+   "rhymes": [
+    "mail",
+    "nail",
+    "snail"
+   ]
+  },
+  {
+   "word": "cold",
+   "rhymes": [
+    "gold",
+    "old",
+    "bold"
+   ]
+  },
+  {
+   "word": "hill",
+   "rhymes": [
+    "will",
+    "fill",
+    "still"
+   ]
+  },
+  {
+   "word": "sand",
+   "rhymes": [
+    "hand",
+    "band",
+    "land"
+   ]
+  },
+  {
+   "word": "bake",
+   "rhymes": [
+    "cake",
+    "lake",
+    "take"
+   ]
+  },
+  {
+   "word": "ten",
+   "rhymes": [
+    "men",
+    "hen",
+    "then"
+   ]
+  },
+  {
+   "word": "seat",
+   "rhymes": [
+    "feet",
+    "meet",
+    "heat"
+   ]
+  },
+  {
+   "word": "bone",
+   "rhymes": [
+    "phone",
+    "cone",
+    "stone"
+   ]
+  },
+  {
+   "word": "spoon",
+   "rhymes": [
+    "moon",
+    "soon",
+    "tune"
+   ]
+  },
+  {
+   "word": "top",
+   "rhymes": [
+    "hop",
+    "pop",
+    "mop"
+   ]
+  },
+  {
+   "word": "house",
+   "rhymes": [
+    "mouse",
+    "blouse",
+    "grouse"
+   ]
+  },
+  {
+   "word": "frog",
+   "rhymes": [
+    "log",
+    "dog",
+    "jog"
+   ]
+  },
+  {
+   "word": "bike",
+   "rhymes": [
+    "like",
+    "hike",
+    "strike"
+   ]
+  },
+  {
+   "word": "kite",
+   "rhymes": [
+    "light",
+    "bite",
+    "night"
+   ]
+  },
+  {
+   "word": "pie",
+   "rhymes": [
+    "sky",
+    "fly",
+    "tie"
+   ]
+  },
+  {
+   "word": "shoe",
+   "rhymes": [
+    "blue",
+    "two",
+    "zoo"
+   ]
+  },
+  {
+   "word": "chair",
+   "rhymes": [
+    "bear",
+    "hair",
+    "pair"
+   ]
+  },
+  {
+   "word": "dish",
+   "rhymes": [
+    "fish",
+    "wish",
+    "swish"
+   ]
+  },
+  {
+   "word": "corn",
+   "rhymes": [
+    "horn",
+    "born",
+    "torn"
+   ]
+  },
+  {
+   "word": "bun",
+   "rhymes": [
+    "sun",
+    "run",
+    "fun"
+   ]
+  },
+  {
+   "word": "wall",
+   "rhymes": [
+    "ball",
+    "call",
+    "hall"
+   ]
+  },
+  {
+   "word": "goat",
+   "rhymes": [
+    "boat",
+    "coat",
+    "throat"
+   ]
+  },
+  {
+   "word": "train",
+   "rhymes": [
+    "rain",
+    "plain",
+    "brain"
+   ]
+  },
+  {
+   "word": "jar",
+   "rhymes": [
+    "star",
+    "car",
+    "far"
+   ]
+  },
+  {
+   "word": "park",
+   "rhymes": [
+    "dark",
+    "bark",
+    "shark"
+   ]
+  },
+  {
+   "word": "nest",
+   "rhymes": [
+    "best",
+    "rest",
+    "test"
+   ]
+  },
+  {
+   "word": "whale",
+   "rhymes": [
+    "tail",
+    "sail",
+    "pale"
+   ]
+  },
+  {
+   "word": "toy",
+   "rhymes": [
+    "boy",
+    "joy",
+    "enjoy"
+   ]
+  },
+  {
+   "word": "clock",
+   "rhymes": [
+    "rock",
+    "sock",
+    "block"
+   ]
+  },
+  {
+   "word": "flower",
+   "rhymes": [
+    "tower",
+    "power",
+    "shower"
+   ]
+  }
+ ],
+ "describe": [
+  {
+   "word": "apple",
+   "meaning": "a round fruit that is red, green or yellow"
+  },
+  {
+   "word": "banana",
+   "meaning": "a long curved yellow fruit"
+  },
+  {
+   "word": "bread",
+   "meaning": "a food made from flour, water and yeast and baked in an oven"
+  },
+  {
+   "word": "milk",
+   "meaning": "a white drink that comes from cows and other animals"
+  },
+  {
+   "word": "water",
+   "meaning": "a clear liquid that we drink and that falls as rain"
+  },
+  {
+   "word": "sun",
+   "meaning": "the star that gives Earth light and heat"
+  },
+  {
+   "word": "moon",
+   "meaning": "the round object that goes around the Earth and shines at night"
+  },
+  {
+   "word": "star",
+   "meaning": "a huge ball of burning gas far away in space"
+  },
+  {
+   "word": "rain",
+   "meaning": "drops of water that fall from clouds"
+  },
+  {
+   "word": "snow",
+   "meaning": "soft white flakes of frozen water that fall from the sky"
+  },
+  {
+   "word": "cloud",
+   "meaning": "a white or gray mass of tiny water drops floating in the sky"
+  },
+  {
+   "word": "tree",
+   "meaning": "a tall plant with a wooden trunk, branches and leaves"
+  },
+  {
+   "word": "flower",
+   "meaning": "the colorful part of a plant that makes seeds"
+  },
+  {
+   "word": "grass",
+   "meaning": "short green plants that cover lawns and fields"
+  },
+  {
+   "word": "river",
+   "meaning": "a large stream of water that flows into a sea or lake"
+  },
+  {
+   "word": "ocean",
+   "meaning": "a very large area of salt water"
+  },
+  {
+   "word": "mountain",
+   "meaning": "a very high hill"
+  },
+  {
+   "word": "island",
+   "meaning": "land with water all around it"
+  },
+  {
+   "word": "desert",
+   "meaning": "a dry place with very little rain"
+  },
+  {
+   "word": "forest",
+   "meaning": "a large area covered with trees"
+  },
+  {
+   "word": "house",
+   "meaning": "a building where people live"
+  },
+  {
+   "word": "school",
+   "meaning": "a place where children go to learn"
+  },
+  {
+   "word": "book",
+   "meaning": "pages with words or pictures, held together inside a cover"
+  },
+  {
+   "word": "pencil",
+   "meaning": "a thin stick of wood with graphite inside, used for writing"
+  },
+  {
+   "word": "chair",
+   "meaning": "a seat for one person with a back and usually four legs"
+  },
+  {
+   "word": "table",
+   "meaning": "a piece of furniture with a flat top and legs"
+  },
+  {
+   "word": "bed",
+   "meaning": "a piece of furniture that you sleep on"
+  },
+  {
+   "word": "door",
+   "meaning": "something that you open and close to go in or out of a room"
+  },
+  {
+   "word": "window",
+   "meaning": "an opening in a wall with glass that lets in light"
+  },
+  {
+   "word": "car",
+   "meaning": "a machine with four wheels and an engine that carries people on roads"
+  },
+  {
+   "word": "bus",
+   "meaning": "a big vehicle that carries many people"
+  },
+  {
+   "word": "train",
+   "meaning": "a line of carriages pulled along a railway by an engine"
+  },
+  {
+   "word": "plane",
+   "meaning": "a machine with wings that flies through the air"
+  },
+  {
+   "word": "boat",
+   "meaning": "a small vessel that floats and carries people on water"
+  },
+  {
+   "word": "ship",
+   "meaning": "a big boat that sails on the sea"
+  },
+  {
+   "word": "bicycle",
+   "meaning": "a vehicle with two wheels that you ride by pushing pedals"
+  },
+  {
+   "word": "computer",
+   "meaning": "a machine that stores information and follows instructions called programs"
+  },
+  {
+   "word": "phone",
+   "meaning": "a device you use to talk to people far away"
+  },
+  {
+   "word": "clock",
+   "meaning": "a machine that shows the time"
+  },
+  {
+   "word": "money",
+   "meaning": "coins and paper notes used to buy things"
+  },
+  {
+   "word": "friend",
+   "meaning": "a person you like and who likes you"
+  },
+  {
+   "word": "family",
+   "meaning": "a group of people who are related, such as parents and children"
+  },
+  {
+   "word": "doctor",
+   "meaning": "a person whose job is to help sick people get better"
+  },
+  {
+   "word": "teacher",
+   "meaning": "a person whose job is to help people learn"
+  },
+  {
+   "word": "farmer",
+   "meaning": "a person who grows crops or keeps animals on a farm"
+  },
+  {
+   "word": "king",
+   "meaning": "a man who rules a country, usually because his family did"
+  },
+  {
+   "word": "queen",
+   "meaning": "a woman who rules a country, or the wife of a king"
+  },
+  {
+   "word": "city",
+   "meaning": "a large and busy town"
+  },
+  {
+   "word": "country",
+   "meaning": "a land with its own government, or the area outside towns"
+  },
+  {
+   "word": "map",
+   "meaning": "a drawing that shows where places are"
+  },
+  {
+   "word": "music",
+   "meaning": "sounds arranged in a pleasing way, made by singing or playing instruments"
+  },
+  {
+   "word": "song",
+   "meaning": "a short piece of music with words"
+  },
+  {
+   "word": "piano",
+   "meaning": "a large instrument with black and white keys"
+  },
+  {
+   "word": "guitar",
+   "meaning": "an instrument with strings that you pluck or strum"
+  },
+  {
+   "word": "drum",
+   "meaning": "an instrument that you hit with sticks or your hands"
+  },
+  {
+   "word": "game",
+   "meaning": "an activity you play for fun, usually with rules"
+  },
+  {
+   "word": "ball",
+   "meaning": "a round object that you throw, kick or hit in games"
+  },
+  {
+   "word": "toy",
+   "meaning": "an object that children play with"
+  },
+  {
+   "word": "robot",
+   "meaning": "a machine that can do jobs by itself"
+  },
+  {
+   "word": "dream",
+   "meaning": "pictures and stories in your mind while you sleep"
+  },
+  {
+   "word": "idea",
+   "meaning": "a thought or plan in your mind"
+  },
+  {
+   "word": "question",
+   "meaning": "something you ask to find out an answer"
+  },
+  {
+   "word": "answer",
+   "meaning": "what you say or write when someone asks a question"
+  },
+  {
+   "word": "word",
+   "meaning": "a group of letters that has a meaning"
+  },
+  {
+   "word": "letter",
+   "meaning": "a sign like A or B used to write words, or a written message"
+  },
+  {
+   "word": "number",
+   "meaning": "a word or sign like 3 or seven used for counting"
+  },
+  {
+   "word": "time",
+   "meaning": "what we measure in seconds, minutes and hours"
+  },
+  {
+   "word": "day",
+   "meaning": "the time from one midnight to the next, 24 hours"
+  },
+  {
+   "word": "week",
+   "meaning": "seven days"
+  },
+  {
+   "word": "month",
+   "meaning": "about four weeks; there are twelve months in a year"
+  },
+  {
+   "word": "year",
+   "meaning": "twelve months, the time the Earth takes to go around the Sun"
+  },
+  {
+   "word": "birthday",
+   "meaning": "the day each year when you remember the day you were born"
+  },
+  {
+   "word": "holiday",
+   "meaning": "a day or time when you do not have to work or go to school"
+  },
+  {
+   "word": "summer",
+   "meaning": "the warmest season of the year"
+  },
+  {
+   "word": "winter",
+   "meaning": "the coldest season of the year"
+  },
+  {
+   "word": "spring",
+   "meaning": "the season after winter, when plants start to grow"
+  },
+  {
+   "word": "autumn",
+   "meaning": "the season after summer, when leaves fall; also called fall"
+  },
+  {
+   "word": "breakfast",
+   "meaning": "the first meal of the day"
+  },
+  {
+   "word": "lunch",
+   "meaning": "a meal eaten in the middle of the day"
+  },
+  {
+   "word": "dinner",
+   "meaning": "the main meal of the day, usually in the evening"
+  },
+  {
+   "word": "egg",
+   "meaning": "an oval object laid by birds and some other animals; we can eat hens' eggs"
+  },
+  {
+   "word": "cheese",
+   "meaning": "a food made from milk"
+  },
+  {
+   "word": "honey",
+   "meaning": "a sweet sticky food made by bees"
+  },
+  {
+   "word": "sugar",
+   "meaning": "a sweet white or brown food"
+  },
+  {
+   "word": "salt",
+   "meaning": "a white substance that makes food taste salty"
+  },
+  {
+   "word": "soup",
+   "meaning": "a hot liquid food made from vegetables or meat"
+  },
+  {
+   "word": "pizza",
+   "meaning": "a flat round bread baked with tomato, cheese and other toppings"
+  },
+  {
+   "word": "cake",
+   "meaning": "a sweet food baked from flour, eggs, sugar and butter"
+  },
+  {
+   "word": "ice cream",
+   "meaning": "a sweet frozen food made from milk or cream"
+  },
+  {
+   "word": "chocolate",
+   "meaning": "a sweet brown food made from cocoa beans"
+  },
+  {
+   "word": "fire",
+   "meaning": "the heat, light and flames made when something burns"
+  },
+  {
+   "word": "ice",
+   "meaning": "water that has frozen solid"
+  },
+  {
+   "word": "wind",
+   "meaning": "air that moves"
+  },
+  {
+   "word": "air",
+   "meaning": "the gas all around us that we breathe"
+  },
+  {
+   "word": "light",
+   "meaning": "what lets us see, like the light from the Sun or a lamp"
+  },
+  {
+   "word": "shadow",
+   "meaning": "a dark shape made when something blocks light"
+  },
+  {
+   "word": "rainbow",
+   "meaning": "an arc of colors in the sky made when sunlight shines through rain"
+  },
+  {
+   "word": "storm",
+   "meaning": "very bad weather with strong wind, rain and sometimes thunder"
+  },
+  {
+   "word": "thunder",
+   "meaning": "the loud noise that comes after lightning"
+  },
+  {
+   "word": "lightning",
+   "meaning": "a bright flash of electricity in the sky during a storm"
+  },
+  {
+   "word": "earth",
+   "meaning": "the planet we live on, or soil"
+  },
+  {
+   "word": "planet",
+   "meaning": "a large round body that moves around a star"
+  },
+  {
+   "word": "space",
+   "meaning": "the huge area beyond the Earth's air where the stars and planets are"
+  },
+  {
+   "word": "rocket",
+   "meaning": "a vehicle that flies into space"
+  },
+  {
+   "word": "astronaut",
+   "meaning": "a person who travels into space"
+  },
+  {
+   "word": "dinosaur",
+   "meaning": "a reptile that lived millions of years ago"
+  },
+  {
+   "word": "castle",
+   "meaning": "a large strong building with thick walls, built long ago"
+  },
+  {
+   "word": "bridge",
+   "meaning": "something built over a river or road so you can cross it"
+  },
+  {
+   "word": "road",
+   "meaning": "a hard path for cars and other vehicles"
+  },
+  {
+   "word": "garden",
+   "meaning": "a piece of land where people grow flowers or vegetables"
+  },
+  {
+   "word": "park",
+   "meaning": "a public area with grass and trees where people can play"
+  },
+  {
+   "word": "library",
+   "meaning": "a place where you can borrow books"
+  },
+  {
+   "word": "hospital",
+   "meaning": "a building where sick or hurt people are looked after"
+  },
+  {
+   "word": "shop",
+   "meaning": "a place where you buy things"
+  },
+  {
+   "word": "market",
+   "meaning": "a place where people buy and sell food and goods, often outdoors"
+  },
+  {
+   "word": "zoo",
+   "meaning": "a place where wild animals are kept so people can see them"
+  },
+  {
+   "word": "farm",
+   "meaning": "land where crops are grown and animals are kept"
+  },
+  {
+   "word": "beach",
+   "meaning": "an area of sand or stones next to the sea"
+  },
+  {
+   "word": "sea",
+   "meaning": "the salt water that covers much of the Earth"
+  },
+  {
+   "word": "lake",
+   "meaning": "a large area of water with land all around it"
+  },
+  {
+   "word": "volcano",
+   "meaning": "a mountain that can throw out hot melted rock called lava"
+  },
+  {
+   "word": "cave",
+   "meaning": "a large hole in the side of a hill or under the ground"
+  },
+  {
+   "word": "gold",
+   "meaning": "a valuable shiny yellow metal"
+  },
+  {
+   "word": "silver",
+   "meaning": "a valuable shiny gray metal"
+  },
+  {
+   "word": "iron",
+   "meaning": "a strong hard metal used to make steel"
+  },
+  {
+   "word": "wood",
+   "meaning": "the hard material that trees are made of"
+  },
+  {
+   "word": "paper",
+   "meaning": "thin material made from wood, used for writing and printing"
+  },
+  {
+   "word": "glass",
+   "meaning": "a hard clear material used to make windows and bottles"
+  },
+  {
+   "word": "plastic",
+   "meaning": "a light strong material made from chemicals"
+  },
+  {
+   "word": "heart",
+   "meaning": "the organ that pumps blood around your body"
+  },
+  {
+   "word": "brain",
+   "meaning": "the organ inside your head that you think with"
+  },
+  {
+   "word": "lungs",
+   "meaning": "the two organs in your chest that you breathe with"
+  },
+  {
+   "word": "bone",
+   "meaning": "one of the hard parts inside your body that make up your skeleton"
+  },
+  {
+   "word": "blood",
+   "meaning": "the red liquid that your heart pumps around your body"
+  },
+  {
+   "word": "tooth",
+   "meaning": "one of the hard white things in your mouth that you bite with"
+  },
+  {
+   "word": "eye",
+   "meaning": "the part of your body that you see with"
+  },
+  {
+   "word": "ear",
+   "meaning": "the part of your body that you hear with"
+  },
+  {
+   "word": "nose",
+   "meaning": "the part of your face that you smell and breathe with"
+  },
+  {
+   "word": "hand",
+   "meaning": "the part at the end of your arm with fingers and a thumb"
+  },
+  {
+   "word": "foot",
+   "meaning": "the part at the end of your leg that you stand on"
+  },
+  {
+   "word": "hair",
+   "meaning": "the thin threads that grow on your head and body"
+  },
+  {
+   "word": "skin",
+   "meaning": "the outer covering of your body"
+  },
+  {
+   "word": "smile",
+   "meaning": "the happy look on your face when the corners of your mouth turn up"
+  },
+  {
+   "word": "laugh",
+   "meaning": "the sound you make when something is funny"
+  },
+  {
+   "word": "happy",
+   "meaning": "feeling good and pleased"
+  },
+  {
+   "word": "sad",
+   "meaning": "feeling unhappy"
+  },
+  {
+   "word": "angry",
+   "meaning": "feeling very cross"
+  },
+  {
+   "word": "afraid",
+   "meaning": "feeling fear"
+  },
+  {
+   "word": "brave",
+   "meaning": "not afraid of danger"
+  },
+  {
+   "word": "kind",
+   "meaning": "friendly and caring to others"
+  },
+  {
+   "word": "clever",
+   "meaning": "quick to learn and understand"
+  },
+  {
+   "word": "lazy",
+   "meaning": "not wanting to work"
+  },
+  {
+   "word": "polite",
+   "meaning": "having good manners"
+  },
+  {
+   "word": "honest",
+   "meaning": "always telling the truth"
+  },
+  {
+   "word": "big",
+   "meaning": "large in size"
+  },
+  {
+   "word": "small",
+   "meaning": "little in size"
+  },
+  {
+   "word": "fast",
+   "meaning": "moving quickly"
+  },
+  {
+   "word": "slow",
+   "meaning": "not moving quickly"
+  },
+  {
+   "word": "hot",
+   "meaning": "having a high temperature"
+  },
+  {
+   "word": "cold",
+   "meaning": "having a low temperature"
+  },
+  {
+   "word": "heavy",
+   "meaning": "weighing a lot"
+  },
+  {
+   "word": "loud",
+   "meaning": "making a lot of noise"
+  },
+  {
+   "word": "quiet",
+   "meaning": "making little or no noise"
+  },
+  {
+   "word": "run",
+   "meaning": "to move quickly on your feet"
+  },
+  {
+   "word": "walk",
+   "meaning": "to move by putting one foot in front of the other"
+  },
+  {
+   "word": "jump",
+   "meaning": "to push yourself off the ground into the air"
+  },
+  {
+   "word": "swim",
+   "meaning": "to move through water using your arms and legs"
+  },
+  {
+   "word": "fly",
+   "meaning": "to move through the air"
+  },
+  {
+   "word": "eat",
+   "meaning": "to put food in your mouth and swallow it"
+  },
+  {
+   "word": "drink",
+   "meaning": "to take liquid into your mouth and swallow it"
+  },
+  {
+   "word": "sleep",
+   "meaning": "to rest with your eyes closed, not awake"
+  },
+  {
+   "word": "read",
+   "meaning": "to look at words and understand them"
+  },
+  {
+   "word": "write",
+   "meaning": "to put letters or words on paper or a screen"
+  },
+  {
+   "word": "draw",
+   "meaning": "to make a picture with a pencil or pen"
+  },
+  {
+   "word": "sing",
+   "meaning": "to make music with your voice"
+  },
+  {
+   "word": "dance",
+   "meaning": "to move your body to music"
+  },
+  {
+   "word": "think",
+   "meaning": "to use your mind"
+  },
+  {
+   "word": "learn",
+   "meaning": "to find out about something or how to do it"
+  },
+  {
+   "word": "teach",
+   "meaning": "to help someone learn"
+  },
+  {
+   "word": "help",
+   "meaning": "to make it easier for someone to do something"
+  },
+  {
+   "word": "share",
+   "meaning": "to let someone use something that you have"
+  },
+  {
+   "word": "build",
+   "meaning": "to make something by putting parts together"
+  },
+  {
+   "word": "cook",
+   "meaning": "to make food ready to eat by heating it"
+  },
+  {
+   "word": "clean",
+   "meaning": "to remove dirt"
+  },
+  {
+   "word": "grow",
+   "meaning": "to get bigger"
+  },
+  {
+   "word": "give",
+   "meaning": "to hand something to someone"
+  },
+  {
+   "word": "borrow",
+   "meaning": "to take something you will give back"
+  },
+  {
+   "word": "lend",
+   "meaning": "to give something that will be given back to you"
+  },
+  {
+   "word": "win",
+   "meaning": "to come first in a game or race"
+  },
+  {
+   "word": "lose",
+   "meaning": "to not win, or to not be able to find something"
+  },
+  {
+   "word": "forget",
+   "meaning": "to not remember"
+  },
+  {
+   "word": "remember",
+   "meaning": "to keep something in your mind"
+  },
+  {
+   "word": "listen",
+   "meaning": "to pay attention to sounds"
+  },
+  {
+   "word": "look",
+   "meaning": "to turn your eyes towards something"
+  },
+  {
+   "word": "smell",
+   "meaning": "to notice something with your nose"
+  },
+  {
+   "word": "taste",
+   "meaning": "to notice the flavor of food in your mouth"
+  },
+  {
+   "word": "touch",
+   "meaning": "to feel something with your hand"
+  },
+  {
+   "word": "hide",
+   "meaning": "to go where no one can see you"
+  },
+  {
+   "word": "seek",
+   "meaning": "to look for"
+  },
+  {
+   "word": "wish",
+   "meaning": "to want something that may not happen"
+  },
+  {
+   "word": "hope",
+   "meaning": "to want something to happen"
+  },
+  {
+   "word": "magnet",
+   "meaning": "a piece of metal that pulls iron and steel towards it"
+  },
+  {
+   "word": "electricity",
+   "meaning": "a kind of energy that makes lights and machines work"
+  },
+  {
+   "word": "battery",
+   "meaning": "a small object that stores electricity"
+  },
+  {
+   "word": "engine",
+   "meaning": "a machine that makes something move"
+  },
+  {
+   "word": "wheel",
+   "meaning": "a round object that turns to move a vehicle"
+  },
+  {
+   "word": "television",
+   "meaning": "a machine that shows pictures and sound sent from far away"
+  },
+  {
+   "word": "radio",
+   "meaning": "a machine that plays sound sent through the air"
+  },
+  {
+   "word": "camera",
+   "meaning": "a device for taking photographs"
+  },
+  {
+   "word": "internet",
+   "meaning": "a huge network that joins computers all over the world"
+  },
+  {
+   "word": "keyboard",
+   "meaning": "the set of keys you press to type on a computer"
+  },
+  {
+   "word": "screen",
+   "meaning": "the flat surface where a computer or TV shows pictures"
+  },
+  {
+   "word": "program",
+   "meaning": "a list of instructions that a computer follows"
+  },
+  {
+   "word": "calendar",
+   "meaning": "a chart showing the days, weeks and months of a year"
+  },
+  {
+   "word": "alphabet",
+   "meaning": "all the letters of a language in order"
+  },
+  {
+   "word": "dictionary",
+   "meaning": "a book that tells you what words mean"
+  },
+  {
+   "word": "poem",
+   "meaning": "a piece of writing with lines that often rhyme"
+  },
+  {
+   "word": "story",
+   "meaning": "a telling of events, real or made up"
+  },
+  {
+   "word": "joke",
+   "meaning": "something you say to make people laugh"
+  },
+  {
+   "word": "secret",
+   "meaning": "something that only a few people know"
+  },
+  {
+   "word": "gift",
+   "meaning": "something you give to someone without asking for payment"
+  },
+  {
+   "word": "party",
+   "meaning": "a time when people meet to eat, play and have fun"
+  },
+  {
+   "word": "wedding",
+   "meaning": "the ceremony when two people get married"
+  },
+  {
+   "word": "baby",
+   "meaning": "a very young child"
+  },
+  {
+   "word": "child",
+   "meaning": "a young person"
+  },
+  {
+   "word": "adult",
+   "meaning": "a grown-up person"
+  },
+  {
+   "word": "grandmother",
+   "meaning": "the mother of your mother or father"
+  },
+  {
+   "word": "grandfather",
+   "meaning": "the father of your mother or father"
+  },
+  {
+   "word": "neighbor",
+   "meaning": "a person who lives near you"
+  },
+  {
+   "word": "police",
+   "meaning": "the people whose job is to keep order and make people obey the law"
+  },
+  {
+   "word": "firefighter",
+   "meaning": "a person whose job is to put out fires"
+  },
+  {
+   "word": "pilot",
+   "meaning": "a person who flies a plane"
+  },
+  {
+   "word": "captain",
+   "meaning": "the leader of a team or the person in charge of a ship or plane"
+  },
+  {
+   "word": "soldier",
+   "meaning": "a person in an army"
+  },
+  {
+   "word": "artist",
+   "meaning": "a person who paints, draws or makes art"
+  },
+  {
+   "word": "scientist",
+   "meaning": "a person who studies how the world works"
+  },
+  {
+   "word": "inventor",
+   "meaning": "a person who makes something new that did not exist before"
+  },
+  {
+   "word": "explorer",
+   "meaning": "a person who travels to new places to find out about them"
+  },
+  {
+   "word": "pirate",
+   "meaning": "a robber who attacks ships at sea"
+  },
+  {
+   "word": "wizard",
+   "meaning": "a man in stories who can do magic"
+  },
+  {
+   "word": "dragon",
+   "meaning": "a big flying monster in stories that breathes fire"
+  },
+  {
+   "word": "giant",
+   "meaning": "a very big strong person in stories"
+  },
+  {
+   "word": "fairy",
+   "meaning": "a tiny magical creature in stories, often with wings"
+  },
+  {
+   "word": "ghost",
+   "meaning": "the spirit of a dead person in stories"
+  },
+  {
+   "word": "monster",
+   "meaning": "a big scary creature in stories"
+  },
+  {
+   "word": "treasure",
+   "meaning": "a collection of gold, jewels and other valuable things"
+  },
+  {
+   "word": "compass",
+   "meaning": "a tool with a needle that always points north"
+  },
+  {
+   "word": "umbrella",
+   "meaning": "a folding cover you hold over your head to keep off the rain"
+  },
+  {
+   "word": "key",
+   "meaning": "a small piece of metal that opens a lock"
+  },
+  {
+   "word": "lock",
+   "meaning": "something that keeps a door or box shut until you use a key"
+  },
+  {
+   "word": "mirror",
+   "meaning": "a piece of glass in which you can see yourself"
+  },
+  {
+   "word": "soap",
+   "meaning": "a substance you use with water to wash"
+  },
+  {
+   "word": "towel",
+   "meaning": "a piece of cloth for drying yourself"
+  },
+  {
+   "word": "bath",
+   "meaning": "a long container you fill with water and sit in to wash"
+  },
+  {
+   "word": "spoon",
+   "meaning": "a tool with a small bowl at the end, for eating soup"
+  },
+  {
+   "word": "fork",
+   "meaning": "a tool with points, for picking up food"
+  },
+  {
+   "word": "knife",
+   "meaning": "a tool with a sharp blade, for cutting"
+  },
+  {
+   "word": "plate",
+   "meaning": "a flat dish that you eat food from"
+  },
+  {
+   "word": "cup",
+   "meaning": "a small container that you drink from"
+  },
+  {
+   "word": "bottle",
+   "meaning": "a container with a narrow neck, for liquids"
+  },
+  {
+   "word": "basket",
+   "meaning": "a container made of woven strips, for carrying things"
+  },
+  {
+   "word": "box",
+   "meaning": "a container with flat sides"
+  },
+  {
+   "word": "bag",
+   "meaning": "a soft container for carrying things"
+  },
+  {
+   "word": "coat",
+   "meaning": "a warm piece of clothing you wear over other clothes"
+  },
+  {
+   "word": "hat",
+   "meaning": "something you wear on your head"
+  },
+  {
+   "word": "shoe",
+   "meaning": "something you wear on your foot"
+  },
+  {
+   "word": "glove",
+   "meaning": "a covering for your hand with a part for each finger"
+  },
+  {
+   "word": "sock",
+   "meaning": "a soft covering for your foot that you wear inside a shoe"
+  }
+ ]
+}

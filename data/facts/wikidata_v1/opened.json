@@ -1,0 +1,7562 @@
+[
+{
+"s": "Cologne Cathedral",
+"qid": "Q4176",
+"v": [
+"1880"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Berlin Central Station",
+"qid": "Q1097",
+"v": [
+"2006"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Suez Canal",
+"qid": "Q899",
+"v": [
+"1869"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Louvre Pyramid",
+"qid": "Q13397",
+"v": [
+"1989"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Shard",
+"qid": "Q18536",
+"v": [
+"2012"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Hagia Sophia",
+"qid": "Q12506",
+"v": [
+"537"
+],
+"vq": [
+null
+]
+},
+{
+"s": "One World Trade Center",
+"qid": "Q11245",
+"v": [
+"2014"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Hungarian Parliament Building",
+"qid": "Q11819",
+"v": [
+"1904"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Buckingham Palace",
+"qid": "Q42182",
+"v": [
+"1849"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Louvre Museum",
+"qid": "Q19675",
+"v": [
+"1793"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Willis Tower",
+"qid": "Q29294",
+"v": [
+"1973"
+],
+"vq": [
+null
+]
+},
+{
+"s": "St. Vitus Cathedral",
+"qid": "Q5949",
+"v": [
+"1929"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Getty Center",
+"qid": "Q29247",
+"v": [
+"1997"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Palazzo Pitti",
+"qid": "Q29286",
+"v": [
+"1919"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Auditorio de Tenerife",
+"qid": "Q28964",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Millennium Bridge",
+"qid": "Q44057",
+"v": [
+"2000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Golden Gate Bridge",
+"qid": "Q44440",
+"v": [
+"1937"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Sydney Opera House",
+"qid": "Q45178",
+"v": [
+"1973"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Museum of Fine Arts Boston",
+"qid": "Q49133",
+"v": [
+"1870"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Basilica of Santa Croce",
+"qid": "Q51177",
+"v": [
+"1442"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Uffizi Gallery",
+"qid": "Q51252",
+"v": [
+"1581"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Palace of Westminster",
+"qid": "Q62408",
+"v": [
+"1342"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Anfield",
+"qid": "Q45671",
+"v": [
+"1885"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Shanghai World Financial Center",
+"qid": "Q80852",
+"v": [
+"2008"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Key Tower",
+"qid": "Q684027",
+"v": [
+"1992"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Musikverein",
+"qid": "Q686720",
+"v": [
+"1870"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Palace of Caserta",
+"qid": "Q327983",
+"v": [
+"1774"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Bayreuth Festival Theatre",
+"qid": "Q329133",
+"v": [
+"1876"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Osborne House",
+"qid": "Q565155",
+"v": [
+"1851"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Marlborough House",
+"qid": "Q565532",
+"v": [
+"1711"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Menai Suspension Bridge",
+"qid": "Q581526",
+"v": [
+"1826"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Christ the Redeemer",
+"qid": "Q79961",
+"v": [
+"1931"
+],
+"vq": [
+null
+]
+},
+{
+"s": "George Washington Bridge",
+"qid": "Q125821",
+"v": [
+"1931"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Fernsehturm Berlin",
+"qid": "Q151356",
+"v": [
+"1969"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Brandenburg Gate",
+"qid": "Q82425",
+"v": [
+"1791"
+],
+"vq": [
+null
+]
+},
+{
+"s": "San Francisco Museum of Modern Art",
+"qid": "Q913672",
+"v": [
+"1935"
+],
+"vq": [
+null
+]
+},
+{
+"s": "3 World Trade Center",
+"qid": "Q941908",
+"v": [
+"2018"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Berlin Olympic Stadium",
+"qid": "Q151374",
+"v": [
+"1936"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Reichstag",
+"qid": "Q151897",
+"v": [
+"1894"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Barcelona-Sagrera",
+"qid": "Q618596",
+"v": [
+"2028"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Fratton Park",
+"qid": "Q619531",
+"v": [
+"1899"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Solow Building",
+"qid": "Q632019",
+"v": [
+"1974"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Helsinki Olympic Stadium",
+"qid": "Q332219",
+"v": [
+"1938"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Molineux Stadium",
+"qid": "Q380823",
+"v": [
+"1889"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Allianz Arena",
+"qid": "Q127429",
+"v": [
+"2005"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Petronas Towers",
+"qid": "Q83063",
+"v": [
+"1999"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Wiener Stadthalle",
+"qid": "Q698140",
+"v": [
+"1958"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Hannover Hauptbahnhof",
+"qid": "Q703918",
+"v": [
+"1843"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Norman Rockwell Museum",
+"qid": "Q713204",
+"v": [
+"1969"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Koshien Stadium",
+"qid": "Q959811",
+"v": [
+"1924"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Goodison Park",
+"qid": "Q968420",
+"v": [
+"1892"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Anghel Saligny Bridge",
+"qid": "Q3657086",
+"v": [
+"1895"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Pfarrwiese",
+"qid": "Q3901241",
+"v": [
+"1912"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Dwight D. Eisenhower Memorial",
+"qid": "Q5318133",
+"v": [
+"2020"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Eldkvarn",
+"qid": "Q5354009",
+"v": [
+"1805"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Windsor Railway Bridge",
+"qid": "Q8024685",
+"v": [
+"1849"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Doha Tower",
+"qid": "Q10413351",
+"v": [
+"2008"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Saint Peters Church, Stockholm",
+"qid": "Q10661476",
+"v": [
+"1901"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Museum of San Marco",
+"qid": "Q13453137",
+"v": [
+"1869"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Two International Finance Centre",
+"qid": "Q14226100",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "MHPArena",
+"qid": "Q152349",
+"v": [
+"1933"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Jewel Changi Airport",
+"qid": "Q28419359",
+"v": [
+"2019"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Messeturm",
+"qid": "Q156198",
+"v": [
+"1990"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Yad Vashem",
+"qid": "Q156591",
+"v": [
+"1953"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Deutsches Historisches Museum",
+"qid": "Q688335",
+"v": [
+"1987"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Brandenburg Gate",
+"qid": "Q695045",
+"v": [
+"1771"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Berlin Anhalter Bahnhof",
+"qid": "Q695244",
+"v": [
+"1841"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Gerhard-Hanappi-stadium",
+"qid": "Q696529",
+"v": [
+"1977"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Walt Disney Concert Hall",
+"qid": "Q474326",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Lotte World Tower",
+"qid": "Q494895",
+"v": [
+"2017"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Old Trafford",
+"qid": "Q83457",
+"v": [
+"1910"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Gazprom Arena",
+"qid": "Q722970",
+"v": [
+"2017"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Mount Vernon",
+"qid": "Q731635",
+"v": [
+"1787"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Federation Tower",
+"qid": "Q94193",
+"v": [
+"2016"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Millau Viaduct",
+"qid": "Q99236",
+"v": [
+"2004"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Regent Street",
+"qid": "Q1123106",
+"v": [
+"1825"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Spire of Dublin",
+"qid": "Q1134365",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Chicago Union Station",
+"qid": "Q1155989",
+"v": [
+"1925"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Notre-Dame de la Garde",
+"qid": "Q975925",
+"v": [
+"1864"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Ronald Reagan Building and International Trade Center",
+"qid": "Q983772",
+"v": [
+"1998"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Canada Place",
+"qid": "Q1032014",
+"v": [
+"1986"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Helsinki Central Railway Station",
+"qid": "Q1044613",
+"v": [
+"1862"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Altes Museum",
+"qid": "Q156722",
+"v": [
+"1830"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Helsinki Cathedral",
+"qid": "Q738015",
+"v": [
+"1852"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Jatiya Sangsad Bhaban",
+"qid": "Q497536",
+"v": [
+"1982"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Marina Bay Sands",
+"qid": "Q548679",
+"v": [
+"2010"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Bath Spa railway station",
+"qid": "Q637185",
+"v": [
+"1840"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Whitney Museum of American Art",
+"qid": "Q639791",
+"v": [
+"1931"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Museum of Contemporary Art, Chicago",
+"qid": "Q118142",
+"v": [
+"1967"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Brooklyn Bridge",
+"qid": "Q125006",
+"v": [
+"1883"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Singapore Flyer",
+"qid": "Q752407",
+"v": [
+"2008"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Komsomolskaya",
+"qid": "Q1200275",
+"v": [
+"1952"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Mar-a-Lago",
+"qid": "Q1262898",
+"v": [
+"1927"
+],
+"vq": [
+null
+]
+},
+{
+"s": "28 Liberty Street",
+"qid": "Q1050074",
+"v": [
+"1961"
+],
+"vq": [
+null
+]
+},
+{
+"s": "National Museum of Modern Art, Kyoto",
+"qid": "Q1055628",
+"v": [
+"1963"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Jerusalem Chords Bridge",
+"qid": "Q1057872",
+"v": [
+"2008"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Munich Olympic Stadium",
+"qid": "Q131610",
+"v": [
+"1972"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Selhurst Park",
+"qid": "Q1066373",
+"v": [
+"1924"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Ping An Finance Centre",
+"qid": "Q1077308",
+"v": [
+"2017"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Imperial War Museum North",
+"qid": "Q1393304",
+"v": [
+"2002"
+],
+"vq": [
+null
+]
+},
+{
+"s": "M. H. de Young Memorial Museum",
+"qid": "Q1470276",
+"v": [
+"1894"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Gran Torre Costanera",
+"qid": "Q1542408",
+"v": [
+"2013"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Rossio station",
+"qid": "Q1560877",
+"v": [
+"1963"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Euston Station",
+"qid": "Q800751",
+"v": [
+"1837"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Reading railway station",
+"qid": "Q801355",
+"v": [
+"1840"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Petit Palais",
+"qid": "Q820892",
+"v": [
+"1900"
+],
+"vq": [
+null
+]
+},
+{
+"s": "30 Hudson Yards",
+"qid": "Q15264266",
+"v": [
+"2020"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Apple Park",
+"qid": "Q22041180",
+"v": [
+"2017"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Jewish Museum Berlin",
+"qid": "Q157003",
+"v": [
+"2001"
+],
+"vq": [
+null
+]
+},
+{
+"s": "State Farm Stadium",
+"qid": "Q756433",
+"v": [
+"2006"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Bristol Temple Meads railway station",
+"qid": "Q800579",
+"v": [
+"1848"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Brussels-Central railway station",
+"qid": "Q800588",
+"v": [
+"1952"
+],
+"vq": [
+null
+]
+},
+{
+"s": "CTF Finance Centre",
+"qid": "Q168575",
+"v": [
+"2016"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Stamford Bridge",
+"qid": "Q171458",
+"v": [
+"1877"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Aarhus City Hall",
+"qid": "Q1323311",
+"v": [
+"1941"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Tynecastle Park",
+"qid": "Q1326446",
+"v": [
+"1886"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Tower 42",
+"qid": "Q1331574",
+"v": [
+"1980"
+],
+"vq": [
+null
+]
+},
+{
+"s": "4 World Trade Center",
+"qid": "Q1351208",
+"v": [
+"2013"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Cleveland Museum of Art",
+"qid": "Q657415",
+"v": [
+"1916"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Ronald Reagan Washington National Airport",
+"qid": "Q676576",
+"v": [
+"1941"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Citigroup Centre",
+"qid": "Q867663",
+"v": [
+"2001"
+],
+"vq": [
+null
+]
+},
+{
+"s": "731 Lexington Avenue",
+"qid": "Q875078",
+"v": [
+"2004"
+],
+"vq": [
+null
+]
+},
+{
+"s": "CitySpire",
+"qid": "Q910101",
+"v": [
+"1989"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Heron Tower",
+"qid": "Q1613853",
+"v": [
+"2011"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Nakagin Capsule Tower",
+"qid": "Q1633586",
+"v": [
+"1970"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Lahore Museum",
+"qid": "Q1640876",
+"v": [
+"1894"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Fukuoka Art Museum",
+"qid": "Q3073273",
+"v": [
+"1979"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Louis Vuitton Foundation",
+"qid": "Q3075489",
+"v": [
+"2014"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Narvik station",
+"qid": "Q3097173",
+"v": [
+"1902"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Jay Pritzker Pavilion",
+"qid": "Q3180096",
+"v": [
+"2004"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Pergamon Museum",
+"qid": "Q157298",
+"v": [
+"1910"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Leo Burnett Building",
+"qid": "Q2556762",
+"v": [
+"1989"
+],
+"vq": [
+null
+]
+},
+{
+"s": "IDS Center",
+"qid": "Q2745898",
+"v": [
+"1972"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Catherine Palace",
+"qid": "Q2854543",
+"v": [
+"1756"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Israel National Museum of Science, Technology, and Space",
+"qid": "Q2904377",
+"v": [
+"2006"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Beijing National Stadium",
+"qid": "Q133525",
+"v": [
+"2008"
+],
+"vq": [
+null
+]
+},
+{
+"s": "10 Upper Bank Street",
+"qid": "Q138760",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "National Museum of Natural History",
+"qid": "Q148554",
+"v": [
+"1910"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Neues Museum",
+"qid": "Q157316",
+"v": [
+"1859"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Charles Bridge",
+"qid": "Q204871",
+"v": [
+"1402"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Arsenal Stadium",
+"qid": "Q205309",
+"v": [
+"1913"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Olympic Stadium in Athens",
+"qid": "Q189663",
+"v": [
+"1982"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Indianapolis Motor Speedway",
+"qid": "Q172732",
+"v": [
+"1909"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Sepang International Circuit",
+"qid": "Q172738",
+"v": [
+"1999"
+],
+"vq": [
+null
+]
+},
+{
+"s": "American Museum of Natural History",
+"qid": "Q217717",
+"v": [
+"1878"
+],
+"vq": [
+null
+]
+},
+{
+"s": "London Aquatics Centre",
+"qid": "Q308874",
+"v": [
+"2011"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Natural History Museum",
+"qid": "Q309388",
+"v": [
+"1881"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Bode Museum",
+"qid": "Q157825",
+"v": [
+"1904"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Cairo International Stadium",
+"qid": "Q158985",
+"v": [
+"1960"
+],
+"vq": [
+null
+]
+},
+{
+"s": "St. Jakob-Park",
+"qid": "Q190010",
+"v": [
+"2001"
+],
+"vq": [
+null
+]
+},
+{
+"s": "30 St Mary Axe",
+"qid": "Q191161",
+"v": [
+"2004"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Galeries Lafayette Haussmann",
+"qid": "Q218613",
+"v": [
+"1895"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Flatiron Building",
+"qid": "Q220728",
+"v": [
+"1930"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Alte Nationalgalerie",
+"qid": "Q162111",
+"v": [
+"1876"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Berlin State Opera",
+"qid": "Q312576",
+"v": [
+"1742"
+],
+"vq": [
+null
+]
+},
+{
+"s": "International Commerce Centre",
+"qid": "Q317034",
+"v": [
+"2010"
+],
+"vq": [
+null
+]
+},
+{
+"s": "World Trade Center",
+"qid": "Q2001751",
+"v": [
+"1971"
+],
+"vq": [
+null
+]
+},
+{
+"s": "BP Pedestrian Bridge",
+"qid": "Q2002163",
+"v": [
+"2004"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Gateway Arch",
+"qid": "Q2027162",
+"v": [
+"1967"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Palazzo Chigi",
+"qid": "Q2047548",
+"v": [
+"1580"
+],
+"vq": [
+null
+]
+},
+{
+"s": "New York Times Building",
+"qid": "Q192680",
+"v": [
+"2007"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Hampden Park",
+"qid": "Q193651",
+"v": [
+"1903"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Teatro La Fenice",
+"qid": "Q223942",
+"v": [
+"1792"
+],
+"vq": [
+null
+]
+},
+{
+"s": "United States Holocaust Memorial Museum",
+"qid": "Q238990",
+"v": [
+"1993"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Craven Cottage",
+"qid": "Q318043",
+"v": [
+"1896"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The National Museum of Modern Art",
+"qid": "Q1359908",
+"v": [
+"1952"
+],
+"vq": [
+null
+]
+},
+{
+"s": "National Museum of Western Art",
+"qid": "Q1362629",
+"v": [
+"1959"
+],
+"vq": [
+null
+]
+},
+{
+"s": "National Art Center, Tokyo",
+"qid": "Q1362638",
+"v": [
+"2007"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Kansai International Airport",
+"qid": "Q193682",
+"v": [
+"1994"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Yas Marina Circuit",
+"qid": "Q172869",
+"v": [
+"2009"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Shrine of the Book",
+"qid": "Q174527",
+"v": [
+"1965"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Villa Park",
+"qid": "Q175339",
+"v": [
+"1897"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Art Institute of Chicago",
+"qid": "Q239303",
+"v": [
+"1893"
+],
+"vq": [
+null
+]
+},
+{
+"s": "City of Arts and Sciences",
+"qid": "Q239935",
+"v": [
+"1998"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Ernst-Happel-Stadion",
+"qid": "Q185741",
+"v": [
+"1931"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Englischer Garten",
+"qid": "Q260223",
+"v": [
+"1792"
+],
+"vq": [
+null
+]
+},
+{
+"s": "7 World Trade Center",
+"qid": "Q270066",
+"v": [
+"2006"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Ibrox Stadium",
+"qid": "Q208709",
+"v": [
+"1899"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Guggenheim Museum Bilbao",
+"qid": "Q179199",
+"v": [
+"1997"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Winter Palace",
+"qid": "Q182147",
+"v": [
+"1762"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Centre Georges Pompidou",
+"qid": "Q178065",
+"v": [
+"1977"
+],
+"vq": [
+null
+]
+},
+{
+"s": "London Paddington station",
+"qid": "Q214788",
+"v": [
+"1838"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Bank of China Tower",
+"qid": "Q214855",
+"v": [
+"1990"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Cathedral of Christ the Saviour",
+"qid": "Q194474",
+"v": [
+"1883"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Rock and Roll Hall of Fame",
+"qid": "Q179191",
+"v": [
+"1983"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Casino-Stadion Hohe Warte",
+"qid": "Q3245127",
+"v": [
+"1921"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Fukui Prefectural Dinosaur Museum",
+"qid": "Q3247157",
+"v": [
+"2000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Kitakyushu Municipal Museum of Art",
+"qid": "Q3297769",
+"v": [
+"1974"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Old Bridge",
+"qid": "Q3555796",
+"v": [
+"1529"
+],
+"vq": [
+null
+]
+},
+{
+"s": "White Hart Lane",
+"qid": "Q186425",
+"v": [
+"1899"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Les Invalides",
+"qid": "Q188977",
+"v": [
+"1687"
+],
+"vq": [
+null
+]
+},
+{
+"s": "St James's Palace",
+"qid": "Q272162",
+"v": [
+"1536"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Tokyo Station",
+"qid": "Q283196",
+"v": [
+"1914"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Selimiye Mosque",
+"qid": "Q184534",
+"v": [
+"1574"
+],
+"vq": [
+null
+]
+},
+{
+"s": "181 West Madison Street",
+"qid": "Q200780",
+"v": [
+"1990"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Solomon R. Guggenheim Museum",
+"qid": "Q201469",
+"v": [
+"1959"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Kluczynski Federal Building",
+"qid": "Q2058889",
+"v": [
+"1975"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Paradox Vancouver",
+"qid": "Q2155353",
+"v": [
+"2017"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Galleria Nazionale d'Arte Antica",
+"qid": "Q2266081",
+"v": [
+"1893"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Puente de la Mujer",
+"qid": "Q2336867",
+"v": [
+"2001"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Eiffel Tower",
+"qid": "Q243",
+"v": [
+"1889"
+],
+"vq": [
+null
+]
+},
+{
+"s": "La Scala",
+"qid": "Q5471",
+"v": [
+"1778"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Notre-Dame de Paris",
+"qid": "Q2981",
+"v": [
+"2024"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Berlin-Tegel Airport",
+"qid": "Q9688",
+"v": [
+"1939"
+],
+"vq": [
+null
+]
+},
+{
+"s": "British Museum",
+"qid": "Q6373",
+"v": [
+"1759"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Chrysler Building",
+"qid": "Q11274",
+"v": [
+"1931"
+],
+"vq": [
+null
+]
+},
+{
+"s": "63 Building",
+"qid": "Q22968",
+"v": [
+"1985"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Madrid Atocha railway station",
+"qid": "Q23093",
+"v": [
+"1851"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Hamburg Hauptbahnhof",
+"qid": "Q6456",
+"v": [
+"1906"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Parc Olympique Lyonnais",
+"qid": "Q8507",
+"v": [
+"2016"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Glasgow Airport",
+"qid": "Q8721",
+"v": [
+"1966"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Leaning Tower of Pisa",
+"qid": "Q39054",
+"v": [
+"1373"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Empire State Building",
+"qid": "Q9188",
+"v": [
+"1931"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Taipei 101",
+"qid": "Q83101",
+"v": [
+"2005"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Oslo Opera House",
+"qid": "Q43280",
+"v": [
+"2008"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Etihad Stadium",
+"qid": "Q48159",
+"v": [
+"2002"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Biltmore Estate",
+"qid": "Q585521",
+"v": [
+"1895"
+],
+"vq": [
+null
+]
+},
+{
+"s": "PPG Paints Arena",
+"qid": "Q595460",
+"v": [
+"2010"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Belsize Park tube station",
+"qid": "Q604060",
+"v": [
+"1907"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Oscar Fredrik Church",
+"qid": "Q606334",
+"v": [
+"1893"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Rockefeller Center",
+"qid": "Q11277",
+"v": [
+"1939"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Burj Khalifa",
+"qid": "Q12495",
+"v": [
+"2010"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Manhattan Bridge",
+"qid": "Q125050",
+"v": [
+"1909"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Wells Fargo Plaza",
+"qid": "Q57767",
+"v": [
+"1983"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Azerbaijan State Philharmonic Hall",
+"qid": "Q58823",
+"v": [
+"2004"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Wembley Stadium",
+"qid": "Q128468",
+"v": [
+"2007"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Jumeirah Burj Al Arab",
+"qid": "Q62939",
+"v": [
+"1999"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Arc de Triomphe",
+"qid": "Q64436",
+"v": [
+"1836"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Moulin Rouge",
+"qid": "Q151030",
+"v": [
+"1889"
+],
+"vq": [
+null
+]
+},
+{
+"s": "RheinEnergie Stadion",
+"qid": "Q151893",
+"v": [
+"1923"
+],
+"vq": [
+null
+]
+},
+{
+"s": "White House",
+"qid": "Q35525",
+"v": [
+"1800"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Lumen Field",
+"qid": "Q612736",
+"v": [
+"2002"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Nikola Tesla Museum, Belgrade, Serbia",
+"qid": "Q613201",
+"v": [
+"1952"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Rate Field",
+"qid": "Q633613",
+"v": [
+"1991"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Camp Nou",
+"qid": "Q159848",
+"v": [
+"1957"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Waterloo Bridge",
+"qid": "Q501003",
+"v": [
+"1945"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Philadelphia Museum of Art",
+"qid": "Q510324",
+"v": [
+"1876"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Nationals Park",
+"qid": "Q517545",
+"v": [
+"2008"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Rogers Centre",
+"qid": "Q76318",
+"v": [
+"1989"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Jin Mao Tower",
+"qid": "Q80813",
+"v": [
+"1999"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Stadio Olimpico",
+"qid": "Q159884",
+"v": [
+"1953"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Giuseppe Meazza Stadium",
+"qid": "Q133566",
+"v": [
+"1926"
+],
+"vq": [
+null
+]
+},
+{
+"s": "CN Tower",
+"qid": "Q134883",
+"v": [
+"1976"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Emirates Stadium",
+"qid": "Q163995",
+"v": [
+"2006"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Desert Diamond Arena",
+"qid": "Q1421377",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Grand Casino Arena",
+"qid": "Q1421388",
+"v": [
+"2000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "MEO Arena",
+"qid": "Q1463929",
+"v": [
+"1998"
+],
+"vq": [
+null
+]
+},
+{
+"s": "National Gallery of Victoria",
+"qid": "Q1464509",
+"v": [
+"1862"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Alexandra Palace",
+"qid": "Q254650",
+"v": [
+"1873"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Teatro Massimo Vittorio Emanuele",
+"qid": "Q261439",
+"v": [
+"1897"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Nelson Mandela Bay Stadium",
+"qid": "Q181445",
+"v": [
+"2010"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Bridgestone Arena",
+"qid": "Q302869",
+"v": [
+"1996"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Hovet",
+"qid": "Q304362",
+"v": [
+"1955"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Estadio Azteca",
+"qid": "Q320454",
+"v": [
+"1966"
+],
+"vq": [
+null
+]
+},
+{
+"s": "National Gallery",
+"qid": "Q180788",
+"v": [
+"1824"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Estates Theatre",
+"qid": "Q521155",
+"v": [
+"1783"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Angel Stadium of Anaheim",
+"qid": "Q531897",
+"v": [
+"1966"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Gainbridge Fieldhouse",
+"qid": "Q545007",
+"v": [
+"1999"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Gare Saint-Lazare",
+"qid": "Q747506",
+"v": [
+"1837"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Paris-Gare-de-Lyon",
+"qid": "Q747541",
+"v": [
+"1849"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Rashtrapati Bhavan",
+"qid": "Q677555",
+"v": [
+"1929"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Oxford Circus tube station",
+"qid": "Q678791",
+"v": [
+"1900"
+],
+"vq": [
+null
+]
+},
+{
+"s": "FNB Stadium",
+"qid": "Q163521",
+"v": [
+"1989"
+],
+"vq": [
+null
+]
+},
+{
+"s": "London Stadium",
+"qid": "Q172190",
+"v": [
+"2012"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Stockholm City Hall",
+"qid": "Q648483",
+"v": [
+"1923"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Tokyo National Museum",
+"qid": "Q653433",
+"v": [
+"1872"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Palace of the Parliament",
+"qid": "Q164150",
+"v": [
+"1994"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Saint John's Church",
+"qid": "Q164289",
+"v": [
+"1890"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Trump International Hotel and Tower",
+"qid": "Q546221",
+"v": [
+"2009"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Borg El Arab Stadium",
+"qid": "Q557578",
+"v": [
+"2007"
+],
+"vq": [
+null
+]
+},
+{
+"s": "National Theatre Oslo",
+"qid": "Q565382",
+"v": [
+"1899"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Museum of Modern Art",
+"qid": "Q188740",
+"v": [
+"1929"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Kyoto National Museum",
+"qid": "Q147286",
+"v": [
+"1897"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Nara National Museum",
+"qid": "Q147312",
+"v": [
+"1889"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Nunos porsche Museum",
+"qid": "Q328623",
+"v": [
+"2009"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Oakland Coliseum",
+"qid": "Q1147732",
+"v": [
+"1966"
+],
+"vq": [
+null
+]
+},
+{
+"s": "PNC Park",
+"qid": "Q1151177",
+"v": [
+"2001"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Progressive Field",
+"qid": "Q1154053",
+"v": [
+"1994"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Olimpiyskiy National Sports Complex",
+"qid": "Q183529",
+"v": [
+"1923"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Tokyo Tower",
+"qid": "Q183536",
+"v": [
+"1958"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Madison Square Garden",
+"qid": "Q186125",
+"v": [
+"1968"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Paycom Center",
+"qid": "Q665434",
+"v": [
+"2002"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Washington National Cathedral",
+"qid": "Q668710",
+"v": [
+"1912"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Erasmusbrug",
+"qid": "Q1348188",
+"v": [
+"1996"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Warren Street tube station",
+"qid": "Q1366438",
+"v": [
+"1907"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Green Park tube station",
+"qid": "Q1366462",
+"v": [
+"1906"
+],
+"vq": [
+null
+]
+},
+{
+"s": "8 Canada Square",
+"qid": "Q572887",
+"v": [
+"2002"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Utrecht Centraal railway station",
+"qid": "Q575655",
+"v": [
+"1843"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Balham tube station",
+"qid": "Q579345",
+"v": [
+"1941"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Northwest Stadium",
+"qid": "Q583085",
+"v": [
+"1997"
+],
+"vq": [
+null
+]
+},
+{
+"s": "EverBank Field",
+"qid": "Q635117",
+"v": [
+"1995"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Archway tube station",
+"qid": "Q636351",
+"v": [
+"1907"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Ashmolean Museum",
+"qid": "Q636400",
+"v": [
+"1685"
+],
+"vq": [
+null
+]
+},
+{
+"s": "India Gate",
+"qid": "Q245347",
+"v": [
+"1931"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Busch Stadium",
+"qid": "Q253546",
+"v": [
+"2006"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Arsenal tube station",
+"qid": "Q262548",
+"v": [
+"1906"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Nagoya TV Tower",
+"qid": "Q283373",
+"v": [
+"1954"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Honda Center",
+"qid": "Q774138",
+"v": [
+"1993"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Target Field",
+"qid": "Q1156635",
+"v": [
+"2010"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Toyota Center",
+"qid": "Q1166157",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Edo-Tokyo Museum",
+"qid": "Q1191042",
+"v": [
+"1993"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Daikin Park",
+"qid": "Q1193671",
+"v": [
+"2000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Yankee Stadium",
+"qid": "Q753529",
+"v": [
+"2009"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Roma Termini railway station",
+"qid": "Q754485",
+"v": [
+"1863"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Millennium Stadium",
+"qid": "Q204496",
+"v": [
+"1999"
+],
+"vq": [
+null
+]
+},
+{
+"s": "LoanDepot Park",
+"qid": "Q1368138",
+"v": [
+"2012"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Russell Square tube station",
+"qid": "Q1377634",
+"v": [
+"1906"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Euston tube station",
+"qid": "Q1378779",
+"v": [
+"1907"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Alperton tube station",
+"qid": "Q1488320",
+"v": [
+"1903"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Manor House tube station",
+"qid": "Q1549573",
+"v": [
+"1932"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Kyushu National Museum",
+"qid": "Q148543",
+"v": [
+"2005"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Westfalenstadion",
+"qid": "Q150928",
+"v": [
+"1974"
+],
+"vq": [
+null
+]
+},
+{
+"s": "20 Fenchurch Street",
+"qid": "Q212834",
+"v": [
+"2014"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Saint Isaac's Cathedral",
+"qid": "Q215423",
+"v": [
+"1858"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Rijksmuseum",
+"qid": "Q190804",
+"v": [
+"1885"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Parc des Princes",
+"qid": "Q193431",
+"v": [
+"1972"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Lviv railway station",
+"qid": "Q801139",
+"v": [
+"1904"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Milano Centrale railway station",
+"qid": "Q801193",
+"v": [
+"1931"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Southern Cross",
+"qid": "Q801455",
+"v": [
+"1859"
+],
+"vq": [
+null
+]
+},
+{
+"s": "United Center",
+"qid": "Q639975",
+"v": [
+"1994"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Gateway of India",
+"qid": "Q864862",
+"v": [
+"1924"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Cardiff City Stadium",
+"qid": "Q867902",
+"v": [
+"2009"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Donbass Arena",
+"qid": "Q180479",
+"v": [
+"2009"
+],
+"vq": [
+null
+]
+},
+{
+"s": "St Pancras railway station",
+"qid": "Q720102",
+"v": [
+"1868"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Gare du Nord",
+"qid": "Q745942",
+"v": [
+"1846"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Bank of America Stadium",
+"qid": "Q806673",
+"v": [
+"1996"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Battersea Bridge",
+"qid": "Q810945",
+"v": [
+"1890"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Bayonne Bridge",
+"qid": "Q812580",
+"v": [
+"1931"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Petco Park",
+"qid": "Q1194586",
+"v": [
+"2004"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Luiz I Bridge",
+"qid": "Q1322447",
+"v": [
+"1886"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Edgware Road tube station",
+"qid": "Q1347608",
+"v": [
+"1907"
+],
+"vq": [
+null
+]
+},
+{
+"s": "All Saints Church",
+"qid": "Q827091",
+"v": [
+"1891"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Almas Tower",
+"qid": "Q838780",
+"v": [
+"2009"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Budapest Keleti railway station",
+"qid": "Q841167",
+"v": [
+"1884"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Trump World Tower",
+"qid": "Q844324",
+"v": [
+"2001"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Palace of Culture and Science",
+"qid": "Q167566",
+"v": [
+"1955"
+],
+"vq": [
+null
+]
+},
+{
+"s": "National Arena",
+"qid": "Q338602",
+"v": [
+"2011"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Acton Town tube station",
+"qid": "Q344481",
+"v": [
+"1879"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Gillette Stadium",
+"qid": "Q373355",
+"v": [
+"2002"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NBC Tower",
+"qid": "Q1810949",
+"v": [
+"1989"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Oakwood tube station",
+"qid": "Q1857872",
+"v": [
+"1933"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Morden tube station",
+"qid": "Q1947443",
+"v": [
+"1926"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Design Museum Holon",
+"qid": "Q2297982",
+"v": [
+"2010"
+],
+"vq": [
+null
+]
+},
+{
+"s": "TD Garden",
+"qid": "Q432105",
+"v": [
+"1995"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Grand Palais",
+"qid": "Q457318",
+"v": [
+"1900"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Municipal House",
+"qid": "Q2334312",
+"v": [
+"1912"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Madison Plaza",
+"qid": "Q2672118",
+"v": [
+"1982"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Chicago Place",
+"qid": "Q2963328",
+"v": [
+"1991"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Kimmel Center for the Performing Arts",
+"qid": "Q3196907",
+"v": [
+"2001"
+],
+"vq": [
+null
+]
+},
+{
+"s": "21st Century Museum of Contemporary Art",
+"qid": "Q3242206",
+"v": [
+"2004"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Wellington Monument",
+"qid": "Q3308144",
+"v": [
+"1861"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Turnpike Lane tube station",
+"qid": "Q1757107",
+"v": [
+"1932"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Centaurus",
+"qid": "Q1768749",
+"v": [
+"2013"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Three First National Plaza",
+"qid": "Q1787391",
+"v": [
+"1981"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Tropicana Field",
+"qid": "Q1810119",
+"v": [
+"1990"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Linnahall",
+"qid": "Q1810907",
+"v": [
+"1980"
+],
+"vq": [
+null
+]
+},
+{
+"s": "T-Mobile Arena",
+"qid": "Q3338973",
+"v": [
+"2016"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Hartola Church",
+"qid": "Q3585528",
+"v": [
+"1913"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Polcevera Viaduct",
+"qid": "Q3907993",
+"v": [
+"1967"
+],
+"vq": [
+null
+]
+},
+{
+"s": "350 West Mart Center",
+"qid": "Q4635474",
+"v": [
+"1976"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Arlington Memorial Amphitheater",
+"qid": "Q4792362",
+"v": [
+"1920"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Washington Monument",
+"qid": "Q178114",
+"v": [
+"1886"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Cape Town Stadium",
+"qid": "Q173559",
+"v": [
+"2009"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Moses Mabhida Stadium",
+"qid": "Q175289",
+"v": [
+"2009"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Docklands Stadium",
+"qid": "Q917998",
+"v": [
+"2000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Grande Arche",
+"qid": "Q216357",
+"v": [
+"1989"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Woolworth Building",
+"qid": "Q217652",
+"v": [
+"1913"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Ball Arena",
+"qid": "Q795470",
+"v": [
+"1999"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Amerant Bank Arena",
+"qid": "Q795526",
+"v": [
+"1998"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Rocket Arena",
+"qid": "Q387157",
+"v": [
+"1994"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Citigroup Center",
+"qid": "Q391243",
+"v": [
+"1977"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Scotiabank Arena",
+"qid": "Q406972",
+"v": [
+"1999"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Caledonian Road tube station",
+"qid": "Q1026585",
+"v": [
+"1906"
+],
+"vq": [
+null
+]
+},
+{
+"s": "First Canadian Place",
+"qid": "Q1052475",
+"v": [
+"1975"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Centre Pompidou-Metz",
+"qid": "Q1054169",
+"v": [
+"2010"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Southgate tube station",
+"qid": "Q286666",
+"v": [
+"1933"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Accor Stadium",
+"qid": "Q295886",
+"v": [
+"1999"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Coventry Cathedral",
+"qid": "Q1138070",
+"v": [
+"1962"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Strawberry Arena",
+"qid": "Q1138684",
+"v": [
+"2012"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Baltimore Museum of Art",
+"qid": "Q377579",
+"v": [
+"1923"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Zifeng Tower",
+"qid": "Q382121",
+"v": [
+"2010"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The O2 Arena",
+"qid": "Q5364202",
+"v": [
+"2007"
+],
+"vq": [
+null
+]
+},
+{
+"s": "HM Prison Manchester",
+"qid": "Q5635233",
+"v": [
+"1868"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Haga Church",
+"qid": "Q5638502",
+"v": [
+"1859"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Palace of Fine arts",
+"qid": "Q1139081",
+"v": [
+"1934"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Azadi Tower",
+"qid": "Q1140026",
+"v": [
+"1971"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Oriole Park at Camden Yards",
+"qid": "Q1141174",
+"v": [
+"1992"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Capital One Arena",
+"qid": "Q223240",
+"v": [
+"1997"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Vasco da Gama Bridge",
+"qid": "Q233737",
+"v": [
+"1998"
+],
+"vq": [
+null
+]
+},
+{
+"s": "MetLife Building",
+"qid": "Q464482",
+"v": [
+"1963"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Kia Center",
+"qid": "Q481795",
+"v": [
+"2010"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Welsh National War Memorial",
+"qid": "Q7981954",
+"v": [
+"1928"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Hjorthagen Church",
+"qid": "Q10524763",
+"v": [
+"1909"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Royal Chapel",
+"qid": "Q10671642",
+"v": [
+"1754"
+],
+"vq": [
+null
+]
+},
+{
+"s": "First Horizon Park",
+"qid": "Q15262085",
+"v": [
+"2015"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Truist Park",
+"qid": "Q17003430",
+"v": [
+"2017"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Landmark 81",
+"qid": "Q18640924",
+"v": [
+"2018"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Matthias Church",
+"qid": "Q493133",
+"v": [
+"1896"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Lambeau Field",
+"qid": "Q860790",
+"v": [
+"1957"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Hard Rock Stadium",
+"qid": "Q864339",
+"v": [
+"1987"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Jawaharlal Nehru Stadium",
+"qid": "Q864849",
+"v": [
+"1982"
+],
+"vq": [
+null
+]
+},
+{
+"s": "St. Regis Chicago",
+"qid": "Q19817578",
+"v": [
+"2020"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Fiserv Forum",
+"qid": "Q20372160",
+"v": [
+"2018"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NEMA Chicago",
+"qid": "Q21609043",
+"v": [
+"2019"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Tottenham Hotspur Stadium",
+"qid": "Q55074091",
+"v": [
+"2019"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Reliant Stadium",
+"qid": "Q1058864",
+"v": [
+"2002"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Sapporo TV Tower",
+"qid": "Q1063319",
+"v": [
+"1957"
+],
+"vq": [
+null
+]
+},
+{
+"s": "New York City Hall",
+"qid": "Q1065206",
+"v": [
+"1812"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Comerica Park",
+"qid": "Q868482",
+"v": [
+"2000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Bond Street tube station",
+"qid": "Q892189",
+"v": [
+"1900"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Boston Garden",
+"qid": "Q894567",
+"v": [
+"1928"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Bounds Green tube station",
+"qid": "Q895162",
+"v": [
+"1932"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Plaza Hotel",
+"qid": "Q1066676",
+"v": [
+"1907"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Acrisure Stadium",
+"qid": "Q1067148",
+"v": [
+"2001"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Enterprise Center",
+"qid": "Q1067700",
+"v": [
+"1944"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Chase Field",
+"qid": "Q1068011",
+"v": [
+"1998"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The STRAT Hotel, Casino & SkyPod",
+"qid": "Q845846",
+"v": [
+"1996"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Prudential Center",
+"qid": "Q849027",
+"v": [
+"2007"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Frost Bank Center",
+"qid": "Q298573",
+"v": [
+"2002"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Oracle Park",
+"qid": "Q298585",
+"v": [
+"2000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Victoria Embankment",
+"qid": "Q1070409",
+"v": [
+"1870"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Hubert H. Humphrey Metrodome",
+"qid": "Q1072186",
+"v": [
+"1982"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Citi Field",
+"qid": "Q1072882",
+"v": [
+"2009"
+],
+"vq": [
+null
+]
+},
+{
+"s": "M&T Bank Stadium",
+"qid": "Q1141336",
+"v": [
+"1998"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Raymond James Stadium",
+"qid": "Q1141343",
+"v": [
+"1998"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Nissan Stadium",
+"qid": "Q1142992",
+"v": [
+"1999"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Hipodromo do Cristal",
+"qid": "Q1620098",
+"v": [
+"1959"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Holloway Road tube station",
+"qid": "Q1624885",
+"v": [
+"1906"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Marriott World Trade Center",
+"qid": "Q1631191",
+"v": [
+"1981"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Rugby Park",
+"qid": "Q1637255",
+"v": [
+"1899"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Huntington Bank Field",
+"qid": "Q1100756",
+"v": [
+"1999"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Cockfosters tube station",
+"qid": "Q1105305",
+"v": [
+"1933"
+],
+"vq": [
+null
+]
+},
+{
+"s": "State Farm Arena",
+"qid": "Q1123297",
+"v": [
+"1999"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Coors Field",
+"qid": "Q1129916",
+"v": [
+"1995"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Scottish National Gallery",
+"qid": "Q942713",
+"v": [
+"1859"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Wood Green tube station",
+"qid": "Q945882",
+"v": [
+"1932"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Great American Ball Park",
+"qid": "Q979975",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Spectrum Center",
+"qid": "Q983870",
+"v": [
+"2005"
+],
+"vq": [
+null
+]
+},
+{
+"s": "One Liberty Plaza",
+"qid": "Q1144187",
+"v": [
+"1973"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Stadium MK",
+"qid": "Q1144973",
+"v": [
+"2007"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Theodore Roosevelt Presidential Library",
+"qid": "Q104858042",
+"v": [
+"2026"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Lambeth Bridge",
+"qid": "Q1130666",
+"v": [
+"1862"
+],
+"vq": [
+null
+]
+},
+{
+"s": "National September 11 Memorial & Museum",
+"qid": "Q1136137",
+"v": [
+"2011"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Stade de France",
+"qid": "Q13205",
+"v": [
+"1998"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Shanghai Tower",
+"qid": "Q18547",
+"v": [
+"2014"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Grand Central Terminal",
+"qid": "Q11290",
+"v": [
+"1913"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Royal Palace of Turin",
+"qid": "Q19824",
+"v": [
+"1948"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Space Needle",
+"qid": "Q5317",
+"v": [
+"1962"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Taj Mahal",
+"qid": "Q9141",
+"v": [
+"1653"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Stadio Renzo Barbera",
+"qid": "Q28500",
+"v": [
+"1932"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Brussels Airport",
+"qid": "Q28934",
+"v": [
+"1940"
+],
+"vq": [
+null
+]
+},
+{
+"s": "International Convention Center",
+"qid": "Q33224",
+"v": [
+"1963"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Wembley Stadium",
+"qid": "Q43279",
+"v": [
+"1923"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Pentagon",
+"qid": "Q11208",
+"v": [
+"1943"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Wembley Arena",
+"qid": "Q815571",
+"v": [
+"1934"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Lincoln Financial Field",
+"qid": "Q1052370",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Shea Stadium",
+"qid": "Q1056326",
+"v": [
+"1964"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Georgia Dome",
+"qid": "Q1058931",
+"v": [
+"1992"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Trump Tower",
+"qid": "Q868772",
+"v": [
+"1983"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Citizens Bank Park",
+"qid": "Q912770",
+"v": [
+"2004"
+],
+"vq": [
+null
+]
+},
+{
+"s": "AT&T Stadium",
+"qid": "Q838284",
+"v": [
+"2009"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Emirates Office Tower",
+"qid": "Q845182",
+"v": [
+"2000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Israel Museum",
+"qid": "Q46815",
+"v": [
+"1965"
+],
+"vq": [
+null
+]
+},
+{
+"s": "KeyBank Center",
+"qid": "Q1110789",
+"v": [
+"1996"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Soldier Field",
+"qid": "Q1132413",
+"v": [
+"1924"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Dubai Mall",
+"qid": "Q1133309",
+"v": [
+"2008"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Almudena Cathedral",
+"qid": "Q849711",
+"v": [
+"1993"
+],
+"vq": [
+null
+]
+},
+{
+"s": "CIS Tower",
+"qid": "Q856319",
+"v": [
+"1962"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Lucas Oil Stadium",
+"qid": "Q867160",
+"v": [
+"2008"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Museo del Prado",
+"qid": "Q160112",
+"v": [
+"1819"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Royal Opera House",
+"qid": "Q55018",
+"v": [
+"1858"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Tokyo Skytree",
+"qid": "Q57965",
+"v": [
+"2012"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Sandringham House",
+"qid": "Q935116",
+"v": [
+"1870"
+],
+"vq": [
+null
+]
+},
+{
+"s": "333 South Wabash",
+"qid": "Q961346",
+"v": [
+"1973"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Voortrekker Monument",
+"qid": "Q963472",
+"v": [
+"1949"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Euromast",
+"qid": "Q969215",
+"v": [
+"1960"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Kingdome",
+"qid": "Q990430",
+"v": [
+"1976"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Philadelphia City Hall",
+"qid": "Q1138183",
+"v": [
+"1901"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Scandinavium",
+"qid": "Q1138447",
+"v": [
+"1971"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Expocenter of Ukraine",
+"qid": "Q4314964",
+"v": [
+"1958"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Engelbrecht Church",
+"qid": "Q4348177",
+"v": [
+"1914"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Rogers Place",
+"qid": "Q5339036",
+"v": [
+"2016"
+],
+"vq": [
+null
+]
+},
+{
+"s": "EMPAC",
+"qid": "Q5421122",
+"v": [
+"2008"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Kungsholmen Church",
+"qid": "Q5487617",
+"v": [
+"1688"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Nader Shah Mausoleum",
+"qid": "Q5957084",
+"v": [
+"1963"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Jardine House",
+"qid": "Q6130456",
+"v": [
+"1973"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Lane Technical College Prep High School",
+"qid": "Q6485447",
+"v": [
+"1908"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Sultan Ahmed Mosque",
+"qid": "Q80541",
+"v": [
+"1616"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Trevi Fountain",
+"qid": "Q185382",
+"v": [
+"1762"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Empower Field at Mile High",
+"qid": "Q1046135",
+"v": [
+"2001"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Nassau Veterans Memorial Coliseum",
+"qid": "Q1048921",
+"v": [
+"1972"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Teatro dell'Opera di Roma",
+"qid": "Q1050350",
+"v": [
+"1880"
+],
+"vq": [
+null
+]
+},
+{
+"s": "National Institutions House",
+"qid": "Q81035",
+"v": [
+"1936"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Stadio Diego Armando Maradona",
+"qid": "Q82709",
+"v": [
+"1959"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Tower Bridge",
+"qid": "Q83125",
+"v": [
+"1894"
+],
+"vq": [
+null
+]
+},
+{
+"s": "American Family Field",
+"qid": "Q1339293",
+"v": [
+"2001"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Moda Center",
+"qid": "Q1347442",
+"v": [
+"1995"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Metropolitano Stadium",
+"qid": "Q1369687",
+"v": [
+"1994"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Monument to the Unknown Soldier",
+"qid": "Q7752141",
+"v": [
+"1982"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The New Art Gallery Walsall",
+"qid": "Q7753511",
+"v": [
+"2000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Stanley Hotel",
+"qid": "Q7766239",
+"v": [
+"1909"
+],
+"vq": [
+null
+]
+},
+{
+"s": "U.S. Bank Stadium",
+"qid": "Q7929512",
+"v": [
+"2016"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Merdeka 118",
+"qid": "Q7969454",
+"v": [
+"2023"
+],
+"vq": [
+null
+]
+},
+{
+"s": "United States Penitentiary, Leavenworth",
+"qid": "Q1006053",
+"v": [
+"1903"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Grant's Tomb",
+"qid": "Q1025105",
+"v": [
+"1897"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Canadian War Museum",
+"qid": "Q1032442",
+"v": [
+"1880"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Guangzhou International Finance Center",
+"qid": "Q1043438",
+"v": [
+"2010"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Heinz Hall",
+"qid": "Q12059806",
+"v": [
+"1927"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Chase Center",
+"qid": "Q15262098",
+"v": [
+"2019"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Little Caesars Arena",
+"qid": "Q18154984",
+"v": [
+"2017"
+],
+"vq": [
+null
+]
+},
+{
+"s": "St Botolph Building",
+"qid": "Q20639499",
+"v": [
+"2011"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Globe Life Field",
+"qid": "Q24284037",
+"v": [
+"2020"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Crypto.com Arena",
+"qid": "Q186080",
+"v": [
+"1999"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Oslo Central Station",
+"qid": "Q1410317",
+"v": [
+"1980"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Pierre Mauroy Stadium",
+"qid": "Q1410402",
+"v": [
+"2012"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Iron Bridge",
+"qid": "Q99200",
+"v": [
+"1781"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Westminster Bridge",
+"qid": "Q456960",
+"v": [
+"1750"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Dodger Stadium",
+"qid": "Q247420",
+"v": [
+"1962"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Eureka Tower",
+"qid": "Q270407",
+"v": [
+"2006"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Stadio Artemio Franchi",
+"qid": "Q270474",
+"v": [
+"1931"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Leopold Museum",
+"qid": "Q59435",
+"v": [
+"2001"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Juventus Stadium",
+"qid": "Q62149",
+"v": [
+"2011"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Vauxhall Bridge",
+"qid": "Q1142134",
+"v": [
+"1906"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Turner Field",
+"qid": "Q1150936",
+"v": [
+"1996"
+],
+"vq": [
+null
+]
+},
+{
+"s": "American Airlines Center",
+"qid": "Q463345",
+"v": [
+"2001"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Casa Rosada",
+"qid": "Q478926",
+"v": [
+"1898"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Castel Sant'Angelo",
+"qid": "Q486382",
+"v": [
+"1906"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Abraj Al Bait",
+"qid": "Q189476",
+"v": [
+"2011"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Madison Square Garden",
+"qid": "Q6728098",
+"v": [
+"1925"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Tsitsernakaberd",
+"qid": "Q154775",
+"v": [
+"1968"
+],
+"vq": [
+null
+]
+},
+{
+"s": "BayArena",
+"qid": "Q156630",
+"v": [
+"1932"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Novoslobodskaya",
+"qid": "Q1200389",
+"v": [
+"1952"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Gothenburg Cathedral",
+"qid": "Q1236650",
+"v": [
+"1815"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Bill Gates's house",
+"qid": "Q371973",
+"v": [
+"2005"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Bargello National Museum",
+"qid": "Q388448",
+"v": [
+"1865"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Kaseya Center",
+"qid": "Q420129",
+"v": [
+"1999"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Central Plaza",
+"qid": "Q112640",
+"v": [
+"1992"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Wellington College",
+"qid": "Q114306",
+"v": [
+"1859"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Nationwide Arena",
+"qid": "Q166503",
+"v": [
+"2000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Canton Tower",
+"qid": "Q168400",
+"v": [
+"2010"
+],
+"vq": [
+null
+]
+},
+{
+"s": "30th Street Station",
+"qid": "Q224214",
+"v": [
+"1933"
+],
+"vq": [
+null
+]
+},
+{
+"s": "National Portrait Gallery",
+"qid": "Q238587",
+"v": [
+"1856"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Bolte Bridge",
+"qid": "Q2747785",
+"v": [
+"1999"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Headingley railway station",
+"qid": "Q2802879",
+"v": [
+"1849"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Bobby Dodd Stadium",
+"qid": "Q2907951",
+"v": [
+"1913"
+],
+"vq": [
+null
+]
+},
+{
+"s": "War Memorial Opera House",
+"qid": "Q2915772",
+"v": [
+"1932"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Corn Palace",
+"qid": "Q2997434",
+"v": [
+"1892"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Bartons Arms",
+"qid": "Q3242782",
+"v": [
+"1901"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Salle Le Peletier",
+"qid": "Q3249117",
+"v": [
+"1821"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Bergen station",
+"qid": "Q3267413",
+"v": [
+"1913"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Mercedes-Benz Stadium",
+"qid": "Q7007552",
+"v": [
+"2017"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Golden 1 Center",
+"qid": "Q7011384",
+"v": [
+"2016"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Levi's Stadium",
+"qid": "Q7419343",
+"v": [
+"2014"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Queensboro Bridge",
+"qid": "Q125157",
+"v": [
+"1909"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Niedersachsenstadion",
+"qid": "Q152633",
+"v": [
+"1954"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Robert F. Kennedy Memorial Stadium",
+"qid": "Q153312",
+"v": [
+"1961"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Dolby Theatre",
+"qid": "Q180615",
+"v": [
+"2001"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Rockefeller Museum",
+"qid": "Q1430185",
+"v": [
+"1938"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Manchester Arena",
+"qid": "Q1461465",
+"v": [
+"1995"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Ralph Wilson Stadium",
+"qid": "Q1475645",
+"v": [
+"1973"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Suburban Station",
+"qid": "Q1531481",
+"v": [
+"1930"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Reunion Tower",
+"qid": "Q1248619",
+"v": [
+"1978"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Matenadaran",
+"qid": "Q1322278",
+"v": [
+"1959"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Teatro Real",
+"qid": "Q211250",
+"v": [
+"1850"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Mariinsky Theatre",
+"qid": "Q207028",
+"v": [
+"1860"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Hill Dickinson Stadium",
+"qid": "Q29347805",
+"v": [
+"2025"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Mestalla Stadium",
+"qid": "Q202762",
+"v": [
+"1923"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Reims Cathedral",
+"qid": "Q206823",
+"v": [
+"1275"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Mayakovskaya",
+"qid": "Q1190921",
+"v": [
+"1938"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Smithsonian American Art Museum",
+"qid": "Q1192305",
+"v": [
+"1968"
+],
+"vq": [
+null
+]
+},
+{
+"s": "T-Mobile Park",
+"qid": "Q1193117",
+"v": [
+"1999"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Juan Carmelo Zerillo Stadium",
+"qid": "Q1194137",
+"v": [
+"1924"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Los Angeles City Hall",
+"qid": "Q368489",
+"v": [
+"1928"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Fatih Sultan Mehmet Bridge",
+"qid": "Q369967",
+"v": [
+"1988"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Aon Center",
+"qid": "Q271695",
+"v": [
+"1973"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Dinamo Arena",
+"qid": "Q290801",
+"v": [
+"1976"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Bank of America Tower",
+"qid": "Q328505",
+"v": [
+"2009"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Marksistskaya",
+"qid": "Q2603956",
+"v": [
+"1979"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Bradford Forster Square railway station",
+"qid": "Q2604550",
+"v": [
+"1846"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Independence Hall",
+"qid": "Q2620299",
+"v": [
+"1978"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Ploshchad Revolyutsii",
+"qid": "Q2721257",
+"v": [
+"1938"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Salesforce Tower",
+"qid": "Q2734953",
+"v": [
+"1990"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Sofia Church",
+"qid": "Q1967885",
+"v": [
+"1906"
+],
+"vq": [
+null
+]
+},
+{
+"s": "USS Arizona Memorial",
+"qid": "Q2004262",
+"v": [
+"1962"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Texas State Capitol",
+"qid": "Q2078042",
+"v": [
+"1888"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Skaugum",
+"qid": "Q2095725",
+"v": [
+"1932"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Brooklyn Museum",
+"qid": "Q632682",
+"v": [
+"1895"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Chicago Theatre",
+"qid": "Q642866",
+"v": [
+"1921"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Gewandhaus",
+"qid": "Q519613",
+"v": [
+"1981"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Arrowhead Stadium",
+"qid": "Q544553",
+"v": [
+"1972"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Subiaco Oval",
+"qid": "Q585927",
+"v": [
+"1908"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Terminal Tower",
+"qid": "Q598604",
+"v": [
+"1930"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Prudential Tower",
+"qid": "Q606823",
+"v": [
+"1964"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Science Museum",
+"qid": "Q674773",
+"v": [
+"1857"
+],
+"vq": [
+null
+]
+},
+{
+"s": "One Wall Centre",
+"qid": "Q683915",
+"v": [
+"2001"
+],
+"vq": [
+null
+]
+},
+{
+"s": "La Rosaleda Stadium",
+"qid": "Q695879",
+"v": [
+"1941"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Minsk National Airport",
+"qid": "Q777855",
+"v": [
+"1982"
+],
+"vq": [
+null
+]
+},
+{
+"s": "National Gallery of Australia",
+"qid": "Q795228",
+"v": [
+"1967"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Antwerp-Central railway station",
+"qid": "Q800398",
+"v": [
+"1905"
+],
+"vq": [
+null
+]
+},
+{
+"s": "St. Mirren Park",
+"qid": "Q2139208",
+"v": [
+"2009"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Birmingham Town Hall",
+"qid": "Q2191338",
+"v": [
+"1834"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Chicago Board of Trade Building",
+"qid": "Q2224700",
+"v": [
+"1930"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Loop",
+"qid": "Q2225459",
+"v": [
+"1897"
+],
+"vq": [
+null
+]
+},
+{
+"s": "City Theater of Tehran",
+"qid": "Q2276437",
+"v": [
+"1972"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Krymsky Bridge",
+"qid": "Q2361244",
+"v": [
+"1938"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Fairmont Pacific Rim",
+"qid": "Q2411231",
+"v": [
+"2010"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Imperia Tower",
+"qid": "Q2493262",
+"v": [
+"2011"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Domodedovskaya",
+"qid": "Q2547848",
+"v": [
+"1985"
+],
+"vq": [
+null
+]
+},
+{
+"s": "National Art Museum of Azerbaijan",
+"qid": "Q2559128",
+"v": [
+"1937"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Stockholm Olympic Stadium",
+"qid": "Q727078",
+"v": [
+"1912"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Tokyo Dome",
+"qid": "Q733748",
+"v": [
+"1988"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Annedal Church",
+"qid": "Q10300318",
+"v": [
+"1910"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Philadelphia Church, Stockholm",
+"qid": "Q10495053",
+"v": [
+"1930"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Karesuando Church",
+"qid": "Q10543605",
+"v": [
+"1905"
+],
+"vq": [
+null
+]
+},
+{
+"s": "MetLife Stadium",
+"qid": "Q10862290",
+"v": [
+"2010"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Gent-Sint-Pieters railway station",
+"qid": "Q800814",
+"v": [
+"1912"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Glasgow Central railway station",
+"qid": "Q800825",
+"v": [
+"1879"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Leuven railway station",
+"qid": "Q801090",
+"v": [
+"1837"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Barclays Center",
+"qid": "Q807966",
+"v": [
+"2012"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Theme Building",
+"qid": "Q3523620",
+"v": [
+"1961"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Romen Theatre",
+"qid": "Q3527555",
+"v": [
+"1910"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Birmingham Central Library",
+"qid": "Q3640335",
+"v": [
+"1974"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Lakhta Centre",
+"qid": "Q4255374",
+"v": [
+"2022"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Hotel National",
+"qid": "Q4314782",
+"v": [
+"1903"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Kiruna Church",
+"qid": "Q1742908",
+"v": [
+"1912"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Living Shangri-La",
+"qid": "Q1785026",
+"v": [
+"2009"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Seattle Art Museum",
+"qid": "Q1816301",
+"v": [
+"1933"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Studio 54",
+"qid": "Q607212",
+"v": [
+"1927"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Mortgage Matchup Center",
+"qid": "Q1538690",
+"v": [
+"1992"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Hayward Field",
+"qid": "Q1568417",
+"v": [
+"1919"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Museum of the Great War",
+"qid": "Q1620783",
+"v": [
+"1992"
+],
+"vq": [
+null
+]
+},
+{
+"s": "John F. Kennedy Center for the Performing Arts",
+"qid": "Q1631981",
+"v": [
+"1971"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Gare de Paris-Est",
+"qid": "Q757180",
+"v": [
+"1849"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Stadio Renato Dall'Ara",
+"qid": "Q757182",
+"v": [
+"1927"
+],
+"vq": [
+null
+]
+},
+{
+"s": "San Francisco-Oakland Bay Bridge",
+"qid": "Q771404",
+"v": [
+"1936"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Shah Mosque",
+"qid": "Q643098",
+"v": [
+"1630"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Barbican Centre",
+"qid": "Q653858",
+"v": [
+"1982"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Radio City Music Hall",
+"qid": "Q753437",
+"v": [
+"1932"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Alameda station",
+"qid": "Q611831",
+"v": [
+"1972"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Home Park",
+"qid": "Q619350",
+"v": [
+"1893"
+],
+"vq": [
+null
+]
+},
+{
+"s": "King Baudouin Stadium",
+"qid": "Q622671",
+"v": [
+"1930"
+],
+"vq": [
+null
+]
+},
+{
+"s": "St. Patrick's Cathedral",
+"qid": "Q624556",
+"v": [
+"1879"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Paycor Stadium",
+"qid": "Q1632294",
+"v": [
+"2000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "National Museum of Scotland",
+"qid": "Q1633842",
+"v": [
+"1998"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Choctaw Stadium",
+"qid": "Q1634492",
+"v": [
+"1994"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Kauffman Stadium",
+"qid": "Q1737017",
+"v": [
+"1973"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Avicii Arena",
+"qid": "Q32926",
+"v": [
+"1989"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Mirante do Vale",
+"qid": "Q42258",
+"v": [
+"1966"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Azerbaijan State Academic Opera and Ballet Theater",
+"qid": "Q48623",
+"v": [
+"1911"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Forbidden City",
+"qid": "Q80290",
+"v": [
+"1923"
+],
+"vq": [
+null
+]
+},
+{
+"s": "London Eye",
+"qid": "Q160659",
+"v": [
+"1999"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Mbombela Stadium",
+"qid": "Q187087",
+"v": [
+"2009"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Celtic Park",
+"qid": "Q216037",
+"v": [
+"1892"
+],
+"vq": [
+null
+]
+},
+{
+"s": "London King's Cross railway station",
+"qid": "Q219867",
+"v": [
+"1852"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Bury St Edmunds railway station",
+"qid": "Q3243921",
+"v": [
+"1847"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Wrigley Field",
+"qid": "Q3297716",
+"v": [
+"1925"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Ishikawa Prefectural Museum of Art",
+"qid": "Q3297759",
+"v": [
+"1959"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Miyazaki Prefectural Art Museum",
+"qid": "Q3298536",
+"v": [
+"1995"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Iwate Museum of Art",
+"qid": "Q3298581",
+"v": [
+"2001"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Washington Hilton",
+"qid": "Q4260660",
+"v": [
+"1965"
+],
+"vq": [
+null
+]
+},
+{
+"s": "All Saints Church",
+"qid": "Q4581039",
+"v": [
+"1956"
+],
+"vq": [
+null
+]
+},
+{
+"s": "200 North Riverside Plaza",
+"qid": "Q4616395",
+"v": [
+"2017"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Curzon Street railway station",
+"qid": "Q5196147",
+"v": [
+"1838"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Derby Theatre",
+"qid": "Q5261517",
+"v": [
+"1975"
+],
+"vq": [
+null
+]
+},
+{
+"s": "George Bush Center for Intelligence",
+"qid": "Q5425102",
+"v": [
+"1961"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Joe Louis Arena",
+"qid": "Q168579",
+"v": [
+"1979"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Notre-Dame de Chartres",
+"qid": "Q180274",
+"v": [
+"1220"
+],
+"vq": [
+null
+]
+},
+{
+"s": "International Stadium Yokohama",
+"qid": "Q116601",
+"v": [
+"1998"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Q1 Tower",
+"qid": "Q125846",
+"v": [
+"2007"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Greyhound Bus Terminal",
+"qid": "Q126110",
+"v": [
+"1940"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Arena AufSchalke",
+"qid": "Q150961",
+"v": [
+"2001"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Svalbard Global Seed Vault",
+"qid": "Q201013",
+"v": [
+"2008"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Levant Fair",
+"qid": "Q213203",
+"v": [
+"1934"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Heritage at Millennium Park",
+"qid": "Q376658",
+"v": [
+"2005"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Allegiant Stadium",
+"qid": "Q27768421",
+"v": [
+"2020"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Ram Mandir",
+"qid": "Q96401169",
+"v": [
+"2024"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Toughsheet Community Stadium",
+"qid": "Q242772",
+"v": [
+"1997"
+],
+"vq": [
+null
+]
+},
+{
+"s": "National Museum of Women in the Arts",
+"qid": "Q861608",
+"v": [
+"1987"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Blackpool Tower",
+"qid": "Q880905",
+"v": [
+"1894"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Columbia Center",
+"qid": "Q908703",
+"v": [
+"1985"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Wrigley Field",
+"qid": "Q1052807",
+"v": [
+"1914"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Comiskey Park",
+"qid": "Q1114772",
+"v": [
+"1910"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Azerbaijan Carpet Museum",
+"qid": "Q1136822",
+"v": [
+"1967"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Museum of the History of Polish Jews",
+"qid": "Q429069",
+"v": [
+"2013"
+],
+"vq": [
+null
+]
+},
+{
+"s": "National Diet Library",
+"qid": "Q477675",
+"v": [
+"1948"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Herbert Art Gallery and Museum",
+"qid": "Q917262",
+"v": [
+"1960"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Camp de Les Corts",
+"qid": "Q918580",
+"v": [
+"1922"
+],
+"vq": [
+null
+]
+},
+{
+"s": "28th Street",
+"qid": "Q939753",
+"v": [
+"1904"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Climate Pledge Arena",
+"qid": "Q977529",
+"v": [
+"1962"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Itaipu Hydroelectric Power Plant",
+"qid": "Q244169",
+"v": [
+"1982"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Estadi Mallorca Son Moix",
+"qid": "Q276163",
+"v": [
+"1999"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Ferrari World Abu Dhabi",
+"qid": "Q673656",
+"v": [
+"2010"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Yankee Stadium",
+"qid": "Q675214",
+"v": [
+"1923"
+],
+"vq": [
+null
+]
+},
+{
+"s": "4 Times Square",
+"qid": "Q687413",
+"v": [
+"2000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Ford Field",
+"qid": "Q1142586",
+"v": [
+"2002"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Deekshabhoomi",
+"qid": "Q1182325",
+"v": [
+"2001"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Easter Road",
+"qid": "Q1278116",
+"v": [
+"1893"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Mehrabad International Airport",
+"qid": "Q513684",
+"v": [
+"1938"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Brighton Community Stadium",
+"qid": "Q619409",
+"v": [
+"2011"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Canadian Tire Centre",
+"qid": "Q1327290",
+"v": [
+"1996"
+],
+"vq": [
+null
+]
+},
+{
+"s": "National Museum",
+"qid": "Q1356138",
+"v": [
+"1949"
+],
+"vq": [
+null
+]
+},
+{
+"s": "National Stadium of Peru",
+"qid": "Q1369495",
+"v": [
+"1952"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Alma-Atinskaya",
+"qid": "Q1652933",
+"v": [
+"2012"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Egyptian Theatre",
+"qid": "Q1659278",
+"v": [
+"1927"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Queen's Hall",
+"qid": "Q1779710",
+"v": [
+"1893"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Park Tower",
+"qid": "Q1810424",
+"v": [
+"2000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "McDiarmid Park",
+"qid": "Q1848848",
+"v": [
+"1989"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Grand Hyatt Manila",
+"qid": "Q5440278",
+"v": [
+"2018"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Fitzgerald Theater",
+"qid": "Q5455616",
+"v": [
+"1910"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Gustav Adolf Church",
+"qid": "Q5621056",
+"v": [
+"1884"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Kyushu Ceramic Museum",
+"qid": "Q6452794",
+"v": [
+"1980"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Tel Aviv Dolphinarium",
+"qid": "Q7061713",
+"v": [
+"1980"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Bymarken Church",
+"qid": "Q10438232",
+"v": [
+"1935"
+],
+"vq": [
+null
+]
+},
+{
+"s": "AICEL Shura Hall",
+"qid": "Q11282212",
+"v": [
+"1994"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Liverpool Playhouse",
+"qid": "Q15242536",
+"v": [
+"1866"
+],
+"vq": [
+null
+]
+},
+{
+"s": "451 E. Grand",
+"qid": "Q19817574",
+"v": [
+"2019"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Museum of Philistine Culture",
+"qid": "Q23894294",
+"v": [
+"1990"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Warsaw Central railway station",
+"qid": "Q693034",
+"v": [
+"1975"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Gare d'Austerlitz",
+"qid": "Q734017",
+"v": [
+"1840"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Savoy Hotel",
+"qid": "Q746639",
+"v": [
+"1889"
+],
+"vq": [
+null
+]
+},
+{
+"s": "7 World Trade Center",
+"qid": "Q2030757",
+"v": [
+"1987"
+],
+"vq": [
+null
+]
+},
+{
+"s": "33rd Street",
+"qid": "Q2224706",
+"v": [
+"1904"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Pyramid Arena",
+"qid": "Q2226897",
+"v": [
+"1991"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Kashirskaya",
+"qid": "Q2329927",
+"v": [
+"1969"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Milad Tower",
+"qid": "Q622796",
+"v": [
+"2008"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Kolomenskaya",
+"qid": "Q666527",
+"v": [
+"1969"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Minar-e-Pakistan",
+"qid": "Q996962",
+"v": [
+"1968"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Narayanhiti Palace",
+"qid": "Q1050042",
+"v": [
+"2006"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Sports Illustrated Stadium",
+"qid": "Q761682",
+"v": [
+"2010"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Museum of the Jewish People at Beit Hatfutsot",
+"qid": "Q796764",
+"v": [
+"1978"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Katowice railway station",
+"qid": "Q800992",
+"v": [
+"1846"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Millennium Centre",
+"qid": "Q2342206",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Kantemirovskaya",
+"qid": "Q2371246",
+"v": [
+"1984"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Vahdat Hall",
+"qid": "Q2389872",
+"v": [
+"1967"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Orekhovo",
+"qid": "Q2547444",
+"v": [
+"1984"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Mazar-e-Quaid",
+"qid": "Q2571455",
+"v": [
+"1970"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Metropolitan Stadium",
+"qid": "Q1415967",
+"v": [
+"1956"
+],
+"vq": [
+null
+]
+},
+{
+"s": "NASCAR Hall of Fame",
+"qid": "Q1443089",
+"v": [
+"2010"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Walter Reed National Military Medical Center",
+"qid": "Q1457886",
+"v": [
+"1942"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Van Andel Arena",
+"qid": "Q1539206",
+"v": [
+"1996"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Wilshire Grand Center",
+"qid": "Q2582539",
+"v": [
+"2019"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Utah State Capitol",
+"qid": "Q2627661",
+"v": [
+"1916"
+],
+"vq": [
+null
+]
+},
+{
+"s": "John Frost Bridge",
+"qid": "Q2692477",
+"v": [
+"1948"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Warszawa Zachodnia train station",
+"qid": "Q2694091",
+"v": [
+"1936"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Tsaritsyno",
+"qid": "Q2721285",
+"v": [
+"1984"
+],
+"vq": [
+null
+]
+},
+{
+"s": "White House State Ballroom",
+"qid": "Q135550309",
+"v": [
+"2029"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Saitama-Shintoshin Station",
+"qid": "Q801393",
+"v": [
+"2000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Sydney Tower",
+"qid": "Q827268",
+"v": [
+"1981"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Los Angeles Memorial Coliseum",
+"qid": "Q849784",
+"v": [
+"1923"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Expo Tel Aviv",
+"qid": "Q855110",
+"v": [
+"1959"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Krasnogvardeyskaya",
+"qid": "Q2721503",
+"v": [
+"1985"
+],
+"vq": [
+null
+]
+},
+{
+"s": "CNN Center",
+"qid": "Q2798738",
+"v": [
+"1976"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Hassan Bek Mosque",
+"qid": "Q2914593",
+"v": [
+"1923"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Buffalo Memorial Auditorium",
+"qid": "Q2927640",
+"v": [
+"1940"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Qara Qarayev",
+"qid": "Q3024692",
+"v": [
+"1972"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Sahil",
+"qid": "Q3025366",
+"v": [
+"1967"
+],
+"vq": [
+null
+]
+}
+]

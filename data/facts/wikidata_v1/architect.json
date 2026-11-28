@@ -1,0 +1,12470 @@
+[
+{
+"s": "Cologne Cathedral",
+"qid": "Q4176",
+"v": [
+"Peter Parler",
+"Erwin von Steinbach",
+"Ernst Friedrich Zwirner",
+"Arnold Wolff"
+],
+"vq": [
+"Q61332",
+"Q68243",
+"Q69207",
+"Q696582"
+]
+},
+{
+"s": "Berlin Central Station",
+"qid": "Q1097",
+"v": [
+"Meinhard von Gerkan",
+"Gerkan, Marg and Partners"
+],
+"vq": [
+"Q76846",
+"Q566384"
+]
+},
+{
+"s": "Neuschwanstein Castle",
+"qid": "Q4152",
+"v": [
+"Georg von Dollmann",
+"Eduard Riedel",
+"Christian Jank",
+"Julius Hofmann"
+],
+"vq": [
+"Q77138",
+"Q106679",
+"Q573740",
+"Q1712698"
+]
+},
+{
+"s": "Suez Canal",
+"qid": "Q899",
+"v": [
+"Alois Negrelli",
+"Ferdinand de Lesseps"
+],
+"vq": [
+"Q78836",
+"Q209169"
+]
+},
+{
+"s": "Palace of Versailles",
+"qid": "Q2946",
+"v": [
+"Ange-Jacques Gabriel",
+"Robert de Cotte",
+"Jules Hardouin-Mansart",
+"Charles Le Brun"
+],
+"vq": [
+"Q352451",
+"Q568839",
+"Q8053",
+"Q271676"
+]
+},
+{
+"s": "Chandigarh",
+"qid": "Q43433",
+"v": [
+"Le Corbusier"
+],
+"vq": [
+"Q4724"
+]
+},
+{
+"s": "Notre-Dame de Paris",
+"qid": "Q2981",
+"v": [
+"Jean Ravy",
+"Jean de Chelles",
+"Pierre de Montreuil",
+"Raymond du Temple"
+],
+"vq": [
+"Q16645563",
+"Q374131",
+"Q1314747",
+"Q2134288"
+]
+},
+{
+"s": "Sydney Opera House",
+"qid": "Q45178",
+"v": [
+"Peter Hall"
+],
+"vq": [
+"Q64797517"
+]
+},
+{
+"s": "Jewish Museum Berlin",
+"qid": "Q157003",
+"v": [
+"Daniel Libeskind"
+],
+"vq": [
+"Q154538"
+]
+},
+{
+"s": "Millennium Bridge",
+"qid": "Q44057",
+"v": [
+"Norman Foster"
+],
+"vq": [
+"Q104898"
+]
+},
+{
+"s": "Ulm Minster",
+"qid": "Q44562",
+"v": [
+"Ulrich Ensingen"
+],
+"vq": [
+"Q85897"
+]
+},
+{
+"s": "Buckingham Palace",
+"qid": "Q42182",
+"v": [
+"John Nash",
+"William Winde"
+],
+"vq": [
+"Q309905",
+"Q746043"
+]
+},
+{
+"s": "Alte Nationalgalerie",
+"qid": "Q162111",
+"v": [
+"Heinrich Strack"
+],
+"vq": [
+"Q72120"
+]
+},
+{
+"s": "Parthenon",
+"qid": "Q10288",
+"v": [
+"Callicrates",
+"Phidias",
+"Ictinus"
+],
+"vq": [
+"Q114112",
+"Q177302",
+"Q311502"
+]
+},
+{
+"s": "University of Pennsylvania",
+"qid": "Q49117",
+"v": [
+"Louis Kahn",
+"Frank Miles Day",
+"Wilson Eyre",
+"Edgar Viguers Seeler"
+],
+"vq": [
+"Q210134",
+"Q5488431",
+"Q8023052",
+"Q16030201"
+]
+},
+{
+"s": "Anfield",
+"qid": "Q45671",
+"v": [
+"Archibald Leitch"
+],
+"vq": [
+"Q344137"
+]
+},
+{
+"s": "Altes Museum",
+"qid": "Q156722",
+"v": [
+"Karl Friedrich Schinkel"
+],
+"vq": [
+"Q151759"
+]
+},
+{
+"s": "Yad Vashem",
+"qid": "Q156591",
+"v": [
+"Moshe Safdie"
+],
+"vq": [
+"Q220944"
+]
+},
+{
+"s": "Golden Gate Bridge",
+"qid": "Q44440",
+"v": [
+"Joseph Strauss"
+],
+"vq": [
+"Q261174"
+]
+},
+{
+"s": "Royal Palace of Madrid",
+"qid": "Q171517",
+"v": [
+"Filippo Juvarra",
+"Juan Bautista Sachetti",
+"Francesco Sabatini"
+],
+"vq": [
+"Q85000",
+"Q2327379",
+"Q2454966"
+]
+},
+{
+"s": "Uffizi Gallery",
+"qid": "Q51252",
+"v": [
+"Bernardo Buontalenti",
+"Alfonso Parigi",
+"Giorgio Vasari"
+],
+"vq": [
+"Q822980",
+"Q1083104",
+"Q128027"
+]
+},
+{
+"s": "Museum of Fine Arts Boston",
+"qid": "Q49133",
+"v": [
+"Hugh Stubbins",
+"Guy Lowell",
+"I. M. Pei"
+],
+"vq": [
+"Q713546",
+"Q5622428",
+"Q46868"
+]
+},
+{
+"s": "Stamford Bridge",
+"qid": "Q171458",
+"v": [
+"Archibald Leitch"
+],
+"vq": [
+"Q344137"
+]
+},
+{
+"s": "Pergamon Museum",
+"qid": "Q157298",
+"v": [
+"Alfred Messel"
+],
+"vq": [
+"Q73131"
+]
+},
+{
+"s": "Englischer Garten",
+"qid": "Q260223",
+"v": [
+"Friedrich Ludwig von Sckell"
+],
+"vq": [
+"Q68169"
+]
+},
+{
+"s": "77 West Wacker Drive",
+"qid": "Q268559",
+"v": [
+"Ricardo Bofill"
+],
+"vq": [
+"Q316413"
+]
+},
+{
+"s": "Cairo International Stadium",
+"qid": "Q158985",
+"v": [
+"Werner March"
+],
+"vq": [
+"Q66359"
+]
+},
+{
+"s": "Bode Museum",
+"qid": "Q157825",
+"v": [
+"Ernst von Ihne"
+],
+"vq": [
+"Q315281"
+]
+},
+{
+"s": "Buckingham Fountain",
+"qid": "Q158989",
+"v": [
+"Daniel Burnham",
+"Edward H. Bennett"
+],
+"vq": [
+"Q316639",
+"Q5343220"
+]
+},
+{
+"s": "Grant Park",
+"qid": "Q159085",
+"v": [
+"Daniel Burnham",
+"Edward H. Bennett"
+],
+"vq": [
+"Q316639",
+"Q5343220"
+]
+},
+{
+"s": "One World Trade Center",
+"qid": "Q11245",
+"v": [
+"Daniel Libeskind",
+"David Childs"
+],
+"vq": [
+"Q154538",
+"Q1173984"
+]
+},
+{
+"s": "Neues Museum",
+"qid": "Q157316",
+"v": [
+"David Chipperfield Architects"
+],
+"vq": [
+"Q51137078"
+]
+},
+{
+"s": "Basilica of Santa Croce",
+"qid": "Q51177",
+"v": [
+"Arnolfo di Cambio"
+],
+"vq": [
+"Q315249"
+]
+},
+{
+"s": "Central Park",
+"qid": "Q160409",
+"v": [
+"Frederick Law Olmsted",
+"Calvert Vaux"
+],
+"vq": [
+"Q364187",
+"Q2577471"
+]
+},
+{
+"s": "Shanghai World Financial Center",
+"qid": "Q80852",
+"v": [
+"Kohn Pedersen Fox"
+],
+"vq": [
+"Q212487"
+]
+},
+{
+"s": "St. Vitus Cathedral",
+"qid": "Q5949",
+"v": [
+"Peter Parler",
+"Matthias of Arras",
+"Josef Mocker"
+],
+"vq": [
+"Q61332",
+"Q388362",
+"Q731384"
+]
+},
+{
+"s": "Bamberg Cathedral",
+"qid": "Q5924",
+"v": [
+"Leonhard Romeis"
+],
+"vq": [
+"Q1819268"
+]
+},
+{
+"s": "New Synagogue Berlin",
+"qid": "Q246474",
+"v": [
+"Eduard Knoblauch"
+],
+"vq": [
+"Q67976"
+]
+},
+{
+"s": "Basilica of Saint-Denis",
+"qid": "Q184407",
+"v": [
+"Abbot Suger"
+],
+"vq": [
+"Q137934"
+]
+},
+{
+"s": "Chifley Tower",
+"qid": "Q54490",
+"v": [
+"Kohn Pedersen Fox"
+],
+"vq": [
+"Q212487"
+]
+},
+{
+"s": "Royal Pavilion",
+"qid": "Q62364",
+"v": [
+"John Nash"
+],
+"vq": [
+"Q309905"
+]
+},
+{
+"s": "Christ the Redeemer",
+"qid": "Q79961",
+"v": [
+"Albert Caquot",
+"Paul Landowski",
+"Gheorghe Leonida"
+],
+"vq": [
+"Q364292",
+"Q710530",
+"Q17479338"
+]
+},
+{
+"s": "Dancing House",
+"qid": "Q244816",
+"v": [
+"Frank Gehry"
+],
+"vq": [
+"Q180374"
+]
+},
+{
+"s": "Shrine of the Book",
+"qid": "Q174527",
+"v": [
+"Frederick John Kiesler",
+"Armand Phillip Bartos"
+],
+"vq": [
+"Q113775",
+"Q4792693"
+]
+},
+{
+"s": "Villa Park",
+"qid": "Q175339",
+"v": [
+"Archibald Leitch"
+],
+"vq": [
+"Q344137"
+]
+},
+{
+"s": "Santa Maria delle Grazie",
+"qid": "Q244952",
+"v": [
+"Piero Portaluppi",
+"Gualtiero Galmanini",
+"Donato Bramante",
+"Guiniforte Solari"
+],
+"vq": [
+"Q3903340",
+"Q31033707",
+"Q7793",
+"Q1394214"
+]
+},
+{
+"s": "St. Thomas Church",
+"qid": "Q170402",
+"v": [
+"Kunz Nierade",
+"Constantin Lipsius"
+],
+"vq": [
+"Q14272603",
+"Q96786"
+]
+},
+{
+"s": "CTF Finance Centre",
+"qid": "Q168575",
+"v": [
+"Kohn Pedersen Fox"
+],
+"vq": [
+"Q212487"
+]
+},
+{
+"s": "Tokyo Station",
+"qid": "Q283196",
+"v": [
+"Werner Sobek",
+"Helmut Jahn",
+"Tatsuno Kingo"
+],
+"vq": [
+"Q70696",
+"Q77311",
+"Q1186865"
+]
+},
+{
+"s": "French Cathedral",
+"qid": "Q315694",
+"v": [
+"Carl von Gontard"
+],
+"vq": [
+"Q68768"
+]
+},
+{
+"s": "International Commerce Centre",
+"qid": "Q317034",
+"v": [
+"Kohn Pedersen Fox"
+],
+"vq": [
+"Q212487"
+]
+},
+{
+"s": "Art Institute of Chicago",
+"qid": "Q239303",
+"v": [
+"Renzo Piano"
+],
+"vq": [
+"Q190148"
+]
+},
+{
+"s": "City of Arts and Sciences",
+"qid": "Q239935",
+"v": [
+"Santiago Calatrava"
+],
+"vq": [
+"Q168482"
+]
+},
+{
+"s": "Burj Khalifa",
+"qid": "Q12495",
+"v": [
+"Adrian Smith",
+"William F. Baker",
+"George J. Efstathiou",
+"Marshall Strabala"
+],
+"vq": [
+"Q374276",
+"Q834854",
+"Q5540994",
+"Q13647155"
+]
+},
+{
+"s": "Regensburg Cathedral",
+"qid": "Q280268",
+"v": [
+"Mathes Roriczer",
+"Franz Joseph Denzinger",
+"Conrad Roritzer",
+"Manfred Schuller"
+],
+"vq": [
+"Q91860",
+"Q1447484",
+"Q1782280",
+"Q1803050"
+]
+},
+{
+"s": "Headquarters of the United Nations",
+"qid": "Q11297",
+"v": [
+"Le Corbusier",
+"Oscar Niemeyer",
+"Harrison & Abramovitz"
+],
+"vq": [
+"Q4724",
+"Q134165",
+"Q5665458"
+]
+},
+{
+"s": "Craven Cottage",
+"qid": "Q318043",
+"v": [
+"Archibald Leitch"
+],
+"vq": [
+"Q344137"
+]
+},
+{
+"s": "Petronas Towers",
+"qid": "Q83063",
+"v": [
+"Adamson Associates"
+],
+"vq": [
+"Q29561372"
+]
+},
+{
+"s": "London Aquatics Centre",
+"qid": "Q308874",
+"v": [
+"Zaha Hadid"
+],
+"vq": [
+"Q47780"
+]
+},
+{
+"s": "Les Invalides",
+"qid": "Q188977",
+"v": [
+"Jules Hardouin-Mansart"
+],
+"vq": [
+"Q8053"
+]
+},
+{
+"s": "MINIX",
+"qid": "Q187906",
+"v": [
+"Andrew S. Tanenbaum"
+],
+"vq": [
+"Q92621"
+]
+},
+{
+"s": "Rock and Roll Hall of Fame",
+"qid": "Q179191",
+"v": [
+"I. M. Pei"
+],
+"vq": [
+"Q46868"
+]
+},
+{
+"s": "Winter Palace",
+"qid": "Q182147",
+"v": [
+"Francesco Bartolomeo Rastrelli"
+],
+"vq": [
+"Q299687"
+]
+},
+{
+"s": "Berlin State Opera",
+"qid": "Q312576",
+"v": [
+"Georg Wenzeslaus von Knobelsdorff"
+],
+"vq": [
+"Q65901"
+]
+},
+{
+"s": "Deutscher Dom",
+"qid": "Q315644",
+"v": [
+"Carl von Gontard"
+],
+"vq": [
+"Q68768"
+]
+},
+{
+"s": "Guggenheim Museum Bilbao",
+"qid": "Q179199",
+"v": [
+"Frank Gehry"
+],
+"vq": [
+"Q180374"
+]
+},
+{
+"s": "Old Trafford",
+"qid": "Q83457",
+"v": [
+"Archibald Leitch"
+],
+"vq": [
+"Q344137"
+]
+},
+{
+"s": "Indianapolis Motor Speedway",
+"qid": "Q172732",
+"v": [
+"James A. Allison",
+"Carl G. Fisher"
+],
+"vq": [
+"Q206393",
+"Q1038417"
+]
+},
+{
+"s": "Sepang International Circuit",
+"qid": "Q172738",
+"v": [
+"Hermann Tilke"
+],
+"vq": [
+"Q57759"
+]
+},
+{
+"s": "Istanbul Park",
+"qid": "Q172743",
+"v": [
+"Hermann Tilke"
+],
+"vq": [
+"Q57759"
+]
+},
+{
+"s": "Yas Marina Circuit",
+"qid": "Q172869",
+"v": [
+"Hermann Tilke"
+],
+"vq": [
+"Q57759"
+]
+},
+{
+"s": "St James's Palace",
+"qid": "Q272162",
+"v": [
+"Christopher Wren"
+],
+"vq": [
+"Q170373"
+]
+},
+{
+"s": "900 North Michigan",
+"qid": "Q275936",
+"v": [
+"Kohn Pedersen Fox"
+],
+"vq": [
+"Q212487"
+]
+},
+{
+"s": "Hungarian Parliament Building",
+"qid": "Q11819",
+"v": [
+"Imre Steindl"
+],
+"vq": [
+"Q337876"
+]
+},
+{
+"s": "Festspielhaus Baden-Baden",
+"qid": "Q176342",
+"v": [
+"Wilhelm Holzbauer"
+],
+"vq": [
+"Q113257"
+]
+},
+{
+"s": "Centre Georges Pompidou",
+"qid": "Q178065",
+"v": [
+"Renzo Piano",
+"Richard Rogers"
+],
+"vq": [
+"Q190148",
+"Q237412"
+]
+},
+{
+"s": "Mount Vernon",
+"qid": "Q731635",
+"v": [
+"George Washington"
+],
+"vq": [
+"Q23"
+]
+},
+{
+"s": "World Trade Center",
+"qid": "Q11235",
+"v": [
+"Minoru Yamasaki",
+"Emery Roth & Sons"
+],
+"vq": [
+"Q347215",
+"Q18672430"
+]
+},
+{
+"s": "Natural History Museum",
+"qid": "Q309388",
+"v": [
+"Alfred Waterhouse"
+],
+"vq": [
+"Q339830"
+]
+},
+{
+"s": "Ernst-Happel-Stadion",
+"qid": "Q185741",
+"v": [
+"Otto Ernst Schweizer"
+],
+"vq": [
+"Q107536"
+]
+},
+{
+"s": "White Hart Lane",
+"qid": "Q186425",
+"v": [
+"Archibald Leitch"
+],
+"vq": [
+"Q344137"
+]
+},
+{
+"s": "Pantheon",
+"qid": "Q99309",
+"v": [
+"Apollodorus of Damascus"
+],
+"vq": [
+"Q189375"
+]
+},
+{
+"s": "Deutsches Historisches Museum",
+"qid": "Q688335",
+"v": [
+"I. M. Pei"
+],
+"vq": [
+"Q46868"
+]
+},
+{
+"s": "Brandenburg Gate",
+"qid": "Q82425",
+"v": [
+"Heinrich Strack",
+"Carl Gotthard Langhans"
+],
+"vq": [
+"Q72120",
+"Q313181"
+]
+},
+{
+"s": "Hannover Hauptbahnhof",
+"qid": "Q703918",
+"v": [
+"Hubert Stier"
+],
+"vq": [
+"Q101021"
+]
+},
+{
+"s": "Norman Rockwell Museum",
+"qid": "Q713204",
+"v": [
+"Robert A. M. Stern"
+],
+"vq": [
+"Q166567"
+]
+},
+{
+"s": "Gripsholm Castle",
+"qid": "Q714783",
+"v": [
+"Erik Palmstedt",
+"Fredrik Nussdorffer"
+],
+"vq": [
+"Q368317",
+"Q6018919"
+]
+},
+{
+"s": "George Washington Bridge",
+"qid": "Q125821",
+"v": [
+"Othmar Hermann Ammann",
+"Cass Gilbert"
+],
+"vq": [
+"Q115783",
+"Q464603"
+]
+},
+{
+"s": "Saint Peter's Square",
+"qid": "Q83425",
+"v": [
+"Gian Lorenzo Bernini"
+],
+"vq": [
+"Q160538"
+]
+},
+{
+"s": "Bayreuth Festival Theatre",
+"qid": "Q329133",
+"v": [
+"Gottfried Semper"
+],
+"vq": [
+"Q61342"
+]
+},
+{
+"s": "Selimiye Mosque",
+"qid": "Q184534",
+"v": [
+"Mimar Sinan"
+],
+"vq": [
+"Q5600"
+]
+},
+{
+"s": "Archbasilica of St. John Lateran",
+"qid": "Q84090",
+"v": [
+"Francesco Borromini",
+"Alessandro Galilei"
+],
+"vq": [
+"Q123150",
+"Q176742"
+]
+},
+{
+"s": "Taliesin",
+"qid": "Q734970",
+"v": [
+"Frank Lloyd Wright"
+],
+"vq": [
+"Q5604"
+]
+},
+{
+"s": "Brandenburg Gate",
+"qid": "Q695045",
+"v": [
+"Carl von Gontard",
+"Georg Christian Unger"
+],
+"vq": [
+"Q68768",
+"Q95223"
+]
+},
+{
+"s": "Berlin Anhalter Bahnhof",
+"qid": "Q695244",
+"v": [
+"Franz Schwechten"
+],
+"vq": [
+"Q72574"
+]
+},
+{
+"s": "Gerhard-Hanappi-stadium",
+"qid": "Q696529",
+"v": [
+"Gerhard Hanappi"
+],
+"vq": [
+"Q78550"
+]
+},
+{
+"s": "St. Peter's Basilica",
+"qid": "Q12512",
+"v": [
+"Giovanni Giocondo",
+"Michelangelo",
+"Carlo Maderno",
+"Gian Lorenzo Bernini"
+],
+"vq": [
+"Q5585",
+"Q5592",
+"Q122328",
+"Q160538"
+]
+},
+{
+"s": "Hagia Sophia",
+"qid": "Q12506",
+"v": [
+"Anthemius of Tralles",
+"Isidore of Miletus"
+],
+"vq": [
+"Q298226",
+"Q310028"
+]
+},
+{
+"s": "Royal Observatory",
+"qid": "Q192988",
+"v": [
+"Christopher Wren"
+],
+"vq": [
+"Q170373"
+]
+},
+{
+"s": "Musikverein",
+"qid": "Q686720",
+"v": [
+"Theophil Hansen"
+],
+"vq": [
+"Q78638"
+]
+},
+{
+"s": "St. Nicholas Church",
+"qid": "Q694286",
+"v": [
+"Johann Carl Friedrich Dauthe"
+],
+"vq": [
+"Q96020"
+]
+},
+{
+"s": "30 St Mary Axe",
+"qid": "Q191161",
+"v": [
+"Norman Foster",
+"Foster and Partners",
+"Ken Shuttleworth"
+],
+"vq": [
+"Q104898",
+"Q1208016",
+"Q6388488"
+]
+},
+{
+"s": "Girton College",
+"qid": "Q797846",
+"v": [
+"Alfred Waterhouse"
+],
+"vq": [
+"Q339830"
+]
+},
+{
+"s": "John Hancock Tower",
+"qid": "Q798416",
+"v": [
+"Henry N. Cobb",
+"I. M. Pei"
+],
+"vq": [
+"Q5726216",
+"Q46868"
+]
+},
+{
+"s": "New York Times Building",
+"qid": "Q192680",
+"v": [
+"Renzo Piano"
+],
+"vq": [
+"Q190148"
+]
+},
+{
+"s": "Olympic Stadium in Athens",
+"qid": "Q189663",
+"v": [
+"Santiago Calatrava"
+],
+"vq": [
+"Q168482"
+]
+},
+{
+"s": "St. Jakob-Park",
+"qid": "Q190010",
+"v": [
+"Herzog & de Meuron"
+],
+"vq": [
+"Q308776"
+]
+},
+{
+"s": "St Paul's Cathedral",
+"qid": "Q173882",
+"v": [
+"Christopher Wren"
+],
+"vq": [
+"Q170373"
+]
+},
+{
+"s": "United States Capitol",
+"qid": "Q54109",
+"v": [
+"August Schoenborn",
+"Elliott Woods",
+"J. George Stewart",
+"William Thornton"
+],
+"vq": [
+"Q109837",
+"Q177547",
+"Q258732",
+"Q1347934"
+]
+},
+{
+"s": "Cathedral of Our Lady of Strasbourg",
+"qid": "Q745460",
+"v": [
+"Erwin von Steinbach",
+"Ulrich Ensingen",
+"Gustave Klotz",
+"Jacob von Landshut"
+],
+"vq": [
+"Q68243",
+"Q85897",
+"Q1309398",
+"Q1679466"
+]
+},
+{
+"s": "Wiener Stadthalle",
+"qid": "Q698140",
+"v": [
+"Roland Rainer",
+"Dietrich Untertrifaller Architekten"
+],
+"vq": [
+"Q84673",
+"Q1223628"
+]
+},
+{
+"s": "Federation Tower",
+"qid": "Q94193",
+"v": [
+"Sergei Tchoban",
+"Peter P. Schweger"
+],
+"vq": [
+"Q113219",
+"Q2077393"
+]
+},
+{
+"s": "Munich Olympic Stadium",
+"qid": "Q131610",
+"v": [
+"Frei Otto",
+"Carlo Weber",
+"Behnisch & Partner"
+],
+"vq": [
+"Q64412",
+"Q121251",
+"Q814536"
+]
+},
+{
+"s": "National Mall",
+"qid": "Q465811",
+"v": [
+"Pierre Charles L'Enfant"
+],
+"vq": [
+"Q264764"
+]
+},
+{
+"s": "Regent's Park",
+"qid": "Q739341",
+"v": [
+"John Nash"
+],
+"vq": [
+"Q309905"
+]
+},
+{
+"s": "Bayterek",
+"qid": "Q804210",
+"v": [
+"Norman Foster",
+"Akmyrza Rustembekov"
+],
+"vq": [
+"Q104898",
+"Q97211306"
+]
+},
+{
+"s": "Reading railway station",
+"qid": "Q801355",
+"v": [
+"Isambard Kingdom Brunel"
+],
+"vq": [
+"Q207380"
+]
+},
+{
+"s": "Millau Viaduct",
+"qid": "Q99236",
+"v": [
+"Norman Foster",
+"Foster and Partners"
+],
+"vq": [
+"Q104898",
+"Q1208016"
+]
+},
+{
+"s": "Fallingwater",
+"qid": "Q463179",
+"v": [
+"Frank Lloyd Wright"
+],
+"vq": [
+"Q5604"
+]
+},
+{
+"s": "Helsinki Cathedral",
+"qid": "Q738015",
+"v": [
+"Carl Ludvig Engel"
+],
+"vq": [
+"Q77103"
+]
+},
+{
+"s": "Peter and Paul Cathedral",
+"qid": "Q736587",
+"v": [
+"Domenico Trezzini"
+],
+"vq": [
+"Q124018"
+]
+},
+{
+"s": "Jatiya Sangsad Bhaban",
+"qid": "Q497536",
+"v": [
+"Louis Kahn"
+],
+"vq": [
+"Q210134"
+]
+},
+{
+"s": "State Farm Stadium",
+"qid": "Q756433",
+"v": [
+"Peter Eisenman"
+],
+"vq": [
+"Q317164"
+]
+},
+{
+"s": "Petit Palais",
+"qid": "Q820892",
+"v": [
+"Charles Girault"
+],
+"vq": [
+"Q1064558"
+]
+},
+{
+"s": "Brooklyn Bridge",
+"qid": "Q125006",
+"v": [
+"John Augustus Roebling"
+],
+"vq": [
+"Q77237"
+]
+},
+{
+"s": "Museum of Contemporary Art, Chicago",
+"qid": "Q118142",
+"v": [
+"Josef Paul Kleihues"
+],
+"vq": [
+"Q95976"
+]
+},
+{
+"s": "Trajan's Column",
+"qid": "Q192784",
+"v": [
+"Apollodorus of Damascus"
+],
+"vq": [
+"Q189375"
+]
+},
+{
+"s": "Florence Cathedral",
+"qid": "Q191739",
+"v": [
+"Giotto",
+"Filippo Brunelleschi",
+"Andrea Pisano",
+"Arnolfo di Cambio"
+],
+"vq": [
+"Q7814",
+"Q174330",
+"Q311031",
+"Q315249"
+]
+},
+{
+"s": "Temple of Athena Nike",
+"qid": "Q384813",
+"v": [
+"Callicrates"
+],
+"vq": [
+"Q114112"
+]
+},
+{
+"s": "Palace of Whitehall",
+"qid": "Q391620",
+"v": [
+"Inigo Jones"
+],
+"vq": [
+"Q295929"
+]
+},
+{
+"s": "Prague Castle",
+"qid": "Q193369",
+"v": [
+"Benedikt Rejt",
+"Matthias of Arras"
+],
+"vq": [
+"Q66724",
+"Q388362"
+]
+},
+{
+"s": "Marble Arch",
+"qid": "Q845529",
+"v": [
+"John Nash"
+],
+"vq": [
+"Q309905"
+]
+},
+{
+"s": "Faisal Mosque",
+"qid": "Q500983",
+"v": [
+"Vedat Dalokay"
+],
+"vq": [
+"Q119339"
+]
+},
+{
+"s": "Bank of America Plaza",
+"qid": "Q499486",
+"v": [
+"Kevin Roche"
+],
+"vq": [
+"Q332610"
+]
+},
+{
+"s": "Louvre Pyramid",
+"qid": "Q13397",
+"v": [
+"I. M. Pei"
+],
+"vq": [
+"Q46868"
+]
+},
+{
+"s": "Trump International Hotel and Tower",
+"qid": "Q546221",
+"v": [
+"Adrian Smith"
+],
+"vq": [
+"Q374276"
+]
+},
+{
+"s": "Kensington Palace",
+"qid": "Q207385",
+"v": [
+"Christopher Wren"
+],
+"vq": [
+"Q170373"
+]
+},
+{
+"s": "The Shard",
+"qid": "Q18536",
+"v": [
+"Renzo Piano"
+],
+"vq": [
+"Q190148"
+]
+},
+{
+"s": "St. Nicholas Greek Orthodox Church",
+"qid": "Q18157",
+"v": [
+"Santiago Calatrava"
+],
+"vq": [
+"Q168482"
+]
+},
+{
+"s": "Leicester Square",
+"qid": "Q848912",
+"v": [
+"Robert Sidney, 2nd Earl of Leicester"
+],
+"vq": [
+"Q334620"
+]
+},
+{
+"s": "Bad Doberan Minster",
+"qid": "Q461397",
+"v": [
+"Ludwig Bartning"
+],
+"vq": [
+"Q24206612"
+]
+},
+{
+"s": "Ibrox Stadium",
+"qid": "Q208709",
+"v": [
+"Archibald Leitch"
+],
+"vq": [
+"Q344137"
+]
+},
+{
+"s": "Molineux Stadium",
+"qid": "Q380823",
+"v": [
+"Archibald Leitch"
+],
+"vq": [
+"Q344137"
+]
+},
+{
+"s": "Cathedral of Christ the Saviour",
+"qid": "Q194474",
+"v": [
+"Konstantin Thon"
+],
+"vq": [
+"Q76368"
+]
+},
+{
+"s": "place de la Concorde",
+"qid": "Q189503",
+"v": [
+"Ange-Jacques Gabriel"
+],
+"vq": [
+"Q352451"
+]
+},
+{
+"s": "Berlin Olympic Stadium",
+"qid": "Q151374",
+"v": [
+"Werner March",
+"Albert Speer"
+],
+"vq": [
+"Q66359",
+"Q60045"
+]
+},
+{
+"s": "Kansai International Airport",
+"qid": "Q193682",
+"v": [
+"Renzo Piano"
+],
+"vq": [
+"Q190148"
+]
+},
+{
+"s": "Hampden Park",
+"qid": "Q193651",
+"v": [
+"Archibald Leitch"
+],
+"vq": [
+"Q344137"
+]
+},
+{
+"s": "Allianz Arena",
+"qid": "Q127429",
+"v": [
+"Herzog & de Meuron"
+],
+"vq": [
+"Q308776"
+]
+},
+{
+"s": "Fernsehturm Berlin",
+"qid": "Q151356",
+"v": [
+"Hermann Henselmann"
+],
+"vq": [
+"Q66490"
+]
+},
+{
+"s": "875 North Michigan Avenue",
+"qid": "Q217727",
+"v": [
+"Bruce Graham",
+"Fazlur Khan"
+],
+"vq": [
+"Q62570",
+"Q62918"
+]
+},
+{
+"s": "Palace of the Soviets",
+"qid": "Q585060",
+"v": [
+"Boris Iofan",
+"Vladimir Shchuko",
+"Vladimir Gelfreich"
+],
+"vq": [
+"Q167816",
+"Q1849913",
+"Q3561781"
+]
+},
+{
+"s": "Commerzbank Tower",
+"qid": "Q151765",
+"v": [
+"Norman Foster"
+],
+"vq": [
+"Q104898"
+]
+},
+{
+"s": "Marlborough House",
+"qid": "Q565532",
+"v": [
+"Christopher Wren"
+],
+"vq": [
+"Q170373"
+]
+},
+{
+"s": "Clarence House",
+"qid": "Q565521",
+"v": [
+"John Nash"
+],
+"vq": [
+"Q309905"
+]
+},
+{
+"s": "10 Upper Bank Street",
+"qid": "Q138760",
+"v": [
+"Kohn Pedersen Fox"
+],
+"vq": [
+"Q212487"
+]
+},
+{
+"s": "Solomon R. Guggenheim Museum",
+"qid": "Q201469",
+"v": [
+"Frank Lloyd Wright"
+],
+"vq": [
+"Q5604"
+]
+},
+{
+"s": "Willis Tower",
+"qid": "Q29294",
+"v": [
+"Bruce Graham",
+"Fazlur Khan"
+],
+"vq": [
+"Q62570",
+"Q62918"
+]
+},
+{
+"s": "Ibirapuera Park",
+"qid": "Q212248",
+"v": [
+"Oscar Niemeyer"
+],
+"vq": [
+"Q134165"
+]
+},
+{
+"s": "Charles Bridge",
+"qid": "Q204871",
+"v": [
+"Peter Parler"
+],
+"vq": [
+"Q61332"
+]
+},
+{
+"s": "Arsenal Stadium",
+"qid": "Q205309",
+"v": [
+"Archibald Leitch"
+],
+"vq": [
+"Q344137"
+]
+},
+{
+"s": "Bristol Temple Meads railway station",
+"qid": "Q800579",
+"v": [
+"Isambard Kingdom Brunel"
+],
+"vq": [
+"Q207380"
+]
+},
+{
+"s": "Brussels-Central railway station",
+"qid": "Q800588",
+"v": [
+"Maxime Brunfaut",
+"Victor Horta"
+],
+"vq": [
+"Q2390196",
+"Q49744"
+]
+},
+{
+"s": "Apostolic Palace",
+"qid": "Q145093",
+"v": [
+"Donato Bramante"
+],
+"vq": [
+"Q7793"
+]
+},
+{
+"s": "National Museum of Natural History",
+"qid": "Q148554",
+"v": [
+"Daniel Burnham",
+"Charles Follen McKim",
+"Hornblower & Marshall"
+],
+"vq": [
+"Q316639",
+"Q657848",
+"Q5904082"
+]
+},
+{
+"s": "22 Bishopsgate",
+"qid": "Q18602",
+"v": [
+"Kohn Pedersen Fox"
+],
+"vq": [
+"Q212487"
+]
+},
+{
+"s": "Monticello",
+"qid": "Q199618",
+"v": [
+"Thomas Jefferson"
+],
+"vq": [
+"Q11812"
+]
+},
+{
+"s": "Euston Station",
+"qid": "Q800751",
+"v": [
+"Richard Seifert"
+],
+"vq": [
+"Q128409"
+]
+},
+{
+"s": "Panathenaic Stadium",
+"qid": "Q208811",
+"v": [
+"Ernst Ziller",
+"Anastasios Metaxas"
+],
+"vq": [
+"Q66108",
+"Q486837"
+]
+},
+{
+"s": "Syracuse University",
+"qid": "Q617433",
+"v": [
+"I. M. Pei",
+"John Russell Pope",
+"Archimedes Russell",
+"Dwight James Baum"
+],
+"vq": [
+"Q46868",
+"Q973881",
+"Q4786892",
+"Q5318190"
+]
+},
+{
+"s": "Auditorio de Tenerife",
+"qid": "Q28964",
+"v": [
+"Santiago Calatrava"
+],
+"vq": [
+"Q168482"
+]
+},
+{
+"s": "Millennium Dome",
+"qid": "Q29014",
+"v": [
+"Richard Rogers"
+],
+"vq": [
+"Q237412"
+]
+},
+{
+"s": "Belsize Park tube station",
+"qid": "Q604060",
+"v": [
+"Leslie Green"
+],
+"vq": [
+"Q376964"
+]
+},
+{
+"s": "Belvedere",
+"qid": "Q211818",
+"v": [
+"Johann Lukas von Hildebrandt"
+],
+"vq": [
+"Q84507"
+]
+},
+{
+"s": "Walt Disney Concert Hall",
+"qid": "Q474326",
+"v": [
+"Frank Gehry"
+],
+"vq": [
+"Q180374"
+]
+},
+{
+"s": "Lotte World Tower",
+"qid": "Q494895",
+"v": [
+"Kohn Pedersen Fox"
+],
+"vq": [
+"Q212487"
+]
+},
+{
+"s": "London Paddington station",
+"qid": "Q214788",
+"v": [
+"Isambard Kingdom Brunel"
+],
+"vq": [
+"Q207380"
+]
+},
+{
+"s": "Bank of China Tower",
+"qid": "Q214855",
+"v": [
+"I. M. Pei"
+],
+"vq": [
+"Q46868"
+]
+},
+{
+"s": "Ronald Reagan Building and International Trade Center",
+"qid": "Q983772",
+"v": [
+"PCF Architects",
+"James Ingo Freed",
+"Ellerbe Becket"
+],
+"vq": [
+"Q6623279",
+"Q95330",
+"Q1409553"
+]
+},
+{
+"s": "Beijing National Stadium",
+"qid": "Q133525",
+"v": [
+"Ai Weiwei",
+"Herzog & de Meuron"
+],
+"vq": [
+"Q160115",
+"Q308776"
+]
+},
+{
+"s": "330 North Wabash",
+"qid": "Q225731",
+"v": [
+"Ludwig Mies van der Rohe"
+],
+"vq": [
+"Q41508"
+]
+},
+{
+"s": "311 South Wacker Drive",
+"qid": "Q224563",
+"v": [
+"Kohn Pedersen Fox"
+],
+"vq": [
+"Q212487"
+]
+},
+{
+"s": "333 Wacker Drive",
+"qid": "Q225835",
+"v": [
+"Kohn Pedersen Fox"
+],
+"vq": [
+"Q212487"
+]
+},
+{
+"s": "Galeries Lafayette Haussmann",
+"qid": "Q218613",
+"v": [
+"Georges Chedanne",
+"Pierre Patout",
+"Louis Majorelle"
+],
+"vq": [
+"Q327014",
+"Q770802",
+"Q2537308"
+]
+},
+{
+"s": "Potsdamer Platz",
+"qid": "Q152252",
+"v": [
+"Renzo Piano"
+],
+"vq": [
+"Q190148"
+]
+},
+{
+"s": "Getty Center",
+"qid": "Q29247",
+"v": [
+"Richard Meier"
+],
+"vq": [
+"Q159612"
+]
+},
+{
+"s": "Palazzo Pitti",
+"qid": "Q29286",
+"v": [
+"Filippo Brunelleschi",
+"Luca Fancelli"
+],
+"vq": [
+"Q174330",
+"Q2255983"
+]
+},
+{
+"s": "The Illinois",
+"qid": "Q615999",
+"v": [
+"Frank Lloyd Wright"
+],
+"vq": [
+"Q5604"
+]
+},
+{
+"s": "Biltmore Estate",
+"qid": "Q585521",
+"v": [
+"Frederick Law Olmsted",
+"Richard Morris Hunt"
+],
+"vq": [
+"Q364187",
+"Q940298"
+]
+},
+{
+"s": "City-Haus",
+"qid": "Q195138",
+"v": [
+"Johannes Krahn"
+],
+"vq": [
+"Q118361"
+]
+},
+{
+"s": "Canada Place",
+"qid": "Q1032014",
+"v": [
+"Eberhard Zeidler"
+],
+"vq": [
+"Q91976"
+]
+},
+{
+"s": "National Zoological Park",
+"qid": "Q1043283",
+"v": [
+"Frederick Law Olmsted",
+"Frederick Law Olmsted, Jr.",
+"John Charles Olmsted"
+],
+"vq": [
+"Q364187",
+"Q538025",
+"Q1557841"
+]
+},
+{
+"s": "Broadacre City",
+"qid": "Q922000",
+"v": [
+"Frank Lloyd Wright"
+],
+"vq": [
+"Q5604"
+]
+},
+{
+"s": "Robie House",
+"qid": "Q929965",
+"v": [
+"Frank Lloyd Wright"
+],
+"vq": [
+"Q5604"
+]
+},
+{
+"s": "Bath Spa railway station",
+"qid": "Q637185",
+"v": [
+"Isambard Kingdom Brunel"
+],
+"vq": [
+"Q207380"
+]
+},
+{
+"s": "San Luigi dei Francesi",
+"qid": "Q638283",
+"v": [
+"Domenico Fontana",
+"Plautilla Bricci"
+],
+"vq": [
+"Q336806",
+"Q4940622"
+]
+},
+{
+"s": "Chicago Title and Trust Center",
+"qid": "Q934401",
+"v": [
+"Kohn Pedersen Fox"
+],
+"vq": [
+"Q212487"
+]
+},
+{
+"s": "Flatiron Building",
+"qid": "Q220728",
+"v": [
+"Daniel Burnham"
+],
+"vq": [
+"Q316639"
+]
+},
+{
+"s": "Palazzo Carignano",
+"qid": "Q19829",
+"v": [
+"Guarino Guarini"
+],
+"vq": [
+"Q323281"
+]
+},
+{
+"s": "Marina City",
+"qid": "Q653584",
+"v": [
+"Bertrand Goldberg"
+],
+"vq": [
+"Q215958"
+]
+},
+{
+"s": "United States Holocaust Memorial Museum",
+"qid": "Q238990",
+"v": [
+"James Ingo Freed"
+],
+"vq": [
+"Q95330"
+]
+},
+{
+"s": "Reichstag",
+"qid": "Q151897",
+"v": [
+"Norman Foster",
+"Paul Wallot",
+"Paul Baumgarten"
+],
+"vq": [
+"Q104898",
+"Q77357",
+"Q99324"
+]
+},
+{
+"s": "Culzean Castle",
+"qid": "Q899545",
+"v": [
+"Robert Adam"
+],
+"vq": [
+"Q312635"
+]
+},
+{
+"s": "Citigroup Centre",
+"qid": "Q867663",
+"v": [
+"Foster and Partners"
+],
+"vq": [
+"Q1208016"
+]
+},
+{
+"s": "Comcast Center",
+"qid": "Q1113808",
+"v": [
+"Robert A. M. Stern"
+],
+"vq": [
+"Q166567"
+]
+},
+{
+"s": "Regent Street",
+"qid": "Q1123106",
+"v": [
+"John Nash"
+],
+"vq": [
+"Q309905"
+]
+},
+{
+"s": "Main Square",
+"qid": "Q1123493",
+"v": [
+"Juan de Herrera"
+],
+"vq": [
+"Q363914"
+]
+},
+{
+"s": "Golden Gate",
+"qid": "Q1426552",
+"v": [
+"Abraham van den Blocke"
+],
+"vq": [
+"Q73334"
+]
+},
+{
+"s": "Liberty Place",
+"qid": "Q1449747",
+"v": [
+"Helmut Jahn"
+],
+"vq": [
+"Q77311"
+]
+},
+{
+"s": "Imperial War Museum North",
+"qid": "Q1393304",
+"v": [
+"Daniel Libeskind"
+],
+"vq": [
+"Q154538"
+]
+},
+{
+"s": "M. H. de Young Memorial Museum",
+"qid": "Q1470276",
+"v": [
+"Herzog & de Meuron"
+],
+"vq": [
+"Q308776"
+]
+},
+{
+"s": "3 World Trade Center",
+"qid": "Q941908",
+"v": [
+"Richard Rogers"
+],
+"vq": [
+"Q237412"
+]
+},
+{
+"s": "Goodison Park",
+"qid": "Q968420",
+"v": [
+"Archibald Leitch"
+],
+"vq": [
+"Q344137"
+]
+},
+{
+"s": "John F. Kennedy Presidential Library and Museum",
+"qid": "Q2007919",
+"v": [
+"I. M. Pei"
+],
+"vq": [
+"Q46868"
+]
+},
+{
+"s": "Rugby Park",
+"qid": "Q1637255",
+"v": [
+"Archibald Leitch"
+],
+"vq": [
+"Q344137"
+]
+},
+{
+"s": "Archway tube station",
+"qid": "Q636351",
+"v": [
+"Leslie Green"
+],
+"vq": [
+"Q376964"
+]
+},
+{
+"s": "Heron Tower",
+"qid": "Q1613853",
+"v": [
+"Kohn Pedersen Fox"
+],
+"vq": [
+"Q212487"
+]
+},
+{
+"s": "Tsarskoye Selo",
+"qid": "Q1621200",
+"v": [
+"Francesco Bartolomeo Rastrelli"
+],
+"vq": [
+"Q299687"
+]
+},
+{
+"s": "Paradox Vancouver",
+"qid": "Q2155353",
+"v": [
+"Arthur Erickson"
+],
+"vq": [
+"Q268732"
+]
+},
+{
+"s": "Wat Benchamabophit",
+"qid": "Q2165719",
+"v": [
+"Narisara Nuwattiwong"
+],
+"vq": [
+"Q304412"
+]
+},
+{
+"s": "Kluczynski Federal Building",
+"qid": "Q2058889",
+"v": [
+"Ludwig Mies van der Rohe"
+],
+"vq": [
+"Q41508"
+]
+},
+{
+"s": "Palazzo Chigi",
+"qid": "Q2047548",
+"v": [
+"Giacomo della Porta"
+],
+"vq": [
+"Q175566"
+]
+},
+{
+"s": "CitySpire",
+"qid": "Q910101",
+"v": [
+"Helmut Jahn"
+],
+"vq": [
+"Q77311"
+]
+},
+{
+"s": "San Francisco Museum of Modern Art",
+"qid": "Q913672",
+"v": [
+"Mario Botta"
+],
+"vq": [
+"Q122363"
+]
+},
+{
+"s": "Messeturm",
+"qid": "Q156198",
+"v": [
+"Helmut Jahn"
+],
+"vq": [
+"Q77311"
+]
+},
+{
+"s": "Symphony Center",
+"qid": "Q2154167",
+"v": [
+"Daniel Burnham"
+],
+"vq": [
+"Q316639"
+]
+},
+{
+"s": "Basilica of Superga",
+"qid": "Q1145261",
+"v": [
+"Filippo Juvarra"
+],
+"vq": [
+"Q85000"
+]
+},
+{
+"s": "Taliesin West",
+"qid": "Q1208310",
+"v": [
+"Frank Lloyd Wright"
+],
+"vq": [
+"Q5604"
+]
+},
+{
+"s": "Neue Wache",
+"qid": "Q152341",
+"v": [
+"Heinrich Tessenow",
+"Karl Friedrich Schinkel"
+],
+"vq": [
+"Q63191",
+"Q151759"
+]
+},
+{
+"s": "MHPArena",
+"qid": "Q152349",
+"v": [
+"Paul Bonatz",
+"Friedrich Eugen Scholer"
+],
+"vq": [
+"Q67612",
+"Q1459031"
+]
+},
+{
+"s": "Quirinal Palace",
+"qid": "Q223079",
+"v": [
+"Ottaviano Nonni",
+"Flaminio Ponzio",
+"Carlo Maderno",
+"Domenico Fontana"
+],
+"vq": [
+"Q2274069",
+"Q2755095",
+"Q122328",
+"Q336806"
+]
+},
+{
+"s": "Chicago Union Station",
+"qid": "Q1155989",
+"v": [
+"Daniel Burnham"
+],
+"vq": [
+"Q316639"
+]
+},
+{
+"s": "Fratton Park",
+"qid": "Q619531",
+"v": [
+"Archibald Leitch"
+],
+"vq": [
+"Q344137"
+]
+},
+{
+"s": "Ping An Finance Centre",
+"qid": "Q1077308",
+"v": [
+"Kohn Pedersen Fox"
+],
+"vq": [
+"Q212487"
+]
+},
+{
+"s": "Selhurst Park",
+"qid": "Q1066373",
+"v": [
+"Archibald Leitch"
+],
+"vq": [
+"Q344137"
+]
+},
+{
+"s": "2 World Trade Center",
+"qid": "Q1127212",
+"v": [
+"Norman Foster"
+],
+"vq": [
+"Q104898"
+]
+},
+{
+"s": "Spire of Dublin",
+"qid": "Q1134365",
+"v": [
+"Ian Ritchie"
+],
+"vq": [
+"Q262049"
+]
+},
+{
+"s": "Big Ben",
+"qid": "Q41225",
+"v": [
+"Augustus Pugin",
+"Charles Barry"
+],
+"vq": [
+"Q313288",
+"Q552584"
+]
+},
+{
+"s": "World Trade Center",
+"qid": "Q2001751",
+"v": [
+"Santiago Calatrava"
+],
+"vq": [
+"Q168482"
+]
+},
+{
+"s": "BP Pedestrian Bridge",
+"qid": "Q2002163",
+"v": [
+"Frank Gehry"
+],
+"vq": [
+"Q180374"
+]
+},
+{
+"s": "Carbide & Carbon Building",
+"qid": "Q1925179",
+"v": [
+"Daniel Burnham"
+],
+"vq": [
+"Q316639"
+]
+},
+{
+"s": "Trinity Church, Worms",
+"qid": "Q1257735",
+"v": [
+"Otto Bartning"
+],
+"vq": [
+"Q62322"
+]
+},
+{
+"s": "Mar-a-Lago",
+"qid": "Q1262898",
+"v": [
+"Joseph Urban",
+"Marion Sims Wyeth"
+],
+"vq": [
+"Q85017",
+"Q6765366"
+]
+},
+{
+"s": "St. Matthew",
+"qid": "Q1260885",
+"v": [
+"Oscar Mothes"
+],
+"vq": [
+"Q96793"
+]
+},
+{
+"s": "White Lodge",
+"qid": "Q1887338",
+"v": [
+"Roger Morris"
+],
+"vq": [
+"Q370192"
+]
+},
+{
+"s": "Hall of Mirrors",
+"qid": "Q1583447",
+"v": [
+"Jules Hardouin-Mansart"
+],
+"vq": [
+"Q8053"
+]
+},
+{
+"s": "Five World Trade Center",
+"qid": "Q1586672",
+"v": [
+"Kohn Pedersen Fox"
+],
+"vq": [
+"Q212487"
+]
+},
+{
+"s": "Rossio station",
+"qid": "Q1560877",
+"v": [
+"Maria Keil"
+],
+"vq": [
+"Q293228"
+]
+},
+{
+"s": "Ettersburg Castle and Park",
+"qid": "Q1725605",
+"v": [
+"Gottfried Heinrich Krohne",
+"Johann Adolf Richter"
+],
+"vq": [
+"Q103249",
+"Q64589575"
+]
+},
+{
+"s": "Hassan II Mosque",
+"qid": "Q41346",
+"v": [
+"Michel Pinseau"
+],
+"vq": [
+"Q373049"
+]
+},
+{
+"s": "Williams Tower",
+"qid": "Q1357650",
+"v": [
+"Philip Johnson"
+],
+"vq": [
+"Q183528"
+]
+},
+{
+"s": "4 World Trade Center",
+"qid": "Q1351208",
+"v": [
+"Fumihiko Maki"
+],
+"vq": [
+"Q312827"
+]
+},
+{
+"s": "Barcelona-Sagrera",
+"qid": "Q618596",
+"v": [
+"Frank Gehry"
+],
+"vq": [
+"Q180374"
+]
+},
+{
+"s": "Chicago Spire",
+"qid": "Q638403",
+"v": [
+"Santiago Calatrava"
+],
+"vq": [
+"Q168482"
+]
+},
+{
+"s": "Whitney Museum of American Art",
+"qid": "Q639791",
+"v": [
+"Renzo Piano"
+],
+"vq": [
+"Q190148"
+]
+},
+{
+"s": "Oxford Circus tube station",
+"qid": "Q678791",
+"v": [
+"Leslie Green",
+"Harry Bell Measures"
+],
+"vq": [
+"Q376964",
+"Q1586388"
+]
+},
+{
+"s": "Galleria Nazionale d'Arte Antica",
+"qid": "Q2266081",
+"v": [
+"Carlo Maderno",
+"Francesco Borromini",
+"Gian Lorenzo Bernini",
+"Ferdinando Fuga"
+],
+"vq": [
+"Q122328",
+"Q123150",
+"Q160538",
+"Q1357805"
+]
+},
+{
+"s": "Gate of Europe",
+"qid": "Q1141262",
+"v": [
+"Philip Johnson"
+],
+"vq": [
+"Q183528"
+]
+},
+{
+"s": "Palace of Fine arts",
+"qid": "Q1139081",
+"v": [
+"Adamo Boari"
+],
+"vq": [
+"Q351644"
+]
+},
+{
+"s": "Great Pyramid of Giza",
+"qid": "Q37200",
+"v": [
+"Hemiunu"
+],
+"vq": [
+"Q59087"
+]
+},
+{
+"s": "Lichtenstein Castle",
+"qid": "Q155693",
+"v": [
+"Carl Alexander Heideloff",
+"Johann Georg Rupp"
+],
+"vq": [
+"Q75147",
+"Q15440675"
+]
+},
+{
+"s": "Rotes Rathaus",
+"qid": "Q155210",
+"v": [
+"Hermann Friedrich Waesemann"
+],
+"vq": [
+"Q88198"
+]
+},
+{
+"s": "Louvre Museum",
+"qid": "Q19675",
+"v": [
+"I. M. Pei",
+"Pierre Lescot",
+"Charles Le Brun",
+"Claude Perrault"
+],
+"vq": [
+"Q46868",
+"Q381724",
+"Q271676",
+"Q347699"
+]
+},
+{
+"s": "Alexander Palace",
+"qid": "Q1519034",
+"v": [
+"Giacomo Quarenghi"
+],
+"vq": [
+"Q128623"
+]
+},
+{
+"s": "George W. Bush Presidential Center",
+"qid": "Q1508430",
+"v": [
+"Robert A. M. Stern"
+],
+"vq": [
+"Q166567"
+]
+},
+{
+"s": "Marina Bay Sands",
+"qid": "Q548679",
+"v": [
+"Moshe Safdie"
+],
+"vq": [
+"Q220944"
+]
+},
+{
+"s": "San Diego Convention Center",
+"qid": "Q2236617",
+"v": [
+"Arthur Erickson"
+],
+"vq": [
+"Q268732"
+]
+},
+{
+"s": "National Museum of Western Art",
+"qid": "Q1362629",
+"v": [
+"Le Corbusier",
+"Kunio Maekawa"
+],
+"vq": [
+"Q4724",
+"Q129938"
+]
+},
+{
+"s": "San Pietro in Montorio",
+"qid": "Q1258576",
+"v": [
+"Donato Bramante"
+],
+"vq": [
+"Q7793"
+]
+},
+{
+"s": "Kalmar Cathedral",
+"qid": "Q1236665",
+"v": [
+"Nicodemus Tessin the Elder"
+],
+"vq": [
+"Q61188"
+]
+},
+{
+"s": "Hedvig Eleonora Church",
+"qid": "Q2036739",
+"v": [
+"Fredrik Wilhelm Scholander",
+"Agi Lindegren",
+"Bror Malmberg"
+],
+"vq": [
+"Q330061",
+"Q4692481",
+"Q5973622"
+]
+},
+{
+"s": "Osborne House",
+"qid": "Q565155",
+"v": [
+"Prince Albert of Saxe-Coburg and Gotha"
+],
+"vq": [
+"Q152245"
+]
+},
+{
+"s": "Habima Theatre",
+"qid": "Q555750",
+"v": [
+"Oskar Kaufmann"
+],
+"vq": [
+"Q215596"
+]
+},
+{
+"s": "Euston bus station",
+"qid": "Q5414363",
+"v": [
+"Richard Seifert"
+],
+"vq": [
+"Q128409"
+]
+},
+{
+"s": "United Nations Secretariat Building",
+"qid": "Q7888512",
+"v": [
+"Oscar Niemeyer",
+"Le Corbusier",
+"Wallace Harrison"
+],
+"vq": [
+"Q134165",
+"Q4724",
+"Q3565469"
+]
+},
+{
+"s": "Tuileries Palace",
+"qid": "Q234364",
+"v": [
+"Louis Le Vau",
+"Philibert de l'Orme",
+"Jean Bullant"
+],
+"vq": [
+"Q310530",
+"Q440053",
+"Q967445"
+]
+},
+{
+"s": "The National Museum of Modern Art",
+"qid": "Q1359908",
+"v": [
+"Kunio Maekawa"
+],
+"vq": [
+"Q129938"
+]
+},
+{
+"s": "Luce Memorial Chapel",
+"qid": "Q6415390",
+"v": [
+"I. M. Pei",
+"Chen Chi-kwan"
+],
+"vq": [
+"Q46868",
+"Q30230341"
+]
+},
+{
+"s": "Islamic Summit Minar",
+"qid": "Q6082637",
+"v": [
+"Vedat Dalokay"
+],
+"vq": [
+"Q119339"
+]
+},
+{
+"s": "Johnson Wax Headquarters",
+"qid": "Q1702484",
+"v": [
+"Frank Lloyd Wright"
+],
+"vq": [
+"Q5604"
+]
+},
+{
+"s": "Gateway Arch",
+"qid": "Q2027162",
+"v": [
+"Eero Saarinen"
+],
+"vq": [
+"Q167073"
+]
+},
+{
+"s": "One Bayfront Plaza",
+"qid": "Q2023952",
+"v": [
+"Kohn Pedersen Fox"
+],
+"vq": [
+"Q212487"
+]
+},
+{
+"s": "Olana State Historic Site",
+"qid": "Q2018138",
+"v": [
+"Frederic Edwin Church",
+"Calvert Vaux"
+],
+"vq": [
+"Q366212",
+"Q2577471"
+]
+},
+{
+"s": "Qatar National Library",
+"qid": "Q1361436",
+"v": [
+"Rem Koolhaas"
+],
+"vq": [
+"Q232364"
+]
+},
+{
+"s": "1201 Third Avenue",
+"qid": "Q2301069",
+"v": [
+"Kohn Pedersen Fox"
+],
+"vq": [
+"Q212487"
+]
+},
+{
+"s": "Everett McKinley Dirksen United States Courthouse",
+"qid": "Q5417036",
+"v": [
+"Ludwig Mies van der Rohe"
+],
+"vq": [
+"Q41508"
+]
+},
+{
+"s": "Papal Palace of Castel Gandolfo",
+"qid": "Q2739100",
+"v": [
+"Carlo Maderno"
+],
+"vq": [
+"Q122328"
+]
+},
+{
+"s": "CBS Building",
+"qid": "Q2640560",
+"v": [
+"Eero Saarinen"
+],
+"vq": [
+"Q167073"
+]
+},
+{
+"s": "Lahore Museum",
+"qid": "Q1640876",
+"v": [
+"Ganga Ram"
+],
+"vq": [
+"Q150465"
+]
+},
+{
+"s": "Monte Carlo Casino",
+"qid": "Q1779905",
+"v": [
+"Charles Garnier"
+],
+"vq": [
+"Q313556"
+]
+},
+{
+"s": "Jerusalem Chords Bridge",
+"qid": "Q1057872",
+"v": [
+"Santiago Calatrava"
+],
+"vq": [
+"Q168482"
+]
+},
+{
+"s": "Cathedral of Valladolid",
+"qid": "Q2722123",
+"v": [
+"Juan de Herrera"
+],
+"vq": [
+"Q363914"
+]
+},
+{
+"s": "Eldkvarn",
+"qid": "Q5354009",
+"v": [
+"Abraham Niclas Edelcrantz"
+],
+"vq": [
+"Q330454"
+]
+},
+{
+"s": "HM Prison Manchester",
+"qid": "Q5635233",
+"v": [
+"Alfred Waterhouse"
+],
+"vq": [
+"Q339830"
+]
+},
+{
+"s": "Tower 42",
+"qid": "Q1331574",
+"v": [
+"Richard Seifert"
+],
+"vq": [
+"Q128409"
+]
+},
+{
+"s": "Aarhus City Hall",
+"qid": "Q1323311",
+"v": [
+"Arne Jacobsen"
+],
+"vq": [
+"Q273572"
+]
+},
+{
+"s": "11 Downing Street",
+"qid": "Q2403633",
+"v": [
+"Christopher Wren"
+],
+"vq": [
+"Q170373"
+]
+},
+{
+"s": "Old St Paul's Cathedral",
+"qid": "Q2576524",
+"v": [
+"Christopher Wren"
+],
+"vq": [
+"Q170373"
+]
+},
+{
+"s": "Accenture Tower",
+"qid": "Q2425550",
+"v": [
+"Helmut Jahn"
+],
+"vq": [
+"Q77311"
+]
+},
+{
+"s": "Puente de la Mujer",
+"qid": "Q2336867",
+"v": [
+"Santiago Calatrava"
+],
+"vq": [
+"Q168482"
+]
+},
+{
+"s": "191 North Wacker",
+"qid": "Q2731989",
+"v": [
+"Kohn Pedersen Fox"
+],
+"vq": [
+"Q212487"
+]
+},
+{
+"s": "Helsinki Central Railway Station",
+"qid": "Q1044613",
+"v": [
+"Eliel Saarinen"
+],
+"vq": [
+"Q312028"
+]
+},
+{
+"s": "National Museum of Modern Art, Kyoto",
+"qid": "Q1055628",
+"v": [
+"Fumihiko Maki"
+],
+"vq": [
+"Q312827"
+]
+},
+{
+"s": "Two International Finance Centre",
+"qid": "Q14226100",
+"v": [
+"Rocco Yim"
+],
+"vq": [
+"Q10924416"
+]
+},
+{
+"s": "Cleveland Museum of Art",
+"qid": "Q657415",
+"v": [
+"Marcel Breuer",
+"Hubbell & Benes"
+],
+"vq": [
+"Q57588",
+"Q5926939"
+]
+},
+{
+"s": "Catherine Palace",
+"qid": "Q2854543",
+"v": [
+"Francesco Bartolomeo Rastrelli"
+],
+"vq": [
+"Q299687"
+]
+},
+{
+"s": "Neptune Fountain",
+"qid": "Q2887491",
+"v": [
+"Ange-Jacques Gabriel"
+],
+"vq": [
+"Q352451"
+]
+},
+{
+"s": "Beit Aghion",
+"qid": "Q2894040",
+"v": [
+"Richard Kauffmann"
+],
+"vq": [
+"Q72604"
+]
+},
+{
+"s": "IDS Center",
+"qid": "Q2745898",
+"v": [
+"Philip Johnson"
+],
+"vq": [
+"Q183528"
+]
+},
+{
+"s": "1000 South Michigan",
+"qid": "Q21609042",
+"v": [
+"Helmut Jahn"
+],
+"vq": [
+"Q77311"
+]
+},
+{
+"s": "Comcast Technology Center",
+"qid": "Q16958963",
+"v": [
+"Norman Foster"
+],
+"vq": [
+"Q104898"
+]
+},
+{
+"s": "Apple Park",
+"qid": "Q22041180",
+"v": [
+"Norman Foster"
+],
+"vq": [
+"Q104898"
+]
+},
+{
+"s": "Museum for Architectural Drawing",
+"qid": "Q17353861",
+"v": [
+"Sergei Tchoban",
+"Sergey Kuznetsov",
+"SPEECH architectural office"
+],
+"vq": [
+"Q113219",
+"Q4245068",
+"Q19741818"
+]
+},
+{
+"s": "30 Hudson Yards",
+"qid": "Q15264266",
+"v": [
+"Kohn Pedersen Fox"
+],
+"vq": [
+"Q212487"
+]
+},
+{
+"s": "Ciudad BBVA",
+"qid": "Q19788709",
+"v": [
+"Herzog & de Meuron"
+],
+"vq": [
+"Q308776"
+]
+},
+{
+"s": "St Davids Cathedral",
+"qid": "Q1300003",
+"v": [
+"John Nash",
+"George Gilbert Scott"
+],
+"vq": [
+"Q309905",
+"Q681007"
+]
+},
+{
+"s": "Unity Chapel",
+"qid": "Q7893773",
+"v": [
+"Frank Lloyd Wright",
+"Joseph Lyman Silsbee"
+],
+"vq": [
+"Q5604",
+"Q4380947"
+]
+},
+{
+"s": "Tynecastle Park",
+"qid": "Q1326446",
+"v": [
+"Archibald Leitch"
+],
+"vq": [
+"Q344137"
+]
+},
+{
+"s": "Saint Fin Barre's Cathedral",
+"qid": "Q2339141",
+"v": [
+"William Burges"
+],
+"vq": [
+"Q186265"
+]
+},
+{
+"s": "Leo Burnett Building",
+"qid": "Q2556762",
+"v": [
+"Kevin Roche"
+],
+"vq": [
+"Q332610"
+]
+},
+{
+"s": "Windsor Railway Bridge",
+"qid": "Q8024685",
+"v": [
+"Isambard Kingdom Brunel"
+],
+"vq": [
+"Q207380"
+]
+},
+{
+"s": "Louis Vuitton Foundation",
+"qid": "Q3075489",
+"v": [
+"Frank Gehry"
+],
+"vq": [
+"Q180374"
+]
+},
+{
+"s": "National Campus for the Archaeology of Israel",
+"qid": "Q2910572",
+"v": [
+"Moshe Safdie"
+],
+"vq": [
+"Q220944"
+]
+},
+{
+"s": "Jewel Changi Airport",
+"qid": "Q28419359",
+"v": [
+"Moshe Safdie"
+],
+"vq": [
+"Q220944"
+]
+},
+{
+"s": "Fondazione Prada Building",
+"qid": "Q55832089",
+"v": [
+"Rem Koolhaas"
+],
+"vq": [
+"Q232364"
+]
+},
+{
+"s": "Astorga Cathedral",
+"qid": "Q2942496",
+"v": [
+"Juan de Colonia"
+],
+"vq": [
+"Q66464"
+]
+},
+{
+"s": "Israel National Museum of Science, Technology, and Space",
+"qid": "Q2904377",
+"v": [
+"Alexander Baerwald"
+],
+"vq": [
+"Q75298"
+]
+},
+{
+"s": "Fukuoka Art Museum",
+"qid": "Q3073273",
+"v": [
+"Kunio Maekawa"
+],
+"vq": [
+"Q129938"
+]
+},
+{
+"s": "Doha Tower",
+"qid": "Q10413351",
+"v": [
+"Jean Nouvel"
+],
+"vq": [
+"Q214317"
+]
+},
+{
+"s": "Larkin Administration Building",
+"qid": "Q3217952",
+"v": [
+"Frank Lloyd Wright"
+],
+"vq": [
+"Q5604"
+]
+},
+{
+"s": "James R. Thompson Center",
+"qid": "Q3161356",
+"v": [
+"Helmut Jahn"
+],
+"vq": [
+"Q77311"
+]
+},
+{
+"s": "Museum of San Marco",
+"qid": "Q13453137",
+"v": [
+"Michelozzo"
+],
+"vq": [
+"Q309736"
+]
+},
+{
+"s": "cathedral of the Magdalene",
+"qid": "Q2942676",
+"v": [
+"Alonso de Covarrubias"
+],
+"vq": [
+"Q339190"
+]
+},
+{
+"s": "Narvik station",
+"qid": "Q3097173",
+"v": [
+"Paul Due"
+],
+"vq": [
+"Q335359"
+]
+},
+{
+"s": "Jay Pritzker Pavilion",
+"qid": "Q3180096",
+"v": [
+"Frank Gehry"
+],
+"vq": [
+"Q180374"
+]
+},
+{
+"s": "Maria Magdalena Church",
+"qid": "Q3497031",
+"v": [
+"Nicodemus Tessin the Elder",
+"Lars Israel Wahlman",
+"Carl Fredrik Sundvall"
+],
+"vq": [
+"Q61188",
+"Q1806244",
+"Q6196720"
+]
+},
+{
+"s": "Church of St. Mary of the Angels",
+"qid": "Q3275023",
+"v": [
+"Filippo Brunelleschi"
+],
+"vq": [
+"Q174330"
+]
+},
+{
+"s": "Poplar Forest",
+"qid": "Q3306253",
+"v": [
+"Thomas Jefferson"
+],
+"vq": [
+"Q11812"
+]
+},
+{
+"s": "Anghel Saligny Bridge",
+"qid": "Q3657086",
+"v": [
+"Anghel Saligny"
+],
+"vq": [
+"Q285575"
+]
+},
+{
+"s": "Kitakyushu Municipal Museum of Art",
+"qid": "Q3297769",
+"v": [
+"Arata Isozaki"
+],
+"vq": [
+"Q317135"
+]
+},
+{
+"s": "Melk Abbey",
+"qid": "Q660082",
+"v": [
+"Jakob Prandtauer"
+],
+"vq": [
+"Q78710"
+]
+},
+{
+"s": "Brookfield Place",
+"qid": "Q8006299",
+"v": [
+"Diana Balmori Ling"
+],
+"vq": [
+"Q3756505"
+]
+},
+{
+"s": "Old Bridge",
+"qid": "Q3555796",
+"v": [
+"Mimar Sinan"
+],
+"vq": [
+"Q5600"
+]
+},
+{
+"s": "Price Tower",
+"qid": "Q4260261",
+"v": [
+"Frank Lloyd Wright"
+],
+"vq": [
+"Q5604"
+]
+},
+{
+"s": "Berlin Sportpalast",
+"qid": "Q686156",
+"v": [
+"Hermann Dernburg"
+],
+"vq": [
+"Q125070"
+]
+},
+{
+"s": "Dwight D. Eisenhower Memorial",
+"qid": "Q5318133",
+"v": [
+"Frank Gehry",
+"AECOM"
+],
+"vq": [
+"Q180374",
+"Q2825507"
+]
+},
+{
+"s": "25 Churchill Place",
+"qid": "Q4632156",
+"v": [
+"Kohn Pedersen Fox"
+],
+"vq": [
+"Q212487"
+]
+},
+{
+"s": "Polcevera Viaduct",
+"qid": "Q3907993",
+"v": [
+"Riccardo Morandi"
+],
+"vq": [
+"Q340099"
+]
+},
+{
+"s": "Aachen Cathedral",
+"qid": "Q5908",
+"v": [
+"Odo of Metz"
+],
+"vq": [
+"Q1481056"
+]
+},
+{
+"s": "Citigroup Center",
+"qid": "Q391243",
+"v": [
+"Hugh Stubbins",
+"KlingStubbins",
+"Emery Roth & Sons"
+],
+"vq": [
+"Q713546",
+"Q6421014",
+"Q18672430"
+]
+},
+{
+"s": "British Museum",
+"qid": "Q6373",
+"v": [
+"Robert Smirke"
+],
+"vq": [
+"Q983719"
+]
+},
+{
+"s": "10 Downing Street",
+"qid": "Q169101",
+"v": [
+"Kenton Couse",
+"William Kent"
+],
+"vq": [
+"Q3814686",
+"Q445433"
+]
+},
+{
+"s": "Scotiabank Arena",
+"qid": "Q406972",
+"v": [
+"Populous"
+],
+"vq": [
+"Q1082849"
+]
+},
+{
+"s": "Sistine Chapel",
+"qid": "Q2943",
+"v": [
+"Baccio Pontelli"
+],
+"vq": [
+"Q576325"
+]
+},
+{
+"s": "Honda Center",
+"qid": "Q774138",
+"v": [
+"Populous"
+],
+"vq": [
+"Q1082849"
+]
+},
+{
+"s": "American Radiator Building",
+"qid": "Q466979",
+"v": [
+"Raymond Hood"
+],
+"vq": [
+"Q745903"
+]
+},
+{
+"s": "Kia Center",
+"qid": "Q481795",
+"v": [
+"Populous"
+],
+"vq": [
+"Q1082849"
+]
+},
+{
+"s": "Baltimore Museum of Art",
+"qid": "Q377579",
+"v": [
+"John Russell Pope"
+],
+"vq": [
+"Q973881"
+]
+},
+{
+"s": "Adolf Fredrik Church",
+"qid": "Q360572",
+"v": [
+"Carl Fredrik Adelcrantz"
+],
+"vq": [
+"Q1037921"
+]
+},
+{
+"s": "Gillette Stadium",
+"qid": "Q373355",
+"v": [
+"Populous"
+],
+"vq": [
+"Q1082849"
+]
+},
+{
+"s": "Singapore Flyer",
+"qid": "Q752407",
+"v": [
+"Kisho Kurokawa"
+],
+"vq": [
+"Q358502"
+]
+},
+{
+"s": "Yankee Stadium",
+"qid": "Q753529",
+"v": [
+"Populous"
+],
+"vq": [
+"Q1082849"
+]
+},
+{
+"s": "Cathedral of the Holy Cross and Saint Eulalia",
+"qid": "Q17155",
+"v": [
+"Bernat Roca",
+"Bertran Riquer",
+"Jaume Fabre",
+"Josep Oriol Mestres i Esplugas"
+],
+"vq": [
+"Q11680209",
+"Q20107734",
+"Q9010585",
+"Q9013290"
+]
+},
+{
+"s": "Parc Olympique Lyonnais",
+"qid": "Q8507",
+"v": [
+"Populous"
+],
+"vq": [
+"Q1082849"
+]
+},
+{
+"s": "Glasgow Airport",
+"qid": "Q8721",
+"v": [
+"Basil Spence"
+],
+"vq": [
+"Q1172126"
+]
+},
+{
+"s": "Washington Monument",
+"qid": "Q178114",
+"v": [
+"Robert Mills",
+"United States Army Corps of Engineers",
+"Thomas Lincoln Casey, Sr."
+],
+"vq": [
+"Q956665",
+"Q1049334",
+"Q7791861"
+]
+},
+{
+"s": "Roma Termini railway station",
+"qid": "Q754485",
+"v": [
+"Angiolo Mazzoni",
+"Eugenio Montuori",
+"Annibale Vitellozzi",
+"Achille Pintonello"
+],
+"vq": [
+"Q535532",
+"Q3734403",
+"Q16527082",
+"Q29556130"
+]
+},
+{
+"s": "Empire State Building",
+"qid": "Q9188",
+"v": [
+"Shreve, Lamb & Harmon"
+],
+"vq": [
+"Q617190"
+]
+},
+{
+"s": "London Stadium",
+"qid": "Q172190",
+"v": [
+"Populous"
+],
+"vq": [
+"Q1082849"
+]
+},
+{
+"s": "Grand Palais",
+"qid": "Q457318",
+"v": [
+"Charles Girault"
+],
+"vq": [
+"Q1064558"
+]
+},
+{
+"s": "TD Garden",
+"qid": "Q432105",
+"v": [
+"Ellerbe Becket"
+],
+"vq": [
+"Q1409553"
+]
+},
+{
+"s": "Ball Arena",
+"qid": "Q795470",
+"v": [
+"Populous"
+],
+"vq": [
+"Q1082849"
+]
+},
+{
+"s": "Hearst Castle",
+"qid": "Q378143",
+"v": [
+"Julia Morgan"
+],
+"vq": [
+"Q601820"
+]
+},
+{
+"s": "Rocket Arena",
+"qid": "Q387157",
+"v": [
+"Ellerbe Becket"
+],
+"vq": [
+"Q1409553"
+]
+},
+{
+"s": "Berlin-Tegel Airport",
+"qid": "Q9688",
+"v": [
+"Gerkan, Marg and Partners"
+],
+"vq": [
+"Q566384"
+]
+},
+{
+"s": "White House",
+"qid": "Q35525",
+"v": [
+"James Hoban"
+],
+"vq": [
+"Q470765"
+]
+},
+{
+"s": "Angel Stadium of Anaheim",
+"qid": "Q531897",
+"v": [
+"Populous"
+],
+"vq": [
+"Q1082849"
+]
+},
+{
+"s": "Royal Palace of Aranjuez",
+"qid": "Q530129",
+"v": [
+"Juan Bautista de Toledo"
+],
+"vq": [
+"Q1363098"
+]
+},
+{
+"s": "Lund Cathedral",
+"qid": "Q1236689",
+"v": [
+"Helgo Zettervall",
+"Carl-Axel Acking",
+"Carl Georg Brunius"
+],
+"vq": [
+"Q735070",
+"Q1036433",
+"Q4992644"
+]
+},
+{
+"s": "Independence Hall",
+"qid": "Q390028",
+"v": [
+"Robert Mills",
+"William Strickland",
+"Andrew Hamilton",
+"Edmund Woolley"
+],
+"vq": [
+"Q956665",
+"Q1132047",
+"Q4757224",
+"Q5339932"
+]
+},
+{
+"s": "Schloss Johannisberg",
+"qid": "Q520128",
+"v": [
+"Andrea Gallasini"
+],
+"vq": [
+"Q493921"
+]
+},
+{
+"s": "Estates Theatre",
+"qid": "Q521155",
+"v": [
+"Anton Haffenecker",
+"Josef Niklas",
+"Karel Pollak"
+],
+"vq": [
+"Q589960",
+"Q6280055",
+"Q79538137"
+]
+},
+{
+"s": "La Scala",
+"qid": "Q5471",
+"v": [
+"Giuseppe Piermarini"
+],
+"vq": [
+"Q647911"
+]
+},
+{
+"s": "Acton Town tube station",
+"qid": "Q344481",
+"v": [
+"Charles Holden"
+],
+"vq": [
+"Q1064881"
+]
+},
+{
+"s": "MetLife Building",
+"qid": "Q464482",
+"v": [
+"The Architects Collaborative",
+"Pietro Belluschi"
+],
+"vq": [
+"Q984149",
+"Q2032354"
+]
+},
+{
+"s": "Shwedagon Pagoda",
+"qid": "Q464535",
+"v": [
+"Hsinbyushin"
+],
+"vq": [
+"Q1395046"
+]
+},
+{
+"s": "Drents Museum",
+"qid": "Q1258370",
+"v": [
+"Erick van Egeraat"
+],
+"vq": [
+"Q586951"
+]
+},
+{
+"s": "Peterhof Palaces and complex",
+"qid": "Q1258473",
+"v": [
+"Jean-Baptiste Alexandre Le Blond"
+],
+"vq": [
+"Q618237"
+]
+},
+{
+"s": "Nelson Mandela Bay Stadium",
+"qid": "Q181445",
+"v": [
+"Gerkan, Marg and Partners"
+],
+"vq": [
+"Q566384"
+]
+},
+{
+"s": "Balmoral Castle",
+"qid": "Q42049",
+"v": [
+"John Smith",
+"William Smith"
+],
+"vq": [
+"Q1243465",
+"Q15047464"
+]
+},
+{
+"s": "Chrysler Building",
+"qid": "Q11274",
+"v": [
+"William Van Alen"
+],
+"vq": [
+"Q706549"
+]
+},
+{
+"s": "Toyota Center",
+"qid": "Q1166157",
+"v": [
+"Populous"
+],
+"vq": [
+"Q1082849"
+]
+},
+{
+"s": "Daikin Park",
+"qid": "Q1193671",
+"v": [
+"Populous"
+],
+"vq": [
+"Q1082849"
+]
+},
+{
+"s": "Petco Park",
+"qid": "Q1194586",
+"v": [
+"Populous"
+],
+"vq": [
+"Q1082849"
+]
+},
+{
+"s": "Madrid Atocha railway station",
+"qid": "Q23093",
+"v": [
+"Alberto Palacio"
+],
+"vq": [
+"Q982959"
+]
+},
+{
+"s": "Edo-Tokyo Museum",
+"qid": "Q1191042",
+"v": [
+"Kiyonori Kikutake"
+],
+"vq": [
+"Q1352623"
+]
+},
+{
+"s": "Cape Town Stadium",
+"qid": "Q173559",
+"v": [
+"Gerkan, Marg and Partners"
+],
+"vq": [
+"Q566384"
+]
+},
+{
+"s": "Moses Mabhida Stadium",
+"qid": "Q175289",
+"v": [
+"Gerkan, Marg and Partners"
+],
+"vq": [
+"Q566384"
+]
+},
+{
+"s": "Green Park tube station",
+"qid": "Q1366462",
+"v": [
+"Leslie Green",
+"Elsie Owusu"
+],
+"vq": [
+"Q376964",
+"Q22231170"
+]
+},
+{
+"s": "LoanDepot Park",
+"qid": "Q1368138",
+"v": [
+"Populous"
+],
+"vq": [
+"Q1082849"
+]
+},
+{
+"s": "Olimpiyskiy National Sports Complex",
+"qid": "Q183529",
+"v": [
+"Gerkan, Marg and Partners",
+"Mykhailo Hrechyna"
+],
+"vq": [
+"Q566384",
+"Q4148771"
+]
+},
+{
+"s": "Colossus of Rhodes",
+"qid": "Q41553",
+"v": [
+"Chares of Lindos"
+],
+"vq": [
+"Q449057"
+]
+},
+{
+"s": "PNC Park",
+"qid": "Q1151177",
+"v": [
+"Populous"
+],
+"vq": [
+"Q1082849"
+]
+},
+{
+"s": "Progressive Field",
+"qid": "Q1154053",
+"v": [
+"Populous"
+],
+"vq": [
+"Q1082849"
+]
+},
+{
+"s": "Target Field",
+"qid": "Q1156635",
+"v": [
+"Populous"
+],
+"vq": [
+"Q1082849"
+]
+},
+{
+"s": "Museum of Modern Art",
+"qid": "Q188740",
+"v": [
+"Yoshio Taniguchi",
+"Edward Durell Stone"
+],
+"vq": [
+"Q1396719",
+"Q3048508"
+]
+},
+{
+"s": "Teatro Regio",
+"qid": "Q183202",
+"v": [
+"Carlo Mollino",
+"Marcello Zavelani Rossi"
+],
+"vq": [
+"Q378757",
+"Q47484805"
+]
+},
+{
+"s": "Utrecht Centraal railway station",
+"qid": "Q575655",
+"v": [
+"Benthem Crouwel Architects",
+"Jan Benthem",
+"Mels Crouwel"
+],
+"vq": [
+"Q818259",
+"Q1918940",
+"Q1919721"
+]
+},
+{
+"s": "8 Canada Square",
+"qid": "Q572887",
+"v": [
+"Foster and Partners"
+],
+"vq": [
+"Q1208016"
+]
+},
+{
+"s": "Leaning Tower of Pisa",
+"qid": "Q39054",
+"v": [
+"Diotisalvi",
+"Bonanno Pisano"
+],
+"vq": [
+"Q763522",
+"Q892084"
+]
+},
+{
+"s": "St Mark's Basilica",
+"qid": "Q172988",
+"v": [
+"Domenico I Contarini"
+],
+"vq": [
+"Q522675"
+]
+},
+{
+"s": "National Gallery",
+"qid": "Q180788",
+"v": [
+"William Wilkins"
+],
+"vq": [
+"Q676998"
+]
+},
+{
+"s": "Menai Suspension Bridge",
+"qid": "Q581526",
+"v": [
+"Thomas Telford"
+],
+"vq": [
+"Q380875"
+]
+},
+{
+"s": "Balham tube station",
+"qid": "Q579345",
+"v": [
+"Charles Holden"
+],
+"vq": [
+"Q1064881"
+]
+},
+{
+"s": "Northwest Stadium",
+"qid": "Q583085",
+"v": [
+"Populous"
+],
+"vq": [
+"Q1082849"
+]
+},
+{
+"s": "Matthias Church",
+"qid": "Q493133",
+"v": [
+"Frigyes Schulek"
+],
+"vq": [
+"Q460169"
+]
+},
+{
+"s": "Madison Square Garden",
+"qid": "Q186125",
+"v": [
+"Ellerbe Becket",
+"Charles Luckman",
+"Charles Luckman Associates"
+],
+"vq": [
+"Q1409553",
+"Q2903394",
+"Q105550793"
+]
+},
+{
+"s": "Rockefeller Center",
+"qid": "Q11277",
+"v": [
+"Raymond Hood",
+"Wallace Harrison"
+],
+"vq": [
+"Q745903",
+"Q3565469"
+]
+},
+{
+"s": "Edgware Road tube station",
+"qid": "Q1347608",
+"v": [
+"Leslie Green"
+],
+"vq": [
+"Q376964"
+]
+},
+{
+"s": "Erasmusbrug",
+"qid": "Q1348188",
+"v": [
+"Ben van Berkel"
+],
+"vq": [
+"Q565390"
+]
+},
+{
+"s": "Moda Center",
+"qid": "Q1347442",
+"v": [
+"Ellerbe Becket"
+],
+"vq": [
+"Q1409553"
+]
+},
+{
+"s": "Oscar Fredrik Church",
+"qid": "Q606334",
+"v": [
+"Helgo Zettervall"
+],
+"vq": [
+"Q735070"
+]
+},
+{
+"s": "PPG Paints Arena",
+"qid": "Q595460",
+"v": [
+"Populous"
+],
+"vq": [
+"Q1082849"
+]
+},
+{
+"s": "Philadelphia Museum of Art",
+"qid": "Q510324",
+"v": [
+"Paul Philippe Cret",
+"Julian Abele",
+"Zantzinger, Borie & Medary",
+"Horace Trumbauer"
+],
+"vq": [
+"Q674082",
+"Q6306922",
+"Q8066296",
+"Q12071546"
+]
+},
+{
+"s": "Komsomolskaya",
+"qid": "Q1200275",
+"v": [
+"Alexey Shchusev"
+],
+"vq": [
+"Q380282"
+]
+},
+{
+"s": "MEO Arena",
+"qid": "Q1463929",
+"v": [
+"Regino Cruz"
+],
+"vq": [
+"Q10358653"
+]
+},
+{
+"s": "Nationals Park",
+"qid": "Q517545",
+"v": [
+"Populous",
+"Paul S. Devrouax"
+],
+"vq": [
+"Q1082849",
+"Q7153388"
+]
+},
+{
+"s": "Borg El Arab Stadium",
+"qid": "Q557578",
+"v": [
+"Egyptian Armed Forces"
+],
+"vq": [
+"Q1075553"
+]
+},
+{
+"s": "United States Naval Academy",
+"qid": "Q559549",
+"v": [
+"Ernest Flagg"
+],
+"vq": [
+"Q1356309"
+]
+},
+{
+"s": "Gainbridge Fieldhouse",
+"qid": "Q545007",
+"v": [
+"Ellerbe Becket"
+],
+"vq": [
+"Q1409553"
+]
+},
+{
+"s": "Doge's Palace",
+"qid": "Q189883",
+"v": [
+"Antonio Rizzo"
+],
+"vq": [
+"Q604631"
+]
+},
+{
+"s": "White House",
+"qid": "Q844124",
+"v": [
+"Dmitry Chechulin",
+"Pavel Shteller"
+],
+"vq": [
+"Q1232630",
+"Q15150186"
+]
+},
+{
+"s": "Budapest Keleti railway station",
+"qid": "Q841167",
+"v": [
+"Gyula Rochlitz"
+],
+"vq": [
+"Q1249652"
+]
+},
+{
+"s": "Klara Church",
+"qid": "Q1540683",
+"v": [
+"Helgo Zettervall",
+"Carl Fredrik Adelcrantz",
+"Jean Eric Rehn",
+"Willem Boy"
+],
+"vq": [
+"Q735070",
+"Q1037921",
+"Q1685510",
+"Q5584072"
+]
+},
+{
+"s": "Mexico City Metropolitan Cathedral",
+"qid": "Q610961",
+"v": [
+"Claudio de Arciniega"
+],
+"vq": [
+"Q5129432"
+]
+},
+{
+"s": "Mausoleum at Halicarnassus",
+"qid": "Q45368",
+"v": [
+"Pythius of Priene",
+"Satyros of Paros"
+],
+"vq": [
+"Q1243502",
+"Q1502896"
+]
+},
+{
+"s": "Rijksmuseum",
+"qid": "Q190804",
+"v": [
+"Pierre Cuypers"
+],
+"vq": [
+"Q540431"
+]
+},
+{
+"s": "Russell Square tube station",
+"qid": "Q1377634",
+"v": [
+"Leslie Green"
+],
+"vq": [
+"Q376964"
+]
+},
+{
+"s": "Euston tube station",
+"qid": "Q1378779",
+"v": [
+"Leslie Green"
+],
+"vq": [
+"Q376964"
+]
+},
+{
+"s": "Parliament Square",
+"qid": "Q1368556",
+"v": [
+"Charles Barry"
+],
+"vq": [
+"Q552584"
+]
+},
+{
+"s": "Woolworth Building",
+"qid": "Q217652",
+"v": [
+"Cass Gilbert"
+],
+"vq": [
+"Q464603"
+]
+},
+{
+"s": "All Saints Church",
+"qid": "Q827091",
+"v": [
+"Helgo Zettervall"
+],
+"vq": [
+"Q735070"
+]
+},
+{
+"s": "The Dakota",
+"qid": "Q829806",
+"v": [
+"Henry Janeway Hardenbergh"
+],
+"vq": [
+"Q1300255"
+]
+},
+{
+"s": "United States Supreme Court Building",
+"qid": "Q1579670",
+"v": [
+"Cass Gilbert",
+"Hermon Atkins MacNeil",
+"Robert Ingersoll Aitken"
+],
+"vq": [
+"Q464603",
+"Q610214",
+"Q1990223"
+]
+},
+{
+"s": "Manor House tube station",
+"qid": "Q1549573",
+"v": [
+"Charles Holden"
+],
+"vq": [
+"Q1064881"
+]
+},
+{
+"s": "Trump World Tower",
+"qid": "Q844324",
+"v": [
+"Costas Kondylis"
+],
+"vq": [
+"Q1136471"
+]
+},
+{
+"s": "Milano Centrale railway station",
+"qid": "Q801193",
+"v": [
+"Ulisse Stacchini"
+],
+"vq": [
+"Q438942"
+]
+},
+{
+"s": "Southern Cross",
+"qid": "Q801455",
+"v": [
+"Nicholas Grimshaw"
+],
+"vq": [
+"Q1348044"
+]
+},
+{
+"s": "Amerant Bank Arena",
+"qid": "Q795526",
+"v": [
+"Ellerbe Becket"
+],
+"vq": [
+"Q1409553"
+]
+},
+{
+"s": "Temple of Ephesian Artemis",
+"qid": "Q43018",
+"v": [
+"Chersiphron",
+"Paeonius of Ephesus"
+],
+"vq": [
+"Q1070392",
+"Q9058133"
+]
+},
+{
+"s": "Ashmolean Museum",
+"qid": "Q636400",
+"v": [
+"Charles Robert Cockerell",
+"Rick Mather"
+],
+"vq": [
+"Q567735",
+"Q7331571"
+]
+},
+{
+"s": "EverBank Field",
+"qid": "Q635117",
+"v": [
+"Populous"
+],
+"vq": [
+"Q1082849"
+]
+},
+{
+"s": "Ronald Reagan Presidential Library",
+"qid": "Q1432360",
+"v": [
+"Hugh Stubbins"
+],
+"vq": [
+"Q713546"
+]
+},
+{
+"s": "Desert Diamond Arena",
+"qid": "Q1421377",
+"v": [
+"Populous"
+],
+"vq": [
+"Q1082849"
+]
+},
+{
+"s": "Grand Casino Arena",
+"qid": "Q1421388",
+"v": [
+"Populous"
+],
+"vq": [
+"Q1082849"
+]
+},
+{
+"s": "Wallenstein Palace",
+"qid": "Q569877",
+"v": [
+"Andrzej Spezza",
+"Giovanni de Galliano Pieroni"
+],
+"vq": [
+"Q495071",
+"Q5564030"
+]
+},
+{
+"s": "National Theatre Oslo",
+"qid": "Q565382",
+"v": [
+"Henrik Bull"
+],
+"vq": [
+"Q719782"
+]
+},
+{
+"s": "Bayonne Bridge",
+"qid": "Q812580",
+"v": [
+"Cass Gilbert"
+],
+"vq": [
+"Q464603"
+]
+},
+{
+"s": "Battersea Bridge",
+"qid": "Q810945",
+"v": [
+"Joseph Bazalgette"
+],
+"vq": [
+"Q981915"
+]
+},
+{
+"s": "Basilica di Santa Maria Maggiore",
+"qid": "Q186282",
+"v": [
+"Ferdinando Fuga"
+],
+"vq": [
+"Q1357805"
+]
+},
+{
+"s": "Mortgage Matchup Center",
+"qid": "Q1538690",
+"v": [
+"Ellerbe Becket"
+],
+"vq": [
+"Q1409553"
+]
+},
+{
+"s": "American Museum of Natural History",
+"qid": "Q217717",
+"v": [
+"Jacob Wrey Mould",
+"James Polshek",
+"Rafael Guastavino",
+"Calvert Vaux"
+],
+"vq": [
+"Q3157603",
+"Q6141351",
+"Q363895",
+"Q2577471"
+]
+},
+{
+"s": "Mount Sinai Hospital",
+"qid": "Q1476505",
+"v": [
+"Rafael Guastavino"
+],
+"vq": [
+"Q363895"
+]
+},
+{
+"s": "Paycom Center",
+"qid": "Q665434",
+"v": [
+"Leidos"
+],
+"vq": [
+"Q502132"
+]
+},
+{
+"s": "National Gallery of Victoria",
+"qid": "Q1464509",
+"v": [
+"Mario Bellini"
+],
+"vq": [
+"Q1360756"
+]
+},
+{
+"s": "Faneuil Hall",
+"qid": "Q49137",
+"v": [
+"Charles Bulfinch",
+"John Smibert",
+"Benjamin C. Thompson"
+],
+"vq": [
+"Q1063849",
+"Q3182482",
+"Q4179508"
+]
+},
+{
+"s": "Millennium Stadium",
+"qid": "Q204496",
+"v": [
+"Populous"
+],
+"vq": [
+"Q1082849"
+]
+},
+{
+"s": "Eggenberg Castle, Graz",
+"qid": "Q203797",
+"v": [
+"Giovanni Pietro de Pomis"
+],
+"vq": [
+"Q1117829"
+]
+},
+{
+"s": "Rate Field",
+"qid": "Q633613",
+"v": [
+"Populous"
+],
+"vq": [
+"Q1082849"
+]
+},
+{
+"s": "National Art Center, Tokyo",
+"qid": "Q1362638",
+"v": [
+"Kisho Kurokawa",
+"Nihon Sekkei"
+],
+"vq": [
+"Q358502",
+"Q11509101"
+]
+},
+{
+"s": "Warren Street tube station",
+"qid": "Q1366438",
+"v": [
+"Charles Holden"
+],
+"vq": [
+"Q1064881"
+]
+},
+{
+"s": "Prudential Center",
+"qid": "Q849027",
+"v": [
+"Populous",
+"Morris Adjmi Architects"
+],
+"vq": [
+"Q1082849",
+"Q6913587"
+]
+},
+{
+"s": "Lambeau Field",
+"qid": "Q860790",
+"v": [
+"Ellerbe Becket"
+],
+"vq": [
+"Q1409553"
+]
+},
+{
+"s": "Docklands Stadium",
+"qid": "Q917998",
+"v": [
+"Populous",
+"BVN Architecture",
+"Daryl Jackson"
+],
+"vq": [
+"Q1082849",
+"Q4836826",
+"Q5226191"
+]
+},
+{
+"s": "United Center",
+"qid": "Q639975",
+"v": [
+"Populous"
+],
+"vq": [
+"Q1082849"
+]
+},
+{
+"s": "Lighthouse of Alexandria",
+"qid": "Q43244",
+"v": [
+"Sostratus of Cnidus"
+],
+"vq": [
+"Q445793"
+]
+},
+{
+"s": "Royal Swedish Academy of Sciences",
+"qid": "Q191583",
+"v": [
+"Axel Anderberg"
+],
+"vq": [
+"Q721287"
+]
+},
+{
+"s": "National Diet Building",
+"qid": "Q1338856",
+"v": [
+"Ministry of the Treasury"
+],
+"vq": [
+"Q910073"
+]
+},
+{
+"s": "New York State Capitol",
+"qid": "Q1510431",
+"v": [
+"Thomas Fuller",
+"Henry Hobson Richardson",
+"Leopold Eidlitz"
+],
+"vq": [
+"Q7789839",
+"Q723234",
+"Q892140"
+]
+},
+{
+"s": "Alperton tube station",
+"qid": "Q1488320",
+"v": [
+"Charles Holden"
+],
+"vq": [
+"Q1064881"
+]
+},
+{
+"s": "George Bush Presidential Library",
+"qid": "Q1507065",
+"v": [
+"HOK"
+],
+"vq": [
+"Q1602991"
+]
+},
+{
+"s": "Basilica of Our Lady of the Pillar",
+"qid": "Q810684",
+"v": [
+"Francisco Herrera the Younger"
+],
+"vq": [
+"Q732537"
+]
+},
+{
+"s": "Bank of America Stadium",
+"qid": "Q806673",
+"v": [
+"Populous"
+],
+"vq": [
+"Q1082849"
+]
+},
+{
+"s": "Washington National Cathedral",
+"qid": "Q668710",
+"v": [
+"George Frederick Bodley",
+"Philip H. Frohman"
+],
+"vq": [
+"Q966448",
+"Q7183662"
+]
+},
+{
+"s": "Solow Building",
+"qid": "Q632019",
+"v": [
+"Gordon Bunshaft"
+],
+"vq": [
+"Q333581"
+]
+},
+{
+"s": "Aqua",
+"qid": "Q622895",
+"v": [
+"Jeanne Gang"
+],
+"vq": [
+"Q444257"
+]
+},
+{
+"s": "St. John's Co-Cathedral",
+"qid": "Q613619",
+"v": [
+"Girolamo Cassar"
+],
+"vq": [
+"Q907536"
+]
+},
+{
+"s": "Skara Cathedral",
+"qid": "Q648054",
+"v": [
+"Helgo Zettervall"
+],
+"vq": [
+"Q735070"
+]
+},
+{
+"s": "Singer Building",
+"qid": "Q651362",
+"v": [
+"Ernest Flagg"
+],
+"vq": [
+"Q1356309"
+]
+},
+{
+"s": "Edward VII Park",
+"qid": "Q2034183",
+"v": [
+"Francisco Keil do Amaral"
+],
+"vq": [
+"Q734130"
+]
+},
+{
+"s": "Daily News Building",
+"qid": "Q2070225",
+"v": [
+"Raymond Hood",
+"John Mead Howells"
+],
+"vq": [
+"Q745903",
+"Q15463168"
+]
+},
+{
+"s": "Tribune Tower",
+"qid": "Q2143136",
+"v": [
+"Raymond Hood",
+"John Mead Howells"
+],
+"vq": [
+"Q745903",
+"Q15463168"
+]
+},
+{
+"s": "Texas State Capitol",
+"qid": "Q2078042",
+"v": [
+"Elijah E. Myers"
+],
+"vq": [
+"Q1426894"
+]
+},
+{
+"s": "Tavistock Square",
+"qid": "Q1936696",
+"v": [
+"Thomas Cubitt"
+],
+"vq": [
+"Q860469"
+]
+},
+{
+"s": "Morden tube station",
+"qid": "Q1947443",
+"v": [
+"Charles Holden"
+],
+"vq": [
+"Q1064881"
+]
+},
+{
+"s": "Saint Isaac's Cathedral",
+"qid": "Q215423",
+"v": [
+"Auguste de Montferrand"
+],
+"vq": [
+"Q767288"
+]
+},
+{
+"s": "Lyndon Baines Johnson Library and Museum",
+"qid": "Q1853779",
+"v": [
+"Gordon Bunshaft"
+],
+"vq": [
+"Q333581"
+]
+},
+{
+"s": "Oakwood tube station",
+"qid": "Q1857872",
+"v": [
+"Charles Holden"
+],
+"vq": [
+"Q1064881"
+]
+},
+{
+"s": "Arcosanti",
+"qid": "Q637869",
+"v": [
+"Paolo Soleri"
+],
+"vq": [
+"Q447351"
+]
+},
+{
+"s": "Nakagin Capsule Tower",
+"qid": "Q1633586",
+"v": [
+"Kisho Kurokawa"
+],
+"vq": [
+"Q358502"
+]
+},
+{
+"s": "Washington Navy Yard",
+"qid": "Q1637241",
+"v": [
+"Benjamin Henry Latrobe"
+],
+"vq": [
+"Q726082"
+]
+},
+{
+"s": "Kiruna Church",
+"qid": "Q1742908",
+"v": [
+"Gustaf Wickman"
+],
+"vq": [
+"Q1555444"
+]
+},
+{
+"s": "Hard Rock Stadium",
+"qid": "Q864339",
+"v": [
+"Populous",
+"HOK"
+],
+"vq": [
+"Q1082849",
+"Q1602991"
+]
+},
+{
+"s": "Lumen Field",
+"qid": "Q612736",
+"v": [
+"Ellerbe Becket",
+"LMN Architects"
+],
+"vq": [
+"Q1409553",
+"Q6459055"
+]
+},
+{
+"s": "Victoria Embankment",
+"qid": "Q1070409",
+"v": [
+"Joseph Bazalgette"
+],
+"vq": [
+"Q981915"
+]
+},
+{
+"s": "Enterprise Center",
+"qid": "Q1067700",
+"v": [
+"Ellerbe Becket"
+],
+"vq": [
+"Q1409553"
+]
+},
+{
+"s": "Chase Field",
+"qid": "Q1068011",
+"v": [
+"Ellerbe Becket"
+],
+"vq": [
+"Q1409553"
+]
+},
+{
+"s": "Hubert H. Humphrey Metrodome",
+"qid": "Q1072186",
+"v": [
+"Leo A Daly"
+],
+"vq": [
+"Q6523514"
+]
+},
+{
+"s": "Jumeirah Burj Al Arab",
+"qid": "Q62939",
+"v": [
+"Tom Wright"
+],
+"vq": [
+"Q1335131"
+]
+},
+{
+"s": "Arc de Triomphe",
+"qid": "Q64436",
+"v": [
+"Guillaume Abel Blouet",
+"Jean-Nicolas Huyot",
+"Louis-Robert Goust"
+],
+"vq": [
+"Q3119629",
+"Q3168208",
+"Q3260862"
+]
+},
+{
+"s": "Tropicana Field",
+"qid": "Q1810119",
+"v": [
+"Populous"
+],
+"vq": [
+"Q1082849"
+]
+},
+{
+"s": "Linnahall",
+"qid": "Q1810907",
+"v": [
+"Raine Karp"
+],
+"vq": [
+"Q433424"
+]
+},
+{
+"s": "The Breakers",
+"qid": "Q1786400",
+"v": [
+"Richard Morris Hunt"
+],
+"vq": [
+"Q940298"
+]
+},
+{
+"s": "Turnpike Lane tube station",
+"qid": "Q1757107",
+"v": [
+"Charles Holden"
+],
+"vq": [
+"Q1064881"
+]
+},
+{
+"s": "Etihad Stadium",
+"qid": "Q48159",
+"v": [
+"Populous",
+"KSS Design Group"
+],
+"vq": [
+"Q1082849",
+"Q16995766"
+]
+},
+{
+"s": "Sainte Chapelle",
+"qid": "Q193193",
+"v": [
+"Pierre de Montreuil"
+],
+"vq": [
+"Q1314747"
+]
+},
+{
+"s": "Parc des Princes",
+"qid": "Q193431",
+"v": [
+"Roger Taillibert",
+"Siavash Teimouri"
+],
+"vq": [
+"Q1372175",
+"Q7506882"
+]
+},
+{
+"s": "30 Rockefeller Plaza",
+"qid": "Q680614",
+"v": [
+"Raymond Hood"
+],
+"vq": [
+"Q745903"
+]
+},
+{
+"s": "Haas Type Foundry",
+"qid": "Q681836",
+"v": [
+"Karl Koller"
+],
+"vq": [
+"Q1605799"
+]
+},
+{
+"s": "Buda Castle",
+"qid": "Q46313",
+"v": [
+"Alajos Hauszmann",
+"Jean-Nicolas Jadot de Ville-Issey"
+],
+"vq": [
+"Q698819",
+"Q1685720"
+]
+},
+{
+"s": "Tokyo National Museum",
+"qid": "Q653433",
+"v": [
+"Josiah Conder",
+"Jin Watanabe"
+],
+"vq": [
+"Q1187770",
+"Q11562043"
+]
+},
+{
+"s": "Garsten Abbey",
+"qid": "Q2348599",
+"v": [
+"Carlo Antonio Carlone"
+],
+"vq": [
+"Q715086"
+]
+},
+{
+"s": "Carrickfergus Castle",
+"qid": "Q2368960",
+"v": [
+"John de Courcy"
+],
+"vq": [
+"Q967212"
+]
+},
+{
+"s": "Grande Arche",
+"qid": "Q216357",
+"v": [
+"Johan Otto von Spreckelsen",
+"Erik Reitzel"
+],
+"vq": [
+"Q452033",
+"Q3056573"
+]
+},
+{
+"s": "Koshien Stadium",
+"qid": "Q959811",
+"v": [
+"Obayashi Corporation"
+],
+"vq": [
+"Q384730"
+]
+},
+{
+"s": "Wood Green tube station",
+"qid": "Q945882",
+"v": [
+"Charles Holden"
+],
+"vq": [
+"Q1064881"
+]
+},
+{
+"s": "Great American Ball Park",
+"qid": "Q979975",
+"v": [
+"Populous"
+],
+"vq": [
+"Q1082849"
+]
+},
+{
+"s": "Spectrum Center",
+"qid": "Q983870",
+"v": [
+"Ellerbe Becket"
+],
+"vq": [
+"Q1409553"
+]
+},
+{
+"s": "Union Buildings",
+"qid": "Q2264091",
+"v": [
+"Herbert Baker"
+],
+"vq": [
+"Q382771"
+]
+},
+{
+"s": "Design Museum Holon",
+"qid": "Q2297982",
+"v": [
+"Ron Arad"
+],
+"vq": [
+"Q728087"
+]
+},
+{
+"s": "Acrisure Stadium",
+"qid": "Q1067148",
+"v": [
+"Populous"
+],
+"vq": [
+"Q1082849"
+]
+},
+{
+"s": "Plaza Hotel",
+"qid": "Q1066676",
+"v": [
+"Henry Janeway Hardenbergh"
+],
+"vq": [
+"Q1300255"
+]
+},
+{
+"s": "Palace of Westminster",
+"qid": "Q62408",
+"v": [
+"Augustus Pugin",
+"Charles Barry, Jr."
+],
+"vq": [
+"Q313288",
+"Q5075445"
+]
+},
+{
+"s": "Azerbaijan State Philharmonic Hall",
+"qid": "Q58823",
+"v": [
+"Gavriil Ter-Mikelov"
+],
+"vq": [
+"Q657794"
+]
+},
+{
+"s": "Lubyanka Building",
+"qid": "Q646334",
+"v": [
+"Alexey Shchusev",
+"Alexander Ivanov"
+],
+"vq": [
+"Q380282",
+"Q4195915"
+]
+},
+{
+"s": "Angel of Independence",
+"qid": "Q928541",
+"v": [
+"Antonio Rivas Mercado"
+],
+"vq": [
+"Q604608"
+]
+},
+{
+"s": "Palais Bourbon",
+"qid": "Q936633",
+"v": [
+"Robert de Cotte",
+"Jacques Gabriel",
+"Jean Aubert",
+"Pierre Cailleteau"
+],
+"vq": [
+"Q568839",
+"Q3158954",
+"Q3170435",
+"Q3384272"
+]
+},
+{
+"s": "Scottish National Gallery",
+"qid": "Q942713",
+"v": [
+"William Henry Playfair"
+],
+"vq": [
+"Q706350"
+]
+},
+{
+"s": "Home Insurance Building",
+"qid": "Q944544",
+"v": [
+"William Le Baron Jenney"
+],
+"vq": [
+"Q715701"
+]
+},
+{
+"s": "Jawaharlal Nehru Stadium",
+"qid": "Q864849",
+"v": [
+"Gerkan, Marg and Partners"
+],
+"vq": [
+"Q566384"
+]
+},
+{
+"s": "Comerica Park",
+"qid": "Q868482",
+"v": [
+"Populous"
+],
+"vq": [
+"Q1082849"
+]
+},
+{
+"s": "Garfield Park",
+"qid": "Q3098339",
+"v": [
+"William Le Baron Jenney"
+],
+"vq": [
+"Q715701"
+]
+},
+{
+"s": "Holloway Road tube station",
+"qid": "Q1624885",
+"v": [
+"Leslie Green"
+],
+"vq": [
+"Q376964"
+]
+},
+{
+"s": "Cathedral Basilica of the Virgin of Incarnation",
+"qid": "Q1582758",
+"v": [
+"Diego Siloe"
+],
+"vq": [
+"Q940671"
+]
+},
+{
+"s": "Hipodromo do Cristal",
+"qid": "Q1620098",
+"v": [
+"Roman Fresnedo Siri"
+],
+"vq": [
+"Q1299091"
+]
+},
+{
+"s": "Gazprom Arena",
+"qid": "Q722970",
+"v": [
+"Kisho Kurokawa"
+],
+"vq": [
+"Q358502"
+]
+},
+{
+"s": "Rosenbad",
+"qid": "Q744615",
+"v": [
+"Ferdinand Boberg"
+],
+"vq": [
+"Q959104"
+]
+},
+{
+"s": "Karlstad Cathedral",
+"qid": "Q737220",
+"v": [
+"Christian Haller"
+],
+"vq": [
+"Q1080126"
+]
+},
+{
+"s": "Giuseppe Meazza Stadium",
+"qid": "Q133566",
+"v": [
+"Ulisse Stacchini"
+],
+"vq": [
+"Q438942"
+]
+},
+{
+"s": "Unisphere",
+"qid": "Q717956",
+"v": [
+"Gilmore David Clarke"
+],
+"vq": [
+"Q456131"
+]
+},
+{
+"s": "St Pancras railway station",
+"qid": "Q720102",
+"v": [
+"George Gilbert Scott",
+"William Henry Barlow"
+],
+"vq": [
+"Q681007",
+"Q3568691"
+]
+},
+{
+"s": "Reliant Stadium",
+"qid": "Q1058864",
+"v": [
+"Populous"
+],
+"vq": [
+"Q1082849"
+]
+},
+{
+"s": "New York City Hall",
+"qid": "Q1065206",
+"v": [
+"John McComb Jr."
+],
+"vq": [
+"Q1247826"
+]
+},
+{
+"s": "Museum of the Great War",
+"qid": "Q1620783",
+"v": [
+"Henri Ciriani"
+],
+"vq": [
+"Q1605781"
+]
+},
+{
+"s": "Boston Garden",
+"qid": "Q894567",
+"v": [
+"Tex Rickard"
+],
+"vq": [
+"Q713459"
+]
+},
+{
+"s": "Saint John's Church",
+"qid": "Q889502",
+"v": [
+"Axel Anderberg"
+],
+"vq": [
+"Q721287"
+]
+},
+{
+"s": "Bounds Green tube station",
+"qid": "Q895162",
+"v": [
+"Charles Holden"
+],
+"vq": [
+"Q1064881"
+]
+},
+{
+"s": "Cliveden",
+"qid": "Q2464716",
+"v": [
+"Charles Barry"
+],
+"vq": [
+"Q552584"
+]
+},
+{
+"s": "Chester Cathedral",
+"qid": "Q2559480",
+"v": [
+"George Gilbert Scott",
+"Richard Lenginour"
+],
+"vq": [
+"Q681007",
+"Q105762226"
+]
+},
+{
+"s": "Palazzo Chiablese",
+"qid": "Q3889843",
+"v": [
+"Benedetto Alfieri"
+],
+"vq": [
+"Q381625"
+]
+},
+{
+"s": "1101 Brickell",
+"qid": "Q4547246",
+"v": [
+"American Institute of Architects"
+],
+"vq": [
+"Q465197"
+]
+},
+{
+"s": "Ajmer Sharif Dargah",
+"qid": "Q5222593",
+"v": [
+"Sunni Islam"
+],
+"vq": [
+"Q483654"
+]
+},
+{
+"s": "Stockholm Palace",
+"qid": "Q750444",
+"v": [
+"Nicodemus Tessin the Younger"
+],
+"vq": [
+"Q455143"
+]
+},
+{
+"s": "Vasco da Gama Bridge",
+"qid": "Q233737",
+"v": [
+"Michel Virlogeux",
+"Charles Lavigne",
+"Armando Rito"
+],
+"vq": [
+"Q704153",
+"Q759190",
+"Q56612106"
+]
+},
+{
+"s": "Fukui Prefectural Dinosaur Museum",
+"qid": "Q3247157",
+"v": [
+"Kisho Kurokawa"
+],
+"vq": [
+"Q358502"
+]
+},
+{
+"s": "21st Century Museum of Contemporary Art",
+"qid": "Q3242206",
+"v": [
+"SANAA"
+],
+"vq": [
+"Q737536"
+]
+},
+{
+"s": "Taipei 101",
+"qid": "Q83101",
+"v": [
+"C. Y. Lee"
+],
+"vq": [
+"Q696759"
+]
+},
+{
+"s": "Rashtrapati Bhavan",
+"qid": "Q677555",
+"v": [
+"Edwin Lutyens"
+],
+"vq": [
+"Q378157"
+]
+},
+{
+"s": "Central Park Tower",
+"qid": "Q2631701",
+"v": [
+"Adrian Smith",
+"Adamson Associates"
+],
+"vq": [
+"Q374276",
+"Q29561372"
+]
+},
+{
+"s": "Lindisfarne Castle",
+"qid": "Q2627072",
+"v": [
+"Edwin Lutyens"
+],
+"vq": [
+"Q378157"
+]
+},
+{
+"s": "India Gate",
+"qid": "Q245347",
+"v": [
+"Edwin Lutyens"
+],
+"vq": [
+"Q378157"
+]
+},
+{
+"s": "Busch Stadium",
+"qid": "Q253546",
+"v": [
+"Populous"
+],
+"vq": [
+"Q1082849"
+]
+},
+{
+"s": "Wembley Stadium",
+"qid": "Q128468",
+"v": [
+"Populous",
+"Foster and Partners"
+],
+"vq": [
+"Q1082849",
+"Q1208016"
+]
+},
+{
+"s": "Caledonian Road tube station",
+"qid": "Q1026585",
+"v": [
+"Leslie Green"
+],
+"vq": [
+"Q376964"
+]
+},
+{
+"s": "First Canadian Place",
+"qid": "Q1052475",
+"v": [
+"Edward Durell Stone"
+],
+"vq": [
+"Q3048508"
+]
+},
+{
+"s": "Exeter College",
+"qid": "Q81173",
+"v": [
+"George Gilbert Scott"
+],
+"vq": [
+"Q681007"
+]
+},
+{
+"s": "Rogers Centre",
+"qid": "Q76318",
+"v": [
+"Rod Robbie"
+],
+"vq": [
+"Q609983"
+]
+},
+{
+"s": "Stadio Olimpico",
+"qid": "Q159884",
+"v": [
+"Enrico Del Debbio",
+"Luigi Moretti",
+"Cesare Valle",
+"Annibale Vitellozzi"
+],
+"vq": [
+"Q1343752",
+"Q1876230",
+"Q3665556",
+"Q16527082"
+]
+},
+{
+"s": "State Farm Arena",
+"qid": "Q1123297",
+"v": [
+"Populous"
+],
+"vq": [
+"Q1082849"
+]
+},
+{
+"s": "Coors Field",
+"qid": "Q1129916",
+"v": [
+"Populous"
+],
+"vq": [
+"Q1082849"
+]
+},
+{
+"s": "KeyBank Center",
+"qid": "Q1110789",
+"v": [
+"Ellerbe Becket"
+],
+"vq": [
+"Q1409553"
+]
+},
+{
+"s": "Empire Leicester Square",
+"qid": "Q3724821",
+"v": [
+"Frank Matcham",
+"Thomas Verity"
+],
+"vq": [
+"Q1443739",
+"Q7794677"
+]
+},
+{
+"s": "Arsenal tube station",
+"qid": "Q262548",
+"v": [
+"Leslie Green"
+],
+"vq": [
+"Q376964"
+]
+},
+{
+"s": "kremlin",
+"qid": "Q263274",
+"v": [
+"Aristotile Fioravanti",
+"Marco Ruffo",
+"Pietro Antonio Solari",
+"Aloisio da Milano"
+],
+"vq": [
+"Q548256",
+"Q939241",
+"Q1394287",
+"Q2498026"
+]
+},
+{
+"s": "Welsh National War Memorial",
+"qid": "Q7981954",
+"v": [
+"Ninian Comper"
+],
+"vq": [
+"Q767545"
+]
+},
+{
+"s": "Palau de les Belles Arts",
+"qid": "Q11697379",
+"v": [
+"August Font i Carreras"
+],
+"vq": [
+"Q892611"
+]
+},
+{
+"s": "Wellington Monument",
+"qid": "Q3308144",
+"v": [
+"Robert Smirke"
+],
+"vq": [
+"Q983719"
+]
+},
+{
+"s": "Villa Paul Poiret",
+"qid": "Q3558702",
+"v": [
+"Robert Mallet-Stevens"
+],
+"vq": [
+"Q1000203"
+]
+},
+{
+"s": "T-Mobile Arena",
+"qid": "Q3338973",
+"v": [
+"Populous"
+],
+"vq": [
+"Q1082849"
+]
+},
+{
+"s": "Centre Pompidou-Metz",
+"qid": "Q1054169",
+"v": [
+"Shigeru Ban",
+"Jean de Gastines",
+"Philip Gumuchdjian"
+],
+"vq": [
+"Q526725",
+"Q19945063",
+"Q42309284"
+]
+},
+{
+"s": "40 Wall Street",
+"qid": "Q218305",
+"v": [
+"Shreve, Lamb & Harmon",
+"H. Craig Severance",
+"Yasuo Matsui"
+],
+"vq": [
+"Q617190",
+"Q3124694",
+"Q7828206"
+]
+},
+{
+"s": "Saint Matthews Church",
+"qid": "Q10659411",
+"v": [
+"Erik Lallerstedt"
+],
+"vq": [
+"Q355908"
+]
+},
+{
+"s": "Saint Peters Church, Stockholm",
+"qid": "Q10661476",
+"v": [
+"Erik Lallerstedt"
+],
+"vq": [
+"Q355908"
+]
+},
+{
+"s": "Royal Chapel",
+"qid": "Q10671642",
+"v": [
+"Nicodemus Tessin the Younger"
+],
+"vq": [
+"Q455143"
+]
+},
+{
+"s": "Hjorthagen Church",
+"qid": "Q10524763",
+"v": [
+"Carl Bergsten"
+],
+"vq": [
+"Q737050"
+]
+},
+{
+"s": "Gare du Nord",
+"qid": "Q745942",
+"v": [
+"Jacques Ignace Hittorff"
+],
+"vq": [
+"Q643621"
+]
+},
+{
+"s": "Oracle Park",
+"qid": "Q298585",
+"v": [
+"Populous"
+],
+"vq": [
+"Q1082849"
+]
+},
+{
+"s": "Frost Bank Center",
+"qid": "Q298573",
+"v": [
+"Ellerbe Becket",
+"Lake Flato Architects"
+],
+"vq": [
+"Q1409553",
+"Q116158282"
+]
+},
+{
+"s": "Ospedale degli Incurabili",
+"qid": "Q3735802",
+"v": [
+"Antonio da Ponte"
+],
+"vq": [
+"Q605926"
+]
+},
+{
+"s": "The O2 Arena",
+"qid": "Q5364202",
+"v": [
+"Populous"
+],
+"vq": [
+"Q1082849"
+]
+},
+{
+"s": "Kremlin",
+"qid": "Q133274",
+"v": [
+"Aristotile Fioravanti",
+"Pietro Antonio Solari",
+"Palace of Facets",
+"Aloisio da Milano"
+],
+"vq": [
+"Q548256",
+"Q1394287",
+"Q2307647",
+"Q2498026"
+]
+},
+{
+"s": "Accor Stadium",
+"qid": "Q295886",
+"v": [
+"Populous",
+"BVN Architecture"
+],
+"vq": [
+"Q1082849",
+"Q4836826"
+]
+},
+{
+"s": "Lambeth Bridge",
+"qid": "Q1130666",
+"v": [
+"Reginald Blomfield"
+],
+"vq": [
+"Q538999"
+]
+},
+{
+"s": "National September 11 Memorial & Museum",
+"qid": "Q1136137",
+"v": [
+"Michael Arad",
+"Davis Brody Bond",
+"Handel Architects"
+],
+"vq": [
+"Q2915755",
+"Q5241844",
+"Q5647361"
+]
+},
+{
+"s": "Teatro La Fenice",
+"qid": "Q223942",
+"v": [
+"Gian Antonio Selva",
+"Giovanni Battista Meduna",
+"Tommaso Meduna"
+],
+"vq": [
+"Q363741",
+"Q3766707",
+"Q56007238"
+]
+},
+{
+"s": "Capital One Arena",
+"qid": "Q223240",
+"v": [
+"Ellerbe Becket"
+],
+"vq": [
+"Q1409553"
+]
+},
+{
+"s": "Oriole Park at Camden Yards",
+"qid": "Q1141174",
+"v": [
+"Populous"
+],
+"vq": [
+"Q1082849"
+]
+},
+{
+"s": "M&T Bank Stadium",
+"qid": "Q1141336",
+"v": [
+"Populous"
+],
+"vq": [
+"Q1082849"
+]
+},
+{
+"s": "Raymond James Stadium",
+"qid": "Q1141343",
+"v": [
+"Populous"
+],
+"vq": [
+"Q1082849"
+]
+},
+{
+"s": "Sapporo Clock Tower",
+"qid": "Q1140619",
+"v": [
+"Hokkaido Development Commission"
+],
+"vq": [
+"Q524428"
+]
+},
+{
+"s": "Azadi Tower",
+"qid": "Q1140026",
+"v": [
+"Hossein Amanat"
+],
+"vq": [
+"Q981828"
+]
+},
+{
+"s": "Crazy Horse Memorial",
+"qid": "Q1139250",
+"v": [
+"Korczak Ziolkowski"
+],
+"vq": [
+"Q1132927"
+]
+},
+{
+"s": "Teatro Massimo Vittorio Emanuele",
+"qid": "Q261439",
+"v": [
+"Ernesto Basile",
+"Giovan Battista Filippo Basile"
+],
+"vq": [
+"Q1356710",
+"Q1525865"
+]
+},
+{
+"s": "Alexandra Palace",
+"qid": "Q254650",
+"v": [
+"Owen Jones"
+],
+"vq": [
+"Q1380862"
+]
+},
+{
+"s": "Cockfosters tube station",
+"qid": "Q1105305",
+"v": [
+"Charles Holden"
+],
+"vq": [
+"Q1064881"
+]
+},
+{
+"s": "Citi Field",
+"qid": "Q1072882",
+"v": [
+"Populous"
+],
+"vq": [
+"Q1082849"
+]
+},
+{
+"s": "Huntington Bank Field",
+"qid": "Q1100756",
+"v": [
+"Populous"
+],
+"vq": [
+"Q1082849"
+]
+},
+{
+"s": "Metropolitan Museum of Art",
+"qid": "Q160236",
+"v": [
+"Richard Morris Hunt",
+"McKim, Mead & White",
+"Calvert Vaux",
+"Jacob Wrey Mould"
+],
+"vq": [
+"Q940298",
+"Q1915267",
+"Q2577471",
+"Q3157603"
+]
+},
+{
+"s": "Rossi Pavilion",
+"qid": "Q66088256",
+"v": [
+"Carlo Rossi"
+],
+"vq": [
+"Q619584"
+]
+},
+{
+"s": "Teatro Tivoli",
+"qid": "Q66814334",
+"v": [
+"Raul Lino"
+],
+"vq": [
+"Q823123"
+]
+},
+{
+"s": "Southgate tube station",
+"qid": "Q286666",
+"v": [
+"Charles Holden"
+],
+"vq": [
+"Q1064881"
+]
+},
+{
+"s": "Nagoya TV Tower",
+"qid": "Q283373",
+"v": [
+"Nikken Sekkei"
+],
+"vq": [
+"Q2804130"
+]
+},
+{
+"s": "Bijlmermeer",
+"qid": "Q128498",
+"v": [
+"Siegfried Nassuth"
+],
+"vq": [
+"Q764702"
+]
+},
+{
+"s": "Palace of Culture and Science",
+"qid": "Q167566",
+"v": [
+"Lev Rudnev"
+],
+"vq": [
+"Q723343"
+]
+},
+{
+"s": "Abraham Lincoln Presidential Library and Museum",
+"qid": "Q330237",
+"v": [
+"HOK"
+],
+"vq": [
+"Q1602991"
+]
+},
+{
+"s": "Paris-Gare-de-Lyon",
+"qid": "Q747541",
+"v": [
+"Marius Toudoire"
+],
+"vq": [
+"Q1250347"
+]
+},
+{
+"s": "Halifax Town Hall",
+"qid": "Q5642260",
+"v": [
+"Charles Barry"
+],
+"vq": [
+"Q552584"
+]
+},
+{
+"s": "Reynolds Building",
+"qid": "Q7319632",
+"v": [
+"Shreve, Lamb & Harmon"
+],
+"vq": [
+"Q617190"
+]
+},
+{
+"s": "Strawberry Arena",
+"qid": "Q1138684",
+"v": [
+"Populous",
+"Berg Arkitektkontor"
+],
+"vq": [
+"Q1082849",
+"Q10428319"
+]
+},
+{
+"s": "FNB Stadium",
+"qid": "Q163521",
+"v": [
+"Populous"
+],
+"vq": [
+"Q1082849"
+]
+},
+{
+"s": "Humboldt Park",
+"qid": "Q5940360",
+"v": [
+"Jens Jensen",
+"William Le Baron Jenney"
+],
+"vq": [
+"Q4993238",
+"Q715701"
+]
+},
+{
+"s": "Westfalenstadion",
+"qid": "Q150928",
+"v": [
+"Architekt Ralf Schulte-Ladbeck"
+],
+"vq": [
+"Q635043"
+]
+},
+{
+"s": "Kyushu National Museum",
+"qid": "Q148543",
+"v": [
+"Kiyonori Kikutake",
+"Kume Sekkei"
+],
+"vq": [
+"Q1352623",
+"Q11369636"
+]
+},
+{
+"s": "National Arena",
+"qid": "Q338602",
+"v": [
+"Gerkan, Marg and Partners"
+],
+"vq": [
+"Q566384"
+]
+},
+{
+"s": "Public Square",
+"qid": "Q7257629",
+"v": [
+"Augustus Saint-Gaudens"
+],
+"vq": [
+"Q770625"
+]
+},
+{
+"s": "Palace of the Parliament",
+"qid": "Q164150",
+"v": [
+"Anca Petrescu"
+],
+"vq": [
+"Q434606"
+]
+},
+{
+"s": "Emirates Stadium",
+"qid": "Q163995",
+"v": [
+"Populous"
+],
+"vq": [
+"Q1082849"
+]
+},
+{
+"s": "St. Regis Chicago",
+"qid": "Q19817578",
+"v": [
+"Studio Gang",
+"Jeanne Gang"
+],
+"vq": [
+"Q7628180",
+"Q444257"
+]
+},
+{
+"s": "La Seine Musicale",
+"qid": "Q19944990",
+"v": [
+"Shigeru Ban"
+],
+"vq": [
+"Q526725"
+]
+},
+{
+"s": "First Horizon Park",
+"qid": "Q15262085",
+"v": [
+"Populous"
+],
+"vq": [
+"Q1082849"
+]
+},
+{
+"s": "Truist Park",
+"qid": "Q17003430",
+"v": [
+"Populous"
+],
+"vq": [
+"Q1082849"
+]
+},
+{
+"s": "Palace of Caserta",
+"qid": "Q327983",
+"v": [
+"Luigi Vanvitelli"
+],
+"vq": [
+"Q359424"
+]
+},
+{
+"s": "Nunos porsche Museum",
+"qid": "Q328623",
+"v": [
+"Delugan Meissl"
+],
+"vq": [
+"Q1185009"
+]
+},
+{
+"s": "Grace Gates",
+"qid": "Q15500157",
+"v": [
+"Herbert Baker"
+],
+"vq": [
+"Q382771"
+]
+},
+{
+"s": "Houses of Parliament",
+"qid": "Q18125735",
+"v": [
+"Herbert Baker"
+],
+"vq": [
+"Q382771"
+]
+},
+{
+"s": "Nissan Stadium",
+"qid": "Q1142992",
+"v": [
+"Populous"
+],
+"vq": [
+"Q1082849"
+]
+},
+{
+"s": "Stadium MK",
+"qid": "Q1144973",
+"v": [
+"Populous"
+],
+"vq": [
+"Q1082849"
+]
+},
+{
+"s": "UK Holocaust Memorial",
+"qid": "Q42311158",
+"v": [
+"Ron Arad",
+"David Adjaye"
+],
+"vq": [
+"Q728087",
+"Q1173530"
+]
+},
+{
+"s": "Luxembourg Palace",
+"qid": "Q329852",
+"v": [
+"Salomon de Brosse",
+"Germain Boffrand"
+],
+"vq": [
+"Q725816",
+"Q1311013"
+]
+},
+{
+"s": "St. Stephan's Cathedral, Passau",
+"qid": "Q267182",
+"v": [
+"Carlo Lurago"
+],
+"vq": [
+"Q1042267"
+]
+},
+{
+"s": "7 World Trade Center",
+"qid": "Q270066",
+"v": [
+"David Childs"
+],
+"vq": [
+"Q1173984"
+]
+},
+{
+"s": "Pontcysyllte Aqueduct",
+"qid": "Q158822",
+"v": [
+"Thomas Telford",
+"William Jessop"
+],
+"vq": [
+"Q380875",
+"Q2094334"
+]
+},
+{
+"s": "RheinEnergie Stadion",
+"qid": "Q151893",
+"v": [
+"Gerkan, Marg and Partners"
+],
+"vq": [
+"Q566384"
+]
+},
+{
+"s": "Hovet",
+"qid": "Q304362",
+"v": [
+"Paul Hedqvist"
+],
+"vq": [
+"Q621197"
+]
+},
+{
+"s": "Jefferson Memorial",
+"qid": "Q326183",
+"v": [
+"John Russell Pope"
+],
+"vq": [
+"Q973881"
+]
+},
+{
+"s": "Bridgestone Arena",
+"qid": "Q302869",
+"v": [
+"Populous"
+],
+"vq": [
+"Q1082849"
+]
+},
+{
+"s": "Fiserv Forum",
+"qid": "Q20372160",
+"v": [
+"Populous"
+],
+"vq": [
+"Q1082849"
+]
+},
+{
+"s": "Tottenham Hotspur Stadium",
+"qid": "Q55074091",
+"v": [
+"Populous"
+],
+"vq": [
+"Q1082849"
+]
+},
+{
+"s": "Camp Nou",
+"qid": "Q159848",
+"v": [
+"Josep Soteras i Mauri"
+],
+"vq": [
+"Q19340688"
+]
+},
+{
+"s": "CN Tower",
+"qid": "Q134883",
+"v": [
+"John Andrews"
+],
+"vq": [
+"Q436649"
+]
+},
+{
+"s": "Coventry Cathedral",
+"qid": "Q1138070",
+"v": [
+"Basil Spence"
+],
+"vq": [
+"Q1172126"
+]
+},
+{
+"s": "Kyoto National Museum",
+"qid": "Q147286",
+"v": [
+"Yoshio Taniguchi"
+],
+"vq": [
+"Q1396719"
+]
+},
+{
+"s": "Alexandria",
+"qid": "Q87",
+"v": [
+"Decriannus"
+],
+"vq": [
+"Q5249685"
+]
+},
+{
+"s": "Hamburg Hauptbahnhof",
+"qid": "Q6456",
+"v": [
+"Heinrich Reinhardt"
+],
+"vq": [
+"Q1598557"
+]
+},
+{
+"s": "Space Needle",
+"qid": "Q5317",
+"v": [
+"John Graham & Company"
+],
+"vq": [
+"Q6235938"
+]
+},
+{
+"s": "Chicago City Hall",
+"qid": "Q295396",
+"v": [
+"Holabird & Root"
+],
+"vq": [
+"Q2309614"
+]
+},
+{
+"s": "Dinamo Arena",
+"qid": "Q290801",
+"v": [
+"Archil Kurdiani",
+"Gia Kurdiani"
+],
+"vq": [
+"Q4248153",
+"Q16366862"
+]
+},
+{
+"s": "Derby Museum and Art Gallery",
+"qid": "Q8012",
+"v": [
+"Richard Knill Freeman"
+],
+"vq": [
+"Q1775325"
+]
+},
+{
+"s": "Fatih Sultan Mehmet Bridge",
+"qid": "Q369967",
+"v": [
+"Hyder Consulting"
+],
+"vq": [
+"Q3143670"
+]
+},
+{
+"s": "Los Angeles City Hall",
+"qid": "Q368489",
+"v": [
+"John C. Austin"
+],
+"vq": [
+"Q6224265"
+]
+},
+{
+"s": "Quba Mosque",
+"qid": "Q276569",
+"v": [
+"Abdel-Wahed El-Wakil"
+],
+"vq": [
+"Q4664731"
+]
+},
+{
+"s": "Caernarfon Castle",
+"qid": "Q275128",
+"v": [
+"Walter de Hereford",
+"James of Saint George"
+],
+"vq": [
+"Q7966512",
+"Q1681343"
+]
+},
+{
+"s": "Queen's Hamlet, Versailles",
+"qid": "Q8051",
+"v": [
+"Richard Mique"
+],
+"vq": [
+"Q1860756"
+]
+},
+{
+"s": "Taj Mahal",
+"qid": "Q9141",
+"v": [
+"Ahmad Lahori"
+],
+"vq": [
+"Q2551253"
+]
+},
+{
+"s": "Brera Academy",
+"qid": "Q338472",
+"v": [
+"Piero Portaluppi",
+"Gualtiero Galmanini"
+],
+"vq": [
+"Q3903340",
+"Q31033707"
+]
+},
+{
+"s": "Bank of America Tower",
+"qid": "Q328505",
+"v": [
+"Cookfox"
+],
+"vq": [
+"Q5167051"
+]
+},
+{
+"s": "The Pentagon",
+"qid": "Q11208",
+"v": [
+"George Bergstrom"
+],
+"vq": [
+"Q5148177"
+]
+},
+{
+"s": "Bargello National Museum",
+"qid": "Q388448",
+"v": [
+"Lapo Tedesco"
+],
+"vq": [
+"Q3827020"
+]
+},
+{
+"s": "Salisbury Cathedral",
+"qid": "Q390150",
+"v": [
+"Richard Poore",
+"Elias of Dereham"
+],
+"vq": [
+"Q3934862",
+"Q5360653"
+]
+},
+{
+"s": "Chillon Castle",
+"qid": "Q372647",
+"v": [
+"James of Saint George"
+],
+"vq": [
+"Q1681343"
+]
+},
+{
+"s": "Bill Gates's house",
+"qid": "Q371973",
+"v": [
+"Bohlin Cywinski Jackson"
+],
+"vq": [
+"Q4938163"
+]
+},
+{
+"s": "Almas Tower",
+"qid": "Q838780",
+"v": [
+"Atkins"
+],
+"vq": [
+"Q1510450"
+]
+},
+{
+"s": "AT&T Stadium",
+"qid": "Q838284",
+"v": [
+"HKS"
+],
+"vq": [
+"Q3123324"
+]
+},
+{
+"s": "Grand Central Terminal",
+"qid": "Q11290",
+"v": [
+"Warren and Wetmore",
+"Reed and Stem"
+],
+"vq": [
+"Q3567818",
+"Q7306714"
+]
+},
+{
+"s": "Nelson's Column",
+"qid": "Q842089",
+"v": [
+"William Railton"
+],
+"vq": [
+"Q3404952"
+]
+},
+{
+"s": "The Istana",
+"qid": "Q843531",
+"v": [
+"John Frederick Adolphus McNair"
+],
+"vq": [
+"Q6234094"
+]
+},
+{
+"s": "Brussels Airport",
+"qid": "Q28934",
+"v": [
+"Maxime Brunfaut"
+],
+"vq": [
+"Q2390196"
+]
+},
+{
+"s": "Stadio Renzo Barbera",
+"qid": "Q28500",
+"v": [
+"Giovan Battista Santangelo"
+],
+"vq": [
+"Q3766102"
+]
+},
+{
+"s": "Castel Sant'Angelo",
+"qid": "Q486382",
+"v": [
+"Decriannus"
+],
+"vq": [
+"Q5249685"
+]
+},
+{
+"s": "Gateway of India",
+"qid": "Q864862",
+"v": [
+"George Wittet"
+],
+"vq": [
+"Q1508644"
+]
+},
+{
+"s": "Chicago Water Tower",
+"qid": "Q862890",
+"v": [
+"William W. Boyington"
+],
+"vq": [
+"Q1834358"
+]
+},
+{
+"s": "Royal Palace, Oslo",
+"qid": "Q863932",
+"v": [
+"Hans Linstow"
+],
+"vq": [
+"Q3294787"
+]
+},
+{
+"s": "Kaseya Center",
+"qid": "Q420129",
+"v": [
+"Arquitectonica"
+],
+"vq": [
+"Q2863562"
+]
+},
+{
+"s": "Westminster Bridge",
+"qid": "Q456960",
+"v": [
+"Thomas Page"
+],
+"vq": [
+"Q3525458"
+]
+},
+{
+"s": "Shanghai Tower",
+"qid": "Q18547",
+"v": [
+"Gensler"
+],
+"vq": [
+"Q3100834"
+]
+},
+{
+"s": "Voortrekker Monument",
+"qid": "Q963472",
+"v": [
+"Gerard Moerdijk"
+],
+"vq": [
+"Q2837735"
+]
+},
+{
+"s": "333 South Wabash",
+"qid": "Q961346",
+"v": [
+"Graham, Anderson, Probst & White"
+],
+"vq": [
+"Q3113229"
+]
+},
+{
+"s": "Sandringham House",
+"qid": "Q935116",
+"v": [
+"A. J. Humbert"
+],
+"vq": [
+"Q4647924"
+]
+},
+{
+"s": "Euromast",
+"qid": "Q969215",
+"v": [
+"Hugh Maaskant"
+],
+"vq": [
+"Q5931585"
+]
+},
+{
+"s": "Gewandhaus",
+"qid": "Q519613",
+"v": [
+"Rudolf Skoda"
+],
+"vq": [
+"Q2173830"
+]
+},
+{
+"s": "Franklin Delano Roosevelt Memorial",
+"qid": "Q592198",
+"v": [
+"Lawrence Halprin"
+],
+"vq": [
+"Q2756604"
+]
+},
+{
+"s": "Subiaco Oval",
+"qid": "Q585927",
+"v": [
+"Daryl Jackson"
+],
+"vq": [
+"Q5226191"
+]
+},
+{
+"s": "Arrowhead Stadium",
+"qid": "Q544553",
+"v": [
+"Kivett and Myers"
+],
+"vq": [
+"Q6418782"
+]
+},
+{
+"s": "Royal Palace of Turin",
+"qid": "Q19824",
+"v": [
+"Ascanio Vitozzi",
+"Carlo di Castellamonte"
+],
+"vq": [
+"Q2866353",
+"Q3659988"
+]
+},
+{
+"s": "Kingdome",
+"qid": "Q990430",
+"v": [
+"NBBJ"
+],
+"vq": [
+"Q3334253"
+]
+},
+{
+"s": "Canadian War Museum",
+"qid": "Q1032442",
+"v": [
+"Raymond Moriyama",
+"Alex Rankin"
+],
+"vq": [
+"Q3421061",
+"Q116142918"
+]
+},
+{
+"s": "United States Penitentiary, Leavenworth",
+"qid": "Q1006053",
+"v": [
+"Eames and Young"
+],
+"vq": [
+"Q5325506"
+]
+},
+{
+"s": "Grant's Tomb",
+"qid": "Q1025105",
+"v": [
+"John H. Duncan"
+],
+"vq": [
+"Q6236794"
+]
+},
+{
+"s": "Windsor Castle",
+"qid": "Q42646",
+"v": [
+"Hugh May"
+],
+"vq": [
+"Q1634427"
+]
+},
+{
+"s": "International Convention Center",
+"qid": "Q33224",
+"v": [
+"Zeev Rechter"
+],
+"vq": [
+"Q3594364"
+]
+},
+{
+"s": "Stade de France",
+"qid": "Q13205",
+"v": [
+"Aymeric Zublena",
+"Michel Regembal",
+"Michel Macary"
+],
+"vq": [
+"Q2874971",
+"Q33106561",
+"Q33122413"
+]
+},
+{
+"s": "Leopold Museum",
+"qid": "Q59435",
+"v": [
+"Laurids Ortner",
+"Manfred Ortner"
+],
+"vq": [
+"Q1808327",
+"Q1889759"
+]
+},
+{
+"s": "Juventus Stadium",
+"qid": "Q62149",
+"v": [
+"Massimo Majowiecki"
+],
+"vq": [
+"Q3851331"
+]
+},
+{
+"s": "Waterloo Bridge",
+"qid": "Q501003",
+"v": [
+"Giles Gilbert Scott"
+],
+"vq": [
+"Q1524274"
+]
+},
+{
+"s": "Beauvais Cathedral",
+"qid": "Q513300",
+"v": [
+"Martin Chambiges"
+],
+"vq": [
+"Q3295374"
+]
+},
+{
+"s": "Alameda station",
+"qid": "Q611831",
+"v": [
+"Manuel Tainha"
+],
+"vq": [
+"Q1891730"
+]
+},
+{
+"s": "King Baudouin Stadium",
+"qid": "Q622671",
+"v": [
+"Joseph Van Neck"
+],
+"vq": [
+"Q3185713"
+]
+},
+{
+"s": "Home Park",
+"qid": "Q619350",
+"v": [
+"Barr Construction Ltd"
+],
+"vq": [
+"Q4863105"
+]
+},
+{
+"s": "Mosque-Cathedral of Cordoba",
+"qid": "Q33200",
+"v": [
+"Ahmad Ben Baso",
+"Juan de Ochoa"
+],
+"vq": [
+"Q8192112",
+"Q91338534"
+]
+},
+{
+"s": "Canterbury Cathedral",
+"qid": "Q29265",
+"v": [
+"William of Sens",
+"William the Englishman"
+],
+"vq": [
+"Q2544172",
+"Q8020916"
+]
+},
+{
+"s": "Israel Museum",
+"qid": "Q46815",
+"v": [
+"Alfred Mansfeld"
+],
+"vq": [
+"Q4280635"
+]
+},
+{
+"s": "Vizcaya Museum and Gardens",
+"qid": "Q2095464",
+"v": [
+"F. Burrall Hoffman"
+],
+"vq": [
+"Q5423833"
+]
+},
+{
+"s": "Sofia Church",
+"qid": "Q1967885",
+"v": [
+"Gustaf Hermansson"
+],
+"vq": [
+"Q5802479"
+]
+},
+{
+"s": "Pittsfield Building",
+"qid": "Q2056267",
+"v": [
+"Graham, Anderson, Probst & White"
+],
+"vq": [
+"Q3113229"
+]
+},
+{
+"s": "USS Arizona Memorial",
+"qid": "Q2004262",
+"v": [
+"Alfred Preis"
+],
+"vq": [
+"Q4723315"
+]
+},
+{
+"s": "Leeds Town Hall",
+"qid": "Q2017744",
+"v": [
+"Cuthbert Brodrick"
+],
+"vq": [
+"Q5196764"
+]
+},
+{
+"s": "Emirates Office Tower",
+"qid": "Q845182",
+"v": [
+"Hazel Wong"
+],
+"vq": [
+"Q1836859"
+]
+},
+{
+"s": "Almudena Cathedral",
+"qid": "Q849711",
+"v": [
+"Francisco de Cubas"
+],
+"vq": [
+"Q3290205"
+]
+},
+{
+"s": "CIS Tower",
+"qid": "Q856319",
+"v": [
+"Gordon Tait"
+],
+"vq": [
+"Q5585897"
+]
+},
+{
+"s": "Federal Hall",
+"qid": "Q858689",
+"v": [
+"John Frazee"
+],
+"vq": [
+"Q6234074"
+]
+},
+{
+"s": "Nassau Veterans Memorial Coliseum",
+"qid": "Q1048921",
+"v": [
+"Welton Becket"
+],
+"vq": [
+"Q3052330"
+]
+},
+{
+"s": "Guangzhou International Finance Center",
+"qid": "Q1043438",
+"v": [
+"WilkinsonEyre"
+],
+"vq": [
+"Q3405448"
+]
+},
+{
+"s": "Empower Field at Mile High",
+"qid": "Q1046135",
+"v": [
+"HNTB"
+],
+"vq": [
+"Q5635344"
+]
+},
+{
+"s": "Casa Rosada",
+"qid": "Q478926",
+"v": [
+"Francesco Tamburini",
+"Carlos Kihlberg",
+"Enrique Aberg"
+],
+"vq": [
+"Q1995947",
+"Q5908610",
+"Q6254535"
+]
+},
+{
+"s": "American Airlines Center",
+"qid": "Q463345",
+"v": [
+"HKS",
+"David M. Schwarz"
+],
+"vq": [
+"Q3123324",
+"Q19666334"
+]
+},
+{
+"s": "Borobudur Temple",
+"qid": "Q42798",
+"v": [
+"Gunadharma"
+],
+"vq": [
+"Q3610838"
+]
+},
+{
+"s": "Pennsylvania Academy of the Fine Arts",
+"qid": "Q1952033",
+"v": [
+"Frank Furness"
+],
+"vq": [
+"Q3082622"
+]
+},
+{
+"s": "Merchandise Mart",
+"qid": "Q1921426",
+"v": [
+"Graham, Anderson, Probst & White"
+],
+"vq": [
+"Q3113229"
+]
+},
+{
+"s": "Royal Museum of Scotland",
+"qid": "Q1819945",
+"v": [
+"Francis Fowke"
+],
+"vq": [
+"Q3378439"
+]
+},
+{
+"s": "Seattle Art Museum",
+"qid": "Q1816301",
+"v": [
+"Carl Frelinghuysen Gould"
+],
+"vq": [
+"Q5040176"
+]
+},
+{
+"s": "Ditherington Flax Mill",
+"qid": "Q1839955",
+"v": [
+"Charles Bage"
+],
+"vq": [
+"Q5075358"
+]
+},
+{
+"s": "Chicago Temple Building",
+"qid": "Q1071998",
+"v": [
+"Holabird & Root"
+],
+"vq": [
+"Q2309614"
+]
+},
+{
+"s": "Coit Tower",
+"qid": "Q1107297",
+"v": [
+"Arthur Brown, Jr."
+],
+"vq": [
+"Q4798105"
+]
+},
+{
+"s": "Shea Stadium",
+"qid": "Q1056326",
+"v": [
+"Emil Praeger"
+],
+"vq": [
+"Q5371410"
+]
+},
+{
+"s": "Georgia Dome",
+"qid": "Q1058931",
+"v": [
+"Heery International"
+],
+"vq": [
+"Q5698145"
+]
+},
+{
+"s": "Dubai Mall",
+"qid": "Q1133309",
+"v": [
+"DP Architects"
+],
+"vq": [
+"Q5205972"
+]
+},
+{
+"s": "Scandinavium",
+"qid": "Q1138447",
+"v": [
+"Poul Hultberg"
+],
+"vq": [
+"Q5816451"
+]
+},
+{
+"s": "Philadelphia City Hall",
+"qid": "Q1138183",
+"v": [
+"John McArthur, Jr."
+],
+"vq": [
+"Q6247385"
+]
+},
+{
+"s": "Smithsonian American Art Museum",
+"qid": "Q1192305",
+"v": [
+"James Renwick Jr."
+],
+"vq": [
+"Q3161370"
+]
+},
+{
+"s": "T-Mobile Park",
+"qid": "Q1193117",
+"v": [
+"NBBJ"
+],
+"vq": [
+"Q3334253"
+]
+},
+{
+"s": "Novoslobodskaya",
+"qid": "Q1200389",
+"v": [
+"Alexey Dushkin",
+"Alexander Strelkov"
+],
+"vq": [
+"Q2641514",
+"Q24351795"
+]
+},
+{
+"s": "Gothenburg Cathedral",
+"qid": "Q1236650",
+"v": [
+"Carl Wilhelm Carlberg"
+],
+"vq": [
+"Q4355797"
+]
+},
+{
+"s": "Lincoln Financial Field",
+"qid": "Q1052370",
+"v": [
+"NBBJ"
+],
+"vq": [
+"Q3334253"
+]
+},
+{
+"s": "Teatro dell'Opera di Roma",
+"qid": "Q1050350",
+"v": [
+"Achille Sfondrini"
+],
+"vq": [
+"Q3604421"
+]
+},
+{
+"s": "Trump Tower",
+"qid": "Q868772",
+"v": [
+"Der Scutt"
+],
+"vq": [
+"Q2197297"
+]
+},
+{
+"s": "Lucas Oil Stadium",
+"qid": "Q867160",
+"v": [
+"HKS"
+],
+"vq": [
+"Q3123324"
+]
+},
+{
+"s": "Royal Opera House",
+"qid": "Q55018",
+"v": [
+"Edward Middleton Barry"
+],
+"vq": [
+"Q3048610"
+]
+},
+{
+"s": "Bridge of Sighs",
+"qid": "Q52517",
+"v": [
+"Antonio Contin"
+],
+"vq": [
+"Q3619452"
+]
+},
+{
+"s": "Metropolitan Life Insurance Company Tower",
+"qid": "Q652452",
+"v": [
+"Napoleon LeBrun"
+],
+"vq": [
+"Q3335958"
+]
+},
+{
+"s": "Barbican Centre",
+"qid": "Q653858",
+"v": [
+"Chamberlin, Powell and Bon"
+],
+"vq": [
+"Q5069606"
+]
+},
+{
+"s": "Brooklyn Museum",
+"qid": "Q632682",
+"v": [
+"McKim, Mead & White"
+],
+"vq": [
+"Q1915267"
+]
+},
+{
+"s": "Cathedral of St. Matthew the Apostle",
+"qid": "Q603535",
+"v": [
+"Heins & LaFarge"
+],
+"vq": [
+"Q5700490"
+]
+},
+{
+"s": "Bond Street tube station",
+"qid": "Q892189",
+"v": [
+"Harry Bell Measures"
+],
+"vq": [
+"Q1586388"
+]
+},
+{
+"s": "Shimizu Mega-City Pyramid",
+"qid": "Q922211",
+"v": [
+"Dante Bini"
+],
+"vq": [
+"Q3015707"
+]
+},
+{
+"s": "Citizens Bank Park",
+"qid": "Q912770",
+"v": [
+"EwingCole"
+],
+"vq": [
+"Q5419039"
+]
+},
+{
+"s": "Prudential Tower",
+"qid": "Q606823",
+"v": [
+"Charles Luckman"
+],
+"vq": [
+"Q2903394"
+]
+},
+{
+"s": "Terminal Tower",
+"qid": "Q598604",
+"v": [
+"Graham, Anderson, Probst & White"
+],
+"vq": [
+"Q3113229"
+]
+},
+{
+"s": "Studio 54",
+"qid": "Q607212",
+"v": [
+"Eugene De Rosa"
+],
+"vq": [
+"Q5407171"
+]
+},
+{
+"s": "Tower Bridge",
+"qid": "Q83125",
+"v": [
+"Horace Jones"
+],
+"vq": [
+"Q3140459"
+]
+},
+{
+"s": "Tokyo Skytree",
+"qid": "Q57965",
+"v": [
+"Nikken Sekkei"
+],
+"vq": [
+"Q2804130"
+]
+},
+{
+"s": "Taras Shevchenko National University of Kyiv",
+"qid": "Q84151",
+"v": [
+"Vincent Beretti"
+],
+"vq": [
+"Q4084848"
+]
+},
+{
+"s": "Skaugum",
+"qid": "Q2095725",
+"v": [
+"Arnstein Arneberg"
+],
+"vq": [
+"Q2699751"
+]
+},
+{
+"s": "Shedd Aquarium",
+"qid": "Q2166515",
+"v": [
+"Graham, Anderson, Probst & White"
+],
+"vq": [
+"Q3113229"
+]
+},
+{
+"s": "St. Mirren Park",
+"qid": "Q2139208",
+"v": [
+"Barr Construction Ltd"
+],
+"vq": [
+"Q4863105"
+]
+},
+{
+"s": "Salt Lake Tabernacle",
+"qid": "Q2140759",
+"v": [
+"Henry Grow"
+],
+"vq": [
+"Q5722270"
+]
+},
+{
+"s": "Soldier Field",
+"qid": "Q1132413",
+"v": [
+"Holabird & Root"
+],
+"vq": [
+"Q2309614"
+]
+},
+{
+"s": "Toledo Cathedral",
+"qid": "Q1123180",
+"v": [
+"Petrus Petri"
+],
+"vq": [
+"Q3819663"
+]
+},
+{
+"s": "Illinois Governor's Mansion",
+"qid": "Q3148726",
+"v": [
+"John M. Van Osdel"
+],
+"vq": [
+"Q6245981"
+]
+},
+{
+"s": "St. Patrick's Cathedral",
+"qid": "Q624556",
+"v": [
+"James Renwick Jr."
+],
+"vq": [
+"Q3161370"
+]
+},
+{
+"s": "National Building Museum",
+"qid": "Q624008",
+"v": [
+"Montgomery C. Meigs"
+],
+"vq": [
+"Q3322718"
+]
+},
+{
+"s": "Teatro di San Carlo",
+"qid": "Q628491",
+"v": [
+"Giovanni Antonio Medrano",
+"Angelo Carasale"
+],
+"vq": [
+"Q3766457",
+"Q4762849"
+]
+},
+{
+"s": "Independence Hall",
+"qid": "Q2620299",
+"v": [
+"Carl Rubin"
+],
+"vq": [
+"Q5040735"
+]
+},
+{
+"s": "Bradford Forster Square railway station",
+"qid": "Q2604550",
+"v": [
+"Charles Trubshaw"
+],
+"vq": [
+"Q5083034"
+]
+},
+{
+"s": "Four Seasons Centre for the Performing Arts",
+"qid": "Q2614377",
+"v": [
+"Diamond Schmitt Architects"
+],
+"vq": [
+"Q5270951"
+]
+},
+{
+"s": "Palacio de la Magdalena",
+"qid": "Q2625319",
+"v": [
+"Gonzalo Bringas Vega"
+],
+"vq": [
+"Q5684641"
+]
+},
+{
+"s": "Kaufman Astoria Studios",
+"qid": "Q3194285",
+"v": [
+"multiple"
+],
+"vq": [
+"Q1776961"
+]
+},
+{
+"s": "Corn Palace",
+"qid": "Q2997434",
+"v": [
+"Rapp and Rapp"
+],
+"vq": [
+"Q3419613"
+]
+},
+{
+"s": "Wembley Stadium",
+"qid": "Q43279",
+"v": [
+"John William Simpson",
+"Maxwell Ayrton"
+],
+"vq": [
+"Q6264259",
+"Q6796079"
+]
+},
+{
+"s": "Mayakovskaya",
+"qid": "Q1190921",
+"v": [
+"Alexey Dushkin"
+],
+"vq": [
+"Q2641514"
+]
+},
+{
+"s": "Turner Field",
+"qid": "Q1150936",
+"v": [
+"Heery International"
+],
+"vq": [
+"Q5698145"
+]
+},
+{
+"s": "Toluca Cathedral",
+"qid": "Q5758613",
+"v": [
+"Vicente Mendiola Quezada"
+],
+"vq": [
+"Q1705926"
+]
+},
+{
+"s": "Jardine House",
+"qid": "Q6130456",
+"v": [
+"P&T Architects & Engineers Ltd."
+],
+"vq": [
+"Q3359930"
+]
+},
+{
+"s": "Leeds Corn Exchange",
+"qid": "Q6515948",
+"v": [
+"Cuthbert Brodrick"
+],
+"vq": [
+"Q5196764"
+]
+},
+{
+"s": "Laurel Hill Cemetery",
+"qid": "Q6499849",
+"v": [
+"John Notman"
+],
+"vq": [
+"Q6250697"
+]
+},
+{
+"s": "Vauxhall Bridge",
+"qid": "Q1142134",
+"v": [
+"Alexander Binnie",
+"Maurice Fitzmaurice"
+],
+"vq": [
+"Q2255435",
+"Q6793101"
+]
+},
+{
+"s": "Little Rock Central High School",
+"qid": "Q1140040",
+"v": [
+"John Parks Almand"
+],
+"vq": [
+"Q6251957"
+]
+},
+{
+"s": "St. Basil's Cathedral",
+"qid": "Q129846",
+"v": [
+"Postnik Yakovlev"
+],
+"vq": [
+"Q2106252"
+]
+},
+{
+"s": "Queensboro Bridge",
+"qid": "Q125157",
+"v": [
+"Henry Hornbostel"
+],
+"vq": [
+"Q5723245"
+]
+},
+{
+"s": "Lane Technical College Prep High School",
+"qid": "Q6485447",
+"v": [
+"Dwight H. Perkins"
+],
+"vq": [
+"Q5318166"
+]
+},
+{
+"s": "EMPAC",
+"qid": "Q5421122",
+"v": [
+"Grimshaw Architects"
+],
+"vq": [
+"Q5609340"
+]
+},
+{
+"s": "Nader Shah Mausoleum",
+"qid": "Q5957084",
+"v": [
+"Hooshang Seyhoun"
+],
+"vq": [
+"Q5898542"
+]
+},
+{
+"s": "Fort Negley",
+"qid": "Q5471744",
+"v": [
+"James St. Clair Morton"
+],
+"vq": [
+"Q6143466"
+]
+},
+{
+"s": "Kungsholmen Church",
+"qid": "Q5487617",
+"v": [
+"Mathias Spieler"
+],
+"vq": [
+"Q6185642"
+]
+},
+{
+"s": "Notre-Dame d'Amiens",
+"qid": "Q106934",
+"v": [
+"Robert of Luzarches"
+],
+"vq": [
+"Q2345018"
+]
+},
+{
+"s": "The Iron Bridge",
+"qid": "Q99200",
+"v": [
+"Thomas Farnolls Pritchard"
+],
+"vq": [
+"Q3525109"
+]
+},
+{
+"s": "Pierre Mauroy Stadium",
+"qid": "Q1410402",
+"v": [
+"Pierre Ferret",
+"Valode & Pistre"
+],
+"vq": [
+"Q3384981",
+"Q3554113"
+]
+},
+{
+"s": "Chicago Theatre",
+"qid": "Q642866",
+"v": [
+"Rapp and Rapp"
+],
+"vq": [
+"Q3419613"
+]
+},
+{
+"s": "Fort Amsterdam",
+"qid": "Q633264",
+"v": [
+"Cryn Fredericks"
+],
+"vq": [
+"Q5190494"
+]
+},
+{
+"s": "Truro Cathedral",
+"qid": "Q637460",
+"v": [
+"John Loughborough Pearson"
+],
+"vq": [
+"Q6245315"
+]
+},
+{
+"s": "The Centaurus",
+"qid": "Q1768749",
+"v": [
+"Atkins"
+],
+"vq": [
+"Q1510450"
+]
+},
+{
+"s": "Kauffman Stadium",
+"qid": "Q1737017",
+"v": [
+"Kivett and Myers"
+],
+"vq": [
+"Q6418782"
+]
+},
+{
+"s": "Mansion House",
+"qid": "Q1786933",
+"v": [
+"George Dance the Elder"
+],
+"vq": [
+"Q3101508"
+]
+},
+{
+"s": "Playboy Mansion",
+"qid": "Q1783719",
+"v": [
+"Arthur Rolland Kelly"
+],
+"vq": [
+"Q4800164"
+]
+},
+{
+"s": "Living Shangri-La",
+"qid": "Q1785026",
+"v": [
+"James K. M. Cheng"
+],
+"vq": [
+"Q6137062"
+]
+},
+{
+"s": "Stadio Diego Armando Maradona",
+"qid": "Q82709",
+"v": [
+"Carlo Cocchia",
+"Luigi Corradi"
+],
+"vq": [
+"Q3659203",
+"Q18811878"
+]
+},
+{
+"s": "National Institutions House",
+"qid": "Q81035",
+"v": [
+"Yohanan Ratner"
+],
+"vq": [
+"Q4390793"
+]
+},
+{
+"s": "Westminster Cathedral",
+"qid": "Q739364",
+"v": [
+"John Francis Bentley"
+],
+"vq": [
+"Q3809275"
+]
+},
+{
+"s": "Krymsky Bridge",
+"qid": "Q2361244",
+"v": [
+"Alexandr Vasilevich Vlasov"
+],
+"vq": [
+"Q4113448"
+]
+},
+{
+"s": "Waterview Tower",
+"qid": "Q2302438",
+"v": [
+"Handel Architects"
+],
+"vq": [
+"Q5647361"
+]
+},
+{
+"s": "Fairmont Pacific Rim",
+"qid": "Q2411231",
+"v": [
+"James K. M. Cheng"
+],
+"vq": [
+"Q6137062"
+]
+},
+{
+"s": "333 North Michigan",
+"qid": "Q2816206",
+"v": [
+"Holabird & Root"
+],
+"vq": [
+"Q2309614"
+]
+},
+{
+"s": "Pullman",
+"qid": "Q2895725",
+"v": [
+"Nathan Franklin Barrett",
+"Solon Spencer Beman"
+],
+"vq": [
+"Q6969057",
+"Q3489585"
+]
+},
+{
+"s": "Cathedral of Saint John of Albacete",
+"qid": "Q2293995",
+"v": [
+"Enrique Egas"
+],
+"vq": [
+"Q3327101"
+]
+},
+{
+"s": "Imperia Tower",
+"qid": "Q2493262",
+"v": [
+"NBBJ"
+],
+"vq": [
+"Q3334253"
+]
+},
+{
+"s": "Shaheed Minar",
+"qid": "Q2425991",
+"v": [
+"Hamidur Rahman"
+],
+"vq": [
+"Q3348096"
+]
+},
+{
+"s": "Stockholm Olympic Stadium",
+"qid": "Q727078",
+"v": [
+"Torben Grut"
+],
+"vq": [
+"Q3047104"
+]
+},
+{
+"s": "Tokyo Dome",
+"qid": "Q733748",
+"v": [
+"Takenaka Corporation"
+],
+"vq": [
+"Q3116531"
+]
+},
+{
+"s": "War Memorial Opera House",
+"qid": "Q2915772",
+"v": [
+"Arthur Brown, Jr.",
+"G. Albert Lansburgh"
+],
+"vq": [
+"Q4798105",
+"Q5512120"
+]
+},
+{
+"s": "Broadcasting House",
+"qid": "Q2914560",
+"v": [
+"Raymond McGrath",
+"Val Myer"
+],
+"vq": [
+"Q5334007",
+"Q5334056"
+]
+},
+{
+"s": "Idaho State Capitol",
+"qid": "Q1491417",
+"v": [
+"John E. Tourtellotte",
+"Tourtellotte & Hummel"
+],
+"vq": [
+"Q6230958",
+"Q24534423"
+]
+},
+{
+"s": "Palmolive Building",
+"qid": "Q3387206",
+"v": [
+"Holabird & Root"
+],
+"vq": [
+"Q2309614"
+]
+},
+{
+"s": "Conoco-Phillips Building",
+"qid": "Q3499677",
+"v": [
+"Charles Luckman"
+],
+"vq": [
+"Q2903394"
+]
+},
+{
+"s": "Royal Lodge",
+"qid": "Q3238037",
+"v": [
+"Jeffry Wyatville"
+],
+"vq": [
+"Q3176743"
+]
+},
+{
+"s": "Bergen station",
+"qid": "Q3267413",
+"v": [
+"Jens Zetlitz Monrad Kielland"
+],
+"vq": [
+"Q3320108"
+]
+},
+{
+"s": "St. Vartan Cathedral",
+"qid": "Q3249861",
+"v": [
+"Rafael Israelyan"
+],
+"vq": [
+"Q4204247"
+]
+},
+{
+"s": "The Bartons Arms",
+"qid": "Q3242782",
+"v": [
+"James and Lister Lea"
+],
+"vq": [
+"Q6146008"
+]
+},
+{
+"s": "Stadio Renato Dall'Ara",
+"qid": "Q757182",
+"v": [
+"Giulio Ulisse Arata"
+],
+"vq": [
+"Q2655551"
+]
+},
+{
+"s": "Headingley railway station",
+"qid": "Q2802879",
+"v": [
+"Richard Grainger"
+],
+"vq": [
+"Q4164605"
+]
+},
+{
+"s": "Bobby Dodd Stadium",
+"qid": "Q2907951",
+"v": [
+"Charles Wellford Leavitt"
+],
+"vq": [
+"Q5083429"
+]
+},
+{
+"s": "Bolte Bridge",
+"qid": "Q2747785",
+"v": [
+"Denton Corker Marshall"
+],
+"vq": [
+"Q5259598"
+]
+},
+{
+"s": "35 East Wacker",
+"qid": "Q2816312",
+"v": [
+"Frederick P. Dinkelberg"
+],
+"vq": [
+"Q5498500"
+]
+},
+{
+"s": "One Blackfriars",
+"qid": "Q2893700",
+"v": [
+"Ian Simpson"
+],
+"vq": [
+"Q5982901"
+]
+},
+{
+"s": "Augusta Victoria Hospital",
+"qid": "Q1475353",
+"v": [
+"Robert Leibnitz"
+],
+"vq": [
+"Q2158010"
+]
+},
+{
+"s": "Glaspaleis",
+"qid": "Q1529730",
+"v": [
+"Frits Peutz"
+],
+"vq": [
+"Q2222804"
+]
+},
+{
+"s": "Ruins of St. Paul's",
+"qid": "Q1551411",
+"v": [
+"Charles Spinola"
+],
+"vq": [
+"Q2266240"
+]
+},
+{
+"s": "Suburban Station",
+"qid": "Q1531481",
+"v": [
+"Graham, Anderson, Probst & White"
+],
+"vq": [
+"Q3113229"
+]
+},
+{
+"s": "Ralph Wilson Stadium",
+"qid": "Q1475645",
+"v": [
+"HNTB"
+],
+"vq": [
+"Q5635344"
+]
+},
+{
+"s": "City Theater of Tehran",
+"qid": "Q2276437",
+"v": [
+"Amir Ali Sardar Afkhami"
+],
+"vq": [
+"Q5703696"
+]
+},
+{
+"s": "Birmingham Town Hall",
+"qid": "Q2191338",
+"v": [
+"Joseph Hansom",
+"Edward Welch"
+],
+"vq": [
+"Q1707184",
+"Q5345834"
+]
+},
+{
+"s": "Chicago Board of Trade Building",
+"qid": "Q2224700",
+"v": [
+"Holabird & Root"
+],
+"vq": [
+"Q2309614"
+]
+},
+{
+"s": "The Loop",
+"qid": "Q2225459",
+"v": [
+"John Alexander Low Waddell"
+],
+"vq": [
+"Q3180888"
+]
+},
+{
+"s": "La Seu Vella",
+"qid": "Q2204013",
+"v": [
+"Pere de Coma"
+],
+"vq": [
+"Q4890734"
+]
+},
+{
+"s": "10 Holloway Circus",
+"qid": "Q138778",
+"v": [
+"Ian Simpson"
+],
+"vq": [
+"Q5982901"
+]
+},
+{
+"s": "Beaumaris Castle",
+"qid": "Q756815",
+"v": [
+"James of Saint George"
+],
+"vq": [
+"Q1681343"
+]
+},
+{
+"s": "Conwy Castle",
+"qid": "Q756830",
+"v": [
+"James of Saint George"
+],
+"vq": [
+"Q1681343"
+]
+},
+{
+"s": "Royal Castle in Warsaw",
+"qid": "Q756098",
+"v": [
+"Giovanni Battista Trevano"
+],
+"vq": [
+"Q2343132"
+]
+},
+{
+"s": "Manila Cathedral",
+"qid": "Q773443",
+"v": [
+"Fernando H. Ocampo"
+],
+"vq": [
+"Q5444753"
+]
+},
+{
+"s": "Science Museum",
+"qid": "Q674773",
+"v": [
+"Richard Allison"
+],
+"vq": [
+"Q5547110"
+]
+},
+{
+"s": "One Wall Centre",
+"qid": "Q683915",
+"v": [
+"Perkins & Will"
+],
+"vq": [
+"Q5818919"
+]
+},
+{
+"s": "Ploshchad Revolyutsii",
+"qid": "Q2721257",
+"v": [
+"Alexey Dushkin"
+],
+"vq": [
+"Q2641514"
+]
+},
+{
+"s": "Rochester Cathedral",
+"qid": "Q2635720",
+"v": [
+"Gundulf"
+],
+"vq": [
+"Q3198512"
+]
+},
+{
+"s": "Armenian Church of Saint Gregory the Illuminator",
+"qid": "Q2660779",
+"v": [
+"George Drumgoole Coleman"
+],
+"vq": [
+"Q3293422"
+]
+},
+{
+"s": "Salesforce Tower",
+"qid": "Q2734953",
+"v": [
+"KlingStubbins"
+],
+"vq": [
+"Q6421014"
+]
+},
+{
+"s": "Golden 1 Center",
+"qid": "Q7011384",
+"v": [
+"AECOM"
+],
+"vq": [
+"Q2825507"
+]
+},
+{
+"s": "Magna Science Adventure Centre",
+"qid": "Q6731261",
+"v": [
+"WilkinsonEyre"
+],
+"vq": [
+"Q3405448"
+]
+},
+{
+"s": "Mercedes-Benz Stadium",
+"qid": "Q7007552",
+"v": [
+"360 Architecture"
+],
+"vq": [
+"Q4635633"
+]
+},
+{
+"s": "Old Alton Bridge",
+"qid": "Q7083385",
+"v": [
+"King Bridge Company"
+],
+"vq": [
+"Q6411297"
+]
+},
+{
+"s": "Three Arts Club of Chicago",
+"qid": "Q14688123",
+"v": [
+"Holabird & Root"
+],
+"vq": [
+"Q2309614"
+]
+},
+{
+"s": "Amager Bakke",
+"qid": "Q16002749",
+"v": [
+"BIG"
+],
+"vq": [
+"Q2481701"
+]
+},
+{
+"s": "Chase Center",
+"qid": "Q15262098",
+"v": [
+"AECOM"
+],
+"vq": [
+"Q2825507"
+]
+},
+{
+"s": "Heinz Hall",
+"qid": "Q12059806",
+"v": [
+"Rapp and Rapp"
+],
+"vq": [
+"Q3419613"
+]
+},
+{
+"s": "St. Eric's Cathedral, Stockholm",
+"qid": "Q15042147",
+"v": [
+"Hans Westman"
+],
+"vq": [
+"Q5650830"
+]
+},
+{
+"s": "United States Navy Memorial",
+"qid": "Q167697",
+"v": [
+"James Rossant"
+],
+"vq": [
+"Q2466368"
+]
+},
+{
+"s": "Nationwide Arena",
+"qid": "Q166503",
+"v": [
+"360 Architecture"
+],
+"vq": [
+"Q4635633"
+]
+},
+{
+"s": "Canton Tower",
+"qid": "Q168400",
+"v": [
+"Information Based Architecture"
+],
+"vq": [
+"Q6030672"
+]
+},
+{
+"s": "Minsk National Airport",
+"qid": "Q777855",
+"v": [
+"Georgy Sysoev",
+"Yury Grigoryev"
+],
+"vq": [
+"Q4448178",
+"Q15065591"
+]
+},
+{
+"s": "Ada Odd Fellows Temple",
+"qid": "Q4678291",
+"v": [
+"John E. Tourtellotte"
+],
+"vq": [
+"Q6230958"
+]
+},
+{
+"s": "1040 Fifth Avenue",
+"qid": "Q4546509",
+"v": [
+"Rosario Candela"
+],
+"vq": [
+"Q2166604"
+]
+},
+{
+"s": "Dharahara",
+"qid": "Q5269090",
+"v": [
+"Bhimsen Thapa"
+],
+"vq": [
+"Q4206839"
+]
+},
+{
+"s": "Rogers Place",
+"qid": "Q5339036",
+"v": [
+"360 Architecture"
+],
+"vq": [
+"Q4635633"
+]
+},
+{
+"s": "Central Plaza",
+"qid": "Q112640",
+"v": [
+"DLN Architects"
+],
+"vq": [
+"Q3011372"
+]
+},
+{
+"s": "Fukushima Daiichi Nuclear Power Plant",
+"qid": "Q114295",
+"v": [
+"Ebasco Services"
+],
+"vq": [
+"Q4037972"
+]
+},
+{
+"s": "Operations and Checkout Building",
+"qid": "Q7097807",
+"v": [
+"Charles Luckman"
+],
+"vq": [
+"Q2903394"
+]
+},
+{
+"s": "The New Art Gallery Walsall",
+"qid": "Q7753511",
+"v": [
+"Caruso St John"
+],
+"vq": [
+"Q2940701"
+]
+},
+{
+"s": "Pacific Electric Railroad Bridge",
+"qid": "Q7122441",
+"v": [
+"Irving Gill"
+],
+"vq": [
+"Q3154610"
+]
+},
+{
+"s": "Space Systems Processing Facility",
+"qid": "Q7572508",
+"v": [
+"Jacobs Engineering Group"
+],
+"vq": [
+"Q3157622"
+]
+},
+{
+"s": "The Monument to the Unknown Soldier",
+"qid": "Q7752141",
+"v": [
+"Marcello D'Olivo"
+],
+"vq": [
+"Q3845562"
+]
+},
+{
+"s": "United First Parish Church",
+"qid": "Q7212319",
+"v": [
+"Alexander Parris"
+],
+"vq": [
+"Q4719804"
+]
+},
+{
+"s": "Levi's Stadium",
+"qid": "Q7419343",
+"v": [
+"HNTB"
+],
+"vq": [
+"Q5635344"
+]
+},
+{
+"s": "Globe Life Field",
+"qid": "Q24284037",
+"v": [
+"HKS"
+],
+"vq": [
+"Q3123324"
+]
+},
+{
+"s": "Hill Dickinson Stadium",
+"qid": "Q29347805",
+"v": [
+"Dan Meis"
+],
+"vq": [
+"Q3313274"
+]
+},
+{
+"s": "Haugesund City Hall",
+"qid": "Q21623956",
+"v": [
+"Herman Munthe-Kaas"
+],
+"vq": [
+"Q4580325"
+]
+},
+{
+"s": "St Botolph Building",
+"qid": "Q20639499",
+"v": [
+"Grimshaw Architects"
+],
+"vq": [
+"Q5609340"
+]
+},
+{
+"s": "Arundel Cathedral",
+"qid": "Q1349741",
+"v": [
+"Joseph Hansom"
+],
+"vq": [
+"Q1707184"
+]
+},
+{
+"s": "Royal Palace of El Pardo",
+"qid": "Q1368571",
+"v": [
+"Luis de Vega"
+],
+"vq": [
+"Q2686751"
+]
+},
+{
+"s": "American Family Field",
+"qid": "Q1339293",
+"v": [
+"HKS"
+],
+"vq": [
+"Q3123324"
+]
+},
+{
+"s": "Notre-Dame Cathedral",
+"qid": "Q1348719",
+"v": [
+"Jean du Blocq"
+],
+"vq": [
+"Q3171818"
+]
+},
+{
+"s": "Library of Birmingham",
+"qid": "Q6542576",
+"v": [
+"Francine Houben",
+"Mecanoo"
+],
+"vq": [
+"Q2009000",
+"Q6804385"
+]
+},
+{
+"s": "Madison Square Garden",
+"qid": "Q6728098",
+"v": [
+"Thomas W. Lamb"
+],
+"vq": [
+"Q3525639"
+]
+},
+{
+"s": "Worms Cathedral",
+"qid": "Q701996",
+"v": [
+"Ignaz Opfermann",
+"Karl Hofmann"
+],
+"vq": [
+"Q1657487",
+"Q1731663"
+]
+},
+{
+"s": "La Rosaleda Stadium",
+"qid": "Q695879",
+"v": [
+"Enrique Atencia"
+],
+"vq": [
+"Q5833052"
+]
+},
+{
+"s": "Oslo Central Station",
+"qid": "Q1410317",
+"v": [
+"Arne Henriksen"
+],
+"vq": [
+"Q4794575"
+]
+},
+{
+"s": "Metropolitano Stadium",
+"qid": "Q1369687",
+"v": [
+"Cruz y Ortiz"
+],
+"vq": [
+"Q5190332"
+]
+},
+{
+"s": "Royal Shakespeare Theatre",
+"qid": "Q1375404",
+"v": [
+"Elisabeth Scott"
+],
+"vq": [
+"Q5361548"
+]
+},
+{
+"s": "National Gallery of Australia",
+"qid": "Q795228",
+"v": [
+"Colin Madigan"
+],
+"vq": [
+"Q5145318"
+]
+},
+{
+"s": "Australian War Memorial",
+"qid": "Q782783",
+"v": [
+"Emil Sodersten"
+],
+"vq": [
+"Q5371446"
+]
+},
+{
+"s": "National Art Museum of Azerbaijan",
+"qid": "Q2559128",
+"v": [
+"Nikolaus von der Nonne"
+],
+"vq": [
+"Q1776218"
+]
+},
+{
+"s": "Domodedovskaya",
+"qid": "Q2547848",
+"v": [
+"Nina Aleshina"
+],
+"vq": [
+"Q4063825"
+]
+},
+{
+"s": "Marksistskaya",
+"qid": "Q2603956",
+"v": [
+"Nina Aleshina",
+"Vadim Volovich"
+],
+"vq": [
+"Q4063825",
+"Q141224306"
+]
+},
+{
+"s": "Wrigley Building",
+"qid": "Q1464592",
+"v": [
+"Graham, Anderson, Probst & White"
+],
+"vq": [
+"Q3113229"
+]
+},
+{
+"s": "Fort Belvedere, Surrey",
+"qid": "Q1438460",
+"v": [
+"Jeffry Wyatville"
+],
+"vq": [
+"Q3176743"
+]
+},
+{
+"s": "Manchester Arena",
+"qid": "Q1461465",
+"v": [
+"Dan Meis"
+],
+"vq": [
+"Q3313274"
+]
+},
+{
+"s": "Rockefeller Museum",
+"qid": "Q1430185",
+"v": [
+"Austen Harrison"
+],
+"vq": [
+"Q4822862"
+]
+},
+{
+"s": "U.S. Bank Stadium",
+"qid": "Q7929512",
+"v": [
+"HKS"
+],
+"vq": [
+"Q3123324"
+]
+},
+{
+"s": "Merdeka 118",
+"qid": "Q7969454",
+"v": [
+"Fender Katsalidis Architects"
+],
+"vq": [
+"Q5443251"
+]
+},
+{
+"s": "The Stanley Hotel",
+"qid": "Q7766239",
+"v": [
+"Freelan Oscar Stanley"
+],
+"vq": [
+"Q5500942"
+]
+},
+{
+"s": "Philadelphia Church, Stockholm",
+"qid": "Q10495053",
+"v": [
+"Birger Jonson"
+],
+"vq": [
+"Q5891235"
+]
+},
+{
+"s": "Abraj Al Bait",
+"qid": "Q189476",
+"v": [
+"Dar Al-Handasah",
+"Mahmoud Bodo Rasch"
+],
+"vq": [
+"Q3015909",
+"Q13418129"
+]
+},
+{
+"s": "San Francisco-Oakland Bay Bridge",
+"qid": "Q771404",
+"v": [
+"Charles H. Purcell",
+"Arthur Brown, Jr.",
+"Timothy L. Pflueger"
+],
+"vq": [
+"Q2400215",
+"Q4798105",
+"Q7807335"
+]
+},
+{
+"s": "Sky City 1000",
+"qid": "Q768661",
+"v": [
+"Takenaka Corporation"
+],
+"vq": [
+"Q3116531"
+]
+},
+{
+"s": "Berghof",
+"qid": "Q163181",
+"v": [
+"Alois Degano"
+],
+"vq": [
+"Q2650204"
+]
+},
+{
+"s": "Wellington College",
+"qid": "Q114306",
+"v": [
+"John Shaw"
+],
+"vq": [
+"Q6257464"
+]
+},
+{
+"s": "Williamsburg Bridge",
+"qid": "Q125068",
+"v": [
+"Leffert L. Buck"
+],
+"vq": [
+"Q6516650"
+]
+},
+{
+"s": "Temple of Zeus in Olympia",
+"qid": "Q197019",
+"v": [
+"Libon"
+],
+"vq": [
+"Q1823070"
+]
+},
+{
+"s": "Gustaf Vasa Church",
+"qid": "Q1555501",
+"v": [
+"Agi Lindegren"
+],
+"vq": [
+"Q4692481"
+]
+},
+{
+"s": "Highgrove House",
+"qid": "Q1617928",
+"v": [
+"Anthony Keck"
+],
+"vq": [
+"Q4772869"
+]
+},
+{
+"s": "Ruzhany Palace",
+"qid": "Q1591054",
+"v": [
+"Jan Samuel Becker"
+],
+"vq": [
+"Q4843751"
+]
+},
+{
+"s": "Hayward Field",
+"qid": "Q1568417",
+"v": [
+"Ellis F. Lawrence"
+],
+"vq": [
+"Q5365878"
+]
+},
+{
+"s": "John F. Kennedy Center for the Performing Arts",
+"qid": "Q1631981",
+"v": [
+"Edward Durell Stone"
+],
+"vq": [
+"Q3048508"
+]
+},
+{
+"s": "Paycor Stadium",
+"qid": "Q1632294",
+"v": [
+"NBBJ"
+],
+"vq": [
+"Q3334253"
+]
+},
+{
+"s": "National Museum of Scotland",
+"qid": "Q1633842",
+"v": [
+"Benson & Forsyth"
+],
+"vq": [
+"Q4890237"
+]
+},
+{
+"s": "Nesvizh Castle",
+"qid": "Q719422",
+"v": [
+"Giovanni Maria Bernardoni"
+],
+"vq": [
+"Q2858143"
+]
+},
+{
+"s": "Federal Labour Court of Germany",
+"qid": "Q176936",
+"v": [
+"Gesine Weinmiller"
+],
+"vq": [
+"Q1519255"
+]
+},
+{
+"s": "Crypto.com Arena",
+"qid": "Q186080",
+"v": [
+"NBBJ"
+],
+"vq": [
+"Q3334253"
+]
+},
+{
+"s": "Choctaw Stadium",
+"qid": "Q1634492",
+"v": [
+"HKS"
+],
+"vq": [
+"Q3123324"
+]
+},
+{
+"s": "Engelbrecht Church",
+"qid": "Q4348177",
+"v": [
+"Lars Israel Wahlman"
+],
+"vq": [
+"Q1806244"
+]
+},
+{
+"s": "Expocenter of Ukraine",
+"qid": "Q4314964",
+"v": [
+"Borys Zhezherin"
+],
+"vq": [
+"Q4178629"
+]
+},
+{
+"s": "Hotel National",
+"qid": "Q4314782",
+"v": [
+"Alexander Ivanov"
+],
+"vq": [
+"Q4195915"
+]
+},
+{
+"s": "Moscow Pavilion",
+"qid": "Q4341311",
+"v": [
+"Mikhail Posokhin"
+],
+"vq": [
+"Q4374109"
+]
+},
+{
+"s": "Korpo Manor",
+"qid": "Q55025455",
+"v": [
+"Charles Bassi"
+],
+"vq": [
+"Q2958496"
+]
+},
+{
+"s": "Newhall House and Estate",
+"qid": "Q124853577",
+"v": [
+"Francis Bindon"
+],
+"vq": [
+"Q5480232"
+]
+},
+{
+"s": "Belfast Grand Central station",
+"qid": "Q48817446",
+"v": [
+"John McAslan"
+],
+"vq": [
+"Q6247389"
+]
+},
+{
+"s": "Landmark 81",
+"qid": "Q18640924",
+"v": [
+"Atkins"
+],
+"vq": [
+"Q1510450"
+]
+},
+{
+"s": "Little Caesars Arena",
+"qid": "Q18154984",
+"v": [
+"HOK"
+],
+"vq": [
+"Q1602991"
+]
+},
+{
+"s": "SoFi Stadium",
+"qid": "Q19520501",
+"v": [
+"HKS"
+],
+"vq": [
+"Q3123324"
+]
+},
+{
+"s": "Casa della Meridiana",
+"qid": "Q17462057",
+"v": [
+"Giuseppe De Finetti"
+],
+"vq": [
+"Q3770421"
+]
+},
+{
+"s": "Mariinsky Theatre",
+"qid": "Q207028",
+"v": [
+"Alberto Cavos"
+],
+"vq": [
+"Q3608227"
+]
+},
+{
+"s": "Radio City Music Hall",
+"qid": "Q753437",
+"v": [
+"Edward Durell Stone"
+],
+"vq": [
+"Q3048508"
+]
+},
+{
+"s": "Lincoln Memorial",
+"qid": "Q213559",
+"v": [
+"Henry Bacon"
+],
+"vq": [
+"Q2530379"
+]
+},
+{
+"s": "Basilica of Our Lady of Peace of Yamoussoukro",
+"qid": "Q815584",
+"v": [
+"Pierre Fakhoury"
+],
+"vq": [
+"Q3384954"
+]
+},
+{
+"s": "Wembley Arena",
+"qid": "Q815571",
+"v": [
+"Arthur Elvin"
+],
+"vq": [
+"Q4798600"
+]
+},
+{
+"s": "Reunion Tower",
+"qid": "Q1248619",
+"v": [
+"Welton Becket"
+],
+"vq": [
+"Q3052330"
+]
+},
+{
+"s": "Matenadaran",
+"qid": "Q1322278",
+"v": [
+"Mark Grigorian"
+],
+"vq": [
+"Q4149434"
+]
+},
+{
+"s": "Eisenhower Executive Office Building",
+"qid": "Q1312965",
+"v": [
+"Alfred B. Mullett"
+],
+"vq": [
+"Q4722268"
+]
+},
+{
+"s": "Arctic Cathedral",
+"qid": "Q1319441",
+"v": [
+"Jan Inge Hovig"
+],
+"vq": [
+"Q6149106"
+]
+},
+{
+"s": "Belvedere Castle",
+"qid": "Q816268",
+"v": [
+"Calvert Vaux",
+"Jacob Wrey Mould"
+],
+"vq": [
+"Q2577471",
+"Q3157603"
+]
+},
+{
+"s": "Merchants' Exchange Building",
+"qid": "Q3642743",
+"v": [
+"William Strickland"
+],
+"vq": [
+"Q1132047"
+]
+},
+{
+"s": "Theme Building",
+"qid": "Q3523620",
+"v": [
+"William Pereira"
+],
+"vq": [
+"Q1859204"
+]
+},
+{
+"s": "Lakhta Centre",
+"qid": "Q4255374",
+"v": [
+"RMJM"
+],
+"vq": [
+"Q3415248"
+]
+},
+{
+"s": "Birmingham Central Library",
+"qid": "Q3640335",
+"v": [
+"John Madin"
+],
+"vq": [
+"Q3809444"
+]
+},
+{
+"s": "Tsitsernakaberd",
+"qid": "Q154775",
+"v": [
+"Arthur Tarkhanyan"
+],
+"vq": [
+"Q4452251"
+]
+},
+{
+"s": "Robert F. Kennedy Memorial Stadium",
+"qid": "Q153312",
+"v": [
+"George Dahl"
+],
+"vq": [
+"Q5538346"
+]
+},
+{
+"s": "Transamerica Pyramid",
+"qid": "Q216865",
+"v": [
+"William Pereira"
+],
+"vq": [
+"Q1859204"
+]
+},
+{
+"s": "Royal Albert Hall",
+"qid": "Q193639",
+"v": [
+"Francis Fowke",
+"Henry Young Darracott Scott"
+],
+"vq": [
+"Q3378439",
+"Q5730648"
+]
+},
+{
+"s": "Romen Theatre",
+"qid": "Q3527555",
+"v": [
+"Adolf Erichson"
+],
+"vq": [
+"Q4532479"
+]
+},
+{
+"s": "Ushaw Historic House, Chapels and Gardens",
+"qid": "Q3552548",
+"v": [
+"Archibald Matthias Dunn"
+],
+"vq": [
+"Q4786427"
+]
+},
+{
+"s": "Saint Pancras Church",
+"qid": "Q3540916",
+"v": [
+"George Goldie"
+],
+"vq": [
+"Q5539779"
+]
+},
+{
+"s": "Trevi Fountain",
+"qid": "Q185382",
+"v": [
+"Nicola Salvi",
+"Giuseppe Pannini"
+],
+"vq": [
+"Q1986231",
+"Q19985023"
+]
+},
+{
+"s": "Dolby Theatre",
+"qid": "Q180615",
+"v": [
+"David Rockwell"
+],
+"vq": [
+"Q3018716"
+]
+},
+{
+"s": "Gallier House",
+"qid": "Q3747115",
+"v": [
+"James Gallier, Jr."
+],
+"vq": [
+"Q6134452"
+]
+},
+{
+"s": "Reims Cathedral",
+"qid": "Q206823",
+"v": [
+"Jean d'Orbais"
+],
+"vq": [
+"Q3175229"
+]
+},
+{
+"s": "Cathedral of Santiago de Compostela",
+"qid": "Q205136",
+"v": [
+"Fernando de Casas Novoa"
+],
+"vq": [
+"Q3395095"
+]
+},
+{
+"s": "National Portrait Gallery",
+"qid": "Q238587",
+"v": [
+"Ewan Christian",
+"Richard Allison"
+],
+"vq": [
+"Q5418896",
+"Q5547110"
+]
+},
+{
+"s": "Museo del Prado",
+"qid": "Q160112",
+"v": [
+"Juan de Villanueva"
+],
+"vq": [
+"Q2429525"
+]
+},
+{
+"s": "30th Street Station",
+"qid": "Q224214",
+"v": [
+"Graham, Anderson, Probst & White"
+],
+"vq": [
+"Q3113229"
+]
+},
+{
+"s": "Chhatrapati Shivaji Maharaj Terminus",
+"qid": "Q235884",
+"v": [
+"Axel Haig",
+"Frederick William Stevens"
+],
+"vq": [
+"Q4830278",
+"Q5499109"
+]
+},
+{
+"s": "CITIC Plaza",
+"qid": "Q245246",
+"v": [
+"DLN Architects"
+],
+"vq": [
+"Q3011372"
+]
+},
+{
+"s": "Antwerp-Central railway station",
+"qid": "Q800398",
+"v": [
+"Jacques Voncke",
+"Louis Delacenserie"
+],
+"vq": [
+"Q19574357",
+"Q2396076"
+]
+},
+{
+"s": "Gent-Sint-Pieters railway station",
+"qid": "Q800814",
+"v": [
+"Louis Cloquet"
+],
+"vq": [
+"Q2673824"
+]
+},
+{
+"s": "Glasgow Central railway station",
+"qid": "Q800825",
+"v": [
+"James Miller"
+],
+"vq": [
+"Q6139771"
+]
+},
+{
+"s": "70 Pine Street",
+"qid": "Q262041",
+"v": [
+"Clinton and Russell"
+],
+"vq": [
+"Q5134287"
+]
+},
+{
+"s": "Dodger Stadium",
+"qid": "Q247420",
+"v": [
+"Emil Praeger"
+],
+"vq": [
+"Q5371410"
+]
+},
+{
+"s": "Eureka Tower",
+"qid": "Q270407",
+"v": [
+"Fender Katsalidis Architects"
+],
+"vq": [
+"Q5443251"
+]
+},
+{
+"s": "Teatro Real",
+"qid": "Q211250",
+"v": [
+"Custodio Teodoro Moreno"
+],
+"vq": [
+"Q5795088"
+]
+},
+{
+"s": "MetLife Stadium",
+"qid": "Q10862290",
+"v": [
+"360 Architecture"
+],
+"vq": [
+"Q4635633"
+]
+},
+{
+"s": "Huskvarna Church",
+"qid": "Q10527413",
+"v": [
+"Birger Damstedt"
+],
+"vq": [
+"Q5616429"
+]
+},
+{
+"s": "Oscars Church",
+"qid": "Q10612978",
+"v": [
+"Gustaf Hermansson"
+],
+"vq": [
+"Q5802479"
+]
+},
+{
+"s": "Karesuando Church",
+"qid": "Q10543605",
+"v": [
+"Gustaf Lindgren"
+],
+"vq": [
+"Q5955955"
+]
+},
+{
+"s": "Aon Center",
+"qid": "Q271695",
+"v": [
+"Edward Durell Stone"
+],
+"vq": [
+"Q3048508"
+]
+},
+{
+"s": "Stadio Artemio Franchi",
+"qid": "Q270474",
+"v": [
+"Alessandro Giuntoli"
+],
+"vq": [
+"Q3610049"
+]
+},
+{
+"s": "Barclays Center",
+"qid": "Q807966",
+"v": [
+"AECOM"
+],
+"vq": [
+"Q2825507"
+]
+},
+{
+"s": "Leuven railway station",
+"qid": "Q801090",
+"v": [
+"Henri Fouquet"
+],
+"vq": [
+"Q3131105"
+]
+},
+{
+"s": "Milan Cathedral",
+"qid": "Q18068",
+"v": [
+"Simone da Orsenigo"
+],
+"vq": [
+"Q7520449"
+]
+},
+{
+"s": "Forbidden City",
+"qid": "Q80290",
+"v": [
+"Kuai Xiang"
+],
+"vq": [
+"Q10513613"
+]
+},
+{
+"s": "Mirante do Vale",
+"qid": "Q42258",
+"v": [
+"Aron Kogan",
+"Waldomiro Zarzur"
+],
+"vq": [
+"Q9630079",
+"Q10392973"
+]
+},
+{
+"s": "Levant Fair",
+"qid": "Q213203",
+"v": [
+"Aryeh Elhanani"
+],
+"vq": [
+"Q7039109"
+]
+},
+{
+"s": "International Stadium Yokohama",
+"qid": "Q116601",
+"v": [
+"Tohata Architects & Engineers",
+"MHS Planners, Architects and Engineers"
+],
+"vq": [
+"Q11528100",
+"Q11532052"
+]
+},
+{
+"s": "Avicii Arena",
+"qid": "Q32926",
+"v": [
+"Berg Arkitektkontor"
+],
+"vq": [
+"Q10428319"
+]
+},
+{
+"s": "Arena AufSchalke",
+"qid": "Q150961",
+"v": [
+"HPP Architekten"
+],
+"vq": [
+"Q10522176"
+]
+},
+{
+"s": "Greyhound Bus Terminal",
+"qid": "Q126110",
+"v": [
+"William Strudwick Arrasmith"
+],
+"vq": [
+"Q48615409"
+]
+},
+{
+"s": "Savoy Hotel",
+"qid": "Q746639",
+"v": [
+"Thomas Edward Collcutt"
+],
+"vq": [
+"Q7789267"
+]
+},
+{
+"s": "Dreux Royal Chapel",
+"qid": "Q736211",
+"v": [
+"Claude-Philippe Cramail",
+"Pierre-Bernard Lefranc"
+],
+"vq": [
+"Q18611070",
+"Q19660593"
+]
+},
+{
+"s": "London Eye",
+"qid": "Q160659",
+"v": [
+"David Marks",
+"kut kutjop",
+"Julia Barfield"
+],
+"vq": [
+"Q42289502",
+"Q16947378",
+"Q21154096"
+]
+},
+{
+"s": "Ryugyong Hotel",
+"qid": "Q29272",
+"v": [
+"Baikdoosan Architects & Engineers"
+],
+"vq": [
+"Q22482260"
+]
+},
+{
+"s": "Q1 Tower",
+"qid": "Q125846",
+"v": [
+"Sunland Group"
+],
+"vq": [
+"Q7640465"
+]
+},
+{
+"s": "U.S. Bank Tower",
+"qid": "Q57900",
+"v": [
+"PCF Architects"
+],
+"vq": [
+"Q6623279"
+]
+},
+{
+"s": "Azerbaijan State Academic Opera and Ballet Theater",
+"qid": "Q48623",
+"v": [
+"Nikolai Bayev"
+],
+"vq": [
+"Q7035758"
+]
+},
+{
+"s": "Joe Louis Arena",
+"qid": "Q168579",
+"v": [
+"SmithGroup"
+],
+"vq": [
+"Q7544941"
+]
+},
+{
+"s": "Notre-Dame de Chartres",
+"qid": "Q180274",
+"v": [
+"Master of Chartres"
+],
+"vq": [
+"Q110247803"
+]
+},
+{
+"s": "Oriental Pearl Tower",
+"qid": "Q223207",
+"v": [
+"East China Architectural Design & Research Institute"
+],
+"vq": [
+"Q23403225"
+]
+},
+{
+"s": "Museum of the Jewish People at Beit Hatfutsot",
+"qid": "Q796764",
+"v": [
+"Yitzhak Yashar"
+],
+"vq": [
+"Q6741916"
+]
+},
+{
+"s": "Sports Illustrated Stadium",
+"qid": "Q761682",
+"v": [
+"Rossetti Architects"
+],
+"vq": [
+"Q7369812"
+]
+},
+{
+"s": "Celtic Park",
+"qid": "Q216037",
+"v": [
+"Percy Johnson-Marshall"
+],
+"vq": [
+"Q7167427"
+]
+},
+{
+"s": "London King's Cross railway station",
+"qid": "Q219867",
+"v": [
+"Lewis Cubitt"
+],
+"vq": [
+"Q15520830"
+]
+},
+{
+"s": "Wrigley Field",
+"qid": "Q1052807",
+"v": [
+"Zachary Taylor Davis"
+],
+"vq": [
+"Q8063995"
+]
+},
+{
+"s": "Comiskey Park",
+"qid": "Q1114772",
+"v": [
+"Zachary Taylor Davis"
+],
+"vq": [
+"Q8063995"
+]
+},
+{
+"s": "Brighton Community Stadium",
+"qid": "Q619409",
+"v": [
+"KSS Design Group"
+],
+"vq": [
+"Q16995766"
+]
+},
+{
+"s": "Milad Tower",
+"qid": "Q622796",
+"v": [
+"Mohammad Reza Hafezi"
+],
+"vq": [
+"Q22001242"
+]
+},
+{
+"s": "Yankee Stadium",
+"qid": "Q675214",
+"v": [
+"Osborn Engineering"
+],
+"vq": [
+"Q7105755"
+]
+},
+{
+"s": "Sun Tower",
+"qid": "Q650762",
+"v": [
+"William Tuff Whiteway"
+],
+"vq": [
+"Q8019557"
+]
+},
+{
+"s": "Ferrari World Abu Dhabi",
+"qid": "Q673656",
+"v": [
+"Benoy"
+],
+"vq": [
+"Q17062385"
+]
+},
+{
+"s": "Kolomenskaya",
+"qid": "Q666527",
+"v": [
+"Lyubov Shagurin"
+],
+"vq": [
+"Q24641961"
+]
+},
+{
+"s": "340 on the Park",
+"qid": "Q226246",
+"v": [
+"Solomon Cordwell Buenz"
+],
+"vq": [
+"Q7558583"
+]
+},
+{
+"s": "Toughsheet Community Stadium",
+"qid": "Q242772",
+"v": [
+"HOK Sport"
+],
+"vq": [
+"Q18228380"
+]
+},
+{
+"s": "300 North LaSalle",
+"qid": "Q223788",
+"v": [
+"Pickard Chilton"
+],
+"vq": [
+"Q125506139"
+]
+},
+{
+"s": "Warsaw Central railway station",
+"qid": "Q693034",
+"v": [
+"Arseniusz Romanowicz"
+],
+"vq": [
+"Q8864708"
+]
+},
+{
+"s": "4 Times Square",
+"qid": "Q687413",
+"v": [
+"FXCollaborative"
+],
+"vq": [
+"Q28873473"
+]
+},
+{
+"s": "Expo Tel Aviv",
+"qid": "Q855110",
+"v": [
+"Aryeh Elhanani"
+],
+"vq": [
+"Q7039109"
+]
+},
+{
+"s": "National Museum of Women in the Arts",
+"qid": "Q861608",
+"v": [
+"Waddy Butler Wood"
+],
+"vq": [
+"Q7959007"
+]
+},
+{
+"s": "Blackpool Tower",
+"qid": "Q880905",
+"v": [
+"Maxwell and Tuke"
+],
+"vq": [
+"Q18161373"
+]
+},
+{
+"s": "Royal Exhibition Building",
+"qid": "Q695935",
+"v": [
+"Joseph Reed"
+],
+"vq": [
+"Q6286523"
+]
+},
+{
+"s": "Jerusalem Historical City Hall Building",
+"qid": "Q714812",
+"v": [
+"Clifford Holliday"
+],
+"vq": [
+"Q7003270"
+]
+},
+{
+"s": "Taipei Grand Mosque",
+"qid": "Q717882",
+"v": [
+"Yang Cho-cheng"
+],
+"vq": [
+"Q8048378"
+]
+},
+{
+"s": "Gare d'Austerlitz",
+"qid": "Q734017",
+"v": [
+"Pierre-Louis Renaud"
+],
+"vq": [
+"Q28065811"
+]
+},
+{
+"s": "Canadian Tire Centre",
+"qid": "Q1327290",
+"v": [
+"Rossetti Architects"
+],
+"vq": [
+"Q7369812"
+]
+},
+{
+"s": "Old North Church",
+"qid": "Q1321240",
+"v": [
+"William Lightfoot Price"
+],
+"vq": [
+"Q8003025"
+]
+},
+{
+"s": "Six World Trade Center",
+"qid": "Q1278748",
+"v": [
+"Emery Roth & Sons"
+],
+"vq": [
+"Q18672430"
+]
+},
+{
+"s": "Carnegie Hall",
+"qid": "Q200959",
+"v": [
+"William Tuthill"
+],
+"vq": [
+"Q8019589"
+]
+},
+{
+"s": "Itaipu Hydroelectric Power Plant",
+"qid": "Q244169",
+"v": [
+"Brasil-Paraguay Mixed Technical Commission"
+],
+"vq": [
+"Q57978739"
+]
+},
+{
+"s": "NASCAR Hall of Fame",
+"qid": "Q1443089",
+"v": [
+"PCF Architects"
+],
+"vq": [
+"Q6623279"
+]
+},
+{
+"s": "Metropolitan Stadium",
+"qid": "Q1415967",
+"v": [
+"Osborn Engineering"
+],
+"vq": [
+"Q7105755"
+]
+},
+{
+"s": "Fort George",
+"qid": "Q1426707",
+"v": [
+"William Skinner"
+],
+"vq": [
+"Q8018487"
+]
+},
+{
+"s": "New College",
+"qid": "Q1376987",
+"v": [
+"William Wynford"
+],
+"vq": [
+"Q8020622"
+]
+},
+{
+"s": "European Investment Bank",
+"qid": "Q192247",
+"v": [
+"Christoph Ingenhoven"
+],
+"vq": [
+"Q15457661"
+]
+},
+{
+"s": "Mbombela Stadium",
+"qid": "Q187087",
+"v": [
+"R&L Architects"
+],
+"vq": [
+"Q89356106"
+]
+},
+{
+"s": "The Heritage at Millennium Park",
+"qid": "Q376658",
+"v": [
+"Solomon Cordwell Buenz"
+],
+"vq": [
+"Q7558583"
+]
+},
+{
+"s": "Adler Planetarium",
+"qid": "Q358052",
+"v": [
+"Ernest Grunsfeld, Jr"
+],
+"vq": [
+"Q19476130"
+]
+},
+{
+"s": "Wrigley Field",
+"qid": "Q3297716",
+"v": [
+"Zachary Taylor Davis"
+],
+"vq": [
+"Q8063995"
+]
+},
+{
+"s": "Suntec City",
+"qid": "Q3268183",
+"v": [
+"Tsao & McKown Architects"
+],
+"vq": [
+"Q16880211"
+]
+},
+{
+"s": "Bury St Edmunds railway station",
+"qid": "Q3243921",
+"v": [
+"Sancton Wood"
+],
+"vq": [
+"Q18528075"
+]
+},
+{
+"s": "Railway Station Bananal",
+"qid": "Q3241287",
+"v": [
+"Albert Marie Joseph Danly"
+],
+"vq": [
+"Q55276805"
+]
+},
+{
+"s": "Ishikawa Prefectural Museum of Art",
+"qid": "Q3297759",
+"v": [
+"Hiroyasu Tomiie"
+],
+"vq": [
+"Q67498663"
+]
+},
+{
+"s": "Harold Washington Library",
+"qid": "Q3127656",
+"v": [
+"Hammond, Beeby and Babka"
+],
+"vq": [
+"Q97695560"
+]
+},
+{
+"s": "Miami Seaquarium",
+"qid": "Q3113018",
+"v": [
+"Charles Foster McKirahan"
+],
+"vq": [
+"Q131150966"
+]
+},
+{
+"s": "Victoria Memorial",
+"qid": "Q1356352",
+"v": [
+"William Emerson"
+],
+"vq": [
+"Q8008597"
+]
+},
+{
+"s": "National Museum",
+"qid": "Q1356138",
+"v": [
+"Ganesh Bhikaji Deolalikar"
+],
+"vq": [
+"Q37935943"
+]
+},
+{
+"s": "Television City",
+"qid": "Q5009284",
+"v": [
+"Pereira & Luckman"
+],
+"vq": [
+"Q7167819"
+]
+},
+{
+"s": "Perdana Putra",
+"qid": "Q4925369",
+"v": [
+"Putrajaya Corporation"
+],
+"vq": [
+"Q7262407"
+]
+},
+{
+"s": "Washington Hilton",
+"qid": "Q4260660",
+"v": [
+"William B. Tabler"
+],
+"vq": [
+"Q8004868"
+]
+},
+{
+"s": "Barnum Museum",
+"qid": "Q4862010",
+"v": [
+"George W. Longstaff"
+],
+"vq": [
+"Q19893214"
+]
+},
+{
+"s": "All Saints Church",
+"qid": "Q4581039",
+"v": [
+"Olov Geggen"
+],
+"vq": [
+"Q28792532"
+]
+},
+{
+"s": "Putin's Palace",
+"qid": "Q4392418",
+"v": [
+"Lanfranco Cirillo"
+],
+"vq": [
+"Q104936989"
+]
+},
+{
+"s": "200 North Riverside Plaza",
+"qid": "Q4616395",
+"v": [
+"Pickard Chilton"
+],
+"vq": [
+"Q125506139"
+]
+},
+{
+"s": "Estadi Mallorca Son Moix",
+"qid": "Q276163",
+"v": [
+"Antonio Lamela"
+],
+"vq": [
+"Q8201368"
+]
+},
+{
+"s": "Valencia Cathedral",
+"qid": "Q1466926",
+"v": [
+"Francesc Baldomar"
+],
+"vq": [
+"Q16173867"
+]
+},
+{
+"s": "Narayanhiti Palace",
+"qid": "Q1050042",
+"v": [
+"Benjamin Polk"
+],
+"vq": [
+"Q15460983"
+]
+},
+{
+"s": "Minar-e-Pakistan",
+"qid": "Q996962",
+"v": [
+"Nasreddin Murat-Khan"
+],
+"vq": [
+"Q15627843"
+]
+},
+{
+"s": "Notre Dame Stadium",
+"qid": "Q847043",
+"v": [
+"Osborn Engineering"
+],
+"vq": [
+"Q7105755"
+]
+},
+{
+"s": "Los Angeles Memorial Coliseum",
+"qid": "Q849784",
+"v": [
+"The Parkinsons"
+],
+"vq": [
+"Q7756163"
+]
+},
+{
+"s": "Sydney Tower",
+"qid": "Q827268",
+"v": [
+"Donald Crone"
+],
+"vq": [
+"Q64796832"
+]
+},
+{
+"s": "National Diet Library",
+"qid": "Q477675",
+"v": [
+"Maekawa Associates, Architects & Engineers"
+],
+"vq": [
+"Q85877124"
+]
+},
+{
+"s": "Ford Field",
+"qid": "Q1142586",
+"v": [
+"Rossetti Architects"
+],
+"vq": [
+"Q7369812"
+]
+},
+{
+"s": "Waldorf Astoria Chicago",
+"qid": "Q1140508",
+"v": [
+"Lucien Lagrange Architects"
+],
+"vq": [
+"Q17019294"
+]
+},
+{
+"s": "St Thomas' Hospital",
+"qid": "Q1143779",
+"v": [
+"Yorke Rosenberg Mardall"
+],
+"vq": [
+"Q20630297"
+]
+},
+{
+"s": "Azerbaijan Carpet Museum",
+"qid": "Q1136822",
+"v": [
+"Franz Janz"
+],
+"vq": [
+"Q117751882"
+]
+},
+{
+"s": "Malaysian Houses of Parliament",
+"qid": "Q806555",
+"v": [
+"Malaysian Public Works Department"
+],
+"vq": [
+"Q6742010"
+]
+},
+{
+"s": "Saitama-Shintoshin Station",
+"qid": "Q801393",
+"v": [
+"JR East Design",
+"Edward Suzuki"
+],
+"vq": [
+"Q11309024",
+"Q11648457"
+]
+},
+{
+"s": "Baitul Mukarram National Mosque",
+"qid": "Q804009",
+"v": [
+"Abdulhusein M. Thariani"
+],
+"vq": [
+"Q23619103"
+]
+},
+{
+"s": "BelAZ",
+"qid": "Q815069",
+"v": [
+"Valyantsin Dudzin"
+],
+"vq": [
+"Q96086943"
+]
+},
+{
+"s": "Museum of the History of Polish Jews",
+"qid": "Q429069",
+"v": [
+"Ilmari Lahdelma"
+],
+"vq": [
+"Q11864630"
+]
+},
+{
+"s": "National Headquarters of the Israel Police",
+"qid": "Q399807",
+"v": [
+"Dan Eytan"
+],
+"vq": [
+"Q12405831"
+]
+},
+{
+"s": "State Library Victoria",
+"qid": "Q1200052",
+"v": [
+"Joseph Reed"
+],
+"vq": [
+"Q6286523"
+]
+},
+{
+"s": "Easter Road",
+"qid": "Q1278116",
+"v": [
+"Percy Johnson-Marshall"
+],
+"vq": [
+"Q7167427"
+]
+},
+{
+"s": "Deekshabhoomi",
+"qid": "Q1182325",
+"v": [
+"Sheo Dan Mal"
+],
+"vq": [
+"Q7494391"
+]
+},
+{
+"s": "Marina 101",
+"qid": "Q1165269",
+"v": [
+"National Engineering Bureau"
+],
+"vq": [
+"Q33998327"
+]
+},
+{
+"s": "Herbert Art Gallery and Museum",
+"qid": "Q917262",
+"v": [
+"Pringle Richards Sharratt"
+],
+"vq": [
+"Q7245217"
+]
+},
+{
+"s": "Camp de Les Corts",
+"qid": "Q918580",
+"v": [
+"Jaume Mestres i Fossas"
+],
+"vq": [
+"Q11030918"
+]
+},
+{
+"s": "Columbia Center",
+"qid": "Q908703",
+"v": [
+"Chester L. Lindsey Architects"
+],
+"vq": [
+"Q42069319"
+]
+},
+{
+"s": "Hull House",
+"qid": "Q1582905",
+"v": [
+"Pond and Pond"
+],
+"vq": [
+"Q7227674"
+]
+},
+{
+"s": "Van Andel Arena",
+"qid": "Q1539206",
+"v": [
+"Rossetti Architects"
+],
+"vq": [
+"Q7369812"
+]
+},
+{
+"s": "Ulysses S. Grant Memorial",
+"qid": "Q1571266",
+"v": [
+"Henry Shrady"
+],
+"vq": [
+"Q12069002"
+]
+},
+{
+"s": "Alor Setar Tower",
+"qid": "Q1584276",
+"v": [
+"Hijjas Kasturi Associates"
+],
+"vq": [
+"Q54290287"
+]
+},
+{
+"s": "Florida Governor's Mansion",
+"qid": "Q5461429",
+"v": [
+"Marion Sims Wyeth"
+],
+"vq": [
+"Q6765366"
+]
+},
+{
+"s": "Fitzgerald Theater",
+"qid": "Q5455616",
+"v": [
+"Marshall and Fox"
+],
+"vq": [
+"Q6773842"
+]
+},
+{
+"s": "George Bush Center for Intelligence",
+"qid": "Q5425102",
+"v": [
+"SmithGroup"
+],
+"vq": [
+"Q7544941"
+]
+},
+{
+"s": "Curzon Street railway station",
+"qid": "Q5196147",
+"v": [
+"Philip Hardwick"
+],
+"vq": [
+"Q11887879"
+]
+},
+{
+"s": "InterContinental Chicago Magnificent Mile, an IHG Hotel",
+"qid": "Q6044861",
+"v": [
+"Walter W. Ahlschlager"
+],
+"vq": [
+"Q15461116"
+]
+},
+{
+"s": "Pyramid Arena",
+"qid": "Q2226897",
+"v": [
+"Rosser International"
+],
+"vq": [
+"Q7369801"
+]
+},
+{
+"s": "33rd Street",
+"qid": "Q2224706",
+"v": [
+"Christopher Grant LaFarge"
+],
+"vq": [
+"Q18602861"
+]
+},
+{
+"s": "Rancho Santa Fe",
+"qid": "Q979425",
+"v": [
+"Lilian Jeannette Rice"
+],
+"vq": [
+"Q6547693"
+]
+},
+{
+"s": "Climate Pledge Arena",
+"qid": "Q977529",
+"v": [
+"Paul Thiry"
+],
+"vq": [
+"Q7153976"
+]
+},
+{
+"s": "28th Street",
+"qid": "Q939753",
+"v": [
+"Christopher Grant LaFarge"
+],
+"vq": [
+"Q18602861"
+]
+},
+{
+"s": "Millennium Centre",
+"qid": "Q2342206",
+"v": [
+"Solomon Cordwell Buenz"
+],
+"vq": [
+"Q7558583"
+]
+},
+{
+"s": "Kantemirovskaya",
+"qid": "Q2371246",
+"v": [
+"Vladimir Filippov",
+"Rimidalv Pogrebnoy"
+],
+"vq": [
+"Q21142358",
+"Q24198472"
+]
+},
+{
+"s": "Kashirskaya",
+"qid": "Q2329927",
+"v": [
+"Nikolay Demchinsky"
+],
+"vq": [
+"Q24352334"
+]
+},
+{
+"s": "Gustav Adolf Church",
+"qid": "Q5621056",
+"v": [
+"William Douglas Caroe"
+],
+"vq": [
+"Q15490414"
+]
+},
+{
+"s": "English Lutheran Church",
+"qid": "Q5378319",
+"v": [
+"John G. Haskell"
+],
+"vq": [
+"Q16031444"
+]
+},
+{
+"s": "Elks Temple",
+"qid": "Q5364410",
+"v": [
+"Tourtellotte & Hummel"
+],
+"vq": [
+"Q24534423"
+]
+},
+{
+"s": "Derby Theatre",
+"qid": "Q5261517",
+"v": [
+"Roderick Ham"
+],
+"vq": [
+"Q28006779"
+]
+},
+{
+"s": "Cedar Crest",
+"qid": "Q5056661",
+"v": [
+"William Drewin Wight"
+],
+"vq": [
+"Q141639910"
+]
+},
+{
+"s": "Holy Name Cathedral, Chicago",
+"qid": "Q2942930",
+"v": [
+"Patrick Charles Keely"
+],
+"vq": [
+"Q7146917"
+]
+},
+{
+"s": "Sahil",
+"qid": "Q3025366",
+"v": [
+"Martin Tovmasyan",
+"Abram Surkin"
+],
+"vq": [
+"Q20513359",
+"Q65275572"
+]
+},
+{
+"s": "Buffalo Memorial Auditorium",
+"qid": "Q2927640",
+"v": [
+"Green & Wicks"
+],
+"vq": [
+"Q48739405"
+]
+},
+{
+"s": "Qara Qarayev",
+"qid": "Q3024692",
+"v": [
+"Hanifa Alasgarov",
+"Alesker Huseynov"
+],
+"vq": [
+"Q55203866",
+"Q55699763"
+]
+},
+{
+"s": "JPMorgan Chase Tower",
+"qid": "Q935919",
+"v": [
+"PCF Architects"
+],
+"vq": [
+"Q6623279"
+]
+},
+{
+"s": "First Bank of the United States",
+"qid": "Q934187",
+"v": [
+"Samuel Blodgett"
+],
+"vq": [
+"Q48969820"
+]
+},
+{
+"s": "The Egyptian Theatre",
+"qid": "Q1659278",
+"v": [
+"Tourtellotte & Hummel"
+],
+"vq": [
+"Q24534423"
+]
+},
+{
+"s": "Leeds Cathedral",
+"qid": "Q1736191",
+"v": [
+"John Henry Eastwood"
+],
+"vq": [
+"Q125031691"
+]
+},
+{
+"s": "Alma-Atinskaya",
+"qid": "Q1652933",
+"v": [
+"Alexander Nekrasov",
+"Galina Moon"
+],
+"vq": [
+"Q131783532",
+"Q140911394"
+]
+},
+{
+"s": "Mazar-e-Quaid",
+"qid": "Q2571455",
+"v": [
+"Yahya Merchant"
+],
+"vq": [
+"Q8046928"
+]
+},
+{
+"s": "Utah State Capitol",
+"qid": "Q2627661",
+"v": [
+"Richard K.A. Kletting"
+],
+"vq": [
+"Q15996115"
+]
+},
+{
+"s": "Wilshire Grand Center",
+"qid": "Q2582539",
+"v": [
+"David C. Martin"
+],
+"vq": [
+"Q16732053"
+]
+},
+{
+"s": "Chiang Kai-shek Memorial Hall",
+"qid": "Q540794",
+"v": [
+"Yang Cho-cheng"
+],
+"vq": [
+"Q8048378"
+]
+},
+{
+"s": "Mehrabad International Airport",
+"qid": "Q513684",
+"v": [
+"Eugene Aftandelians"
+],
+"vq": [
+"Q18341363"
+]
+},
+{
+"s": "Mickey's Diner",
+"qid": "Q6838530",
+"v": [
+"Jerry O'Mahony Diner Company"
+],
+"vq": [
+"Q6184192"
+]
+},
+{
+"s": "National Library of Bangladesh",
+"qid": "Q6974137",
+"v": [
+"Muzharul Islam"
+],
+"vq": [
+"Q6944447"
+]
+},
+{
+"s": "Tel Aviv Dolphinarium",
+"qid": "Q7061713",
+"v": [
+"Nahum Zolotov"
+],
+"vq": [
+"Q6959454"
+]
+},
+{
+"s": "Plaza 440",
+"qid": "Q7203573",
+"v": [
+"Solomon Cordwell Buenz"
+],
+"vq": [
+"Q7558583"
+]
+},
+{
+"s": "Church of King Charles the Martyr, Royal Tunbridge Wells",
+"qid": "Q6484295",
+"v": [
+"Thomas Neale"
+],
+"vq": [
+"Q7792686"
+]
+},
+{
+"s": "Ann & Robert H. Lurie Children's Hospital of Chicago",
+"qid": "Q6704935",
+"v": [
+"ZGF Architects LLP"
+],
+"vq": [
+"Q8063092"
+]
+},
+{
+"s": "Kyushu Ceramic Museum",
+"qid": "Q6452794",
+"v": [
+"Yoshichika Uchida"
+],
+"vq": [
+"Q9109104"
+]
+},
+{
+"s": "Jerusalem War Cemetery",
+"qid": "Q6185108",
+"v": [
+"John James Burnet"
+],
+"vq": [
+"Q15488682"
+]
+},
+{
+"s": "Fountain Place",
+"qid": "Q2462521",
+"v": [
+"PCF Architects"
+],
+"vq": [
+"Q6623279"
+]
+},
+{
+"s": "Vahdat Hall",
+"qid": "Q2389872",
+"v": [
+"Eugene Aftandelians"
+],
+"vq": [
+"Q18341363"
+]
+},
+{
+"s": "Orekhovo",
+"qid": "Q2547444",
+"v": [
+"Lev Popov",
+"Galina Moon",
+"Vadim Volovich"
+],
+"vq": [
+"Q24351994",
+"Q140911394",
+"Q141224306"
+]
+},
+{
+"s": "Plymouth Congregational Church",
+"qid": "Q7205785",
+"v": [
+"John G. Haskell"
+],
+"vq": [
+"Q16031444"
+]
+},
+{
+"s": "Tomioka Silk Mill",
+"qid": "Q7818931",
+"v": [
+"Edmond Auguste Bastien"
+],
+"vq": [
+"Q17217830"
+]
+},
+{
+"s": "Jewish Soldiers in the Polish army in WW2 Memorial",
+"qid": "Q6696679",
+"v": [
+"Icchak Rachlin"
+],
+"vq": [
+"Q64787224"
+]
+},
+{
+"s": "Martin Luther Church",
+"qid": "Q10577842",
+"v": [
+"Hans Speek",
+"Bertil Engstrand"
+],
+"vq": [
+"Q16043410",
+"Q84249029"
+]
+},
+{
+"s": "Museum of Philistine Culture",
+"qid": "Q23894294",
+"v": [
+"Gil Minster"
+],
+"vq": [
+"Q125337395"
+]
+},
+{
+"s": "Barack Obama Presidential Center",
+"qid": "Q15975388",
+"v": [
+"Michael Van Valkenburgh",
+"Tod Williams Billie Tsien Architects"
+],
+"vq": [
+"Q6835054",
+"Q7812107"
+]
+},
+{
+"s": "Tel Aviv Cinerama",
+"qid": "Q12406821",
+"v": [
+"Ahron Doron"
+],
+"vq": [
+"Q6925047"
+]
+},
+{
+"s": "Royal Hospital Kilmainham",
+"qid": "Q12859559",
+"v": [
+"William Robinson"
+],
+"vq": [
+"Q8017686"
+]
+},
+{
+"s": "Pennsylvania School for the Deaf",
+"qid": "Q15265915",
+"v": [
+"Wilson Brothers & Company"
+],
+"vq": [
+"Q8022987"
+]
+},
+{
+"s": "Tokyo Tower of Babel",
+"qid": "Q11524341",
+"v": [
+"Toshio Ojima"
+],
+"vq": [
+"Q11465152"
+]
+},
+{
+"s": "AICEL Shura Hall",
+"qid": "Q11282212",
+"v": [
+"Rui Design Office"
+],
+"vq": [
+"Q11665177"
+]
+},
+{
+"s": "Alavus Church",
+"qid": "Q11850572",
+"v": [
+"Kauno Kallio"
+],
+"vq": [
+"Q11870577"
+]
+},
+{
+"s": "Arvonne Fraser Library",
+"qid": "Q18749548",
+"v": [
+"Ralph Rapson"
+],
+"vq": [
+"Q7287998"
+]
+},
+{
+"s": "ABS-CBN Broadcasting Center",
+"qid": "Q19650241",
+"v": [
+"Carlos Arguelles"
+],
+"vq": [
+"Q18205412"
+]
+},
+{
+"s": "451 E. Grand",
+"qid": "Q19817574",
+"v": [
+"Robert A.M. Stern Architects"
+],
+"vq": [
+"Q27150112"
+]
+},
+{
+"s": "Eko Hotels and Suites",
+"qid": "Q23777901",
+"v": [
+"Oluwole Olumuyiwa"
+],
+"vq": [
+"Q28223306"
+]
+},
+{
+"s": "Porta Alchemica",
+"qid": "Q3304975",
+"v": [
+"Massimiliano Palombara"
+],
+"vq": [
+"Q6784694"
+]
+},
+{
+"s": "Currituck Beach Lighthouse",
+"qid": "Q3308122",
+"v": [
+"Paul J. Pelz"
+],
+"vq": [
+"Q7151504"
+]
+},
+{
+"s": "Sogakudo Concert Hall",
+"qid": "Q3891225",
+"v": [
+"Yamaguchi Hanroku",
+"Kuru Masamichi"
+],
+"vq": [
+"Q11466694",
+"Q34659409"
+]
+},
+{
+"s": "Miyazaki Prefectural Art Museum",
+"qid": "Q3298536",
+"v": [
+"Shin'ichi Okada"
+],
+"vq": [
+"Q11473564"
+]
+},
+{
+"s": "Iwate Museum of Art",
+"qid": "Q3298581",
+"v": [
+"Nihon Sekkei"
+],
+"vq": [
+"Q11509101"
+]
+},
+{
+"s": "Jatiyo Smriti Soudho",
+"qid": "Q3351595",
+"v": [
+"Syed Mainul Hossain"
+],
+"vq": [
+"Q13060129"
+]
+},
+{
+"s": "Toulouse School of Economics",
+"qid": "Q3532921",
+"v": [
+"Grafton Architects"
+],
+"vq": [
+"Q69570584"
+]
+},
+{
+"s": "Fairmount Park",
+"qid": "Q2739335",
+"v": [
+"Robert Morris Copeland"
+],
+"vq": [
+"Q11350595"
+]
+},
+{
+"s": "Krasnogvardeyskaya",
+"qid": "Q2721503",
+"v": [
+"Nikolay Shumakov",
+"Iraida Petukhova"
+],
+"vq": [
+"Q15060947",
+"Q24642253"
+]
+},
+{
+"s": "Beit HaNassi",
+"qid": "Q2894046",
+"v": [
+"Abba Elhanani"
+],
+"vq": [
+"Q6992194"
+]
+},
+{
+"s": "Tel Aviv Cinematheque",
+"qid": "Q2916134",
+"v": [
+"Salo Hershman"
+],
+"vq": [
+"Q7060667"
+]
+},
+{
+"s": "County Hall",
+"qid": "Q2916209",
+"v": [
+"Ralph Knott"
+],
+"vq": [
+"Q7287756"
+]
+},
+{
+"s": "CNN Center",
+"qid": "Q2798738",
+"v": [
+"Tvsdesign"
+],
+"vq": [
+"Q18217544"
+]
+},
+{
+"s": "Belz Beis HaMedrash HaGadol",
+"qid": "Q2744462",
+"v": [
+"Aaron Ostreicher"
+],
+"vq": [
+"Q107692717"
+]
+},
+{
+"s": "Douglas County Courthouse",
+"qid": "Q30601261",
+"v": [
+"John G. Haskell"
+],
+"vq": [
+"Q16031444"
+]
+},
+{
+"s": "Swadhinata Stambha",
+"qid": "Q25587621",
+"v": [
+"Marina Tabassum"
+],
+"vq": [
+"Q27451427"
+]
+},
+{
+"s": "Allegiant Stadium",
+"qid": "Q27768421",
+"v": [
+"MANICA Architecture"
+],
+"vq": [
+"Q28450925"
+]
+},
+{
+"s": "Ram Mandir",
+"qid": "Q96401169",
+"v": [
+"Chandrakant Sompura"
+],
+"vq": [
+"Q98099243"
+]
+},
+{
+"s": "Florida International University pedestrian bridge collapse",
+"qid": "Q50573066",
+"v": [
+"William Denney Pate"
+],
+"vq": [
+"Q116278071"
+]
+},
+{
+"s": "White House State Ballroom",
+"qid": "Q135550309",
+"v": [
+"James C. McCrery, II",
+"Shalom Baranes Associates"
+],
+"vq": [
+"Q136562741",
+"Q17032916"
+]
+},
+{
+"s": "Kleiderfabrik Meyer & Co.",
+"qid": "Q116761704",
+"v": [
+"Fidel Leimbacher",
+"Johann Emil Ganz"
+],
+"vq": [
+"Q117316251",
+"Q117316296"
+]
+},
+{
+"s": "Kosmos-Bar Cottbus",
+"qid": "Q111530690",
+"v": [
+"Gerd Wessel"
+],
+"vq": [
+"Q117835848"
+]
+},
+{
+"s": "111 West 57th Street",
+"qid": "Q2631268",
+"v": [
+"SHoP Architects"
+],
+"vq": [
+"Q7390242"
+]
+},
+{
+"s": "John Frost Bridge",
+"qid": "Q2692477",
+"v": [
+"Willem Harmsen",
+"A.J. van der Steur"
+],
+"vq": [
+"Q20830642",
+"Q20972674"
+]
+},
+{
+"s": "Liverpool Playhouse",
+"qid": "Q15242536",
+"v": [
+"Edward Davies"
+],
+"vq": [
+"Q84562128"
+]
+},
+{
+"s": "Moody Church",
+"qid": "Q13650483",
+"v": [
+"Fugard & Knapp"
+],
+"vq": [
+"Q96840416"
+]
+},
+{
+"s": "McDiarmid Park",
+"qid": "Q1848848",
+"v": [
+"Percy Johnson-Marshall"
+],
+"vq": [
+"Q7167427"
+]
+},
+{
+"s": "Number One Observatory Circle",
+"qid": "Q1783821",
+"v": [
+"Leon E. Dessez"
+],
+"vq": [
+"Q16059445"
+]
+},
+{
+"s": "Park Tower",
+"qid": "Q1810424",
+"v": [
+"Lucien Lagrange Architects"
+],
+"vq": [
+"Q17019294"
+]
+},
+{
+"s": "Queen's Hall",
+"qid": "Q1779710",
+"v": [
+"Thomas Knightley"
+],
+"vq": [
+"Q21665021"
+]
+},
+{
+"s": "Lake Point Tower",
+"qid": "Q1801054",
+"v": [
+"Schipporeit-Heinrich, Inc."
+],
+"vq": [
+"Q107267327"
+]
+},
+{
+"s": "Pierhead Building",
+"qid": "Q2092795",
+"v": [
+"William Frame"
+],
+"vq": [
+"Q8009291"
+]
+},
+{
+"s": "7 World Trade Center",
+"qid": "Q2030757",
+"v": [
+"Emery Roth & Sons"
+],
+"vq": [
+"Q18672430"
+]
+},
+{
+"s": "Basilica of Our Lady Help of Christians",
+"qid": "Q1895577",
+"v": [
+"Antonio Spezia"
+],
+"vq": [
+"Q20246797"
+]
+},
+{
+"s": "Haute-Provence Observatory",
+"qid": "Q2013015",
+"v": [
+"Paul Robert-Houdin"
+],
+"vq": [
+"Q137826331"
+]
+}
+]

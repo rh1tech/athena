@@ -1,0 +1,751 @@
+[
+ {
+  "q": "at what temperature does water freeze",
+  "a": "0 degrees Celsius",
+  "alt": [
+   "0 degrees",
+   "32 degrees Fahrenheit",
+   "zero degrees"
+  ],
+  "topic": "science"
+ },
+ {
+  "q": "at what temperature does water boil",
+  "a": "100 degrees Celsius",
+  "alt": [
+   "100 degrees",
+   "212 degrees Fahrenheit"
+  ],
+  "topic": "science"
+ },
+ {
+  "q": "what are the three states of matter",
+  "a": "solid, liquid and gas",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what is water made of",
+  "a": "hydrogen and oxygen",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what is the chemical formula for water",
+  "a": "H2O",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what is the chemical formula for carbon dioxide",
+  "a": "CO2",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what is the chemical formula for table salt",
+  "a": "NaCl",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what is table salt made of",
+  "a": "sodium and chlorine",
+  "alt": [
+   "sodium chloride"
+  ],
+  "topic": "science"
+ },
+ {
+  "q": "what is ice",
+  "a": "frozen water",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what is steam",
+  "a": "water as a gas",
+  "alt": [
+   "water vapor"
+  ],
+  "topic": "science"
+ },
+ {
+  "q": "what is it called when a liquid turns into a gas",
+  "a": "evaporation",
+  "alt": [
+   "evaporating"
+  ],
+  "topic": "science"
+ },
+ {
+  "q": "what is it called when a gas turns into a liquid",
+  "a": "condensation",
+  "alt": [
+   "condensing"
+  ],
+  "topic": "science"
+ },
+ {
+  "q": "what is it called when a solid turns into a liquid",
+  "a": "melting",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what is it called when a liquid turns into a solid",
+  "a": "freezing",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what gas do we need to breathe",
+  "a": "oxygen",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what gas makes up most of the air",
+  "a": "nitrogen",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "how much of the air is oxygen",
+  "a": "about one fifth",
+  "alt": [
+   "about 21 percent"
+  ],
+  "topic": "science"
+ },
+ {
+  "q": "what gas is used to fill party balloons so they float",
+  "a": "helium",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what is the lightest gas",
+  "a": "hydrogen",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what is the most common element in the universe",
+  "a": "hydrogen",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what is the most common element in the earth's crust",
+  "a": "oxygen",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what metal is liquid at room temperature",
+  "a": "mercury",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what is the hardest natural material",
+  "a": "diamond",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what are diamonds made of",
+  "a": "carbon",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what is rust",
+  "a": "iron that has reacted with oxygen and water",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what is an atom",
+  "a": "the tiny building block of all matter",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what are the three parts of an atom",
+  "a": "protons, neutrons and electrons",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what charge does an electron have",
+  "a": "negative",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what charge does a proton have",
+  "a": "positive",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what charge does a neutron have",
+  "a": "none",
+  "alt": [
+   "no charge",
+   "neutral"
+  ],
+  "topic": "science"
+ },
+ {
+  "q": "what is the center of an atom called",
+  "a": "the nucleus",
+  "alt": [
+   "nucleus"
+  ],
+  "topic": "science"
+ },
+ {
+  "q": "what is a molecule",
+  "a": "two or more atoms joined together",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what is the speed of light",
+  "a": "about 300,000 kilometers per second",
+  "alt": [
+   "300,000 km per second"
+  ],
+  "topic": "science"
+ },
+ {
+  "q": "what travels faster, light or sound",
+  "a": "light",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what is the speed of sound in air",
+  "a": "about 343 meters per second",
+  "alt": [
+   "343 meters per second"
+  ],
+  "topic": "science"
+ },
+ {
+  "q": "can sound travel through space",
+  "a": "No, space has no air to carry sound.",
+  "alt": [
+   "no"
+  ],
+  "topic": "science"
+ },
+ {
+  "q": "what is an echo",
+  "a": "a sound that bounces back",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what is gravity",
+  "a": "the force that pulls things towards each other",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "who described the law of gravity",
+  "a": "Isaac Newton",
+  "alt": [
+   "Newton"
+  ],
+  "topic": "science"
+ },
+ {
+  "q": "what fell on newton's head according to the story",
+  "a": "an apple",
+  "alt": [
+   "apple"
+  ],
+  "topic": "science"
+ },
+ {
+  "q": "who came up with the theory of relativity",
+  "a": "Albert Einstein",
+  "alt": [
+   "Einstein"
+  ],
+  "topic": "science"
+ },
+ {
+  "q": "what is e equals m c squared",
+  "a": "Einstein's formula linking energy and mass",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what is energy",
+  "a": "the ability to do work or make things change",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what is friction",
+  "a": "a force that slows things down when they rub together",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what is a magnet",
+  "a": "an object that attracts iron",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what are the two ends of a magnet called",
+  "a": "the north pole and the south pole",
+  "alt": [
+   "poles"
+  ],
+  "topic": "science"
+ },
+ {
+  "q": "do opposite poles of magnets attract or repel",
+  "a": "attract",
+  "alt": [
+   "they attract"
+  ],
+  "topic": "science"
+ },
+ {
+  "q": "do like poles of magnets attract or repel",
+  "a": "repel",
+  "alt": [
+   "they repel"
+  ],
+  "topic": "science"
+ },
+ {
+  "q": "what is electricity",
+  "a": "the flow of tiny charged particles called electrons",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what is a conductor",
+  "a": "a material that lets electricity flow through it",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what is an insulator",
+  "a": "a material that does not let electricity flow easily",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "is copper a good conductor",
+  "a": "Yes, copper is a very good conductor.",
+  "alt": [
+   "yes"
+  ],
+  "topic": "science"
+ },
+ {
+  "q": "is rubber a good conductor",
+  "a": "No, rubber is an insulator.",
+  "alt": [
+   "no"
+  ],
+  "topic": "science"
+ },
+ {
+  "q": "what is the unit of electric current",
+  "a": "the ampere",
+  "alt": [
+   "ampere",
+   "amp"
+  ],
+  "topic": "science"
+ },
+ {
+  "q": "what is the unit of voltage",
+  "a": "the volt",
+  "alt": [
+   "volt"
+  ],
+  "topic": "science"
+ },
+ {
+  "q": "what is the unit of electrical resistance",
+  "a": "the ohm",
+  "alt": [
+   "ohm"
+  ],
+  "topic": "science"
+ },
+ {
+  "q": "what is the unit of power",
+  "a": "the watt",
+  "alt": [
+   "watt"
+  ],
+  "topic": "science"
+ },
+ {
+  "q": "what is the unit of energy",
+  "a": "the joule",
+  "alt": [
+   "joule"
+  ],
+  "topic": "science"
+ },
+ {
+  "q": "what is the unit of force",
+  "a": "the newton",
+  "alt": [
+   "newton"
+  ],
+  "topic": "science"
+ },
+ {
+  "q": "what is the unit of frequency",
+  "a": "the hertz",
+  "alt": [
+   "hertz"
+  ],
+  "topic": "science"
+ },
+ {
+  "q": "what does a thermometer measure",
+  "a": "temperature",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what does a barometer measure",
+  "a": "air pressure",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what does a ruler measure",
+  "a": "length",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what does a scale measure",
+  "a": "weight",
+  "alt": [
+   "mass"
+  ],
+  "topic": "science"
+ },
+ {
+  "q": "what does a speedometer measure",
+  "a": "speed",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what does a compass show",
+  "a": "which way is north",
+  "alt": [
+   "north",
+   "direction"
+  ],
+  "topic": "science"
+ },
+ {
+  "q": "what are the colors of white light",
+  "a": "red, orange, yellow, green, blue, indigo and violet",
+  "alt": [
+   "the rainbow colors"
+  ],
+  "topic": "science"
+ },
+ {
+  "q": "what splits white light into colors",
+  "a": "a prism",
+  "alt": [
+   "prism"
+  ],
+  "topic": "science"
+ },
+ {
+  "q": "what are the primary colors of paint",
+  "a": "red, yellow and blue",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what are the primary colors of light",
+  "a": "red, green and blue",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what color do you get if you mix blue and yellow paint",
+  "a": "green",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what color do you get if you mix red and yellow paint",
+  "a": "orange",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what color do you get if you mix red and blue paint",
+  "a": "purple",
+  "alt": [
+   "violet"
+  ],
+  "topic": "science"
+ },
+ {
+  "q": "what color do you get if you mix red and white paint",
+  "a": "pink",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what color do you get if you mix black and white paint",
+  "a": "gray",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what is a lever",
+  "a": "a bar that turns on a point to lift things",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what are the six simple machines",
+  "a": "lever, wheel and axle, pulley, inclined plane, wedge and screw",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what is the study of the stars and planets called",
+  "a": "astronomy",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what is the study of matter and energy called",
+  "a": "physics",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what is the study of chemicals called",
+  "a": "chemistry",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what is a scientist who studies living things called",
+  "a": "a biologist",
+  "alt": [
+   "biologist"
+  ],
+  "topic": "science"
+ },
+ {
+  "q": "what is a cell",
+  "a": "the smallest living unit of a living thing",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what is dna",
+  "a": "the code inside cells that tells living things how to grow",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "who discovered the structure of dna",
+  "a": "James Watson and Francis Crick, using Rosalind Franklin's work",
+  "alt": [
+   "Watson and Crick"
+  ],
+  "topic": "science"
+ },
+ {
+  "q": "who is called the father of evolution",
+  "a": "Charles Darwin",
+  "alt": [
+   "Darwin"
+  ],
+  "topic": "science"
+ },
+ {
+  "q": "what is the name of darwin's famous book",
+  "a": "On the Origin of Species",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "who discovered radium",
+  "a": "Marie and Pierre Curie",
+  "alt": [
+   "Marie Curie"
+  ],
+  "topic": "science"
+ },
+ {
+  "q": "who was the first woman to win a nobel prize",
+  "a": "Marie Curie",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what is absolute zero",
+  "a": "the coldest possible temperature, minus 273.15 degrees Celsius",
+  "alt": [
+   "minus 273 degrees"
+  ],
+  "topic": "science"
+ },
+ {
+  "q": "what is the boiling point of water in fahrenheit",
+  "a": "212 degrees",
+  "alt": [
+   "212"
+  ],
+  "topic": "science"
+ },
+ {
+  "q": "what is the freezing point of water in fahrenheit",
+  "a": "32 degrees",
+  "alt": [
+   "32"
+  ],
+  "topic": "science"
+ },
+ {
+  "q": "what is ph used to measure",
+  "a": "how acidic or alkaline something is",
+  "alt": [
+   "acidity"
+  ],
+  "topic": "science"
+ },
+ {
+  "q": "what is the ph of pure water",
+  "a": "7",
+  "alt": [
+   "seven"
+  ],
+  "topic": "science"
+ },
+ {
+  "q": "is lemon juice an acid",
+  "a": "Yes.",
+  "alt": [
+   "yes"
+  ],
+  "topic": "science"
+ },
+ {
+  "q": "what do plants need from the soil",
+  "a": "water and minerals",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what is a vacuum",
+  "a": "a space with no air in it",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what is pressure",
+  "a": "how much a force pushes on an area",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "does hot air rise or sink",
+  "a": "it rises",
+  "alt": [
+   "rise",
+   "rises"
+  ],
+  "topic": "science"
+ },
+ {
+  "q": "why do ships float",
+  "a": "because they push aside a lot of water",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what is density",
+  "a": "how much mass is packed into a space",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "does ice float on water",
+  "a": "Yes, ice floats.",
+  "alt": [
+   "yes"
+  ],
+  "topic": "science"
+ },
+ {
+  "q": "what is a solution",
+  "a": "a mixture where one thing dissolves in another",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "does sugar dissolve in water",
+  "a": "Yes.",
+  "alt": [
+   "yes"
+  ],
+  "topic": "science"
+ },
+ {
+  "q": "does oil mix with water",
+  "a": "No, oil floats on water.",
+  "alt": [
+   "no"
+  ],
+  "topic": "science"
+ },
+ {
+  "q": "what is a fuel",
+  "a": "something that burns to give energy",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what are fossil fuels",
+  "a": "coal, oil and natural gas",
+  "alt": [],
+  "topic": "science"
+ },
+ {
+  "q": "what are renewable energy sources",
+  "a": "sun, wind, water and other sources that do not run out",
+  "alt": [
+   "sun and wind"
+  ],
+  "topic": "science"
+ },
+ {
+  "q": "what is solar power",
+  "a": "electricity made from sunlight",
+  "alt": [],
+  "topic": "science"
+ }
+]

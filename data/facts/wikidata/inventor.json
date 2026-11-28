@@ -1,0 +1,17754 @@
+[
+{
+"s": "transformer",
+"qid": "Q11658",
+"v": [
+"Michael Faraday"
+],
+"vq": [
+"Q8750"
+]
+},
+{
+"s": "penicillin",
+"qid": "Q12190",
+"v": [
+"Alexander Fleming"
+],
+"vq": [
+"Q37064"
+]
+},
+{
+"s": "computer",
+"qid": "Q68",
+"v": [
+"Charles Babbage"
+],
+"vq": [
+"Q46633"
+]
+},
+{
+"s": "Esperanto",
+"qid": "Q143",
+"v": [
+"L. L. Zamenhof"
+],
+"vq": [
+"Q11758"
+]
+},
+{
+"s": "rings of Saturn",
+"qid": "Q194",
+"v": [
+"Christiaan Huygens"
+],
+"vq": [
+"Q39599"
+]
+},
+{
+"s": "Stephano",
+"qid": "Q18488",
+"v": [
+"Hans Scholl",
+"Matthew J. Holman",
+"John J. Kavelaars",
+"Brett J. Gladman"
+],
+"vq": [
+"Q62491",
+"Q363435",
+"Q551165",
+"Q11878"
+]
+},
+{
+"s": "Mimas",
+"qid": "Q15034",
+"v": [
+"William Herschel"
+],
+"vq": [
+"Q14277"
+]
+},
+{
+"s": "Prospero",
+"qid": "Q18497",
+"v": [
+"John J. Kavelaars",
+"Brett J. Gladman",
+"Hans Scholl",
+"Matthew J. Holman"
+],
+"vq": [
+"Q551165",
+"Q11878",
+"Q62491",
+"Q363435"
+]
+},
+{
+"s": "Neptune",
+"qid": "Q332",
+"v": [
+"John Couch Adams",
+"Johann Gottfried Galle",
+"Heinrich Louis d'Arrest",
+"Urbain Le Verrier"
+],
+"vq": [
+"Q20015",
+"Q76431",
+"Q155013",
+"Q104154"
+]
+},
+{
+"s": "special relativity",
+"qid": "Q11455",
+"v": [
+"Albert Einstein"
+],
+"vq": [
+"Q937"
+]
+},
+{
+"s": "Thalassa",
+"qid": "Q19447",
+"v": [
+"Voyager 2",
+"Richard J. Terrile"
+],
+"vq": [
+"Q48475",
+"Q497221"
+]
+},
+{
+"s": "Uranus",
+"qid": "Q324",
+"v": [
+"William Herschel"
+],
+"vq": [
+"Q14277"
+]
+},
+{
+"s": "Cressida",
+"qid": "Q15633",
+"v": [
+"Voyager 2",
+"Stephen P. Synnott"
+],
+"vq": [
+"Q48475",
+"Q376170"
+]
+},
+{
+"s": "Bianca",
+"qid": "Q15629",
+"v": [
+"Voyager 2"
+],
+"vq": [
+"Q48475"
+]
+},
+{
+"s": "internal combustion engine",
+"qid": "Q12757",
+"v": [
+"Nicolaus Otto",
+"Rudolf Diesel"
+],
+"vq": [
+"Q75782",
+"Q12674"
+]
+},
+{
+"s": "Big Bang",
+"qid": "Q323",
+"v": [
+"Georges Lemaitre"
+],
+"vq": [
+"Q12998"
+]
+},
+{
+"s": "Setebos",
+"qid": "Q18500",
+"v": [
+"Brett J. Gladman",
+"Hans Scholl",
+"Matthew J. Holman",
+"John J. Kavelaars"
+],
+"vq": [
+"Q11878",
+"Q62491",
+"Q363435",
+"Q551165"
+]
+},
+{
+"s": "Messier 80",
+"qid": "Q14021",
+"v": [
+"Charles Messier"
+],
+"vq": [
+"Q14524"
+]
+},
+{
+"s": "Messier 87",
+"qid": "Q14041",
+"v": [
+"Charles Messier"
+],
+"vq": [
+"Q14524"
+]
+},
+{
+"s": "Juliet",
+"qid": "Q15643",
+"v": [
+"Stephen P. Synnott",
+"Voyager 2"
+],
+"vq": [
+"Q376170",
+"Q48475"
+]
+},
+{
+"s": "Messier 54",
+"qid": "Q13962",
+"v": [
+"Charles Messier"
+],
+"vq": [
+"Q14524"
+]
+},
+{
+"s": "Desdemona",
+"qid": "Q15637",
+"v": [
+"Voyager 2",
+"Stephen P. Synnott"
+],
+"vq": [
+"Q48475",
+"Q376170"
+]
+},
+{
+"s": "Omega Centauri",
+"qid": "Q14275",
+"v": [
+"Edmond Halley"
+],
+"vq": [
+"Q47434"
+]
+},
+{
+"s": "Norfolk Island",
+"qid": "Q31057",
+"v": [
+"James Cook"
+],
+"vq": [
+"Q7324"
+]
+},
+{
+"s": "Despina",
+"qid": "Q19454",
+"v": [
+"Stephen P. Synnott",
+"Voyager 2"
+],
+"vq": [
+"Q376170",
+"Q48475"
+]
+},
+{
+"s": "Messier 49",
+"qid": "Q13952",
+"v": [
+"Charles Messier"
+],
+"vq": [
+"Q14524"
+]
+},
+{
+"s": "Whirlpool Galaxy",
+"qid": "Q13957",
+"v": [
+"Charles Messier"
+],
+"vq": [
+"Q14524"
+]
+},
+{
+"s": "Belinda",
+"qid": "Q15658",
+"v": [
+"Stephen P. Synnott",
+"Voyager 2"
+],
+"vq": [
+"Q376170",
+"Q48475"
+]
+},
+{
+"s": "Portia",
+"qid": "Q15644",
+"v": [
+"Stephen P. Synnott",
+"Voyager 2"
+],
+"vq": [
+"Q376170",
+"Q48475"
+]
+},
+{
+"s": "Dione",
+"qid": "Q15040",
+"v": [
+"Giovanni Domenico Cassini"
+],
+"vq": [
+"Q14279"
+]
+},
+{
+"s": "Ophelia",
+"qid": "Q15616",
+"v": [
+"Richard J. Terrile",
+"Voyager 2"
+],
+"vq": [
+"Q497221",
+"Q48475"
+]
+},
+{
+"s": "International Phonetic Alphabet",
+"qid": "Q21204",
+"v": [
+"Otto Jespersen"
+],
+"vq": [
+"Q23870"
+]
+},
+{
+"s": "Tethys",
+"qid": "Q15047",
+"v": [
+"Giovanni Domenico Cassini"
+],
+"vq": [
+"Q14279"
+]
+},
+{
+"s": "Saint Martin",
+"qid": "Q25596",
+"v": [
+"Christopher Columbus"
+],
+"vq": [
+"Q7322"
+]
+},
+{
+"s": "Galatea",
+"qid": "Q19464",
+"v": [
+"Stephen P. Synnott",
+"Voyager 2"
+],
+"vq": [
+"Q376170",
+"Q48475"
+]
+},
+{
+"s": "Rosalind",
+"qid": "Q15646",
+"v": [
+"Stephen P. Synnott",
+"Voyager 2"
+],
+"vq": [
+"Q376170",
+"Q48475"
+]
+},
+{
+"s": "Perdita",
+"qid": "Q15660",
+"v": [
+"Voyager 2",
+"Erich Karkoschka"
+],
+"vq": [
+"Q48475",
+"Q69666"
+]
+},
+{
+"s": "Mneme",
+"qid": "Q16946",
+"v": [
+"Brett J. Gladman",
+"Scott S. Sheppard",
+"Jan Kleyna",
+"David C. Jewitt"
+],
+"vq": [
+"Q11878",
+"Q310490",
+"Q354817",
+"Q382992"
+]
+},
+{
+"s": "Rhea",
+"qid": "Q15050",
+"v": [
+"Giovanni Domenico Cassini"
+],
+"vq": [
+"Q14279"
+]
+},
+{
+"s": "Cordelia",
+"qid": "Q15613",
+"v": [
+"Voyager 2",
+"Richard J. Terrile"
+],
+"vq": [
+"Q48475",
+"Q497221"
+]
+},
+{
+"s": "Tasmania",
+"qid": "Q34366",
+"v": [
+"Abel Tasman"
+],
+"vq": [
+"Q42188"
+]
+},
+{
+"s": "compact disc",
+"qid": "Q34467",
+"v": [
+"Sony Group",
+"Kees Schouhamer Immink",
+"James Russell",
+"Koninklijke Philips NV"
+],
+"vq": [
+"Q41187",
+"Q738978",
+"Q3308724",
+"Q170416"
+]
+},
+{
+"s": "Naiad",
+"qid": "Q16062",
+"v": [
+"Voyager 2",
+"Richard J. Terrile"
+],
+"vq": [
+"Q48475",
+"Q497221"
+]
+},
+{
+"s": "Larissa",
+"qid": "Q19471",
+"v": [
+"Voyager 2",
+"David J. Tholen",
+"Harold Reitsema"
+],
+"vq": [
+"Q48475",
+"Q1174839",
+"Q5662165"
+]
+},
+{
+"s": "Puck",
+"qid": "Q15662",
+"v": [
+"Voyager 2",
+"Stephen P. Synnott"
+],
+"vq": [
+"Q48475",
+"Q376170"
+]
+},
+{
+"s": "Proteus",
+"qid": "Q16081",
+"v": [
+"Voyager 2",
+"Stephen P. Synnott"
+],
+"vq": [
+"Q48475",
+"Q376170"
+]
+},
+{
+"s": "Ceres",
+"qid": "Q596",
+"v": [
+"Giuseppe Piazzi"
+],
+"vq": [
+"Q14280"
+]
+},
+{
+"s": "Dumbbell Nebula",
+"qid": "Q13628",
+"v": [
+"Charles Messier"
+],
+"vq": [
+"Q14524"
+]
+},
+{
+"s": "X-ray",
+"qid": "Q34777",
+"v": [
+"Wilhelm Rontgen"
+],
+"vq": [
+"Q35149"
+]
+},
+{
+"s": "World Wide Web",
+"qid": "Q466",
+"v": [
+"Tim Berners-Lee",
+"Robert Cailliau"
+],
+"vq": [
+"Q80",
+"Q92749"
+]
+},
+{
+"s": "methane",
+"qid": "Q37129",
+"v": [
+"Alessandro Volta"
+],
+"vq": [
+"Q680"
+]
+},
+{
+"s": "Newton's laws of motion",
+"qid": "Q38433",
+"v": [
+"Isaac Newton"
+],
+"vq": [
+"Q935"
+]
+},
+{
+"s": "Higgs boson",
+"qid": "Q402",
+"v": [
+"ATLAS experiment",
+"CMS experiment",
+"CERN"
+],
+"vq": [
+"Q299002",
+"Q659478",
+"Q42944"
+]
+},
+{
+"s": "carbon",
+"qid": "Q623",
+"v": [
+"Antoine Lavoisier"
+],
+"vq": [
+"Q39607"
+]
+},
+{
+"s": "Carpo",
+"qid": "Q16870",
+"v": [
+"Jan Kleyna",
+"David C. Jewitt",
+"John J. Kavelaars",
+"Brett J. Gladman"
+],
+"vq": [
+"Q354817",
+"Q382992",
+"Q551165",
+"Q11878"
+]
+},
+{
+"s": "Impressionism",
+"qid": "Q40415",
+"v": [
+"Claude Monet"
+],
+"vq": [
+"Q296"
+]
+},
+{
+"s": "cyanotype",
+"qid": "Q372532",
+"v": [
+"John Frederick William Herschel"
+],
+"vq": [
+"Q14278"
+]
+},
+{
+"s": "Euler-Mascheroni constant",
+"qid": "Q273023",
+"v": [
+"Leonhard Euler"
+],
+"vq": [
+"Q7604"
+]
+},
+{
+"s": "Hendrik Frensch Verwoerd",
+"qid": "Q297000",
+"v": [
+"apartheid"
+],
+"vq": [
+"Q11409"
+]
+},
+{
+"s": "Atlas",
+"qid": "Q17707",
+"v": [
+"Voyager 1",
+"Richard J. Terrile"
+],
+"vq": [
+"Q48469",
+"Q497221"
+]
+},
+{
+"s": "Sycorax",
+"qid": "Q18495",
+"v": [
+"Brett J. Gladman",
+"John J. Kavelaars",
+"Phil Nicholson",
+"Joseph A. Burns"
+],
+"vq": [
+"Q11878",
+"Q551165",
+"Q7182225",
+"Q7985457"
+]
+},
+{
+"s": "Trotskyism",
+"qid": "Q181133",
+"v": [
+"Leon Trotsky"
+],
+"vq": [
+"Q33391"
+]
+},
+{
+"s": "Russell's paradox",
+"qid": "Q33401",
+"v": [
+"Bertrand Russell",
+"Ernst Zermelo"
+],
+"vq": [
+"Q33760",
+"Q57248"
+]
+},
+{
+"s": "pendulum clock",
+"qid": "Q41751",
+"v": [
+"Christiaan Huygens"
+],
+"vq": [
+"Q39599"
+]
+},
+{
+"s": "Triangulum Galaxy",
+"qid": "Q13724",
+"v": [
+"Charles Messier",
+"William Parsons, 3rd Earl of Rosse",
+"Giovan Battista Hodierna"
+],
+"vq": [
+"Q14524",
+"Q310121",
+"Q55007799"
+]
+},
+{
+"s": "Cat's Eye Nebula",
+"qid": "Q15829",
+"v": [
+"William Herschel"
+],
+"vq": [
+"Q14277"
+]
+},
+{
+"s": "Saturn Nebula",
+"qid": "Q15831",
+"v": [
+"William Herschel"
+],
+"vq": [
+"Q14277"
+]
+},
+{
+"s": "atoll",
+"qid": "Q42523",
+"v": [
+"Charles Darwin"
+],
+"vq": [
+"Q1035"
+]
+},
+{
+"s": "degree Fahrenheit",
+"qid": "Q42289",
+"v": [
+"Daniel Gabriel Fahrenheit"
+],
+"vq": [
+"Q57073"
+]
+},
+{
+"s": "Hubble-Lemaitre law",
+"qid": "Q179916",
+"v": [
+"Edwin Hubble",
+"Georges Lemaitre"
+],
+"vq": [
+"Q43027",
+"Q12998"
+]
+},
+{
+"s": "Mendeleev's predicted elements",
+"qid": "Q428940",
+"v": [
+"Dmitri Mendeleev"
+],
+"vq": [
+"Q9106"
+]
+},
+{
+"s": "Hamiltonian mechanics",
+"qid": "Q477921",
+"v": [
+"William Rowan Hamilton"
+],
+"vq": [
+"Q11887"
+]
+},
+{
+"s": "theory of relativity",
+"qid": "Q43514",
+"v": [
+"Albert Einstein"
+],
+"vq": [
+"Q937"
+]
+},
+{
+"s": "Mycenaean Greece",
+"qid": "Q181264",
+"v": [
+"Heinrich Schliemann"
+],
+"vq": [
+"Q57106"
+]
+},
+{
+"s": "extended periodic table",
+"qid": "Q428887",
+"v": [
+"Glenn Theodore Seaborg"
+],
+"vq": [
+"Q48973"
+]
+},
+{
+"s": "pigeonhole principle",
+"qid": "Q188276",
+"v": [
+"Johann Peter Gustav Lejeune Dirichlet",
+"Jean Leurechon"
+],
+"vq": [
+"Q29193",
+"Q3173201"
+]
+},
+{
+"s": "fluorine",
+"qid": "Q650",
+"v": [
+"Andre-Marie Ampere",
+"Henri Moissan"
+],
+"vq": [
+"Q675",
+"Q102804"
+]
+},
+{
+"s": "Geiger counter",
+"qid": "Q48171",
+"v": [
+"Hans Geiger",
+"Walther Muller"
+],
+"vq": [
+"Q57189",
+"Q66679"
+]
+},
+{
+"s": "Ubermensch",
+"qid": "Q43484",
+"v": [
+"Friedrich Nietzsche"
+],
+"vq": [
+"Q9358"
+]
+},
+{
+"s": "Herse",
+"qid": "Q16968",
+"v": [
+"Brett J. Gladman",
+"John J. Kavelaars"
+],
+"vq": [
+"Q11878",
+"Q551165"
+]
+},
+{
+"s": "thermometer",
+"qid": "Q646",
+"v": [
+"Daniel Gabriel Fahrenheit",
+"Hero of Alexandria"
+],
+"vq": [
+"Q57073",
+"Q161853"
+]
+},
+{
+"s": "uncertainty principle",
+"qid": "Q44746",
+"v": [
+"Werner Heisenberg"
+],
+"vq": [
+"Q40904"
+]
+},
+{
+"s": "conservation of mass",
+"qid": "Q483948",
+"v": [
+"Antoine Lavoisier"
+],
+"vq": [
+"Q39607"
+]
+},
+{
+"s": "Crater Lake",
+"qid": "Q329266",
+"v": [
+"indigenous peoples of the Americas"
+],
+"vq": [
+"Q36747"
+]
+},
+{
+"s": "aquarium",
+"qid": "Q45782",
+"v": [
+"Jeanne Villepreux-Power"
+],
+"vq": [
+"Q29571"
+]
+},
+{
+"s": "Pan",
+"qid": "Q17705",
+"v": [
+"Voyager 2",
+"Mark Robert Showalter"
+],
+"vq": [
+"Q48475",
+"Q5999525"
+]
+},
+{
+"s": "Redonda",
+"qid": "Q457261",
+"v": [
+"Christopher Columbus"
+],
+"vq": [
+"Q7322"
+]
+},
+{
+"s": "remote control",
+"qid": "Q185091",
+"v": [
+"Nikola Tesla",
+"Robert Adler",
+"Eugene Polley"
+],
+"vq": [
+"Q9036",
+"Q93664",
+"Q376196"
+]
+},
+{
+"s": "modern evolutionary synthesis",
+"qid": "Q337897",
+"v": [
+"Theodosius Dobzhansky",
+"Ernst Mayr",
+"Julian Huxley"
+],
+"vq": [
+"Q246731",
+"Q5354",
+"Q243419"
+]
+},
+{
+"s": "bain-marie",
+"qid": "Q803889",
+"v": [
+"Mary the Jewess"
+],
+"vq": [
+"Q7499"
+]
+},
+{
+"s": "2,147,483,647",
+"qid": "Q773522",
+"v": [
+"Leonhard Euler"
+],
+"vq": [
+"Q7604"
+]
+},
+{
+"s": "three-phase electric power",
+"qid": "Q471846",
+"v": [
+"Nikola Tesla"
+],
+"vq": [
+"Q9036"
+]
+},
+{
+"s": "punched card",
+"qid": "Q183414",
+"v": [
+"Charles Babbage",
+"Herman Hollerith"
+],
+"vq": [
+"Q46633",
+"Q192145"
+]
+},
+{
+"s": "natural selection",
+"qid": "Q43478",
+"v": [
+"Charles Darwin"
+],
+"vq": [
+"Q1035"
+]
+},
+{
+"s": "autoeroticism",
+"qid": "Q782623",
+"v": [
+"Sigmund Freud"
+],
+"vq": [
+"Q9215"
+]
+},
+{
+"s": "Nix",
+"qid": "Q102694",
+"v": [
+"Alan Stern",
+"Hubble Space Telescope"
+],
+"vq": [
+"Q2331659",
+"Q2513"
+]
+},
+{
+"s": "Mercator projection",
+"qid": "Q309372",
+"v": [
+"Gerardus Mercator"
+],
+"vq": [
+"Q6353"
+]
+},
+{
+"s": "Paaliaq",
+"qid": "Q17979",
+"v": [
+"Brett J. Gladman",
+"John J. Kavelaars"
+],
+"vq": [
+"Q11878",
+"Q551165"
+]
+},
+{
+"s": "Prometheus",
+"qid": "Q17739",
+"v": [
+"Voyager 1"
+],
+"vq": [
+"Q48469"
+]
+},
+{
+"s": "Pandora",
+"qid": "Q17746",
+"v": [
+"Voyager 1"
+],
+"vq": [
+"Q48469"
+]
+},
+{
+"s": "CD-R",
+"qid": "Q420778",
+"v": [
+"Taiyo Yuden",
+"Sony Group",
+"Koninklijke Philips NV"
+],
+"vq": [
+"Q1141882",
+"Q41187",
+"Q170416"
+]
+},
+{
+"s": "Turing test",
+"qid": "Q189223",
+"v": [
+"Alan Turing"
+],
+"vq": [
+"Q7251"
+]
+},
+{
+"s": "merge sort",
+"qid": "Q189057",
+"v": [
+"John von Neumann"
+],
+"vq": [
+"Q17455"
+]
+},
+{
+"s": "NGC 1407",
+"qid": "Q568196",
+"v": [
+"William Herschel"
+],
+"vq": [
+"Q14277"
+]
+},
+{
+"s": "least squares method",
+"qid": "Q74304",
+"v": [
+"Carl Friedrich Gauss",
+"Adrien-Marie Legendre"
+],
+"vq": [
+"Q6722",
+"Q191021"
+]
+},
+{
+"s": "inverse-square law",
+"qid": "Q333094",
+"v": [
+"Robert Hooke"
+],
+"vq": [
+"Q46830"
+]
+},
+{
+"s": "Tycho's Supernova",
+"qid": "Q554280",
+"v": [
+"Tycho Brahe"
+],
+"vq": [
+"Q36620"
+]
+},
+{
+"s": "Darwinism",
+"qid": "Q183493",
+"v": [
+"Charles Darwin"
+],
+"vq": [
+"Q1035"
+]
+},
+{
+"s": "San Felipe",
+"qid": "Q586007",
+"v": [
+"Hernan Cortes"
+],
+"vq": [
+"Q7326"
+]
+},
+{
+"s": "anarcho-communism",
+"qid": "Q188670",
+"v": [
+"Peter Kropotkin"
+],
+"vq": [
+"Q5752"
+]
+},
+{
+"s": "Tempel 1",
+"qid": "Q334755",
+"v": [
+"Wilhelm Tempel"
+],
+"vq": [
+"Q57297"
+]
+},
+{
+"s": "piezoelectricity",
+"qid": "Q183759",
+"v": [
+"Jacques Curie"
+],
+"vq": [
+"Q950605"
+]
+},
+{
+"s": "Flame Nebula",
+"qid": "Q490342",
+"v": [
+"William Herschel"
+],
+"vq": [
+"Q14277"
+]
+},
+{
+"s": "Theobroma cacao",
+"qid": "Q42385",
+"v": [
+"Christopher Columbus"
+],
+"vq": [
+"Q7322"
+]
+},
+{
+"s": "Euler's formula",
+"qid": "Q184871",
+"v": [
+"Leonhard Euler"
+],
+"vq": [
+"Q7604"
+]
+},
+{
+"s": "ontological argument",
+"qid": "Q373152",
+"v": [
+"Anselm of Canterbury"
+],
+"vq": [
+"Q43939"
+]
+},
+{
+"s": "NGC 3109",
+"qid": "Q489940",
+"v": [
+"John Frederick William Herschel"
+],
+"vq": [
+"Q14278"
+]
+},
+{
+"s": "cathode ray tube",
+"qid": "Q83913",
+"v": [
+"Karl Ferdinand Braun"
+],
+"vq": [
+"Q57077"
+]
+},
+{
+"s": "Strait of Magellan",
+"qid": "Q48365",
+"v": [
+"Ferdinand Magellan"
+],
+"vq": [
+"Q1496"
+]
+},
+{
+"s": "law of multiple proportions",
+"qid": "Q47319",
+"v": [
+"John Dalton"
+],
+"vq": [
+"Q41284"
+]
+},
+{
+"s": "movie camera",
+"qid": "Q335095",
+"v": [
+"Thomas Edison",
+"William Kennedy Dickson",
+"Charles Moisson"
+],
+"vq": [
+"Q8743",
+"Q465350",
+"Q2959833"
+]
+},
+{
+"s": "Iapetus",
+"qid": "Q17958",
+"v": [
+"Giovanni Domenico Cassini"
+],
+"vq": [
+"Q14279"
+]
+},
+{
+"s": "gamma function",
+"qid": "Q190573",
+"v": [
+"Leonhard Euler"
+],
+"vq": [
+"Q7604"
+]
+},
+{
+"s": "pasteurization",
+"qid": "Q58148",
+"v": [
+"Louis Pasteur"
+],
+"vq": [
+"Q529"
+]
+},
+{
+"s": "Iris Nebula",
+"qid": "Q649379",
+"v": [
+"William Herschel"
+],
+"vq": [
+"Q14277"
+]
+},
+{
+"s": "NGC 4477",
+"qid": "Q664888",
+"v": [
+"William Herschel"
+],
+"vq": [
+"Q14277"
+]
+},
+{
+"s": "synchrotron",
+"qid": "Q689863",
+"v": [
+"Edwin McMillan",
+"Mark Oliphant",
+"Vladimir Veksler"
+],
+"vq": [
+"Q19009",
+"Q727443",
+"Q1151055"
+]
+},
+{
+"s": "Pallene",
+"qid": "Q17850",
+"v": [
+"Voyager 2"
+],
+"vq": [
+"Q48475"
+]
+},
+{
+"s": "dishwasher",
+"qid": "Q186263",
+"v": [
+"Josephine Cochrane"
+],
+"vq": [
+"Q21901"
+]
+},
+{
+"s": "NGC 2403",
+"qid": "Q493073",
+"v": [
+"William Herschel"
+],
+"vq": [
+"Q14277"
+]
+},
+{
+"s": "dynamite",
+"qid": "Q80728",
+"v": [
+"Alfred Nobel"
+],
+"vq": [
+"Q23810"
+]
+},
+{
+"s": "Kepler-22 b",
+"qid": "Q47304",
+"v": [
+"Kepler Space Telescope"
+],
+"vq": [
+"Q47272"
+]
+},
+{
+"s": "spread spectrum",
+"qid": "Q958957",
+"v": [
+"Hedy Lamarr",
+"George Antheil"
+],
+"vq": [
+"Q49034",
+"Q137739"
+]
+},
+{
+"s": "phonograph cylinder",
+"qid": "Q691783",
+"v": [
+"Thomas Edison"
+],
+"vq": [
+"Q8743"
+]
+},
+{
+"s": "mate",
+"qid": "Q203540",
+"v": [
+"Guarani people"
+],
+"vq": [
+"Q46429"
+]
+},
+{
+"s": "saccharin",
+"qid": "Q191381",
+"v": [
+"Ira Remsen",
+"Constantin Fahlberg"
+],
+"vq": [
+"Q49356",
+"Q470968"
+]
+},
+{
+"s": "analytical engine",
+"qid": "Q485257",
+"v": [
+"Charles Babbage"
+],
+"vq": [
+"Q46633"
+]
+},
+{
+"s": "sulfur",
+"qid": "Q682",
+"v": [
+"Antoine Lavoisier"
+],
+"vq": [
+"Q39607"
+]
+},
+{
+"s": "Semantic Web",
+"qid": "Q54837",
+"v": [
+"Tim Berners-Lee"
+],
+"vq": [
+"Q80"
+]
+},
+{
+"s": "open society",
+"qid": "Q505605",
+"v": [
+"Henri Bergson"
+],
+"vq": [
+"Q42156"
+]
+},
+{
+"s": "Vinland",
+"qid": "Q192823",
+"v": [
+"Leif Erikson"
+],
+"vq": [
+"Q42838"
+]
+},
+{
+"s": "Ijiraq",
+"qid": "Q17971",
+"v": [
+"Brett J. Gladman",
+"John J. Kavelaars"
+],
+"vq": [
+"Q11878",
+"Q551165"
+]
+},
+{
+"s": "Blu-ray Disc",
+"qid": "Q47770",
+"v": [
+"Sony Group"
+],
+"vq": [
+"Q41187"
+]
+},
+{
+"s": "id, ego and super-ego",
+"qid": "Q486893",
+"v": [
+"Sigmund Freud"
+],
+"vq": [
+"Q9215"
+]
+},
+{
+"s": "Chess960",
+"qid": "Q724903",
+"v": [
+"Bobby Fischer"
+],
+"vq": [
+"Q41314"
+]
+},
+{
+"s": "Chomsky hierarchy",
+"qid": "Q190913",
+"v": [
+"Noam Chomsky"
+],
+"vq": [
+"Q9049"
+]
+},
+{
+"s": "NGC 534",
+"qid": "Q636728",
+"v": [
+"John Frederick William Herschel"
+],
+"vq": [
+"Q14278"
+]
+},
+{
+"s": "proper motion",
+"qid": "Q193223",
+"v": [
+"Edmond Halley"
+],
+"vq": [
+"Q47434"
+]
+},
+{
+"s": "Mundilfari",
+"qid": "Q18183",
+"v": [
+"Brett J. Gladman",
+"John J. Kavelaars"
+],
+"vq": [
+"Q11878",
+"Q551165"
+]
+},
+{
+"s": "Euler's totient function",
+"qid": "Q190026",
+"v": [
+"Leonhard Euler"
+],
+"vq": [
+"Q7604"
+]
+},
+{
+"s": "Besov space",
+"qid": "Q526261",
+"v": [
+"Oleg Besov"
+],
+"vq": [
+"Q43323"
+]
+},
+{
+"s": "Kiviuq",
+"qid": "Q17965",
+"v": [
+"Brett J. Gladman",
+"John J. Kavelaars"
+],
+"vq": [
+"Q11878",
+"Q551165"
+]
+},
+{
+"s": "Eulerian path",
+"qid": "Q624580",
+"v": [
+"Leonhard Euler"
+],
+"vq": [
+"Q7604"
+]
+},
+{
+"s": "sonar",
+"qid": "Q133220",
+"v": [
+"Paul Langevin",
+"Walter Guyton Cady"
+],
+"vq": [
+"Q25320",
+"Q552329"
+]
+},
+{
+"s": "graph theory",
+"qid": "Q131476",
+"v": [
+"Leonhard Euler"
+],
+"vq": [
+"Q7604"
+]
+},
+{
+"s": "little black dress",
+"qid": "Q824385",
+"v": [
+"Coco Chanel"
+],
+"vq": [
+"Q45661"
+]
+},
+{
+"s": "difference engine",
+"qid": "Q628007",
+"v": [
+"Charles Babbage"
+],
+"vq": [
+"Q46633"
+]
+},
+{
+"s": "Electromagnetic induction",
+"qid": "Q988780",
+"v": [
+"Michael Faraday"
+],
+"vq": [
+"Q8750"
+]
+},
+{
+"s": "Kepler-16 b",
+"qid": "Q660787",
+"v": [
+"Kepler Space Telescope"
+],
+"vq": [
+"Q47272"
+]
+},
+{
+"s": "Faraday cage",
+"qid": "Q208138",
+"v": [
+"Michael Faraday"
+],
+"vq": [
+"Q8750"
+]
+},
+{
+"s": "Hungarian notation",
+"qid": "Q903244",
+"v": [
+"Charles Simonyi"
+],
+"vq": [
+"Q49819"
+]
+},
+{
+"s": "Pascal's Wager",
+"qid": "Q830200",
+"v": [
+"Blaise Pascal"
+],
+"vq": [
+"Q1290"
+]
+},
+{
+"s": "Ostwald process",
+"qid": "Q591214",
+"v": [
+"Wilhelm Ostwald"
+],
+"vq": [
+"Q12658"
+]
+},
+{
+"s": "Antennae Galaxies",
+"qid": "Q725595",
+"v": [
+"William Herschel"
+],
+"vq": [
+"Q14277"
+]
+},
+{
+"s": "NGC 728",
+"qid": "Q748299",
+"v": [
+"John Frederick William Herschel"
+],
+"vq": [
+"Q14278"
+]
+},
+{
+"s": "length contraction",
+"qid": "Q836595",
+"v": [
+"George FitzGerald",
+"Hendrik Lorentz"
+],
+"vq": [
+"Q536469",
+"Q41688"
+]
+},
+{
+"s": "standing wave",
+"qid": "Q123300",
+"v": [
+"Michael Faraday"
+],
+"vq": [
+"Q8750"
+]
+},
+{
+"s": "Suttungr",
+"qid": "Q18214",
+"v": [
+"Brett J. Gladman",
+"John J. Kavelaars"
+],
+"vq": [
+"Q11878",
+"Q551165"
+]
+},
+{
+"s": "El Gordo",
+"qid": "Q769155",
+"v": [
+"Chandra X-ray Observatory"
+],
+"vq": [
+"Q49002"
+]
+},
+{
+"s": "IC 2118",
+"qid": "Q1079743",
+"v": [
+"William Herschel"
+],
+"vq": [
+"Q14277"
+]
+},
+{
+"s": "Francisco",
+"qid": "Q18465",
+"v": [
+"Brett J. Gladman",
+"Matthew J. Holman",
+"John J. Kavelaars",
+"Dan Milisavljevic"
+],
+"vq": [
+"Q11878",
+"Q363435",
+"Q551165",
+"Q2573209"
+]
+},
+{
+"s": "Tesla coil",
+"qid": "Q622424",
+"v": [
+"Nikola Tesla"
+],
+"vq": [
+"Q9036"
+]
+},
+{
+"s": "Newton's law of universal gravitation",
+"qid": "Q134465",
+"v": [
+"Robert Hooke"
+],
+"vq": [
+"Q46830"
+]
+},
+{
+"s": "Planck constant",
+"qid": "Q122894",
+"v": [
+"Max Planck"
+],
+"vq": [
+"Q9021"
+]
+},
+{
+"s": "unified field theory",
+"qid": "Q1080745",
+"v": [
+"Abdus Salam",
+"Albert Einstein",
+"Oskar Klein",
+"James Clerk Maxwell"
+],
+"vq": [
+"Q28189",
+"Q937",
+"Q251524",
+"Q9095"
+]
+},
+{
+"s": "Oedipus complex",
+"qid": "Q131246",
+"v": [
+"Sigmund Freud"
+],
+"vq": [
+"Q9215"
+]
+},
+{
+"s": "Skathi",
+"qid": "Q17982",
+"v": [
+"Brett J. Gladman",
+"John J. Kavelaars"
+],
+"vq": [
+"Q11878",
+"Q551165"
+]
+},
+{
+"s": "phonograph",
+"qid": "Q116434",
+"v": [
+"Thomas Edison"
+],
+"vq": [
+"Q8743"
+]
+},
+{
+"s": "Caliban",
+"qid": "Q18481",
+"v": [
+"Brett J. Gladman",
+"John J. Kavelaars",
+"Phil Nicholson",
+"Joseph A. Burns"
+],
+"vq": [
+"Q11878",
+"Q551165",
+"Q7182225",
+"Q7985457"
+]
+},
+{
+"s": "iPhone",
+"qid": "Q621427",
+"v": [
+"Apple Inc."
+],
+"vq": [
+"Q312"
+]
+},
+{
+"s": "Tarvos",
+"qid": "Q18039",
+"v": [
+"Brett J. Gladman",
+"John J. Kavelaars"
+],
+"vq": [
+"Q11878",
+"Q551165"
+]
+},
+{
+"s": "tautology",
+"qid": "Q209555",
+"v": [
+"Ludwig Wittgenstein"
+],
+"vq": [
+"Q9391"
+]
+},
+{
+"s": "NGC 2736",
+"qid": "Q840805",
+"v": [
+"John Frederick William Herschel"
+],
+"vq": [
+"Q14278"
+]
+},
+{
+"s": "Erriapus",
+"qid": "Q18004",
+"v": [
+"Brett J. Gladman",
+"John J. Kavelaars"
+],
+"vq": [
+"Q11878",
+"Q551165"
+]
+},
+{
+"s": "deductive reasoning",
+"qid": "Q484284",
+"v": [
+"Thales"
+],
+"vq": [
+"Q36303"
+]
+},
+{
+"s": "hyperbolic geometry",
+"qid": "Q209306",
+"v": [
+"Janos Bolyai",
+"Nikolai Ivanovich Lobachevsky"
+],
+"vq": [
+"Q16924",
+"Q129199"
+]
+},
+{
+"s": "Americas",
+"qid": "Q828",
+"v": [
+"Christopher Columbus"
+],
+"vq": [
+"Q7322"
+]
+},
+{
+"s": "meme",
+"qid": "Q978",
+"v": [
+"Richard Dawkins"
+],
+"vq": [
+"Q44461"
+]
+},
+{
+"s": "combined oral contraceptive pill",
+"qid": "Q817281",
+"v": [
+"Ferdinand Peeters"
+],
+"vq": [
+"Q12929"
+]
+},
+{
+"s": "Wernicke's area",
+"qid": "Q824214",
+"v": [
+"Carl Wernicke"
+],
+"vq": [
+"Q48965"
+]
+},
+{
+"s": "Abu Simbel",
+"qid": "Q134140",
+"v": [
+"Johann Ludwig Burckhardt"
+],
+"vq": [
+"Q39691"
+]
+},
+{
+"s": "San Salvador Island",
+"qid": "Q845540",
+"v": [
+"Christopher Columbus"
+],
+"vq": [
+"Q7322"
+]
+},
+{
+"s": "warp drive",
+"qid": "Q81397",
+"v": [
+"Zefram Cochrane"
+],
+"vq": [
+"Q23000"
+]
+},
+{
+"s": "Siarnaq",
+"qid": "Q18024",
+"v": [
+"Brett J. Gladman",
+"John J. Kavelaars"
+],
+"vq": [
+"Q11878",
+"Q551165"
+]
+},
+{
+"s": "aluminium",
+"qid": "Q663",
+"v": [
+"Humphry Davy",
+"Hans Christian Orsted"
+],
+"vq": [
+"Q131761",
+"Q44412"
+]
+},
+{
+"s": "Mice Galaxies",
+"qid": "Q211449",
+"v": [
+"William Herschel"
+],
+"vq": [
+"Q14277"
+]
+},
+{
+"s": "pointillism",
+"qid": "Q200034",
+"v": [
+"Georges Seurat",
+"Paul Signac"
+],
+"vq": [
+"Q34013",
+"Q151573"
+]
+},
+{
+"s": "2101 Adonis",
+"qid": "Q147561",
+"v": [
+"Eugene Joseph Delporte"
+],
+"vq": [
+"Q20009"
+]
+},
+{
+"s": "germ theory of disease",
+"qid": "Q1425837",
+"v": [
+"Louis Pasteur",
+"Germ theory's key 19th century figures"
+],
+"vq": [
+"Q529",
+"Q121076738"
+]
+},
+{
+"s": "Euler's identity",
+"qid": "Q204819",
+"v": [
+"Leonhard Euler"
+],
+"vq": [
+"Q7604"
+]
+},
+{
+"s": "UDFy-38135539",
+"qid": "Q841362",
+"v": [
+"Hubble Space Telescope"
+],
+"vq": [
+"Q2513"
+]
+},
+{
+"s": "Great Red Spot",
+"qid": "Q194256",
+"v": [
+"Robert Hooke"
+],
+"vq": [
+"Q46830"
+]
+},
+{
+"s": "bifocal lens",
+"qid": "Q858340",
+"v": [
+"Benjamin Franklin"
+],
+"vq": [
+"Q34969"
+]
+},
+{
+"s": "NGC 742",
+"qid": "Q1038731",
+"v": [
+"William Herschel"
+],
+"vq": [
+"Q14277"
+]
+},
+{
+"s": "NGC 748",
+"qid": "Q1038790",
+"v": [
+"William Herschel"
+],
+"vq": [
+"Q14277"
+]
+},
+{
+"s": "NGC 750",
+"qid": "Q1038811",
+"v": [
+"William Herschel"
+],
+"vq": [
+"Q14277"
+]
+},
+{
+"s": "deus ex machina",
+"qid": "Q203698",
+"v": [
+"Aeschylus"
+],
+"vq": [
+"Q40939"
+]
+},
+{
+"s": "body mass index",
+"qid": "Q131191",
+"v": [
+"Adolphe Quetelet"
+],
+"vq": [
+"Q20012"
+]
+},
+{
+"s": "carbonyl iron",
+"qid": "Q1035551",
+"v": [
+"BASF"
+],
+"vq": [
+"Q9401"
+]
+},
+{
+"s": "NGC 7538",
+"qid": "Q1167951",
+"v": [
+"William Herschel"
+],
+"vq": [
+"Q14277"
+]
+},
+{
+"s": "categorical imperative",
+"qid": "Q209681",
+"v": [
+"Immanuel Kant"
+],
+"vq": [
+"Q9312"
+]
+},
+{
+"s": "calculus",
+"qid": "Q149972",
+"v": [
+"Gottfried Wilhelm Leibniz",
+"Isaac Newton"
+],
+"vq": [
+"Q9047",
+"Q935"
+]
+},
+{
+"s": "vaccine",
+"qid": "Q134808",
+"v": [
+"Edward Jenner"
+],
+"vq": [
+"Q40852"
+]
+},
+{
+"s": "Thrymr",
+"qid": "Q18223",
+"v": [
+"Brett J. Gladman",
+"John J. Kavelaars"
+],
+"vq": [
+"Q11878",
+"Q551165"
+]
+},
+{
+"s": "Ymir",
+"qid": "Q18238",
+"v": [
+"Brett J. Gladman",
+"John J. Kavelaars"
+],
+"vq": [
+"Q11878",
+"Q551165"
+]
+},
+{
+"s": "Fernando de Noronha",
+"qid": "Q175057",
+"v": [
+"Amerigo Vespucci"
+],
+"vq": [
+"Q47674"
+]
+},
+{
+"s": "hypothetical imperative",
+"qid": "Q1353460",
+"v": [
+"Immanuel Kant"
+],
+"vq": [
+"Q9312"
+]
+},
+{
+"s": "NGC 504",
+"qid": "Q1037033",
+"v": [
+"John Frederick William Herschel"
+],
+"vq": [
+"Q14278"
+]
+},
+{
+"s": "NGC 712",
+"qid": "Q1038469",
+"v": [
+"John Frederick William Herschel"
+],
+"vq": [
+"Q14278"
+]
+},
+{
+"s": "NGC 507",
+"qid": "Q1037057",
+"v": [
+"William Herschel"
+],
+"vq": [
+"Q14277"
+]
+},
+{
+"s": "NGC 508",
+"qid": "Q1037063",
+"v": [
+"William Herschel"
+],
+"vq": [
+"Q14277"
+]
+},
+{
+"s": "NGC 553",
+"qid": "Q1037314",
+"v": [
+"William Herschel"
+],
+"vq": [
+"Q14277"
+]
+},
+{
+"s": "NGC 701",
+"qid": "Q1038372",
+"v": [
+"William Herschel"
+],
+"vq": [
+"Q14277"
+]
+},
+{
+"s": "NGC 702",
+"qid": "Q1038380",
+"v": [
+"William Herschel"
+],
+"vq": [
+"Q14277"
+]
+},
+{
+"s": "NGC 706",
+"qid": "Q1038426",
+"v": [
+"William Herschel"
+],
+"vq": [
+"Q14277"
+]
+},
+{
+"s": "NGC 718",
+"qid": "Q1038531",
+"v": [
+"William Herschel"
+],
+"vq": [
+"Q14277"
+]
+},
+{
+"s": "principle of double effect",
+"qid": "Q1423147",
+"v": [
+"Thomas Aquinas"
+],
+"vq": [
+"Q9438"
+]
+},
+{
+"s": "South Pole",
+"qid": "Q933",
+"v": [
+"Roald Amundsen"
+],
+"vq": [
+"Q926"
+]
+},
+{
+"s": "ordinary least squares",
+"qid": "Q2912993",
+"v": [
+"Carl Friedrich Gauss",
+"Adrien-Marie Legendre"
+],
+"vq": [
+"Q6722",
+"Q191021"
+]
+},
+{
+"s": "Santorini caldera",
+"qid": "Q2071883",
+"v": [
+"Ancient Greece"
+],
+"vq": [
+"Q11772"
+]
+},
+{
+"s": "galvanic cell",
+"qid": "Q209440",
+"v": [
+"Luigi Galvani"
+],
+"vq": [
+"Q1589"
+]
+},
+{
+"s": "Third International Theory",
+"qid": "Q2995403",
+"v": [
+"Muammar Gaddafi"
+],
+"vq": [
+"Q19878"
+]
+},
+{
+"s": "antihydrogen",
+"qid": "Q216121",
+"v": [
+"CERN"
+],
+"vq": [
+"Q42944"
+]
+},
+{
+"s": "classical conditioning",
+"qid": "Q212737",
+"v": [
+"Ivan Pavlov"
+],
+"vq": [
+"Q42985"
+]
+},
+{
+"s": "Marxism-Leninism",
+"qid": "Q211930",
+"v": [
+"Joseph Stalin"
+],
+"vq": [
+"Q855"
+]
+},
+{
+"s": "TrES-2b",
+"qid": "Q4041588",
+"v": [
+"Kepler Space Telescope"
+],
+"vq": [
+"Q47272"
+]
+},
+{
+"s": "Great Dark Spot",
+"qid": "Q3115080",
+"v": [
+"Voyager 2"
+],
+"vq": [
+"Q48475"
+]
+},
+{
+"s": "NGC 743",
+"qid": "Q1038739",
+"v": [
+"John Frederick William Herschel"
+],
+"vq": [
+"Q14278"
+]
+},
+{
+"s": "NGC 745-1",
+"qid": "Q1038747",
+"v": [
+"John Frederick William Herschel"
+],
+"vq": [
+"Q14278"
+]
+},
+{
+"s": "NGC 749",
+"qid": "Q1038801",
+"v": [
+"John Frederick William Herschel"
+],
+"vq": [
+"Q14278"
+]
+},
+{
+"s": "NGC 754",
+"qid": "Q1038842",
+"v": [
+"John Frederick William Herschel"
+],
+"vq": [
+"Q14278"
+]
+},
+{
+"s": "welfare queen",
+"qid": "Q1382809",
+"v": [
+"Ronald Reagan"
+],
+"vq": [
+"Q9960"
+]
+},
+{
+"s": "HAT-P-11 b",
+"qid": "Q1205949",
+"v": [
+"Kepler Space Telescope"
+],
+"vq": [
+"Q47272"
+]
+},
+{
+"s": "Marmite",
+"qid": "Q1331998",
+"v": [
+"Justus von Liebig"
+],
+"vq": [
+"Q16571"
+]
+},
+{
+"s": "Coast Miwok",
+"qid": "Q1256820",
+"v": [
+"Francis Drake"
+],
+"vq": [
+"Q36517"
+]
+},
+{
+"s": "island of stability",
+"qid": "Q11774759",
+"v": [
+"Glenn Theodore Seaborg"
+],
+"vq": [
+"Q48973"
+]
+},
+{
+"s": "NGC 731",
+"qid": "Q1038620",
+"v": [
+"William Herschel"
+],
+"vq": [
+"Q14277"
+]
+},
+{
+"s": "NGC 735",
+"qid": "Q1038657",
+"v": [
+"William Herschel"
+],
+"vq": [
+"Q14277"
+]
+},
+{
+"s": "NGC 736",
+"qid": "Q1038665",
+"v": [
+"William Herschel"
+],
+"vq": [
+"Q14277"
+]
+},
+{
+"s": "NGC 741",
+"qid": "Q1038720",
+"v": [
+"William Herschel"
+],
+"vq": [
+"Q14277"
+]
+},
+{
+"s": "word salad",
+"qid": "Q4384351",
+"v": [
+"Auguste Forel"
+],
+"vq": [
+"Q22530"
+]
+},
+{
+"s": "Al Shaheen Oil Field",
+"qid": "Q4704793",
+"v": [
+"Total E&P"
+],
+"vq": [
+"Q41463"
+]
+},
+{
+"s": "caesium-137",
+"qid": "Q1154826",
+"v": [
+"Glenn Theodore Seaborg",
+"Margaret Melhase"
+],
+"vq": [
+"Q48973",
+"Q106806145"
+]
+},
+{
+"s": "USB flash drive",
+"qid": "Q1647694",
+"v": [
+"IBM",
+"Pua Khein-Seng",
+"Amir Ban"
+],
+"vq": [
+"Q37156",
+"Q3262266",
+"Q18191366"
+]
+},
+{
+"s": "Newtonian telescope",
+"qid": "Q1055065",
+"v": [
+"Isaac Newton"
+],
+"vq": [
+"Q935"
+]
+},
+{
+"s": "Ronald Fisher",
+"qid": "Q216723",
+"v": [
+"population genetics",
+"Fisher's exact test",
+"analysis of variance",
+"variance"
+],
+"vq": [
+"Q31151",
+"Q41492",
+"Q42297",
+"Q175199"
+]
+},
+{
+"s": "HAT-P-7 b",
+"qid": "Q1328150",
+"v": [
+"Kepler Space Telescope"
+],
+"vq": [
+"Q47272"
+]
+},
+{
+"s": "geocentric model",
+"qid": "Q165800",
+"v": [
+"Aristotle"
+],
+"vq": [
+"Q868"
+]
+},
+{
+"s": "electromagnetic radiation",
+"qid": "Q12969754",
+"v": [
+"Heinrich Hertz"
+],
+"vq": [
+"Q41257"
+]
+},
+{
+"s": "Vulcan salute",
+"qid": "Q1529436",
+"v": [
+"Leonard Nimoy"
+],
+"vq": [
+"Q16345"
+]
+},
+{
+"s": "printing press",
+"qid": "Q144334",
+"v": [
+"Johannes Gutenberg"
+],
+"vq": [
+"Q8958"
+]
+},
+{
+"s": "neptunium",
+"qid": "Q1105",
+"v": [
+"Philip Abelson",
+"Edwin McMillan"
+],
+"vq": [
+"Q377815",
+"Q19009"
+]
+},
+{
+"s": "radon",
+"qid": "Q1133",
+"v": [
+"Friedrich Ernst Dorn",
+"Ernest Rutherford",
+"Robert Bowie Owens"
+],
+"vq": [
+"Q65191",
+"Q9123",
+"Q7342248"
+]
+},
+{
+"s": "regression",
+"qid": "Q1139051",
+"v": [
+"Sigmund Freud"
+],
+"vq": [
+"Q9215"
+]
+},
+{
+"s": "Kepler-69 c",
+"qid": "Q2908228",
+"v": [
+"Kepler Space Telescope"
+],
+"vq": [
+"Q47272"
+]
+},
+{
+"s": "Kepler-452b",
+"qid": "Q20726281",
+"v": [
+"Kepler Space Telescope"
+],
+"vq": [
+"Q47272"
+]
+},
+{
+"s": "Kepler-283 c",
+"qid": "Q20877161",
+"v": [
+"Kepler Space Telescope"
+],
+"vq": [
+"Q47272"
+]
+},
+{
+"s": "K2-18 b",
+"qid": "Q22905924",
+"v": [
+"Kepler Space Telescope"
+],
+"vq": [
+"Q47272"
+]
+},
+{
+"s": "NGC 7302",
+"qid": "Q1166901",
+"v": [
+"William Herschel"
+],
+"vq": [
+"Q14277"
+]
+},
+{
+"s": "Stanislavski's system",
+"qid": "Q1089649",
+"v": [
+"Constantine Stanislavsky"
+],
+"vq": [
+"Q49484"
+]
+},
+{
+"s": "periodic trends",
+"qid": "Q2622089",
+"v": [
+"Dmitri Mendeleev"
+],
+"vq": [
+"Q9106"
+]
+},
+{
+"s": "Maslow's hierarchy of needs",
+"qid": "Q179515",
+"v": [
+"Abraham Maslow"
+],
+"vq": [
+"Q23357"
+]
+},
+{
+"s": "magnifying glass",
+"qid": "Q166849",
+"v": [
+"Ibn al-Haytham"
+],
+"vq": [
+"Q11104"
+]
+},
+{
+"s": "NGC 7090",
+"qid": "Q1149526",
+"v": [
+"John Frederick William Herschel"
+],
+"vq": [
+"Q14278"
+]
+},
+{
+"s": "Kepler-69 b",
+"qid": "Q15114382",
+"v": [
+"Kepler Space Telescope"
+],
+"vq": [
+"Q47272"
+]
+},
+{
+"s": "Kepler-186 f",
+"qid": "Q16389397",
+"v": [
+"Kepler Space Telescope"
+],
+"vq": [
+"Q47272"
+]
+},
+{
+"s": "Kepler-438 b",
+"qid": "Q17057997",
+"v": [
+"Kepler Space Telescope"
+],
+"vq": [
+"Q47272"
+]
+},
+{
+"s": "Kepler-442b",
+"qid": "Q18747892",
+"v": [
+"Kepler Space Telescope"
+],
+"vq": [
+"Q47272"
+]
+},
+{
+"s": "oscilloscope",
+"qid": "Q174320",
+"v": [
+"Karl Ferdinand Braun"
+],
+"vq": [
+"Q57077"
+]
+},
+{
+"s": "NGC 4479",
+"qid": "Q1111838",
+"v": [
+"William Herschel"
+],
+"vq": [
+"Q14277"
+]
+},
+{
+"s": "NGC 4578",
+"qid": "Q1112619",
+"v": [
+"William Herschel"
+],
+"vq": [
+"Q14277"
+]
+},
+{
+"s": "mathematical induction",
+"qid": "Q178377",
+"v": [
+"Euclid",
+"Plato",
+"Pierre de Fermat",
+"Jacob Bernoulli"
+],
+"vq": [
+"Q8747",
+"Q859",
+"Q75655",
+"Q122392"
+]
+},
+{
+"s": "Kepler-62d",
+"qid": "Q11717218",
+"v": [
+"Kepler Space Telescope"
+],
+"vq": [
+"Q47272"
+]
+},
+{
+"s": "Kepler-62 f",
+"qid": "Q11394346",
+"v": [
+"Kepler Space Telescope"
+],
+"vq": [
+"Q47272"
+]
+},
+{
+"s": "Kepler-62 e",
+"qid": "Q11406005",
+"v": [
+"Kepler Space Telescope"
+],
+"vq": [
+"Q47272"
+]
+},
+{
+"s": "frequency-hopping spread spectrum",
+"qid": "Q1136013",
+"v": [
+"Hedy Lamarr",
+"George Antheil"
+],
+"vq": [
+"Q49034",
+"Q137739"
+]
+},
+{
+"s": "heat equation",
+"qid": "Q6510488",
+"v": [
+"Joseph Fourier"
+],
+"vq": [
+"Q8772"
+]
+},
+{
+"s": "NGC 704",
+"qid": "Q10335057",
+"v": [
+"William Herschel"
+],
+"vq": [
+"Q14277"
+]
+},
+{
+"s": "NGC 727",
+"qid": "Q1038603",
+"v": [
+"John Frederick William Herschel"
+],
+"vq": [
+"Q14278"
+]
+},
+{
+"s": "claw of Archimedes",
+"qid": "Q146938",
+"v": [
+"Archimedes"
+],
+"vq": [
+"Q8739"
+]
+},
+{
+"s": "Turing machine",
+"qid": "Q163310",
+"v": [
+"Alan Turing"
+],
+"vq": [
+"Q7251"
+]
+},
+{
+"s": "spontaneous generation",
+"qid": "Q178263",
+"v": [
+"Anaximander"
+],
+"vq": [
+"Q42458"
+]
+},
+{
+"s": "plutonium",
+"qid": "Q1102",
+"v": [
+"Glenn Theodore Seaborg",
+"Edwin McMillan",
+"Arthur Wahl",
+"Joseph W. Kennedy"
+],
+"vq": [
+"Q48973",
+"Q19009",
+"Q472997",
+"Q1708246"
+]
+},
+{
+"s": "protactinium",
+"qid": "Q1109",
+"v": [
+"Lise Meitner",
+"Kazimierz Fajans",
+"Otto Hahn"
+],
+"vq": [
+"Q56189",
+"Q213667",
+"Q57065"
+]
+},
+{
+"s": "Battenberg cake",
+"qid": "Q167309",
+"v": [
+"English people"
+],
+"vq": [
+"Q42406"
+]
+},
+{
+"s": "berkelium",
+"qid": "Q1882",
+"v": [
+"Albert Ghiorso",
+"Stanley Gerald Thompson",
+"Glenn Theodore Seaborg"
+],
+"vq": [
+"Q468345",
+"Q3068373",
+"Q48973"
+]
+},
+{
+"s": "Panama Papers",
+"qid": "Q23702848",
+"v": [
+"The Namibian",
+"Het Financieele Dagblad",
+"Le Soir",
+"Politiken"
+],
+"vq": [
+"Q493500",
+"Q689171",
+"Q690672",
+"Q373133"
+]
+},
+{
+"s": "diesel engine",
+"qid": "Q174174",
+"v": [
+"Rudolf Diesel"
+],
+"vq": [
+"Q12674"
+]
+},
+{
+"s": "Cha das Caldeiras",
+"qid": "Q6548597",
+"v": [
+"Portugal"
+],
+"vq": [
+"Q45"
+]
+},
+{
+"s": "californium",
+"qid": "Q1888",
+"v": [
+"Kenneth Street Jr.",
+"Stanley Gerald Thompson",
+"Glenn Theodore Seaborg",
+"Albert Ghiorso"
+],
+"vq": [
+"Q1989591",
+"Q3068373",
+"Q48973",
+"Q468345"
+]
+},
+{
+"s": "Haber-Bosch process",
+"qid": "Q213669",
+"v": [
+"Fritz Haber",
+"Carl Bosch"
+],
+"vq": [
+"Q57075",
+"Q76606"
+]
+},
+{
+"s": "nobelium",
+"qid": "Q1901",
+"v": [
+"Glenn Theodore Seaborg"
+],
+"vq": [
+"Q48973"
+]
+},
+{
+"s": "battery",
+"qid": "Q267298",
+"v": [
+"Alessandro Volta"
+],
+"vq": [
+"Q680"
+]
+},
+{
+"s": "Lorentz transformation",
+"qid": "Q217255",
+"v": [
+"Hendrik Lorentz"
+],
+"vq": [
+"Q41688"
+]
+},
+{
+"s": "Monte Carlo method",
+"qid": "Q232207",
+"v": [
+"John von Neumann",
+"Enrico Fermi",
+"Stanislaw Ulam"
+],
+"vq": [
+"Q17455",
+"Q8753",
+"Q234357"
+]
+},
+{
+"s": "quaternion",
+"qid": "Q173853",
+"v": [
+"William Rowan Hamilton"
+],
+"vq": [
+"Q11887"
+]
+},
+{
+"s": "curium",
+"qid": "Q1876",
+"v": [
+"Glenn Theodore Seaborg"
+],
+"vq": [
+"Q48973"
+]
+},
+{
+"s": "electron",
+"qid": "Q2225",
+"v": [
+"Joseph John Thomson"
+],
+"vq": [
+"Q47285"
+]
+},
+{
+"s": "Io",
+"qid": "Q3123",
+"v": [
+"Galileo Galilei"
+],
+"vq": [
+"Q307"
+]
+},
+{
+"s": "americium",
+"qid": "Q1872",
+"v": [
+"Glenn Theodore Seaborg"
+],
+"vq": [
+"Q48973"
+]
+},
+{
+"s": "rings of Jupiter",
+"qid": "Q3060",
+"v": [
+"Voyager 1"
+],
+"vq": [
+"Q48469"
+]
+},
+{
+"s": "Virgo Cluster",
+"qid": "Q271818",
+"v": [
+"Charles Messier"
+],
+"vq": [
+"Q14524"
+]
+},
+{
+"s": "axiom of choice",
+"qid": "Q179692",
+"v": [
+"Ernst Zermelo"
+],
+"vq": [
+"Q57248"
+]
+},
+{
+"s": "benzene",
+"qid": "Q2270",
+"v": [
+"Michael Faraday"
+],
+"vq": [
+"Q8750"
+]
+},
+{
+"s": "cesarean section",
+"qid": "Q228036",
+"v": [
+"Chanakya"
+],
+"vq": [
+"Q9045"
+]
+},
+{
+"s": "Titan",
+"qid": "Q2565",
+"v": [
+"Christiaan Huygens"
+],
+"vq": [
+"Q39599"
+]
+},
+{
+"s": "Marxism",
+"qid": "Q7264",
+"v": [
+"Karl Marx",
+"Friedrich Engels"
+],
+"vq": [
+"Q9061",
+"Q34787"
+]
+},
+{
+"s": "einsteinium",
+"qid": "Q1892",
+"v": [
+"Glenn Theodore Seaborg",
+"Albert Ghiorso"
+],
+"vq": [
+"Q48973",
+"Q468345"
+]
+},
+{
+"s": "web browser",
+"qid": "Q6368",
+"v": [
+"Tim Berners-Lee"
+],
+"vq": [
+"Q80"
+]
+},
+{
+"s": "sum",
+"qid": "Q218005",
+"v": [
+"Leonhard Euler"
+],
+"vq": [
+"Q7604"
+]
+},
+{
+"s": "inductor",
+"qid": "Q5325",
+"v": [
+"Michael Faraday"
+],
+"vq": [
+"Q8750"
+]
+},
+{
+"s": "Callisto",
+"qid": "Q3134",
+"v": [
+"Galileo Galilei"
+],
+"vq": [
+"Q307"
+]
+},
+{
+"s": "Sombrero Galaxy",
+"qid": "Q91461627",
+"v": [
+"William Herschel",
+"Pierre Mechain"
+],
+"vq": [
+"Q14277",
+"Q311022"
+]
+},
+{
+"s": "Enceladus",
+"qid": "Q3303",
+"v": [
+"William Herschel"
+],
+"vq": [
+"Q14277"
+]
+},
+{
+"s": "periodic table",
+"qid": "Q10693",
+"v": [
+"Dmitri Mendeleev"
+],
+"vq": [
+"Q9106"
+]
+},
+{
+"s": "proton",
+"qid": "Q2294",
+"v": [
+"Ernest Rutherford"
+],
+"vq": [
+"Q9123"
+]
+},
+{
+"s": "Cayman Islands",
+"qid": "Q5785",
+"v": [
+"Christopher Columbus"
+],
+"vq": [
+"Q7322"
+]
+},
+{
+"s": "multiple sclerosis",
+"qid": "Q8277",
+"v": [
+"Jean-Martin Charcot"
+],
+"vq": [
+"Q20710"
+]
+},
+{
+"s": "mendelevium",
+"qid": "Q1898",
+"v": [
+"Glenn Theodore Seaborg"
+],
+"vq": [
+"Q48973"
+]
+},
+{
+"s": "Messier 109",
+"qid": "Q4746",
+"v": [
+"Charles Messier",
+"Pierre Mechain"
+],
+"vq": [
+"Q14524",
+"Q311022"
+]
+},
+{
+"s": "Dirac equation",
+"qid": "Q272621",
+"v": [
+"Paul Dirac"
+],
+"vq": [
+"Q47480"
+]
+},
+{
+"s": "Titania",
+"qid": "Q3322",
+"v": [
+"William Herschel"
+],
+"vq": [
+"Q14277"
+]
+},
+{
+"s": "Trifid Nebula",
+"qid": "Q11377",
+"v": [
+"Charles Messier"
+],
+"vq": [
+"Q14524"
+]
+},
+{
+"s": "infrared radiation",
+"qid": "Q11388",
+"v": [
+"William Herschel"
+],
+"vq": [
+"Q14277"
+]
+},
+{
+"s": "general relativity",
+"qid": "Q11452",
+"v": [
+"Albert Einstein"
+],
+"vq": [
+"Q937"
+]
+},
+{
+"s": "Ganymede",
+"qid": "Q3169",
+"v": [
+"Galileo Galilei"
+],
+"vq": [
+"Q307"
+]
+},
+{
+"s": "circle of competence",
+"qid": "Q48971590",
+"v": [
+"Charlie Munger",
+"Warren Buffett"
+],
+"vq": [
+"Q918630",
+"Q47213"
+]
+},
+{
+"s": "hydrochloric acid",
+"qid": "Q2409",
+"v": [
+"Mary the Jewess",
+"Basil Valentine"
+],
+"vq": [
+"Q7499",
+"Q810169"
+]
+},
+{
+"s": "Messier 84",
+"qid": "Q92258118",
+"v": [
+"Charles Messier"
+],
+"vq": [
+"Q14524"
+]
+},
+{
+"s": "telephone",
+"qid": "Q11035",
+"v": [
+"Elisha Gray",
+"Alexander Graham Bell",
+"Johann Philipp Reis",
+"Antonio Meucci"
+],
+"vq": [
+"Q318449",
+"Q34286",
+"Q77124",
+"Q273314"
+]
+},
+{
+"s": "Oberon",
+"qid": "Q3332",
+"v": [
+"William Herschel"
+],
+"vq": [
+"Q14277"
+]
+},
+{
+"s": "anarchism",
+"qid": "Q6199",
+"v": [
+"Pierre-Joseph Proudhon"
+],
+"vq": [
+"Q5749"
+]
+},
+{
+"s": "fermium",
+"qid": "Q1896",
+"v": [
+"Glenn Theodore Seaborg"
+],
+"vq": [
+"Q48973"
+]
+},
+{
+"s": "Triangulum Australe",
+"qid": "Q10422",
+"v": [
+"Petrus Plancius",
+"Amerigo Vespucci"
+],
+"vq": [
+"Q333534",
+"Q47674"
+]
+},
+{
+"s": "North America Nebula",
+"qid": "Q265515",
+"v": [
+"William Herschel"
+],
+"vq": [
+"Q14277"
+]
+},
+{
+"s": "Europa",
+"qid": "Q3143",
+"v": [
+"Simon Marius",
+"Galileo Galilei"
+],
+"vq": [
+"Q76684",
+"Q307"
+]
+},
+{
+"s": "lightning rod",
+"qid": "Q7973",
+"v": [
+"Benjamin Franklin"
+],
+"vq": [
+"Q34969"
+]
+},
+{
+"s": "Local Group",
+"qid": "Q3944",
+"v": [
+"Edwin Hubble"
+],
+"vq": [
+"Q43027"
+]
+},
+{
+"s": "HTML",
+"qid": "Q8811",
+"v": [
+"Tim Berners-Lee"
+],
+"vq": [
+"Q80"
+]
+},
+{
+"s": "Messier 7",
+"qid": "Q11234",
+"v": [
+"Ptolemy"
+],
+"vq": [
+"Q34943"
+]
+},
+{
+"s": "Hypertext Transfer Protocol",
+"qid": "Q8777",
+"v": [
+"Tim Berners-Lee"
+],
+"vq": [
+"Q80"
+]
+},
+{
+"s": "Dijkstra's algorithm",
+"qid": "Q8548",
+"v": [
+"Edsger W. Dijkstra"
+],
+"vq": [
+"Q8556"
+]
+},
+{
+"s": "Argo Navis",
+"qid": "Q9258",
+"v": [
+"Ptolemy"
+],
+"vq": [
+"Q34943"
+]
+},
+{
+"s": "gravity",
+"qid": "Q11412",
+"v": [
+"Isaac Newton"
+],
+"vq": [
+"Q935"
+]
+},
+{
+"s": "JADES-GS-z14-0",
+"qid": "Q126198109",
+"v": [
+"National Aeronautics and Space Administration"
+],
+"vq": [
+"Q23548"
+]
+},
+{
+"s": "Godel's loophole",
+"qid": "Q106178755",
+"v": [
+"Kurt Godel"
+],
+"vq": [
+"Q41390"
+]
+},
+{
+"s": "quantum electrodynamics",
+"qid": "Q234881",
+"v": [
+"Paul Dirac"
+],
+"vq": [
+"Q47480"
+]
+},
+{
+"s": "Antarctica",
+"qid": "Q51",
+"v": [
+"Nathaniel Palmer",
+"Edward Bransfield",
+"First Russian Antarctic expedition",
+"Fabian Gottlieb von Bellingshausen"
+],
+"vq": [
+"Q715635",
+"Q731890",
+"Q4349082",
+"Q76754"
+]
+},
+{
+"s": "Brazil",
+"qid": "Q155",
+"v": [
+"Pedro Alvares Cabral"
+],
+"vq": [
+"Q174432"
+]
+},
+{
+"s": "Internet",
+"qid": "Q75",
+"v": [
+"Bob Kahn",
+"Vint Cerf"
+],
+"vq": [
+"Q62843",
+"Q92743"
+]
+},
+{
+"s": "television",
+"qid": "Q289",
+"v": [
+"John Logie Baird",
+"Philo Farnsworth",
+"Charles Francis Jenkins",
+"Kenjiro Takayanagi"
+],
+"vq": [
+"Q133544",
+"Q360098",
+"Q1064424",
+"Q1473588"
+]
+},
+{
+"s": "pulsar",
+"qid": "Q4360",
+"v": [
+"Antony Hewish",
+"Jocelyn Bell Burnell"
+],
+"vq": [
+"Q189990",
+"Q233974"
+]
+},
+{
+"s": "capacitor",
+"qid": "Q5322",
+"v": [
+"Ewald Georg von Kleist"
+],
+"vq": [
+"Q695938"
+]
+},
+{
+"s": "antiproton",
+"qid": "Q107575",
+"v": [
+"Emilio G. Segre",
+"Owen Chamberlain"
+],
+"vq": [
+"Q173028",
+"Q183655"
+]
+},
+{
+"s": "11 Parthenope",
+"qid": "Q107563",
+"v": [
+"Annibale de Gasparis"
+],
+"vq": [
+"Q110709"
+]
+},
+{
+"s": "basketball",
+"qid": "Q5372",
+"v": [
+"James Naismith"
+],
+"vq": [
+"Q188962"
+]
+},
+{
+"s": "20 Massalia",
+"qid": "Q107524",
+"v": [
+"Annibale de Gasparis"
+],
+"vq": [
+"Q110709"
+]
+},
+{
+"s": "15 Eunomia",
+"qid": "Q107528",
+"v": [
+"Annibale de Gasparis"
+],
+"vq": [
+"Q110709"
+]
+},
+{
+"s": "Phobos",
+"qid": "Q7547",
+"v": [
+"Asaph Hall"
+],
+"vq": [
+"Q106559"
+]
+},
+{
+"s": "29 Amphitrite",
+"qid": "Q108343",
+"v": [
+"Albert Marth"
+],
+"vq": [
+"Q57378"
+]
+},
+{
+"s": "Deimos",
+"qid": "Q7548",
+"v": [
+"Asaph Hall"
+],
+"vq": [
+"Q106559"
+]
+},
+{
+"s": "Australia",
+"qid": "Q408",
+"v": [
+"Willem Janszoon"
+],
+"vq": [
+"Q174085"
+]
+},
+{
+"s": "conservatism",
+"qid": "Q7169",
+"v": [
+"Edmund Burke"
+],
+"vq": [
+"Q165792"
+]
+},
+{
+"s": "Lake Victoria",
+"qid": "Q5505",
+"v": [
+"John Hanning Speke"
+],
+"vq": [
+"Q125084"
+]
+},
+{
+"s": "10370 Hylonome",
+"qid": "Q121521",
+"v": [
+"David C. Jewitt",
+"Jane Luu"
+],
+"vq": [
+"Q382992",
+"Q197941"
+]
+},
+{
+"s": "Avogadro constant",
+"qid": "Q6203",
+"v": [
+"Johann Josef Loschmidt",
+"Jean-Baptiste Perrin"
+],
+"vq": [
+"Q93496",
+"Q134085"
+]
+},
+{
+"s": "Pluto",
+"qid": "Q339",
+"v": [
+"Clyde Tombaugh"
+],
+"vq": [
+"Q190232"
+]
+},
+{
+"s": "cybernetics",
+"qid": "Q123637",
+"v": [
+"Norbert Wiener"
+],
+"vq": [
+"Q178577"
+]
+},
+{
+"s": "beryllium",
+"qid": "Q569",
+"v": [
+"Friedrich Wohler",
+"Louis Nicolas Vauquelin",
+"Antoine Bussy"
+],
+"vq": [
+"Q58575",
+"Q333438",
+"Q585780"
+]
+},
+{
+"s": "saxophone",
+"qid": "Q9798",
+"v": [
+"Adolphe Sax"
+],
+"vq": [
+"Q181995"
+]
+},
+{
+"s": "cursor",
+"qid": "Q107602",
+"v": [
+"Ivan Sutherland"
+],
+"vq": [
+"Q62866"
+]
+},
+{
+"s": "hydrogen",
+"qid": "Q556",
+"v": [
+"Henry Cavendish"
+],
+"vq": [
+"Q131733"
+]
+},
+{
+"s": "Dyson sphere",
+"qid": "Q469",
+"v": [
+"Freeman Dyson"
+],
+"vq": [
+"Q153717"
+]
+},
+{
+"s": "Leo Minor",
+"qid": "Q10403",
+"v": [
+"Johannes Hevelius"
+],
+"vq": [
+"Q57963"
+]
+},
+{
+"s": "Taylor series",
+"qid": "Q131187",
+"v": [
+"Brook Taylor"
+],
+"vq": [
+"Q212085"
+]
+},
+{
+"s": "Lacerta",
+"qid": "Q10430",
+"v": [
+"Johannes Hevelius"
+],
+"vq": [
+"Q57963"
+]
+},
+{
+"s": "Lynx",
+"qid": "Q10443",
+"v": [
+"Johannes Hevelius"
+],
+"vq": [
+"Q57963"
+]
+},
+{
+"s": "Messier 4",
+"qid": "Q11212",
+"v": [
+"Jean-Philippe de Cheseaux"
+],
+"vq": [
+"Q123931"
+]
+},
+{
+"s": "Hello world",
+"qid": "Q131303",
+"v": [
+"Brian Kernighan"
+],
+"vq": [
+"Q92608"
+]
+},
+{
+"s": "Kaffeklubben Island",
+"qid": "Q826471",
+"v": [
+"Robert Peary"
+],
+"vq": [
+"Q186585"
+]
+},
+{
+"s": "boron",
+"qid": "Q618",
+"v": [
+"Humphry Davy"
+],
+"vq": [
+"Q131761"
+]
+},
+{
+"s": "Pauli exclusion principle",
+"qid": "Q131594",
+"v": [
+"Wolfgang Pauli"
+],
+"vq": [
+"Q65989"
+]
+},
+{
+"s": "Sachertorte",
+"qid": "Q131442",
+"v": [
+"Franz Sacher"
+],
+"vq": [
+"Q78780"
+]
+},
+{
+"s": "Venus of Willendorf",
+"qid": "Q131397",
+"v": [
+"Josef Szombathy"
+],
+"vq": [
+"Q114109"
+]
+},
+{
+"s": "computer mouse",
+"qid": "Q7987",
+"v": [
+"Douglas Engelbart"
+],
+"vq": [
+"Q92614"
+]
+},
+{
+"s": "glycerol",
+"qid": "Q132501",
+"v": [
+"Carl Wilhelm Scheele"
+],
+"vq": [
+"Q70538"
+]
+},
+{
+"s": "oxygen",
+"qid": "Q629",
+"v": [
+"Carl Wilhelm Scheele"
+],
+"vq": [
+"Q70538"
+]
+},
+{
+"s": "243 Ida",
+"qid": "Q149012",
+"v": [
+"Johann Palisa"
+],
+"vq": [
+"Q78486"
+]
+},
+{
+"s": "logarithm",
+"qid": "Q11197",
+"v": [
+"John Napier"
+],
+"vq": [
+"Q159592"
+]
+},
+{
+"s": "Erlenmeyer flask",
+"qid": "Q207490",
+"v": [
+"Emil Erlenmeyer"
+],
+"vq": [
+"Q76597"
+]
+},
+{
+"s": "Apollo asteroid",
+"qid": "Q207391",
+"v": [
+"Karl Wilhelm Reinmuth"
+],
+"vq": [
+"Q77026"
+]
+},
+{
+"s": "graphical user interface",
+"qid": "Q782543",
+"v": [
+"Ivan Sutherland"
+],
+"vq": [
+"Q62866"
+]
+},
+{
+"s": "Phoenix Dwarf",
+"qid": "Q782095",
+"v": [
+"Hans-Emil Schuster",
+"Richard Martin West"
+],
+"vq": [
+"Q63061",
+"Q375147"
+]
+},
+{
+"s": "email",
+"qid": "Q9158",
+"v": [
+"Raymond Tomlinson"
+],
+"vq": [
+"Q92631"
+]
+},
+{
+"s": "helium",
+"qid": "Q560",
+"v": [
+"Norman Lockyer",
+"Pierre Janssen",
+"William Ramsay"
+],
+"vq": [
+"Q127959",
+"Q298581",
+"Q950726"
+]
+},
+{
+"s": "Bellman-Ford algorithm",
+"qid": "Q816022",
+"v": [
+"Edward F. Moore",
+"Richard E. Bellman",
+"L. R. Ford, Jr."
+],
+"vq": [
+"Q92882",
+"Q441199",
+"Q1820973"
+]
+},
+{
+"s": "clarinet",
+"qid": "Q8343",
+"v": [
+"Johann Christoph Denner"
+],
+"vq": [
+"Q60997"
+]
+},
+{
+"s": "electron microscope",
+"qid": "Q132560",
+"v": [
+"Ernst Ruska"
+],
+"vq": [
+"Q71022"
+]
+},
+{
+"s": "chlorine",
+"qid": "Q688",
+"v": [
+"Carl Wilhelm Scheele"
+],
+"vq": [
+"Q70538"
+]
+},
+{
+"s": "relational model",
+"qid": "Q755662",
+"v": [
+"Edgar F. Codd"
+],
+"vq": [
+"Q92596"
+]
+},
+{
+"s": "bicycle",
+"qid": "Q11442",
+"v": [
+"Karl Drais",
+"Kirkpatrick Macmillan"
+],
+"vq": [
+"Q77122",
+"Q1515344"
+]
+},
+{
+"s": "sodium",
+"qid": "Q658",
+"v": [
+"Humphry Davy"
+],
+"vq": [
+"Q131761"
+]
+},
+{
+"s": "continuum hypothesis",
+"qid": "Q208416",
+"v": [
+"Georg Cantor"
+],
+"vq": [
+"Q76420"
+]
+},
+{
+"s": "regression analysis",
+"qid": "Q208042",
+"v": [
+"Francis Galton"
+],
+"vq": [
+"Q191026"
+]
+},
+{
+"s": "Eagle Nebula",
+"qid": "Q11349",
+"v": [
+"Jean-Philippe de Cheseaux"
+],
+"vq": [
+"Q123931"
+]
+},
+{
+"s": "phosphorus",
+"qid": "Q674",
+"v": [
+"Hennig Brand"
+],
+"vq": [
+"Q77306"
+]
+},
+{
+"s": "Scutum",
+"qid": "Q10529",
+"v": [
+"Johannes Hevelius"
+],
+"vq": [
+"Q57963"
+]
+},
+{
+"s": "Poincare conjecture",
+"qid": "Q203586",
+"v": [
+"Henri Poincare"
+],
+"vq": [
+"Q81082"
+]
+},
+{
+"s": "Laki",
+"qid": "Q203726",
+"v": [
+"Icelanders"
+],
+"vq": [
+"Q191356"
+]
+},
+{
+"s": "deep learning",
+"qid": "Q197536",
+"v": [
+"Geoffrey Hinton",
+"Yann LeCun"
+],
+"vq": [
+"Q92894",
+"Q3571662"
+]
+},
+{
+"s": "Koppen climate classification",
+"qid": "Q124095",
+"v": [
+"Wladimir Koppen"
+],
+"vq": [
+"Q76991"
+]
+},
+{
+"s": "Vulpecula",
+"qid": "Q10519",
+"v": [
+"Johannes Hevelius"
+],
+"vq": [
+"Q57963"
+]
+},
+{
+"s": "Collatz conjecture",
+"qid": "Q837314",
+"v": [
+"Lothar Collatz"
+],
+"vq": [
+"Q61794"
+]
+},
+{
+"s": "Sextans",
+"qid": "Q10525",
+"v": [
+"Johannes Hevelius"
+],
+"vq": [
+"Q57963"
+]
+},
+{
+"s": "Variscan orogeny",
+"qid": "Q840828",
+"v": [
+"Eduard Suess"
+],
+"vq": [
+"Q156941"
+]
+},
+{
+"s": "memristor",
+"qid": "Q212923",
+"v": [
+"Leon O. Chua"
+],
+"vq": [
+"Q93030"
+]
+},
+{
+"s": "Van de Graaff generator",
+"qid": "Q211736",
+"v": [
+"Robert J. Van de Graaff"
+],
+"vq": [
+"Q116879"
+]
+},
+{
+"s": "information entropy",
+"qid": "Q204570",
+"v": [
+"Claude Shannon"
+],
+"vq": [
+"Q92760"
+]
+},
+{
+"s": "Peter I Island",
+"qid": "Q202780",
+"v": [
+"Fabian Gottlieb von Bellingshausen"
+],
+"vq": [
+"Q76754"
+]
+},
+{
+"s": "Biela's Comet",
+"qid": "Q857320",
+"v": [
+"Baron Wilhelm von Biela"
+],
+"vq": [
+"Q62336"
+]
+},
+{
+"s": "Tobin tax",
+"qid": "Q853044",
+"v": [
+"James Tobin"
+],
+"vq": [
+"Q211776"
+]
+},
+{
+"s": "potassium",
+"qid": "Q703",
+"v": [
+"Humphry Davy"
+],
+"vq": [
+"Q131761"
+]
+},
+{
+"s": "1566 Icarus",
+"qid": "Q140874",
+"v": [
+"Walter Baade"
+],
+"vq": [
+"Q57299"
+]
+},
+{
+"s": "bean machine",
+"qid": "Q139622",
+"v": [
+"Francis Galton"
+],
+"vq": [
+"Q191026"
+]
+},
+{
+"s": "Omega Nebula",
+"qid": "Q11357",
+"v": [
+"Jean-Philippe de Cheseaux"
+],
+"vq": [
+"Q123931"
+]
+},
+{
+"s": "judo",
+"qid": "Q11420",
+"v": [
+"Kano Jigoro"
+],
+"vq": [
+"Q190141"
+]
+},
+{
+"s": "130 Elektra",
+"qid": "Q137756",
+"v": [
+"Christian Heinrich Friedrich Peters"
+],
+"vq": [
+"Q57960"
+]
+},
+{
+"s": "momo",
+"qid": "Q134092",
+"v": [
+"Tibetan people"
+],
+"vq": [
+"Q187985"
+]
+},
+{
+"s": "624 Hektor",
+"qid": "Q155957",
+"v": [
+"August Kopff"
+],
+"vq": [
+"Q57432"
+]
+},
+{
+"s": "659 Nestor",
+"qid": "Q156259",
+"v": [
+"Max Wolf"
+],
+"vq": [
+"Q76712"
+]
+},
+{
+"s": "calcium",
+"qid": "Q706",
+"v": [
+"Humphry Davy"
+],
+"vq": [
+"Q131761"
+]
+},
+{
+"s": "argon",
+"qid": "Q696",
+"v": [
+"John William Strutt",
+"William Ramsay"
+],
+"vq": [
+"Q83297",
+"Q950726"
+]
+},
+{
+"s": "Lamarckism",
+"qid": "Q208800",
+"v": [
+"Jean-Baptiste de Lamarck"
+],
+"vq": [
+"Q82122"
+]
+},
+{
+"s": "7066 Nessus",
+"qid": "Q156664",
+"v": [
+"Spacewatch"
+],
+"vq": [
+"Q213563"
+]
+},
+{
+"s": "Born rule",
+"qid": "Q894014",
+"v": [
+"Max Born"
+],
+"vq": [
+"Q58978"
+]
+},
+{
+"s": "490 Veritas",
+"qid": "Q154819",
+"v": [
+"Max Wolf"
+],
+"vq": [
+"Q76712"
+]
+},
+{
+"s": "52 Europa",
+"qid": "Q155100",
+"v": [
+"Hermann Goldschmidt"
+],
+"vq": [
+"Q77022"
+]
+},
+{
+"s": "5145 Pholus",
+"qid": "Q155042",
+"v": [
+"Spacewatch"
+],
+"vq": [
+"Q213563"
+]
+},
+{
+"s": "45 Eugenia",
+"qid": "Q154334",
+"v": [
+"Hermann Goldschmidt"
+],
+"vq": [
+"Q77022"
+]
+},
+{
+"s": "Yersinia pestis",
+"qid": "Q153875",
+"v": [
+"Alexandre Yersin"
+],
+"vq": [
+"Q123920"
+]
+},
+{
+"s": "silicon",
+"qid": "Q670",
+"v": [
+"Jons Jacob Berzelius"
+],
+"vq": [
+"Q151911"
+]
+},
+{
+"s": "287 Nephthys",
+"qid": "Q150256",
+"v": [
+"Christian Heinrich Friedrich Peters"
+],
+"vq": [
+"Q57960"
+]
+},
+{
+"s": "279 Thule",
+"qid": "Q150087",
+"v": [
+"Johann Palisa"
+],
+"vq": [
+"Q78486"
+]
+},
+{
+"s": "malaria",
+"qid": "Q12156",
+"v": [
+"Charles Louis Alphonse Laveran",
+"Ronald Ross"
+],
+"vq": [
+"Q189006",
+"Q102034"
+]
+},
+{
+"s": "eugenics",
+"qid": "Q170480",
+"v": [
+"Francis Galton"
+],
+"vq": [
+"Q191026"
+]
+},
+{
+"s": "Lewis structure",
+"qid": "Q911437",
+"v": [
+"Gilbert N. Lewis"
+],
+"vq": [
+"Q208858"
+]
+},
+{
+"s": "Davy lamp",
+"qid": "Q902796",
+"v": [
+"Humphry Davy"
+],
+"vq": [
+"Q131761"
+]
+},
+{
+"s": "Electronic Delay Storage Automatic Calculator",
+"qid": "Q863565",
+"v": [
+"Maurice Wilkes"
+],
+"vq": [
+"Q62857"
+]
+},
+{
+"s": "weather map",
+"qid": "Q865144",
+"v": [
+"Urbain Le Verrier"
+],
+"vq": [
+"Q104154"
+]
+},
+{
+"s": "728 Leonisis",
+"qid": "Q156777",
+"v": [
+"Johann Palisa"
+],
+"vq": [
+"Q78486"
+]
+},
+{
+"s": "hydrogenation",
+"qid": "Q214166",
+"v": [
+"Paul Sabatier"
+],
+"vq": [
+"Q104575"
+]
+},
+{
+"s": "nitrocellulose",
+"qid": "Q143874",
+"v": [
+"Christian Friedrich Schonbein"
+],
+"vq": [
+"Q61319"
+]
+},
+{
+"s": "Delaware River",
+"qid": "Q143762",
+"v": [
+"Henry Hudson"
+],
+"vq": [
+"Q179167"
+]
+},
+{
+"s": "Mond process",
+"qid": "Q904171",
+"v": [
+"Ludwig Mond"
+],
+"vq": [
+"Q60847"
+]
+},
+{
+"s": "Dobereiner's lamp",
+"qid": "Q902872",
+"v": [
+"Johann Wolfgang Dobereiner"
+],
+"vq": [
+"Q63690"
+]
+},
+{
+"s": "72 Feronia",
+"qid": "Q156730",
+"v": [
+"Christian Heinrich Friedrich Peters"
+],
+"vq": [
+"Q57960"
+]
+},
+{
+"s": "776 Berbericia",
+"qid": "Q157038",
+"v": [
+"Adam Massinger"
+],
+"vq": [
+"Q71494"
+]
+},
+{
+"s": "809 Lundia",
+"qid": "Q157203",
+"v": [
+"Max Wolf"
+],
+"vq": [
+"Q76712"
+]
+},
+{
+"s": "Mellisuga helenae",
+"qid": "Q213036",
+"v": [
+"Juan Gundlach"
+],
+"vq": [
+"Q71520"
+]
+},
+{
+"s": "bluegrass music",
+"qid": "Q213714",
+"v": [
+"Bill Monroe"
+],
+"vq": [
+"Q170042"
+]
+},
+{
+"s": "Needham-Schroeder protocol",
+"qid": "Q934370",
+"v": [
+"Michael Schroeder",
+"Roger Michael Needham"
+],
+"vq": [
+"Q15487461",
+"Q92873"
+]
+},
+{
+"s": "Mira",
+"qid": "Q12965",
+"v": [
+"David Fabricius"
+],
+"vq": [
+"Q60204"
+]
+},
+{
+"s": "Messier 82",
+"qid": "Q14026",
+"v": [
+"Johann Elert Bode"
+],
+"vq": [
+"Q76966"
+]
+},
+{
+"s": "Meissner effect",
+"qid": "Q220620",
+"v": [
+"Walther Meissner",
+"Robert Ochsenfeld"
+],
+"vq": [
+"Q61686",
+"Q67071"
+]
+},
+{
+"s": "Rett syndrome",
+"qid": "Q917357",
+"v": [
+"Andreas Rett"
+],
+"vq": [
+"Q78748"
+]
+},
+{
+"s": "absolute infinite",
+"qid": "Q912188",
+"v": [
+"Georg Cantor"
+],
+"vq": [
+"Q76420"
+]
+},
+{
+"s": "Compton effect",
+"qid": "Q171516",
+"v": [
+"Arthur Holly Compton"
+],
+"vq": [
+"Q127944"
+]
+},
+{
+"s": "Munchhausen trilemma",
+"qid": "Q949691",
+"v": [
+"Agrippa the Skeptic",
+"Jakob Friedrich Fries"
+],
+"vq": [
+"Q365115",
+"Q77436"
+]
+},
+{
+"s": "Brownian motion",
+"qid": "Q178036",
+"v": [
+"Robert Brown"
+],
+"vq": [
+"Q155764"
+]
+},
+{
+"s": "forgetting curve",
+"qid": "Q949167",
+"v": [
+"Hermann Ebbinghaus"
+],
+"vq": [
+"Q57332"
+]
+},
+{
+"s": "set theory",
+"qid": "Q12482",
+"v": [
+"Georg Cantor"
+],
+"vq": [
+"Q76420"
+]
+},
+{
+"s": "BIOS",
+"qid": "Q226264",
+"v": [
+"Gary Kildall"
+],
+"vq": [
+"Q92627"
+]
+},
+{
+"s": "cosmic microwave background",
+"qid": "Q15605",
+"v": [
+"Arno Allan Penzias",
+"Robert Wilson"
+],
+"vq": [
+"Q172877",
+"Q171034"
+]
+},
+{
+"s": "graphene",
+"qid": "Q169917",
+"v": [
+"Andre Geim",
+"Konstantin Novoselov"
+],
+"vq": [
+"Q104104",
+"Q106494"
+]
+},
+{
+"s": "617 Patroclus",
+"qid": "Q155906",
+"v": [
+"August Kopff"
+],
+"vq": [
+"Q57432"
+]
+},
+{
+"s": "532 Herculina",
+"qid": "Q155253",
+"v": [
+"Max Wolf"
+],
+"vq": [
+"Q76712"
+]
+},
+{
+"s": "588 Achilles",
+"qid": "Q155704",
+"v": [
+"Max Wolf"
+],
+"vq": [
+"Q76712"
+]
+},
+{
+"s": "Hess's law",
+"qid": "Q220060",
+"v": [
+"Germain Henri Hess"
+],
+"vq": [
+"Q115669"
+]
+},
+{
+"s": "comparative advantage",
+"qid": "Q215551",
+"v": [
+"David Ricardo"
+],
+"vq": [
+"Q160270"
+]
+},
+{
+"s": "cloud chamber",
+"qid": "Q214634",
+"v": [
+"Charles Thomson Rees Wilson"
+],
+"vq": [
+"Q162900"
+]
+},
+{
+"s": "second law of thermodynamics",
+"qid": "Q177045",
+"v": [
+"Nicolas Carnot"
+],
+"vq": [
+"Q181685"
+]
+},
+{
+"s": "90 Antiope",
+"qid": "Q157735",
+"v": [
+"Robert Luther"
+],
+"vq": [
+"Q77050"
+]
+},
+{
+"s": "gunpowder",
+"qid": "Q12861",
+"v": [
+"Berthold Schwarz"
+],
+"vq": [
+"Q64236"
+]
+},
+{
+"s": "Playmobil",
+"qid": "Q160719",
+"v": [
+"Hans Beck"
+],
+"vq": [
+"Q71008"
+]
+},
+{
+"s": "85 Io",
+"qid": "Q157425",
+"v": [
+"Christian Heinrich Friedrich Peters"
+],
+"vq": [
+"Q57960"
+]
+},
+{
+"s": "citric acid",
+"qid": "Q159683",
+"v": [
+"Carl Wilhelm Scheele"
+],
+"vq": [
+"Q70538"
+]
+},
+{
+"s": "Mobius strip",
+"qid": "Q226843",
+"v": [
+"August Ferdinand Mobius",
+"Johann Benedict Listing"
+],
+"vq": [
+"Q57335",
+"Q62313"
+]
+},
+{
+"s": "tungsten",
+"qid": "Q743",
+"v": [
+"Fausto Elhuyar",
+"Juan Jose Elhuyar"
+],
+"vq": [
+"Q182745",
+"Q728386"
+]
+},
+{
+"s": "HD 209458 b",
+"qid": "Q272085",
+"v": [
+"David Charbonneau",
+"Michel Mayor"
+],
+"vq": [
+"Q5232304",
+"Q123975"
+]
+},
+{
+"s": "cell theory",
+"qid": "Q177935",
+"v": [
+"Theodor Schwann",
+"Matthias Jacob Schleiden",
+"Rudolf Virchow"
+],
+"vq": [
+"Q76745",
+"Q76747",
+"Q76432"
+]
+},
+{
+"s": "Cretan hieroglyphs",
+"qid": "Q966893",
+"v": [
+"Arthur Evans"
+],
+"vq": [
+"Q188929"
+]
+},
+{
+"s": "Bunsen burner",
+"qid": "Q221262",
+"v": [
+"Robert Bunsen",
+"Peter Desaga"
+],
+"vq": [
+"Q71031",
+"Q446392"
+]
+},
+{
+"s": "control of fire by early humans",
+"qid": "Q912205",
+"v": [
+"Homo erectus",
+"archaic human"
+],
+"vq": [
+"Q101362",
+"Q284851"
+]
+},
+{
+"s": "433 Eros",
+"qid": "Q16711",
+"v": [
+"Carl Gustav Witt",
+"Felix Linke"
+],
+"vq": [
+"Q62178",
+"Q21519649"
+]
+},
+{
+"s": "55565 Aya",
+"qid": "Q155527",
+"v": [
+"Palomar Observatory"
+],
+"vq": [
+"Q191684"
+]
+},
+{
+"s": "lambda calculus",
+"qid": "Q242028",
+"v": [
+"Alonzo Church"
+],
+"vq": [
+"Q92741"
+]
+},
+{
+"s": "51 Pegasi b",
+"qid": "Q242309",
+"v": [
+"Michel Mayor",
+"Didier Queloz"
+],
+"vq": [
+"Q123975",
+"Q124013"
+]
+},
+{
+"s": "titanium",
+"qid": "Q716",
+"v": [
+"Friedrich Wohler"
+],
+"vq": [
+"Q58575"
+]
+},
+{
+"s": "Cape Morris Jesup",
+"qid": "Q917353",
+"v": [
+"Robert Peary"
+],
+"vq": [
+"Q186585"
+]
+},
+{
+"s": "triode",
+"qid": "Q176129",
+"v": [
+"Robert von Lieben",
+"Lee de Forest"
+],
+"vq": [
+"Q114560",
+"Q354863"
+]
+},
+{
+"s": "Darlington transistor",
+"qid": "Q176011",
+"v": [
+"Sidney Darlington"
+],
+"vq": [
+"Q176026"
+]
+},
+{
+"s": "NGC 707",
+"qid": "Q1038433",
+"v": [
+"Wilhelm Tempel"
+],
+"vq": [
+"Q57297"
+]
+},
+{
+"s": "NGC 509",
+"qid": "Q1037070",
+"v": [
+"Albert Marth"
+],
+"vq": [
+"Q57378"
+]
+},
+{
+"s": "transfinite number",
+"qid": "Q1069891",
+"v": [
+"Georg Cantor"
+],
+"vq": [
+"Q76420"
+]
+},
+{
+"s": "Nostratic",
+"qid": "Q276314",
+"v": [
+"Vladislav Illich-Svitych"
+],
+"vq": [
+"Q127943"
+]
+},
+{
+"s": "eco-socialism",
+"qid": "Q275595",
+"v": [
+"William Morris"
+],
+"vq": [
+"Q182589"
+]
+},
+{
+"s": "Hyperion",
+"qid": "Q15037",
+"v": [
+"William Lassell",
+"William Cranch Bond",
+"George Phillips Bond"
+],
+"vq": [
+"Q110869",
+"Q314565",
+"Q314667"
+]
+},
+{
+"s": "Fresnel lens",
+"qid": "Q14672",
+"v": [
+"Augustin-Jean Fresnel"
+],
+"vq": [
+"Q187241"
+]
+},
+{
+"s": "Capri-Sun",
+"qid": "Q969761",
+"v": [
+"Rudolf Wild"
+],
+"vq": [
+"Q98069"
+]
+},
+{
+"s": "NGC 502",
+"qid": "Q1037017",
+"v": [
+"Heinrich Louis d'Arrest"
+],
+"vq": [
+"Q155013"
+]
+},
+{
+"s": "NGC 503",
+"qid": "Q1037026",
+"v": [
+"Heinrich Louis d'Arrest"
+],
+"vq": [
+"Q155013"
+]
+},
+{
+"s": "NGC 535",
+"qid": "Q1037199",
+"v": [
+"Heinrich Louis d'Arrest"
+],
+"vq": [
+"Q155013"
+]
+},
+{
+"s": "radiocarbon dating",
+"qid": "Q173412",
+"v": [
+"Willard Libby"
+],
+"vq": [
+"Q190486"
+]
+},
+{
+"s": "Leda",
+"qid": "Q16837",
+"v": [
+"Charles T. Kowal"
+],
+"vq": [
+"Q58963"
+]
+},
+{
+"s": "bikini",
+"qid": "Q14090",
+"v": [
+"Louis Reard"
+],
+"vq": [
+"Q152116"
+]
+},
+{
+"s": "moon of Pluto",
+"qid": "Q184246",
+"v": [
+"Clyde Tombaugh"
+],
+"vq": [
+"Q190232"
+]
+},
+{
+"s": "NGC 7840",
+"qid": "Q1133153",
+"v": [
+"Albert Marth"
+],
+"vq": [
+"Q57378"
+]
+},
+{
+"s": "currying",
+"qid": "Q1144925",
+"v": [
+"Gottlob Frege"
+],
+"vq": [
+"Q60028"
+]
+},
+{
+"s": "NGC 4587",
+"qid": "Q1112676",
+"v": [
+"Johann Palisa"
+],
+"vq": [
+"Q78486"
+]
+},
+{
+"s": "I Zwicky 18",
+"qid": "Q1152250",
+"v": [
+"Fritz Zwicky"
+],
+"vq": [
+"Q115462"
+]
+},
+{
+"s": "regression toward the mean",
+"qid": "Q1135405",
+"v": [
+"Francis Galton"
+],
+"vq": [
+"Q191026"
+]
+},
+{
+"s": "clavinet",
+"qid": "Q1099153",
+"v": [
+"Ernst Zacharias"
+],
+"vq": [
+"Q89303"
+]
+},
+{
+"s": "Themisto",
+"qid": "Q16829",
+"v": [
+"Charles T. Kowal",
+"Elizabeth Roemer",
+"Scott S. Sheppard",
+"David C. Jewitt"
+],
+"vq": [
+"Q58963",
+"Q240866",
+"Q310490",
+"Q382992"
+]
+},
+{
+"s": "Wankel engine",
+"qid": "Q182883",
+"v": [
+"Felix Wankel"
+],
+"vq": [
+"Q77097"
+]
+},
+{
+"s": "coaxial cable",
+"qid": "Q183389",
+"v": [
+"Oliver Heaviside"
+],
+"vq": [
+"Q154345"
+]
+},
+{
+"s": "Kubler-Ross model",
+"qid": "Q1267167",
+"v": [
+"Elisabeth Kubler-Ross"
+],
+"vq": [
+"Q123811"
+]
+},
+{
+"s": "testosterone",
+"qid": "Q1318776",
+"v": [
+"Janos Freud",
+"Ernst Laqueur"
+],
+"vq": [
+"Q73013657",
+"Q104369"
+]
+},
+{
+"s": "AGA cooker",
+"qid": "Q292238",
+"v": [
+"Nils Gustaf Dalen"
+],
+"vq": [
+"Q160518"
+]
+},
+{
+"s": "Great American Interchange",
+"qid": "Q278170",
+"v": [
+"Alfred Russel Wallace"
+],
+"vq": [
+"Q160627"
+]
+},
+{
+"s": "Bayes' theorem",
+"qid": "Q182505",
+"v": [
+"Thomas Bayes"
+],
+"vq": [
+"Q208452"
+]
+},
+{
+"s": "rhenium",
+"qid": "Q737",
+"v": [
+"Walter Noddack",
+"Ida Noddack",
+"Otto Berg"
+],
+"vq": [
+"Q62714",
+"Q77529",
+"Q85727"
+]
+},
+{
+"s": "lysergic acid diethylamide",
+"qid": "Q23118",
+"v": [
+"Albert Hofmann"
+],
+"vq": [
+"Q122338"
+]
+},
+{
+"s": "Linear B",
+"qid": "Q190102",
+"v": [
+"Arthur Evans"
+],
+"vq": [
+"Q188929"
+]
+},
+{
+"s": "Reed-Solomon code",
+"qid": "Q1061598",
+"v": [
+"Irving S. Reed",
+"Gustave Solomon"
+],
+"vq": [
+"Q92868",
+"Q92982"
+]
+},
+{
+"s": "Kapteyn's Star",
+"qid": "Q1048535",
+"v": [
+"Jacobus Kapteyn"
+],
+"vq": [
+"Q156892"
+]
+},
+{
+"s": "daguerreotype process",
+"qid": "Q179744",
+"v": [
+"Louis Daguerre"
+],
+"vq": [
+"Q131405"
+]
+},
+{
+"s": "duralumin",
+"qid": "Q243558",
+"v": [
+"Alfred Wilm"
+],
+"vq": [
+"Q78244"
+]
+},
+{
+"s": "vitamin B12",
+"qid": "Q187706",
+"v": [
+"Alexander Todd",
+"Karl August Folkers"
+],
+"vq": [
+"Q157242",
+"Q268874"
+]
+},
+{
+"s": "Pilsner Urquell",
+"qid": "Q331630",
+"v": [
+"Josef Groll"
+],
+"vq": [
+"Q64745"
+]
+},
+{
+"s": "acetone peroxide",
+"qid": "Q329022",
+"v": [
+"Richard Wolffenstein"
+],
+"vq": [
+"Q74608"
+]
+},
+{
+"s": "thermite",
+"qid": "Q337192",
+"v": [
+"Hans Goldschmidt"
+],
+"vq": [
+"Q77748"
+]
+},
+{
+"s": "Nereid",
+"qid": "Q16076",
+"v": [
+"Gerard Kuiper"
+],
+"vq": [
+"Q192948"
+]
+},
+{
+"s": "20000 Varuna",
+"qid": "Q15609",
+"v": [
+"Spacewatch"
+],
+"vq": [
+"Q213563"
+]
+},
+{
+"s": "first law of thermodynamics",
+"qid": "Q179380",
+"v": [
+"Nicolas Carnot"
+],
+"vq": [
+"Q181685"
+]
+},
+{
+"s": "biocoenosis",
+"qid": "Q184806",
+"v": [
+"Karl Mobius"
+],
+"vq": [
+"Q62844"
+]
+},
+{
+"s": "aniline",
+"qid": "Q186414",
+"v": [
+"Friedlieb Ferdinand Runge",
+"Otto Unverdorben",
+"Nikolay Zinin",
+"Karl Julius Fritzsche"
+],
+"vq": [
+"Q77535",
+"Q90077",
+"Q520792",
+"Q1039116"
+]
+},
+{
+"s": "Sextans A",
+"qid": "Q1282228",
+"v": [
+"Fritz Zwicky"
+],
+"vq": [
+"Q115462"
+]
+},
+{
+"s": "26858 Misterrogers",
+"qid": "Q1189803",
+"v": [
+"Eleanor F. Helin"
+],
+"vq": [
+"Q58962"
+]
+},
+{
+"s": "confusion and diffusion",
+"qid": "Q1224520",
+"v": [
+"Claude Shannon"
+],
+"vq": [
+"Q92760"
+]
+},
+{
+"s": "induction coil",
+"qid": "Q1417360",
+"v": [
+"Heinrich Daniel Ruhmkorff"
+],
+"vq": [
+"Q60992"
+]
+},
+{
+"s": "axiom schema of replacement",
+"qid": "Q1361825",
+"v": [
+"Abraham Fraenkel"
+],
+"vq": [
+"Q61043"
+]
+},
+{
+"s": "network model",
+"qid": "Q1416406",
+"v": [
+"Charles Bachman"
+],
+"vq": [
+"Q62894"
+]
+},
+{
+"s": "Las Vegas algorithm",
+"qid": "Q1241487",
+"v": [
+"Laszlo Babai"
+],
+"vq": [
+"Q92845"
+]
+},
+{
+"s": "Cartwheel galaxy",
+"qid": "Q1208155",
+"v": [
+"Fritz Zwicky"
+],
+"vq": [
+"Q115462"
+]
+},
+{
+"s": "compensation",
+"qid": "Q1338171",
+"v": [
+"Alfred Adler"
+],
+"vq": [
+"Q152393"
+]
+},
+{
+"s": "maser",
+"qid": "Q487875",
+"v": [
+"James Power Gordon",
+"Herbert Zeiger",
+"Charles Hard Townes"
+],
+"vq": [
+"Q1326126",
+"Q1609331",
+"Q184566"
+]
+},
+{
+"s": "scanning electron microscope",
+"qid": "Q321095",
+"v": [
+"Manfred von Ardenne"
+],
+"vq": [
+"Q70999"
+]
+},
+{
+"s": "third normal form",
+"qid": "Q311585",
+"v": [
+"Edgar F. Codd"
+],
+"vq": [
+"Q92596"
+]
+},
+{
+"s": "germanium",
+"qid": "Q867",
+"v": [
+"Clemens Winkler"
+],
+"vq": [
+"Q73523"
+]
+},
+{
+"s": "555 timer IC",
+"qid": "Q383672",
+"v": [
+"Hans R. Camenzind"
+],
+"vq": [
+"Q117217"
+]
+},
+{
+"s": "Sylvanian Families",
+"qid": "Q3208320",
+"v": [
+"Epoch Co."
+],
+"vq": [
+"Q132358"
+]
+},
+{
+"s": "Tutankhamun's trumpets",
+"qid": "Q2539852",
+"v": [
+"Howard Carter"
+],
+"vq": [
+"Q133682"
+]
+},
+{
+"s": "arsenic",
+"qid": "Q871",
+"v": [
+"Albertus Magnus"
+],
+"vq": [
+"Q60059"
+]
+},
+{
+"s": "electronic organ",
+"qid": "Q1327327",
+"v": [
+"Laurens Hammond"
+],
+"vq": [
+"Q123678"
+]
+},
+{
+"s": "Double Cluster",
+"qid": "Q1327951",
+"v": [
+"Hipparchus"
+],
+"vq": [
+"Q159905"
+]
+},
+{
+"s": "halogens",
+"qid": "Q19605",
+"v": [
+"Jons Jacob Berzelius"
+],
+"vq": [
+"Q151911"
+]
+},
+{
+"s": "Silk Road",
+"qid": "Q36288",
+"v": [
+"Ferdinand von Richthofen"
+],
+"vq": [
+"Q76791"
+]
+},
+{
+"s": "critical sociology",
+"qid": "Q301751",
+"v": [
+"Max Horkheimer"
+],
+"vq": [
+"Q76826"
+]
+},
+{
+"s": "hydrogen cyanide",
+"qid": "Q26075",
+"v": [
+"Carl Wilhelm Scheele"
+],
+"vq": [
+"Q70538"
+]
+},
+{
+"s": "aspirin",
+"qid": "Q18216",
+"v": [
+"Felix Hoffmann",
+"Arthur Eichengrun",
+"Charles Frederic Gerhardt"
+],
+"vq": [
+"Q61232",
+"Q76618",
+"Q446900"
+]
+},
+{
+"s": "Daphnis",
+"qid": "Q17706",
+"v": [
+"CassiniHuygens"
+],
+"vq": [
+"Q165585"
+]
+},
+{
+"s": "bromine",
+"qid": "Q879",
+"v": [
+"Carl Jacob Lowig",
+"Antoine-Jerome Balard"
+],
+"vq": [
+"Q65517",
+"Q314306"
+]
+},
+{
+"s": "Feistel cipher",
+"qid": "Q1044361",
+"v": [
+"Horst Feistel"
+],
+"vq": [
+"Q62164"
+]
+},
+{
+"s": "NGC 714",
+"qid": "Q1038493",
+"v": [
+"Heinrich Louis d'Arrest"
+],
+"vq": [
+"Q155013"
+]
+},
+{
+"s": "NGC 717",
+"qid": "Q1038521",
+"v": [
+"Heinrich Louis d'Arrest"
+],
+"vq": [
+"Q155013"
+]
+},
+{
+"s": "NGC 719",
+"qid": "Q1038541",
+"v": [
+"Heinrich Louis d'Arrest"
+],
+"vq": [
+"Q155013"
+]
+},
+{
+"s": "Arrow's impossibility theorem",
+"qid": "Q33481",
+"v": [
+"Kenneth Arrow"
+],
+"vq": [
+"Q192592"
+]
+},
+{
+"s": "potentiometer",
+"qid": "Q187868",
+"v": [
+"Johann Christian Poggendorff"
+],
+"vq": [
+"Q61197"
+]
+},
+{
+"s": "tau",
+"qid": "Q188392",
+"v": [
+"Martin Lewis Perl"
+],
+"vq": [
+"Q107416"
+]
+},
+{
+"s": "The Geysers",
+"qid": "Q3109025",
+"v": [
+"John C. Fremont"
+],
+"vq": [
+"Q169011"
+]
+},
+{
+"s": "women's basketball",
+"qid": "Q2887217",
+"v": [
+"James Naismith"
+],
+"vq": [
+"Q188962"
+]
+},
+{
+"s": "Fuchs' endothelial dystrophy",
+"qid": "Q1464888",
+"v": [
+"Ernst Fuchs"
+],
+"vq": [
+"Q78970"
+]
+},
+{
+"s": "kaleidoscope",
+"qid": "Q180049",
+"v": [
+"David Brewster"
+],
+"vq": [
+"Q168468"
+]
+},
+{
+"s": "time crystal",
+"qid": "Q7572183",
+"v": [
+"Frank Wilczek"
+],
+"vq": [
+"Q107450"
+]
+},
+{
+"s": "selenium",
+"qid": "Q876",
+"v": [
+"Jons Jacob Berzelius",
+"Johan Gottlieb Gahn"
+],
+"vq": [
+"Q151911",
+"Q353490"
+]
+},
+{
+"s": "NGC 710",
+"qid": "Q1825616",
+"v": [
+"Heinrich Louis d'Arrest"
+],
+"vq": [
+"Q155013"
+]
+},
+{
+"s": "truthiness",
+"qid": "Q1701243",
+"v": [
+"Stephen Colbert"
+],
+"vq": [
+"Q212886"
+]
+},
+{
+"s": "Linear A",
+"qid": "Q30972",
+"v": [
+"Arthur Evans"
+],
+"vq": [
+"Q188929"
+]
+},
+{
+"s": "Axial Age",
+"qid": "Q340742",
+"v": [
+"Karl Jaspers"
+],
+"vq": [
+"Q76509"
+]
+},
+{
+"s": "breadth-first search",
+"qid": "Q325904",
+"v": [
+"Konrad Zuse"
+],
+"vq": [
+"Q60093"
+]
+},
+{
+"s": "law of definite proportions",
+"qid": "Q327158",
+"v": [
+"Joseph Proust"
+],
+"vq": [
+"Q159923"
+]
+},
+{
+"s": "centrosome",
+"qid": "Q190769",
+"v": [
+"Theodor Boveri"
+],
+"vq": [
+"Q62092"
+]
+},
+{
+"s": "pepsin",
+"qid": "Q190265",
+"v": [
+"Theodor Schwann"
+],
+"vq": [
+"Q76745"
+]
+},
+{
+"s": "linear regression",
+"qid": "Q10861030",
+"v": [
+"Francis Galton"
+],
+"vq": [
+"Q191026"
+]
+},
+{
+"s": "barium oxide",
+"qid": "Q408892",
+"v": [
+"Carl Wilhelm Scheele"
+],
+"vq": [
+"Q70538"
+]
+},
+{
+"s": "procaine",
+"qid": "Q423741",
+"v": [
+"Heinrich Braun"
+],
+"vq": [
+"Q107974"
+]
+},
+{
+"s": "vulcanization",
+"qid": "Q188631",
+"v": [
+"Charles Goodyear"
+],
+"vq": [
+"Q207667"
+]
+},
+{
+"s": "postfix notation",
+"qid": "Q379695",
+"v": [
+"Charles Leonard Hamblin",
+"Jan Lukasiewicz"
+],
+"vq": [
+"Q93082",
+"Q313454"
+]
+},
+{
+"s": "Rochechouart crater",
+"qid": "Q1786795",
+"v": [
+"Francois Kraut"
+],
+"vq": [
+"Q88301"
+]
+},
+{
+"s": "Klein bottle",
+"qid": "Q23638",
+"v": [
+"Felix Klein"
+],
+"vq": [
+"Q76641"
+]
+},
+{
+"s": "Arrhenius acid-base theory",
+"qid": "Q7448675",
+"v": [
+"Svante August Arrhenius"
+],
+"vq": [
+"Q80956"
+]
+},
+{
+"s": "cellophane",
+"qid": "Q193841",
+"v": [
+"Jacques E. Brandenberger"
+],
+"vq": [
+"Q117187"
+]
+},
+{
+"s": "wave equation",
+"qid": "Q193846",
+"v": [
+"Jean Le Rond d'Alembert"
+],
+"vq": [
+"Q153232"
+]
+},
+{
+"s": "radar",
+"qid": "Q47528",
+"v": [
+"Christian Hulsmeyer"
+],
+"vq": [
+"Q67152"
+]
+},
+{
+"s": "prion",
+"qid": "Q47051",
+"v": [
+"Stanley B. Prusiner"
+],
+"vq": [
+"Q155380"
+]
+},
+{
+"s": "hormone replacement therapy",
+"qid": "Q3354346",
+"v": [
+"Moritz Schiff"
+],
+"vq": [
+"Q75503"
+]
+},
+{
+"s": "The Milgram experiment",
+"qid": "Q191474",
+"v": [
+"Stanley Milgram"
+],
+"vq": [
+"Q208236"
+]
+},
+{
+"s": "Sculptor Galaxy",
+"qid": "Q487221",
+"v": [
+"Caroline Herschel"
+],
+"vq": [
+"Q76948"
+]
+},
+{
+"s": "quicksort",
+"qid": "Q486598",
+"v": [
+"Tony Hoare"
+],
+"vq": [
+"Q92602"
+]
+},
+{
+"s": "modern pentathlon",
+"qid": "Q32485",
+"v": [
+"Pierre de Coubertin"
+],
+"vq": [
+"Q82984"
+]
+},
+{
+"s": "Messier 81",
+"qid": "Q81102410",
+"v": [
+"Johann Elert Bode"
+],
+"vq": [
+"Q76966"
+]
+},
+{
+"s": "Compton scattering",
+"qid": "Q25424022",
+"v": [
+"Arthur Holly Compton"
+],
+"vq": [
+"Q127944"
+]
+},
+{
+"s": "phonograph record",
+"qid": "Q16629185",
+"v": [
+"Emile Berliner"
+],
+"vq": [
+"Q71004"
+]
+},
+{
+"s": "Klecksography",
+"qid": "Q17143759",
+"v": [
+"Justinus Kerner"
+],
+"vq": [
+"Q77280"
+]
+},
+{
+"s": "Human Development Index",
+"qid": "Q38994",
+"v": [
+"Amartya Sen",
+"Mahbub ul Haq",
+"Meghnad Desai, Baron Desai"
+],
+"vq": [
+"Q132489",
+"Q283367",
+"Q335848"
+]
+},
+{
+"s": "stuffed crust pizza",
+"qid": "Q48767364",
+"v": [
+"Pizza Hut"
+],
+"vq": [
+"Q191615"
+]
+},
+{
+"s": "matter wave",
+"qid": "Q193907",
+"v": [
+"Louis de Broglie"
+],
+"vq": [
+"Q83331"
+]
+},
+{
+"s": "aleph null",
+"qid": "Q1445491",
+"v": [
+"Georg Cantor"
+],
+"vq": [
+"Q76420"
+]
+},
+{
+"s": "Revised Julian Calendar",
+"qid": "Q1930146",
+"v": [
+"Milutin Milankovic"
+],
+"vq": [
+"Q89054"
+]
+},
+{
+"s": "Kantorovich theorem",
+"qid": "Q2226698",
+"v": [
+"Leonid Kantorovich"
+],
+"vq": [
+"Q107441"
+]
+},
+{
+"s": "infinity symbol",
+"qid": "Q6030066",
+"v": [
+"John Wallis"
+],
+"vq": [
+"Q208359"
+]
+},
+{
+"s": "Pelican Nebula",
+"qid": "Q527158",
+"v": [
+"Max Wolf"
+],
+"vq": [
+"Q76712"
+]
+},
+{
+"s": "Pringles",
+"qid": "Q528187",
+"v": [
+"Fred Baur"
+],
+"vq": [
+"Q166895"
+]
+},
+{
+"s": "social mobility",
+"qid": "Q194417",
+"v": [
+"Georg Simmel",
+"Pitirim Sorokin"
+],
+"vq": [
+"Q76849",
+"Q319816"
+]
+},
+{
+"s": "Minkowski spacetime",
+"qid": "Q464794",
+"v": [
+"Hermann Minkowski"
+],
+"vq": [
+"Q57246"
+]
+},
+{
+"s": "cyanoacrylate",
+"qid": "Q427161",
+"v": [
+"Harry Coover"
+],
+"vq": [
+"Q165205"
+]
+},
+{
+"s": "taxicab geometry",
+"qid": "Q573509",
+"v": [
+"Hermann Minkowski"
+],
+"vq": [
+"Q57246"
+]
+},
+{
+"s": "Kolmogorov-Smirnov test",
+"qid": "Q575766",
+"v": [
+"Andrey Kolmogorov",
+"Nikolai Smirnov"
+],
+"vq": [
+"Q153224",
+"Q4424724"
+]
+},
+{
+"s": "smart card",
+"qid": "Q41349",
+"v": [
+"Jurgen Dethloff",
+"Roland Moreno",
+"Helmut Grottrup"
+],
+"vq": [
+"Q1559093",
+"Q2308660",
+"Q62007"
+]
+},
+{
+"s": "aikido",
+"qid": "Q43114",
+"v": [
+"Morihei Ueshiba"
+],
+"vq": [
+"Q182130"
+]
+},
+{
+"s": "molybdenum",
+"qid": "Q1053",
+"v": [
+"Carl Wilhelm Scheele"
+],
+"vq": [
+"Q70538"
+]
+},
+{
+"s": "astatine",
+"qid": "Q999",
+"v": [
+"Emilio G. Segre"
+],
+"vq": [
+"Q173028"
+]
+},
+{
+"s": "Rubik's Cube",
+"qid": "Q47043",
+"v": [
+"Erno Rubik"
+],
+"vq": [
+"Q186089"
+]
+},
+{
+"s": "linked list",
+"qid": "Q7003418",
+"v": [
+"Cliff Shaw",
+"Herbert Simon",
+"Allen Newell"
+],
+"vq": [
+"Q4391903",
+"Q181529",
+"Q439245"
+]
+},
+{
+"s": "mauveine",
+"qid": "Q421898",
+"v": [
+"William Henry Perkin"
+],
+"vq": [
+"Q165749"
+]
+},
+{
+"s": "thallium",
+"qid": "Q932",
+"v": [
+"William Crookes"
+],
+"vq": [
+"Q189552"
+]
+},
+{
+"s": "learning by teaching",
+"qid": "Q1820313",
+"v": [
+"Jean-Pol Martin"
+],
+"vq": [
+"Q68734"
+]
+},
+{
+"s": "barometer",
+"qid": "Q79757",
+"v": [
+"Evangelista Torricelli"
+],
+"vq": [
+"Q102490"
+]
+},
+{
+"s": "Euler's number",
+"qid": "Q82435",
+"v": [
+"Jacob Bernoulli"
+],
+"vq": [
+"Q122392"
+]
+},
+{
+"s": "yttrium",
+"qid": "Q941",
+"v": [
+"Friedrich Wohler",
+"Johan Gadolin"
+],
+"vq": [
+"Q58575",
+"Q312571"
+]
+},
+{
+"s": "phlogiston theory",
+"qid": "Q120999319",
+"v": [
+"Georg Ernst Stahl",
+"Johann Joachim Becher"
+],
+"vq": [
+"Q57566",
+"Q60808"
+]
+},
+{
+"s": "pro-aging trance",
+"qid": "Q109125674",
+"v": [
+"Aubrey de Grey"
+],
+"vq": [
+"Q175969"
+]
+},
+{
+"s": "AA",
+"qid": "Q526492",
+"v": [
+"Aleister Crowley"
+],
+"vq": [
+"Q172684"
+]
+},
+{
+"s": "Dactyl",
+"qid": "Q510728",
+"v": [
+"Galileo mission"
+],
+"vq": [
+"Q182008"
+]
+},
+{
+"s": "Pikmin",
+"qid": "Q8198020",
+"v": [
+"Nintendo Entertainment Analysis & Development"
+],
+"vq": [
+"Q170420"
+]
+},
+{
+"s": "Stewart Adams",
+"qid": "Q20984389",
+"v": [
+"ibuprofen"
+],
+"vq": [
+"Q186969"
+]
+},
+{
+"s": "Luyten 726-8",
+"qid": "Q494595",
+"v": [
+"Willem Jacob Luyten"
+],
+"vq": [
+"Q58961"
+]
+},
+{
+"s": "lidar",
+"qid": "Q504027",
+"v": [
+"Hughes Aircraft Company"
+],
+"vq": [
+"Q196253"
+]
+},
+{
+"s": "Cooper pair",
+"qid": "Q620057",
+"v": [
+"Leon Cooper"
+],
+"vq": [
+"Q82563"
+]
+},
+{
+"s": "apophenia",
+"qid": "Q619675",
+"v": [
+"Klaus Conrad"
+],
+"vq": [
+"Q105334"
+]
+},
+{
+"s": "technetium",
+"qid": "Q1054",
+"v": [
+"Emilio G. Segre",
+"Carlo Perrier"
+],
+"vq": [
+"Q173028",
+"Q2939237"
+]
+},
+{
+"s": "reed organ",
+"qid": "Q12460259",
+"v": [
+"Christian Gottlieb Kratzenstein",
+"Alexandre Debain"
+],
+"vq": [
+"Q68976",
+"Q774040"
+]
+},
+{
+"s": "zirconium",
+"qid": "Q1038",
+"v": [
+"Jons Jacob Berzelius",
+"Martin Heinrich Klaproth",
+"Jan Hendrik de Boer",
+"Anton Eduard van Arkel"
+],
+"vq": [
+"Q151911",
+"Q160196",
+"Q705255",
+"Q902921"
+]
+},
+{
+"s": "online analytical processing",
+"qid": "Q642514",
+"v": [
+"Edgar F. Codd"
+],
+"vq": [
+"Q92596"
+]
+},
+{
+"s": "sedenion",
+"qid": "Q79188",
+"v": [
+"Arthur Cayley"
+],
+"vq": [
+"Q159430"
+]
+},
+{
+"s": "gyroscope",
+"qid": "Q483400",
+"v": [
+"Leon Foucault"
+],
+"vq": [
+"Q187966"
+]
+},
+{
+"s": "Helix Nebula",
+"qid": "Q97017154",
+"v": [
+"Karl Ludwig Harding"
+],
+"vq": [
+"Q77052"
+]
+},
+{
+"s": "induced pluripotent stem cell",
+"qid": "Q674925",
+"v": [
+"Shinya Yamanaka"
+],
+"vq": [
+"Q80917"
+]
+},
+{
+"s": "Boltzmann brain",
+"qid": "Q646419",
+"v": [
+"Ludwig Boltzmann"
+],
+"vq": [
+"Q84296"
+]
+},
+{
+"s": "entity-relationship model",
+"qid": "Q624546",
+"v": [
+"Peter Chen"
+],
+"vq": [
+"Q92831"
+]
+},
+{
+"s": "substitution cipher",
+"qid": "Q626500",
+"v": [
+"Al-Kindi"
+],
+"vq": [
+"Q179759"
+]
+},
+{
+"s": "Aristarchus",
+"qid": "Q542806",
+"v": [
+"Johannes Hevelius"
+],
+"vq": [
+"Q57963"
+]
+},
+{
+"s": "alto flute",
+"qid": "Q544352",
+"v": [
+"Theobald Boehm"
+],
+"vq": [
+"Q71003"
+]
+},
+{
+"s": "Ethernet",
+"qid": "Q79984",
+"v": [
+"Robert Metcalfe",
+"David Boggs"
+],
+"vq": [
+"Q92766",
+"Q1173774"
+]
+},
+{
+"s": "turbojet",
+"qid": "Q723916",
+"v": [
+"Hans von Ohain",
+"Frank Whittle"
+],
+"vq": [
+"Q76541",
+"Q312547"
+]
+},
+{
+"s": "rubidium",
+"qid": "Q895",
+"v": [
+"Gustav Kirchhoff",
+"Robert Bunsen"
+],
+"vq": [
+"Q60052",
+"Q71031"
+]
+},
+{
+"s": "blood type",
+"qid": "Q47657",
+"v": [
+"Karl Landsteiner"
+],
+"vq": [
+"Q84405"
+]
+},
+{
+"s": "cadmium",
+"qid": "Q1091",
+"v": [
+"Karl Samuel Leberecht Hermann",
+"Friedrich Stromeyer"
+],
+"vq": [
+"Q69080",
+"Q77309"
+]
+},
+{
+"s": "microscope",
+"qid": "Q196538",
+"v": [
+"Hans Lippershay",
+"Zaccarias Janssen",
+"Hans Janssen"
+],
+"vq": [
+"Q76468",
+"Q139518",
+"Q105926271"
+]
+},
+{
+"s": "thorium",
+"qid": "Q1115",
+"v": [
+"Jons Jacob Berzelius"
+],
+"vq": [
+"Q151911"
+]
+},
+{
+"s": "Petri dish",
+"qid": "Q81714",
+"v": [
+"Julius Richard Petri"
+],
+"vq": [
+"Q57839"
+]
+},
+{
+"s": "catalysis",
+"qid": "Q82264",
+"v": [
+"Jons Jacob Berzelius"
+],
+"vq": [
+"Q151911"
+]
+},
+{
+"s": "cultural relativism",
+"qid": "Q741550",
+"v": [
+"Franz Boas"
+],
+"vq": [
+"Q76857"
+]
+},
+{
+"s": "facies",
+"qid": "Q742139",
+"v": [
+"Amanz Gressly"
+],
+"vq": [
+"Q124220"
+]
+},
+{
+"s": "indium",
+"qid": "Q1094",
+"v": [
+"Ferdinand Reich",
+"Hieronymous Theodor Richter"
+],
+"vq": [
+"Q77307",
+"Q77308"
+]
+},
+{
+"s": "Bernal sphere",
+"qid": "Q565368",
+"v": [
+"John Desmond Bernal"
+],
+"vq": [
+"Q168362"
+]
+},
+{
+"s": "McCune-Reischauer",
+"qid": "Q621412",
+"v": [
+"Edwin O. Reischauer",
+"George M. McCune"
+],
+"vq": [
+"Q183253",
+"Q1075383"
+]
+},
+{
+"s": "caesium",
+"qid": "Q1108",
+"v": [
+"Gustav Kirchhoff",
+"Robert Bunsen"
+],
+"vq": [
+"Q60052",
+"Q71031"
+]
+},
+{
+"s": "histamine",
+"qid": "Q61233",
+"v": [
+"Henry Hallett Dale"
+],
+"vq": [
+"Q72194"
+]
+},
+{
+"s": "MDMA",
+"qid": "Q69488",
+"v": [
+"Anton Kollisch"
+],
+"vq": [
+"Q110735"
+]
+},
+{
+"s": "Penrose tiling",
+"qid": "Q585688",
+"v": [
+"Roger Penrose"
+],
+"vq": [
+"Q193803"
+]
+},
+{
+"s": "neodymium",
+"qid": "Q1388",
+"v": [
+"Carl Auer von Welsbach"
+],
+"vq": [
+"Q89390"
+]
+},
+{
+"s": "barium",
+"qid": "Q1112",
+"v": [
+"Humphry Davy"
+],
+"vq": [
+"Q131761"
+]
+},
+{
+"s": "perceptron",
+"qid": "Q690207",
+"v": [
+"Frank Rosenblatt"
+],
+"vq": [
+"Q93018"
+]
+},
+{
+"s": "Lalande 21185",
+"qid": "Q683605",
+"v": [
+"Jerome Lalande"
+],
+"vq": [
+"Q168419"
+]
+},
+{
+"s": "Doppler effect",
+"qid": "Q76436",
+"v": [
+"Christian Dopplerr"
+],
+"vq": [
+"Q84284"
+]
+},
+{
+"s": "HE 1523-0901",
+"qid": "Q74288",
+"v": [
+"Anna Frebel"
+],
+"vq": [
+"Q91785"
+]
+},
+{
+"s": "semicolon",
+"qid": "Q104394",
+"v": [
+"Aldus Manutius"
+],
+"vq": [
+"Q213220"
+]
+},
+{
+"s": "Higgs mechanism",
+"qid": "Q747702",
+"v": [
+"Robert Brout",
+"Peter Higgs"
+],
+"vq": [
+"Q151833",
+"Q192112"
+]
+},
+{
+"s": "cerium",
+"qid": "Q1385",
+"v": [
+"Martin Heinrich Klaproth",
+"Jons Jacob Berzelius"
+],
+"vq": [
+"Q160196",
+"Q151911"
+]
+},
+{
+"s": "magma",
+"qid": "Q679903",
+"v": [
+"Nicolas Bourbaki"
+],
+"vq": [
+"Q190529"
+]
+},
+{
+"s": "Bernoulli number",
+"qid": "Q694114",
+"v": [
+"Jacob Bernoulli",
+"Takakazu Seki"
+],
+"vq": [
+"Q122392",
+"Q470531"
+]
+},
+{
+"s": "superfluidity",
+"qid": "Q106667",
+"v": [
+"Pyotr Kapitsa",
+"John F. Allen"
+],
+"vq": [
+"Q172844",
+"Q4062575"
+]
+},
+{
+"s": "neutron",
+"qid": "Q2348",
+"v": [
+"James Chadwick"
+],
+"vq": [
+"Q80884"
+]
+},
+{
+"s": "torque converter",
+"qid": "Q84115",
+"v": [
+"Hermann Fottinger"
+],
+"vq": [
+"Q96105"
+]
+},
+{
+"s": "deuterium",
+"qid": "Q102296",
+"v": [
+"Harold Urey"
+],
+"vq": [
+"Q179777"
+]
+},
+{
+"s": "6 Hebe",
+"qid": "Q107509",
+"v": [
+"Karl Ludwig Hencke"
+],
+"vq": [
+"Q77055"
+]
+},
+{
+"s": "16 Psyche",
+"qid": "Q107517",
+"v": [
+"Annibale de Gasparis"
+],
+"vq": [
+"Q110709"
+]
+},
+{
+"s": "gadolinium",
+"qid": "Q1832",
+"v": [
+"Jean Charles Galissard de Marignac"
+],
+"vq": [
+"Q124045"
+]
+},
+{
+"s": "carbon dioxide",
+"qid": "Q1997",
+"v": [
+"Joseph Black",
+"Jan Baptist van Helmont",
+"Joseph Priestley"
+],
+"vq": [
+"Q272512",
+"Q294169",
+"Q159636"
+]
+},
+{
+"s": "Jewish Bolshevism",
+"qid": "Q701198",
+"v": [
+"Alfred Rosenberg"
+],
+"vq": [
+"Q75849"
+]
+},
+{
+"s": "survival of the fittest",
+"qid": "Q721322",
+"v": [
+"Herbert Spencer"
+],
+"vq": [
+"Q144535"
+]
+},
+{
+"s": "hydrazine",
+"qid": "Q58447",
+"v": [
+"Emil Fischer"
+],
+"vq": [
+"Q70554"
+]
+},
+{
+"s": "spinning jenny",
+"qid": "Q49015",
+"v": [
+"James Hargreaves"
+],
+"vq": [
+"Q140696"
+]
+},
+{
+"s": "Golgi apparatus",
+"qid": "Q83181",
+"v": [
+"Camillo Golgi"
+],
+"vq": [
+"Q150630"
+]
+},
+{
+"s": "Ariel",
+"qid": "Q3343",
+"v": [
+"William Lassell"
+],
+"vq": [
+"Q110869"
+]
+},
+{
+"s": "Morse code",
+"qid": "Q79897",
+"v": [
+"Samuel Finley Breese Morse",
+"Alfred Vail"
+],
+"vq": [
+"Q75698",
+"Q454292"
+]
+},
+{
+"s": "Vesta",
+"qid": "Q3030",
+"v": [
+"Heinrich Wilhelm Olbers"
+],
+"vq": [
+"Q75828"
+]
+},
+{
+"s": "muon",
+"qid": "Q3151",
+"v": [
+"Carl David Anderson"
+],
+"vq": [
+"Q169366"
+]
+},
+{
+"s": "Miranda",
+"qid": "Q3352",
+"v": [
+"Gerard Kuiper"
+],
+"vq": [
+"Q192948"
+]
+},
+{
+"s": "Umbriel",
+"qid": "Q3338",
+"v": [
+"William Lassell"
+],
+"vq": [
+"Q110869"
+]
+},
+{
+"s": "5 Astraea",
+"qid": "Q105328",
+"v": [
+"Karl Ludwig Hencke"
+],
+"vq": [
+"Q77055"
+]
+},
+{
+"s": "Hammond organ",
+"qid": "Q105891",
+"v": [
+"Laurens Hammond"
+],
+"vq": [
+"Q123678"
+]
+},
+{
+"s": "Coulomb's law",
+"qid": "Q83152",
+"v": [
+"Charles-Augustin de Coulomb"
+],
+"vq": [
+"Q81716"
+]
+},
+{
+"s": "holmium",
+"qid": "Q1846",
+"v": [
+"Jacques-Louis Soret",
+"Marc Delafontaine",
+"Per Teodor Cleve"
+],
+"vq": [
+"Q124083",
+"Q124122",
+"Q377822"
+]
+},
+{
+"s": "10 Hygiea",
+"qid": "Q2640",
+"v": [
+"Annibale de Gasparis"
+],
+"vq": [
+"Q110709"
+]
+},
+{
+"s": "hafnium",
+"qid": "Q1119",
+"v": [
+"George de Hevesy",
+"Dirk Coster"
+],
+"vq": [
+"Q76951",
+"Q775969"
+]
+},
+{
+"s": "Triton",
+"qid": "Q3359",
+"v": [
+"William Lassell"
+],
+"vq": [
+"Q110869"
+]
+},
+{
+"s": "2 Pallas",
+"qid": "Q3002",
+"v": [
+"Heinrich Wilhelm Olbers"
+],
+"vq": [
+"Q75828"
+]
+},
+{
+"s": "3 Juno",
+"qid": "Q3009",
+"v": [
+"Karl Ludwig Harding"
+],
+"vq": [
+"Q77052"
+]
+},
+{
+"s": "teaching machine",
+"qid": "Q16135865",
+"v": [
+"B.F. Skinner",
+"Sidney L. Pressey"
+],
+"vq": [
+"Q213195",
+"Q17355028"
+]
+},
+{
+"s": "pion",
+"qid": "Q4097",
+"v": [
+"Cecil Frank Powell",
+"Cesar Lattes",
+"Giuseppe Occhialini"
+],
+"vq": [
+"Q178103",
+"Q283146",
+"Q498246"
+]
+},
+{
+"s": "speed of light in vacuum",
+"qid": "Q2111",
+"v": [
+"Ole Romer"
+],
+"vq": [
+"Q160187"
+]
+},
+{
+"s": "ammonia",
+"qid": "Q4087",
+"v": [
+"Joseph Priestley"
+],
+"vq": [
+"Q159636"
+]
+},
+{
+"s": "ytterbium",
+"qid": "Q1855",
+"v": [
+"Jean Charles Galissard de Marignac"
+],
+"vq": [
+"Q124045"
+]
+},
+{
+"s": "positron",
+"qid": "Q3229",
+"v": [
+"Carl David Anderson"
+],
+"vq": [
+"Q169366"
+]
+},
+{
+"s": "paleolibertarianism",
+"qid": "Q580171",
+"v": [
+"Lew Rockwell",
+"Murray Rothbard"
+],
+"vq": [
+"Q149451",
+"Q297079"
+]
+},
+{
+"s": "tellurium",
+"qid": "Q1100",
+"v": [
+"Franz-Joseph Muller von Reichenstein"
+],
+"vq": [
+"Q112012"
+]
+},
+{
+"s": "telescope",
+"qid": "Q4213",
+"v": [
+"Hans Lippershay",
+"Zaccarias Janssen",
+"Jacob Metius"
+],
+"vq": [
+"Q76468",
+"Q139518",
+"Q2699503"
+]
+},
+{
+"s": "islet of Langerhans",
+"qid": "Q728309",
+"v": [
+"Paul Langerhans"
+],
+"vq": [
+"Q57710"
+]
+},
+{
+"s": "Delaware Bay",
+"qid": "Q738808",
+"v": [
+"Henry Hudson"
+],
+"vq": [
+"Q179167"
+]
+},
+{
+"s": "lutetium",
+"qid": "Q1857",
+"v": [
+"Carl Auer von Welsbach",
+"Georges Urbain"
+],
+"vq": [
+"Q89390",
+"Q560404"
+]
+},
+{
+"s": "Proxima Centauri",
+"qid": "Q14266",
+"v": [
+"Robert T. A. Innes"
+],
+"vq": [
+"Q363965"
+]
+},
+{
+"s": "diode",
+"qid": "Q11656",
+"v": [
+"Jagadish Chandra Bose"
+],
+"vq": [
+"Q314267"
+]
+},
+{
+"s": "Sunflower Galaxy",
+"qid": "Q13981",
+"v": [
+"Pierre Mechain"
+],
+"vq": [
+"Q311022"
+]
+},
+{
+"s": "Messier 74",
+"qid": "Q14013",
+"v": [
+"Pierre Mechain"
+],
+"vq": [
+"Q311022"
+]
+},
+{
+"s": "Pinwheel Galaxy",
+"qid": "Q14371",
+"v": [
+"Pierre Mechain"
+],
+"vq": [
+"Q311022"
+]
+},
+{
+"s": "escalator",
+"qid": "Q15003",
+"v": [
+"Jesse W. Reno"
+],
+"vq": [
+"Q346015"
+]
+},
+{
+"s": "Owl Nebula",
+"qid": "Q14359",
+"v": [
+"Pierre Mechain"
+],
+"vq": [
+"Q311022"
+]
+},
+{
+"s": "Messier 100",
+"qid": "Q14365",
+"v": [
+"Pierre Mechain"
+],
+"vq": [
+"Q311022"
+]
+},
+{
+"s": "Olympus Mons",
+"qid": "Q520",
+"v": [
+"Mariner 9"
+],
+"vq": [
+"Q203801"
+]
+},
+{
+"s": "nitrogen",
+"qid": "Q627",
+"v": [
+"Daniel Rutherford"
+],
+"vq": [
+"Q313067"
+]
+},
+{
+"s": "Sinope",
+"qid": "Q17433",
+"v": [
+"Seth Barnes Nicholson"
+],
+"vq": [
+"Q436047"
+]
+},
+{
+"s": "lithium",
+"qid": "Q568",
+"v": [
+"Johan August Arfwedson"
+],
+"vq": [
+"Q313568"
+]
+},
+{
+"s": "Makemake",
+"qid": "Q604",
+"v": [
+"Michael E. Brown",
+"David L. Rabinowitz",
+"Chadwick Trujillo"
+],
+"vq": [
+"Q298913",
+"Q453758",
+"Q499195"
+]
+},
+{
+"s": "Eris",
+"qid": "Q611",
+"v": [
+"Michael E. Brown",
+"David L. Rabinowitz",
+"Chadwick Trujillo"
+],
+"vq": [
+"Q298913",
+"Q453758",
+"Q499195"
+]
+},
+{
+"s": "magnesium",
+"qid": "Q660",
+"v": [
+"Joseph Black"
+],
+"vq": [
+"Q272512"
+]
+},
+{
+"s": "Orcus",
+"qid": "Q15603",
+"v": [
+"Chadwick Trujillo",
+"Michael E. Brown",
+"David L. Rabinowitz"
+],
+"vq": [
+"Q499195",
+"Q298913",
+"Q453758"
+]
+},
+{
+"s": "Skoll",
+"qid": "Q18001",
+"v": [
+"Scott S. Sheppard"
+],
+"vq": [
+"Q310490"
+]
+},
+{
+"s": "Julian day",
+"qid": "Q14267",
+"v": [
+"Joseph Justus Scaliger"
+],
+"vq": [
+"Q315163"
+]
+},
+{
+"s": "Jarnsaxa",
+"qid": "Q18178",
+"v": [
+"Scott S. Sheppard",
+"Jan Kleyna",
+"David C. Jewitt",
+"Brian G. Marsden"
+],
+"vq": [
+"Q310490",
+"Q354817",
+"Q382992",
+"Q430817"
+]
+},
+{
+"s": "Euanthe",
+"qid": "Q16886",
+"v": [
+"Scott S. Sheppard",
+"Jan Kleyna",
+"David C. Jewitt"
+],
+"vq": [
+"Q310490",
+"Q354817",
+"Q382992"
+]
+},
+{
+"s": "Euporie",
+"qid": "Q16884",
+"v": [
+"David C. Jewitt",
+"Scott S. Sheppard",
+"Jan Kleyna"
+],
+"vq": [
+"Q382992",
+"Q310490",
+"Q354817"
+]
+},
+{
+"s": "Greip",
+"qid": "Q18016",
+"v": [
+"Scott S. Sheppard",
+"Jan Kleyna",
+"David C. Jewitt",
+"Brian G. Marsden"
+],
+"vq": [
+"Q310490",
+"Q354817",
+"Q382992",
+"Q430817"
+]
+},
+{
+"s": "Adrastea",
+"qid": "Q16757",
+"v": [
+"David C. Jewitt"
+],
+"vq": [
+"Q382992"
+]
+},
+{
+"s": "Autonoe",
+"qid": "Q17439",
+"v": [
+"David C. Jewitt",
+"Scott S. Sheppard",
+"Jan Kleyna"
+],
+"vq": [
+"Q382992",
+"Q310490",
+"Q354817"
+]
+},
+{
+"s": "francium",
+"qid": "Q671",
+"v": [
+"Marguerite Perey"
+],
+"vq": [
+"Q241822"
+]
+},
+{
+"s": "Iocaste",
+"qid": "Q16913",
+"v": [
+"Scott S. Sheppard",
+"David C. Jewitt",
+"Yanga R. Fernandez"
+],
+"vq": [
+"Q310490",
+"Q382992",
+"Q982681"
+]
+},
+{
+"s": "Sponde",
+"qid": "Q17436",
+"v": [
+"Scott S. Sheppard",
+"Jan Kleyna",
+"David C. Jewitt"
+],
+"vq": [
+"Q310490",
+"Q354817",
+"Q382992"
+]
+},
+{
+"s": "Tarqeq",
+"qid": "Q18010",
+"v": [
+"Scott S. Sheppard",
+"Jan Kleyna",
+"David C. Jewitt",
+"Brian G. Marsden"
+],
+"vq": [
+"Q310490",
+"Q354817",
+"Q382992",
+"Q430817"
+]
+},
+{
+"s": "Sedna",
+"qid": "Q15610",
+"v": [
+"Chadwick Trujillo",
+"Michael E. Brown",
+"David L. Rabinowitz"
+],
+"vq": [
+"Q499195",
+"Q298913",
+"Q453758"
+]
+},
+{
+"s": "Lysithea",
+"qid": "Q16863",
+"v": [
+"Seth Barnes Nicholson"
+],
+"vq": [
+"Q436047"
+]
+},
+{
+"s": "Metis",
+"qid": "Q16755",
+"v": [
+"Stephen P. Synnott"
+],
+"vq": [
+"Q376170"
+]
+},
+{
+"s": "Helike",
+"qid": "Q16898",
+"v": [
+"David C. Jewitt",
+"Yanga R. Fernandez",
+"Scott S. Sheppard",
+"Jan Kleyna"
+],
+"vq": [
+"Q382992",
+"Q982681",
+"Q310490",
+"Q354817"
+]
+},
+{
+"s": "Himalia",
+"qid": "Q16841",
+"v": [
+"Charles Dillon Perrine"
+],
+"vq": [
+"Q279202"
+]
+},
+{
+"s": "Aegaeon",
+"qid": "Q17762",
+"v": [
+"Carolyn Porco"
+],
+"vq": [
+"Q257420"
+]
+},
+{
+"s": "Phoebe",
+"qid": "Q17975",
+"v": [
+"William Henry Pickering"
+],
+"vq": [
+"Q310222"
+]
+},
+{
+"s": "Bebhionn",
+"qid": "Q17999",
+"v": [
+"Scott S. Sheppard",
+"Jan Kleyna",
+"David C. Jewitt",
+"Brian G. Marsden"
+],
+"vq": [
+"Q310490",
+"Q354817",
+"Q382992",
+"Q430817"
+]
+},
+{
+"s": "neon",
+"qid": "Q654",
+"v": [
+"Morris Travers",
+"William Ramsay"
+],
+"vq": [
+"Q380209",
+"Q950726"
+]
+},
+{
+"s": "mobile phone",
+"qid": "Q17517",
+"v": [
+"Martin Cooper"
+],
+"vq": [
+"Q319383"
+]
+},
+{
+"s": "Thebe",
+"qid": "Q16765",
+"v": [
+"Stephen P. Synnott"
+],
+"vq": [
+"Q376170"
+]
+},
+{
+"s": "chromium",
+"qid": "Q725",
+"v": [
+"Louis Nicolas Vauquelin"
+],
+"vq": [
+"Q333438"
+]
+},
+{
+"s": "Orthosie",
+"qid": "Q16904",
+"v": [
+"Scott S. Sheppard",
+"Jan Kleyna",
+"David C. Jewitt"
+],
+"vq": [
+"Q310490",
+"Q354817",
+"Q382992"
+]
+},
+{
+"s": "Hyrrokkin",
+"qid": "Q18032",
+"v": [
+"Scott S. Sheppard",
+"Jan Kleyna",
+"David C. Jewitt",
+"Brian G. Marsden"
+],
+"vq": [
+"Q310490",
+"Q354817",
+"Q382992",
+"Q430817"
+]
+},
+{
+"s": "Thyone",
+"qid": "Q16956",
+"v": [
+"Scott S. Sheppard",
+"Jan Kleyna",
+"David C. Jewitt"
+],
+"vq": [
+"Q310490",
+"Q354817",
+"Q382992"
+]
+},
+{
+"s": "Thelxinoe",
+"qid": "Q16885",
+"v": [
+"Scott S. Sheppard"
+],
+"vq": [
+"Q310490"
+]
+},
+{
+"s": "Praxidike",
+"qid": "Q16936",
+"v": [
+"Scott S. Sheppard",
+"David C. Jewitt",
+"Yanga R. Fernandez"
+],
+"vq": [
+"Q310490",
+"Q382992",
+"Q982681"
+]
+},
+{
+"s": "Kore",
+"qid": "Q17446",
+"v": [
+"Scott S. Sheppard"
+],
+"vq": [
+"Q310490"
+]
+},
+{
+"s": "Megaclite",
+"qid": "Q17448",
+"v": [
+"Scott S. Sheppard",
+"David C. Jewitt",
+"Yanga R. Fernandez"
+],
+"vq": [
+"Q310490",
+"Q382992",
+"Q982681"
+]
+},
+{
+"s": "Harpalyke",
+"qid": "Q16942",
+"v": [
+"Yanga R. Fernandez",
+"Scott S. Sheppard",
+"David C. Jewitt"
+],
+"vq": [
+"Q982681",
+"Q310490",
+"Q382992"
+]
+},
+{
+"s": "Aegir",
+"qid": "Q18201",
+"v": [
+"Scott S. Sheppard"
+],
+"vq": [
+"Q310490"
+]
+},
+{
+"s": "Chaldene",
+"qid": "Q17035",
+"v": [
+"Yanga R. Fernandez",
+"Scott S. Sheppard",
+"David C. Jewitt"
+],
+"vq": [
+"Q982681",
+"Q310490",
+"Q382992"
+]
+},
+{
+"s": "Elara",
+"qid": "Q16865",
+"v": [
+"Charles Dillon Perrine"
+],
+"vq": [
+"Q279202"
+]
+},
+{
+"s": "neuro-linguistic programming",
+"qid": "Q202745",
+"v": [
+"John Grinder",
+"Richard Bandler"
+],
+"vq": [
+"Q201446",
+"Q452751"
+]
+},
+{
+"s": "Farbauti",
+"qid": "Q18217",
+"v": [
+"David C. Jewitt",
+"Brian G. Marsden",
+"Scott S. Sheppard",
+"Jan Kleyna"
+],
+"vq": [
+"Q382992",
+"Q430817",
+"Q310490",
+"Q354817"
+]
+},
+{
+"s": "osmium",
+"qid": "Q751",
+"v": [
+"William Hyde Wollaston",
+"Smithson Tennant"
+],
+"vq": [
+"Q312975",
+"Q377800"
+]
+},
+{
+"s": "krypton",
+"qid": "Q888",
+"v": [
+"Morris Travers",
+"William Ramsay"
+],
+"vq": [
+"Q380209",
+"Q950726"
+]
+},
+{
+"s": "Hermippe",
+"qid": "Q16949",
+"v": [
+"David C. Jewitt",
+"Scott S. Sheppard",
+"Jan Kleyna"
+],
+"vq": [
+"Q382992",
+"Q310490",
+"Q354817"
+]
+},
+{
+"s": "Eupheme",
+"qid": "Q204283",
+"v": [
+"Scott S. Sheppard",
+"Jan Kleyna",
+"David C. Jewitt",
+"Yanga R. Fernandez"
+],
+"vq": [
+"Q310490",
+"Q354817",
+"Q382992",
+"Q982681"
+]
+},
+{
+"s": "Kale",
+"qid": "Q17002",
+"v": [
+"David C. Jewitt",
+"Scott S. Sheppard",
+"Jan Kleyna"
+],
+"vq": [
+"Q382992",
+"Q310490",
+"Q354817"
+]
+},
+{
+"s": "manganese",
+"qid": "Q731",
+"v": [
+"Johan Gottlieb Gahn"
+],
+"vq": [
+"Q353490"
+]
+},
+{
+"s": "Bergelmir",
+"qid": "Q18195",
+"v": [
+"David C. Jewitt",
+"Scott S. Sheppard",
+"Jan Kleyna"
+],
+"vq": [
+"Q382992",
+"Q310490",
+"Q354817"
+]
+},
+{
+"s": "light-emitting diode",
+"qid": "Q25504",
+"v": [
+"Nick Holonyak",
+"Oleg Losev",
+"Shuji Nakamura",
+"H. J. Round"
+],
+"vq": [
+"Q360445",
+"Q641551",
+"Q730065",
+"Q1606934"
+]
+},
+{
+"s": "Hati",
+"qid": "Q18220",
+"v": [
+"Brian G. Marsden",
+"Scott S. Sheppard",
+"Jan Kleyna",
+"David C. Jewitt"
+],
+"vq": [
+"Q430817",
+"Q310490",
+"Q354817",
+"Q382992"
+]
+},
+{
+"s": "Albiorix",
+"qid": "Q17995",
+"v": [
+"Matthew J. Holman",
+"Timothy B. Spahr"
+],
+"vq": [
+"Q363435",
+"Q921897"
+]
+},
+{
+"s": "Aoede",
+"qid": "Q17077",
+"v": [
+"Scott S. Sheppard",
+"Jan Kleyna",
+"David C. Jewitt",
+"Yanga R. Fernandez"
+],
+"vq": [
+"Q310490",
+"Q354817",
+"Q382992",
+"Q982681"
+]
+},
+{
+"s": "red blood cell",
+"qid": "Q37187",
+"v": [
+"Jan Swammerdam"
+],
+"vq": [
+"Q336794"
+]
+},
+{
+"s": "Ananke",
+"qid": "Q16960",
+"v": [
+"Seth Barnes Nicholson"
+],
+"vq": [
+"Q436047"
+]
+},
+{
+"s": "Neso",
+"qid": "Q19574",
+"v": [
+"Matthew J. Holman"
+],
+"vq": [
+"Q363435"
+]
+},
+{
+"s": "Erinome",
+"qid": "Q17068",
+"v": [
+"Yanga R. Fernandez",
+"Scott S. Sheppard",
+"David C. Jewitt"
+],
+"vq": [
+"Q982681",
+"Q310490",
+"Q382992"
+]
+},
+{
+"s": "Victoria Land",
+"qid": "Q208965",
+"v": [
+"James Clark Ross"
+],
+"vq": [
+"Q200564"
+]
+},
+{
+"s": "cognitive dissonance",
+"qid": "Q209722",
+"v": [
+"Leon Festinger",
+"Elliot Aronson"
+],
+"vq": [
+"Q315916",
+"Q449733"
+]
+},
+{
+"s": "Callirrhoe",
+"qid": "Q17396",
+"v": [
+"Robert S. McMillan",
+"Timothy B. Spahr",
+"James V. Scotti",
+"Tom Gehrels"
+],
+"vq": [
+"Q602643",
+"Q921897",
+"Q1607182",
+"Q312255"
+]
+},
+{
+"s": "Fenrir",
+"qid": "Q18229",
+"v": [
+"Scott S. Sheppard"
+],
+"vq": [
+"Q310490"
+]
+},
+{
+"s": "Kalyke",
+"qid": "Q17109",
+"v": [
+"David C. Jewitt",
+"Yanga R. Fernandez",
+"Scott S. Sheppard"
+],
+"vq": [
+"Q382992",
+"Q982681",
+"Q310490"
+]
+},
+{
+"s": "Kallichore",
+"qid": "Q17091",
+"v": [
+"Scott S. Sheppard"
+],
+"vq": [
+"Q310490"
+]
+},
+{
+"s": "Fornjot",
+"qid": "Q18234",
+"v": [
+"Scott S. Sheppard",
+"Jan Kleyna",
+"David C. Jewitt",
+"Brian G. Marsden"
+],
+"vq": [
+"Q310490",
+"Q354817",
+"Q382992",
+"Q430817"
+]
+},
+{
+"s": "Carme",
+"qid": "Q17111",
+"v": [
+"Seth Barnes Nicholson"
+],
+"vq": [
+"Q436047"
+]
+},
+{
+"s": "gallium",
+"qid": "Q861",
+"v": [
+"Paul-Emile Lecoq de Boisbaudran"
+],
+"vq": [
+"Q366827"
+]
+},
+{
+"s": "iridium",
+"qid": "Q877",
+"v": [
+"Smithson Tennant"
+],
+"vq": [
+"Q377800"
+]
+},
+{
+"s": "Aitne",
+"qid": "Q16974",
+"v": [
+"Scott S. Sheppard",
+"Jan Kleyna",
+"David C. Jewitt"
+],
+"vq": [
+"Q310490",
+"Q354817",
+"Q382992"
+]
+},
+{
+"s": "Taygete",
+"qid": "Q17011",
+"v": [
+"Scott S. Sheppard",
+"David C. Jewitt",
+"Yanga R. Fernandez"
+],
+"vq": [
+"Q310490",
+"Q382992",
+"Q982681"
+]
+},
+{
+"s": "intron",
+"qid": "Q207551",
+"v": [
+"Richard Roberts",
+"Phillip Sharp"
+],
+"vq": [
+"Q309816",
+"Q312977"
+]
+},
+{
+"s": "Narvi",
+"qid": "Q18207",
+"v": [
+"Scott S. Sheppard",
+"Jan Kleyna",
+"David C. Jewitt"
+],
+"vq": [
+"Q310490",
+"Q354817",
+"Q382992"
+]
+},
+{
+"s": "Neolithic",
+"qid": "Q36422",
+"v": [
+"John Lubbock, 1st Baron Avebury"
+],
+"vq": [
+"Q312503"
+]
+},
+{
+"s": "niobium",
+"qid": "Q1046",
+"v": [
+"Charles Hatchett"
+],
+"vq": [
+"Q378065"
+]
+},
+{
+"s": "Eurydome",
+"qid": "Q17406",
+"v": [
+"Scott S. Sheppard",
+"Jan Kleyna",
+"David C. Jewitt"
+],
+"vq": [
+"Q310490",
+"Q354817",
+"Q382992"
+]
+},
+{
+"s": "Hammurabi",
+"qid": "Q36359",
+"v": [
+"Austen Henry Layard"
+],
+"vq": [
+"Q275013"
+]
+},
+{
+"s": "Pasithee",
+"qid": "Q17414",
+"v": [
+"David C. Jewitt",
+"Scott S. Sheppard",
+"Jan Kleyna"
+],
+"vq": [
+"Q382992",
+"Q310490",
+"Q354817"
+]
+},
+{
+"s": "Surtur",
+"qid": "Q18235",
+"v": [
+"David C. Jewitt"
+],
+"vq": [
+"Q382992"
+]
+},
+{
+"s": "Margaret",
+"qid": "Q18496",
+"v": [
+"Scott S. Sheppard",
+"David C. Jewitt"
+],
+"vq": [
+"Q310490",
+"Q382992"
+]
+},
+{
+"s": "Indo-European",
+"qid": "Q19860",
+"v": [
+"William Jones"
+],
+"vq": [
+"Q273969"
+]
+},
+{
+"s": "MOSFET",
+"qid": "Q210793",
+"v": [
+"Dawon Kahng"
+],
+"vq": [
+"Q249228"
+]
+},
+{
+"s": "Ferdinand",
+"qid": "Q18501",
+"v": [
+"Scott S. Sheppard",
+"Matthew J. Holman",
+"David C. Jewitt",
+"John J. Kavelaars"
+],
+"vq": [
+"Q310490",
+"Q363435",
+"Q382992",
+"Q551165"
+]
+},
+{
+"s": "Cyllene",
+"qid": "Q17420",
+"v": [
+"Scott S. Sheppard"
+],
+"vq": [
+"Q310490"
+]
+},
+{
+"s": "Trinculo",
+"qid": "Q18494",
+"v": [
+"Matthew J. Holman",
+"John J. Kavelaars",
+"Dan Milisavljevic"
+],
+"vq": [
+"Q363435",
+"Q551165",
+"Q2573209"
+]
+},
+{
+"s": "rhodium",
+"qid": "Q1087",
+"v": [
+"William Hyde Wollaston"
+],
+"vq": [
+"Q312975"
+]
+},
+{
+"s": "Halimede",
+"qid": "Q19507",
+"v": [
+"Matthew J. Holman",
+"John J. Kavelaars",
+"Dan Milisavljevic"
+],
+"vq": [
+"Q363435",
+"Q551165",
+"Q2573209"
+]
+},
+{
+"s": "pH",
+"qid": "Q40936",
+"v": [
+"Soren Peter Lauritz Sorensen"
+],
+"vq": [
+"Q319325"
+]
+},
+{
+"s": "automated teller machine",
+"qid": "Q81235",
+"v": [
+"Luther George Simjian",
+"John Shepherd-Barron",
+"Donald Wetzel"
+],
+"vq": [
+"Q336176",
+"Q336950",
+"Q110939640"
+]
+},
+{
+"s": "Jupiter LXXIII",
+"qid": "Q214005",
+"v": [
+"David C. Jewitt",
+"Yanga R. Fernandez",
+"Scott S. Sheppard",
+"Jan Kleyna"
+],
+"vq": [
+"Q382992",
+"Q982681",
+"Q310490",
+"Q354817"
+]
+},
+{
+"s": "lysosome",
+"qid": "Q83330",
+"v": [
+"Christian de Duve"
+],
+"vq": [
+"Q234590"
+]
+},
+{
+"s": "Eirene",
+"qid": "Q214002",
+"v": [
+"Scott S. Sheppard",
+"Jan Kleyna",
+"David C. Jewitt",
+"Yanga R. Fernandez"
+],
+"vq": [
+"Q310490",
+"Q354817",
+"Q382992",
+"Q982681"
+]
+},
+{
+"s": "Oort cloud",
+"qid": "Q40864",
+"v": [
+"Jan Hendrik Oort"
+],
+"vq": [
+"Q309861"
+]
+},
+{
+"s": "many-worlds interpretation",
+"qid": "Q40590",
+"v": [
+"Hugh Everett III"
+],
+"vq": [
+"Q370046"
+]
+},
+{
+"s": "Carina Nebula",
+"qid": "Q50042",
+"v": [
+"Nicolas Louis de Lacaille"
+],
+"vq": [
+"Q202703"
+]
+},
+{
+"s": "New Britain",
+"qid": "Q59771",
+"v": [
+"William Dampier"
+],
+"vq": [
+"Q221125"
+]
+},
+{
+"s": "xenon",
+"qid": "Q1106",
+"v": [
+"Morris Travers",
+"William Ramsay"
+],
+"vq": [
+"Q380209",
+"Q950726"
+]
+},
+{
+"s": "Arche",
+"qid": "Q17429",
+"v": [
+"Scott S. Sheppard"
+],
+"vq": [
+"Q310490"
+]
+},
+{
+"s": "palladium",
+"qid": "Q1089",
+"v": [
+"William Hyde Wollaston"
+],
+"vq": [
+"Q312975"
+]
+},
+{
+"s": "Sao",
+"qid": "Q19517",
+"v": [
+"Matthew J. Holman",
+"John J. Kavelaars",
+"Dan Milisavljevic"
+],
+"vq": [
+"Q363435",
+"Q551165",
+"Q2573209"
+]
+},
+{
+"s": "Hegemone",
+"qid": "Q17426",
+"v": [
+"David C. Jewitt",
+"Yanga R. Fernandez",
+"Scott S. Sheppard",
+"Jan Kleyna"
+],
+"vq": [
+"Q382992",
+"Q982681",
+"Q310490",
+"Q354817"
+]
+},
+{
+"s": "Comet Hale-Bopp",
+"qid": "Q69854",
+"v": [
+"Thomas Bopp"
+],
+"vq": [
+"Q1399007"
+]
+},
+{
+"s": "Eukelade",
+"qid": "Q17421",
+"v": [
+"David C. Jewitt",
+"Yanga R. Fernandez",
+"Scott S. Sheppard",
+"Jan Kleyna"
+],
+"vq": [
+"Q382992",
+"Q982681",
+"Q310490",
+"Q354817"
+]
+},
+{
+"s": "lobotomy",
+"qid": "Q207684",
+"v": [
+"Antonio Egas Moniz"
+],
+"vq": [
+"Q273219"
+]
+},
+{
+"s": "IC 10",
+"qid": "Q27994",
+"v": [
+"Lewis A. Swift"
+],
+"vq": [
+"Q314284"
+]
+},
+{
+"s": "Interlingue",
+"qid": "Q35850",
+"v": [
+"Edgar de Wahl"
+],
+"vq": [
+"Q327195"
+]
+},
+{
+"s": "Dysnomia",
+"qid": "Q102656",
+"v": [
+"Michael E. Brown",
+"David L. Rabinowitz",
+"Chadwick Trujillo"
+],
+"vq": [
+"Q298913",
+"Q453758",
+"Q499195"
+]
+},
+{
+"s": "vacuum cleaner",
+"qid": "Q101674",
+"v": [
+"Hubert Cecil Booth"
+],
+"vq": [
+"Q339865"
+]
+},
+{
+"s": "distillation",
+"qid": "Q101017",
+"v": [
+"Zosimos of Panopolis"
+],
+"vq": [
+"Q226868"
+]
+},
+{
+"s": "absolute zero",
+"qid": "Q81182",
+"v": [
+"Guillaume Amontons"
+],
+"vq": [
+"Q368121"
+]
+},
+{
+"s": "385571 Otrera",
+"qid": "Q211465",
+"v": [
+"Scott S. Sheppard"
+],
+"vq": [
+"Q310490"
+]
+},
+{
+"s": "spectral line",
+"qid": "Q212111",
+"v": [
+"William Hyde Wollaston"
+],
+"vq": [
+"Q312975"
+]
+},
+{
+"s": "Simpson's paradox",
+"qid": "Q757290",
+"v": [
+"Edward H. Simpson",
+"Karl Pearson",
+"George Udny Yule"
+],
+"vq": [
+"Q1292590",
+"Q310794",
+"Q991476"
+]
+},
+{
+"s": "cosmic inflation",
+"qid": "Q273508",
+"v": [
+"Alan Guth",
+"Alexei Starobinski",
+"Katsuhiko Sato"
+],
+"vq": [
+"Q323316",
+"Q2643921",
+"Q11383763"
+]
+},
+{
+"s": "Ross Island",
+"qid": "Q209899",
+"v": [
+"James Clark Ross"
+],
+"vq": [
+"Q200564"
+]
+},
+{
+"s": "peak oil",
+"qid": "Q209916",
+"v": [
+"M. King Hubbert"
+],
+"vq": [
+"Q383883"
+]
+},
+{
+"s": "flerovium",
+"qid": "Q1302",
+"v": [
+"Joint Institute for Nuclear Research"
+],
+"vq": [
+"Q259517"
+]
+},
+{
+"s": "Tarantula Nebula",
+"qid": "Q224145",
+"v": [
+"Nicolas Louis de Lacaille"
+],
+"vq": [
+"Q202703"
+]
+},
+{
+"s": "click chemistry",
+"qid": "Q912270",
+"v": [
+"Karl Barry Sharpless",
+"M. G. Finn",
+"Hartmuth C. Kolb"
+],
+"vq": [
+"Q110925",
+"Q15074707",
+"Q15431265"
+]
+},
+{
+"s": "Laomedeia",
+"qid": "Q19527",
+"v": [
+"Matthew J. Holman",
+"John J. Kavelaars",
+"Dan Milisavljevic"
+],
+"vq": [
+"Q363435",
+"Q551165",
+"Q2573209"
+]
+},
+{
+"s": "Ichthyosaurus",
+"qid": "Q131565",
+"v": [
+"Mary Anning"
+],
+"vq": [
+"Q230491"
+]
+},
+{
+"s": "14 Irene",
+"qid": "Q107534",
+"v": [
+"John Russell Hind"
+],
+"vq": [
+"Q310479"
+]
+},
+{
+"s": "9 Metis",
+"qid": "Q107541",
+"v": [
+"Andrew Graham"
+],
+"vq": [
+"Q319998"
+]
+},
+{
+"s": "theremin",
+"qid": "Q207691",
+"v": [
+"Leon Theremin"
+],
+"vq": [
+"Q333265"
+]
+},
+{
+"s": "43 Ariadne",
+"qid": "Q107120",
+"v": [
+"N. R. Pogson"
+],
+"vq": [
+"Q337194"
+]
+},
+{
+"s": "Gregorian telescope",
+"qid": "Q742318",
+"v": [
+"James Gregory"
+],
+"vq": [
+"Q313906"
+]
+},
+{
+"s": "flow",
+"qid": "Q750449",
+"v": [
+"Mihaly Csikszentmihalyi"
+],
+"vq": [
+"Q316147"
+]
+},
+{
+"s": "Gaj's Latin alphabet",
+"qid": "Q754989",
+"v": [
+"Ljudevit Gaj"
+],
+"vq": [
+"Q352617"
+]
+},
+{
+"s": "Psamathe",
+"qid": "Q19535",
+"v": [
+"Scott S. Sheppard",
+"Jan Kleyna",
+"David C. Jewitt"
+],
+"vq": [
+"Q310490",
+"Q354817",
+"Q382992"
+]
+},
+{
+"s": "nihonium",
+"qid": "Q1301",
+"v": [
+"Joint Institute for Nuclear Research"
+],
+"vq": [
+"Q259517"
+]
+},
+{
+"s": "Student's t-test",
+"qid": "Q309479",
+"v": [
+"William Sealy Gosset"
+],
+"vq": [
+"Q334375"
+]
+},
+{
+"s": "livermorium",
+"qid": "Q1304",
+"v": [
+"Joint Institute for Nuclear Research"
+],
+"vq": [
+"Q259517"
+]
+},
+{
+"s": "Comet Swift-Tuttle",
+"qid": "Q126026",
+"v": [
+"Lewis A. Swift",
+"Horace Parnell Tuttle"
+],
+"vq": [
+"Q314284",
+"Q376115"
+]
+},
+{
+"s": "Penny Black",
+"qid": "Q107701",
+"v": [
+"Rowland Hill"
+],
+"vq": [
+"Q370241"
+]
+},
+{
+"s": "moscovium",
+"qid": "Q1303",
+"v": [
+"Joint Institute for Nuclear Research"
+],
+"vq": [
+"Q259517"
+]
+},
+{
+"s": "Plesiosaurus",
+"qid": "Q857081",
+"v": [
+"Mary Anning"
+],
+"vq": [
+"Q230491"
+]
+},
+{
+"s": "Spirograph Nebula",
+"qid": "Q872204",
+"v": [
+"Williamina Fleming"
+],
+"vq": [
+"Q284180"
+]
+},
+{
+"s": "dubnium",
+"qid": "Q1232",
+"v": [
+"Joint Institute for Nuclear Research",
+"Lawrence Berkeley National Laboratory"
+],
+"vq": [
+"Q259517",
+"Q1133630"
+]
+},
+{
+"s": "Okinotorishima",
+"qid": "Q908529",
+"v": [
+"Miguel Lopez de Legazpi"
+],
+"vq": [
+"Q318500"
+]
+},
+{
+"s": "Ayurveda",
+"qid": "Q132325",
+"v": [
+"Dhanvantari",
+"Divodasa"
+],
+"vq": [
+"Q202011",
+"Q5284659"
+]
+},
+{
+"s": "M-theory",
+"qid": "Q232184",
+"v": [
+"Edward Witten"
+],
+"vq": [
+"Q201513"
+]
+},
+{
+"s": "miniskirt",
+"qid": "Q230823",
+"v": [
+"Mary Quant"
+],
+"vq": [
+"Q234147"
+]
+},
+{
+"s": "Philophrosyne",
+"qid": "Q216770",
+"v": [
+"Scott S. Sheppard"
+],
+"vq": [
+"Q310490"
+]
+},
+{
+"s": "equals sign",
+"qid": "Q214796",
+"v": [
+"Robert Recorde"
+],
+"vq": [
+"Q318192"
+]
+},
+{
+"s": "Web 2.0",
+"qid": "Q131164",
+"v": [
+"Tim O'Reilly"
+],
+"vq": [
+"Q347691"
+]
+},
+{
+"s": "Moog synthesizer",
+"qid": "Q426035",
+"v": [
+"Robert Moog"
+],
+"vq": [
+"Q200883"
+]
+},
+{
+"s": "Isonoe",
+"qid": "Q17432",
+"v": [
+"Scott S. Sheppard",
+"David C. Jewitt",
+"Yanga R. Fernandez"
+],
+"vq": [
+"Q310490",
+"Q382992",
+"Q982681"
+]
+},
+{
+"s": "Friedmann equations",
+"qid": "Q467736",
+"v": [
+"Alexander Friedmann"
+],
+"vq": [
+"Q205981"
+]
+},
+{
+"s": "8 Flora",
+"qid": "Q107486",
+"v": [
+"John Russell Hind"
+],
+"vq": [
+"Q310479"
+]
+},
+{
+"s": "7 Iris",
+"qid": "Q107495",
+"v": [
+"John Russell Hind"
+],
+"vq": [
+"Q310479"
+]
+},
+{
+"s": "Library of Ashurbanipal",
+"qid": "Q856544",
+"v": [
+"Austen Henry Layard",
+"Hormuzd Rassam"
+],
+"vq": [
+"Q275013",
+"Q1285498"
+]
+},
+{
+"s": "NGC 753",
+"qid": "Q1038833",
+"v": [
+"Heinrich Louis d'Arrest"
+],
+"vq": [
+"Q155013"
+]
+},
+{
+"s": "NGC 751",
+"qid": "Q1038823",
+"v": [
+"William Parsons, 3rd Earl of Rosse"
+],
+"vq": [
+"Q310121"
+]
+},
+{
+"s": "Nimzo-Indian Defence",
+"qid": "Q921388",
+"v": [
+"Aaron Nimzovich"
+],
+"vq": [
+"Q295114"
+]
+},
+{
+"s": "NGC 500",
+"qid": "Q1037001",
+"v": [
+"William Parsons, 3rd Earl of Rosse"
+],
+"vq": [
+"Q310121"
+]
+},
+{
+"s": "G-funk",
+"qid": "Q1045541",
+"v": [
+"Above the Law"
+],
+"vq": [
+"Q323178"
+]
+},
+{
+"s": "NGC 746",
+"qid": "Q1038768",
+"v": [
+"Lewis A. Swift"
+],
+"vq": [
+"Q314284"
+]
+},
+{
+"s": "instant noodles",
+"qid": "Q1051265",
+"v": [
+"Momofuku Ando"
+],
+"vq": [
+"Q317858"
+]
+},
+{
+"s": "87 Sylvia",
+"qid": "Q107673",
+"v": [
+"N. R. Pogson"
+],
+"vq": [
+"Q337194"
+]
+},
+{
+"s": "107 Camilla",
+"qid": "Q107695",
+"v": [
+"N. R. Pogson"
+],
+"vq": [
+"Q337194"
+]
+},
+{
+"s": "peroxisome",
+"qid": "Q138639",
+"v": [
+"Christian de Duve"
+],
+"vq": [
+"Q234590"
+]
+},
+{
+"s": "121 Hermione",
+"qid": "Q137019",
+"v": [
+"James Craig Watson"
+],
+"vq": [
+"Q311220"
+]
+},
+{
+"s": "North Magnetic Pole",
+"qid": "Q842763",
+"v": [
+"James Clark Ross"
+],
+"vq": [
+"Q200564"
+]
+},
+{
+"s": "Julia set",
+"qid": "Q848427",
+"v": [
+"Gaston Julia"
+],
+"vq": [
+"Q323238"
+]
+},
+{
+"s": "Shor's algorithm",
+"qid": "Q940334",
+"v": [
+"Peter Shor"
+],
+"vq": [
+"Q370071"
+]
+},
+{
+"s": "food chain",
+"qid": "Q159462",
+"v": [
+"Al-Jahiz",
+"Charles Sutherland Elton"
+],
+"vq": [
+"Q293497",
+"Q1066200"
+]
+},
+{
+"s": "65489 Ceto",
+"qid": "Q156206",
+"v": [
+"Michael E. Brown",
+"Near-Earth Asteroid Tracking",
+"Chadwick Trujillo"
+],
+"vq": [
+"Q298913",
+"Q1140499",
+"Q499195"
+]
+},
+{
+"s": "NGC 721",
+"qid": "Q1038561",
+"v": [
+"Heinrich Louis d'Arrest"
+],
+"vq": [
+"Q155013"
+]
+},
+{
+"s": "dysprosium",
+"qid": "Q1843",
+"v": [
+"Paul-Emile Lecoq de Boisbaudran"
+],
+"vq": [
+"Q366827"
+]
+},
+{
+"s": "volleyball",
+"qid": "Q1734",
+"v": [
+"William G. Morgan"
+],
+"vq": [
+"Q313949"
+]
+},
+{
+"s": "NGC 716",
+"qid": "Q1038511",
+"v": [
+"Lewis A. Swift"
+],
+"vq": [
+"Q314284"
+]
+},
+{
+"s": "NGC 501",
+"qid": "Q1037010",
+"v": [
+"William Parsons, 3rd Earl of Rosse"
+],
+"vq": [
+"Q310121"
+]
+},
+{
+"s": "NGC 737",
+"qid": "Q1038675",
+"v": [
+"William Parsons, 3rd Earl of Rosse"
+],
+"vq": [
+"Q310121"
+]
+},
+{
+"s": "NGC 738",
+"qid": "Q1038687",
+"v": [
+"William Parsons, 3rd Earl of Rosse"
+],
+"vq": [
+"Q310121"
+]
+},
+{
+"s": "NGC 740",
+"qid": "Q1038710",
+"v": [
+"William Parsons, 3rd Earl of Rosse"
+],
+"vq": [
+"Q310121"
+]
+},
+{
+"s": "nitrogen trichloride",
+"qid": "Q409473",
+"v": [
+"Pierre Louis Dulong"
+],
+"vq": [
+"Q281020"
+]
+},
+{
+"s": "hypochlorous acid",
+"qid": "Q407318",
+"v": [
+"Antoine-Jerome Balard"
+],
+"vq": [
+"Q314306"
+]
+},
+{
+"s": "Reaumur scale",
+"qid": "Q223061",
+"v": [
+"Rene Antoine Ferchault de Reaumur"
+],
+"vq": [
+"Q310779"
+]
+},
+{
+"s": "gravity assist",
+"qid": "Q223776",
+"v": [
+"Friedrich Zander"
+],
+"vq": [
+"Q327279"
+]
+},
+{
+"s": "technological singularity",
+"qid": "Q237525",
+"v": [
+"Vernor Vinge"
+],
+"vq": [
+"Q312405"
+]
+},
+{
+"s": "cash register",
+"qid": "Q235041",
+"v": [
+"James Ritty"
+],
+"vq": [
+"Q321777"
+]
+},
+{
+"s": "Taung Child",
+"qid": "Q762810",
+"v": [
+"Raymond Dart",
+"Josephine Salmons"
+],
+"vq": [
+"Q379590",
+"Q109311017"
+]
+},
+{
+"s": "synthesizer",
+"qid": "Q163829",
+"v": [
+"Robert Moog"
+],
+"vq": [
+"Q200883"
+]
+},
+{
+"s": "22 Kalliope",
+"qid": "Q148106",
+"v": [
+"John Russell Hind"
+],
+"vq": [
+"Q310479"
+]
+},
+{
+"s": "Bakelite",
+"qid": "Q146578",
+"v": [
+"Leo Baekeland"
+],
+"vq": [
+"Q243442"
+]
+},
+{
+"s": "inner core",
+"qid": "Q394352",
+"v": [
+"Inge Lehmann"
+],
+"vq": [
+"Q256839"
+]
+},
+{
+"s": "semaphore line",
+"qid": "Q378499",
+"v": [
+"Claude Chappe"
+],
+"vq": [
+"Q361305"
+]
+},
+{
+"s": "car",
+"qid": "Q1420",
+"v": [
+"Ferdinand Verbiest"
+],
+"vq": [
+"Q378277"
+]
+},
+{
+"s": "Kurgan hypothesis",
+"qid": "Q221513",
+"v": [
+"Marija Gimbutas"
+],
+"vq": [
+"Q221084"
+]
+},
+{
+"s": "Barnard's Loop",
+"qid": "Q808444",
+"v": [
+"Edward Emerson Barnard"
+],
+"vq": [
+"Q204999"
+]
+},
+{
+"s": "Bird's Opening",
+"qid": "Q769253",
+"v": [
+"Luis Ramirez de Lucena"
+],
+"vq": [
+"Q357782"
+]
+},
+{
+"s": "corn flakes",
+"qid": "Q327115",
+"v": [
+"Will Keith Kellogg"
+],
+"vq": [
+"Q578245"
+]
+},
+{
+"s": "Three-age system",
+"qid": "Q475234",
+"v": [
+"Christian Jurgensen Thomsen"
+],
+"vq": [
+"Q320931"
+]
+},
+{
+"s": "Centaurus A",
+"qid": "Q487255",
+"v": [
+"James Dunlop"
+],
+"vq": [
+"Q375158"
+]
+},
+{
+"s": "oganesson",
+"qid": "Q1307",
+"v": [
+"Joint Institute for Nuclear Research"
+],
+"vq": [
+"Q259517"
+]
+},
+{
+"s": "bat'leth",
+"qid": "Q771940",
+"v": [
+"Kahless"
+],
+"vq": [
+"Q426144"
+]
+},
+{
+"s": "Delisle scale",
+"qid": "Q839449",
+"v": [
+"Joseph-Nicolas Delisle"
+],
+"vq": [
+"Q431485"
+]
+},
+{
+"s": "sampling",
+"qid": "Q596446",
+"v": [
+"Pierre Schaeffer",
+"Pierre Henry"
+],
+"vq": [
+"Q315744",
+"Q544469"
+]
+},
+{
+"s": "Stephan's Quintet",
+"qid": "Q5114",
+"v": [
+"Edouard Stephan"
+],
+"vq": [
+"Q274349"
+]
+},
+{
+"s": "piano",
+"qid": "Q5994",
+"v": [
+"Bartolomeo Cristofori"
+],
+"vq": [
+"Q301597"
+]
+},
+{
+"s": "Tyndall effect",
+"qid": "Q244040",
+"v": [
+"John Tyndall"
+],
+"vq": [
+"Q360808"
+]
+},
+{
+"s": "cotton gin",
+"qid": "Q1136790",
+"v": [
+"Eli Whitney"
+],
+"vq": [
+"Q280930"
+]
+},
+{
+"s": "Lego",
+"qid": "Q170484",
+"v": [
+"Ole Kirk Christiansen"
+],
+"vq": [
+"Q364571"
+]
+},
+{
+"s": "UIC classification of locomotive axle arrangements",
+"qid": "Q1142359",
+"v": [
+"International Union of Railways"
+],
+"vq": [
+"Q388314"
+]
+},
+{
+"s": "Amalthea",
+"qid": "Q3257",
+"v": [
+"Edward Emerson Barnard"
+],
+"vq": [
+"Q204999"
+]
+},
+{
+"s": "thulium",
+"qid": "Q1853",
+"v": [
+"Per Teodor Cleve"
+],
+"vq": [
+"Q377822"
+]
+},
+{
+"s": "Audion",
+"qid": "Q1066433",
+"v": [
+"Lee de Forest"
+],
+"vq": [
+"Q354863"
+]
+},
+{
+"s": "cognitive bias",
+"qid": "Q1127759",
+"v": [
+"Amos Tversky",
+"Daniel Kahneman"
+],
+"vq": [
+"Q474333",
+"Q233950"
+]
+},
+{
+"s": "Coriolis force",
+"qid": "Q169973",
+"v": [
+"Gaspard-Gustave de Coriolis"
+],
+"vq": [
+"Q202827"
+]
+},
+{
+"s": "Cup Noodles",
+"qid": "Q1143401",
+"v": [
+"Momofuku Ando"
+],
+"vq": [
+"Q317858"
+]
+},
+{
+"s": "micropaleontology",
+"qid": "Q1142548",
+"v": [
+"Alcide d'Orbigny"
+],
+"vq": [
+"Q344661"
+]
+},
+{
+"s": "quantum dot",
+"qid": "Q1133068",
+"v": [
+"Alexander Efros",
+"Louis E. Brus",
+"Alexey Ekimov"
+],
+"vq": [
+"Q2642017",
+"Q194646",
+"Q1547368"
+]
+},
+{
+"s": "Coca-Cola",
+"qid": "Q2813",
+"v": [
+"John Pemberton"
+],
+"vq": [
+"Q215959"
+]
+},
+{
+"s": "Hiiaka",
+"qid": "Q141799",
+"v": [
+"Chadwick Trujillo",
+"Michael E. Brown",
+"David L. Rabinowitz"
+],
+"vq": [
+"Q499195",
+"Q298913",
+"Q453758"
+]
+},
+{
+"s": "298 Baptistina",
+"qid": "Q150478",
+"v": [
+"Auguste Charlois"
+],
+"vq": [
+"Q314273"
+]
+},
+{
+"s": "Neo-impressionism",
+"qid": "Q150091",
+"v": [
+"Felix Feneon"
+],
+"vq": [
+"Q432101"
+]
+},
+{
+"s": "chicken nugget",
+"qid": "Q1072190",
+"v": [
+"Robert C. Baker"
+],
+"vq": [
+"Q197716"
+]
+},
+{
+"s": "Bessemer process",
+"qid": "Q334055",
+"v": [
+"Henry Bessemer"
+],
+"vq": [
+"Q310201"
+]
+},
+{
+"s": "Pound-Rebka experiment",
+"qid": "Q369865",
+"v": [
+"Robert Pound",
+"Glen Rebka"
+],
+"vq": [
+"Q321231",
+"Q1530840"
+]
+},
+{
+"s": "pyrophone",
+"qid": "Q365289",
+"v": [
+"Frederic Kastner"
+],
+"vq": [
+"Q343424"
+]
+},
+{
+"s": "Conway's Game of Life",
+"qid": "Q244615",
+"v": [
+"John Horton Conway"
+],
+"vq": [
+"Q268961"
+]
+},
+{
+"s": "Cygnus A",
+"qid": "Q1147716",
+"v": [
+"Grote Reber"
+],
+"vq": [
+"Q380212"
+]
+},
+{
+"s": "Barbie",
+"qid": "Q167447",
+"v": [
+"Ruth Handler"
+],
+"vq": [
+"Q242034"
+]
+},
+{
+"s": "Sturgeon's law",
+"qid": "Q1203037",
+"v": [
+"Theodore Sturgeon"
+],
+"vq": [
+"Q240253"
+]
+},
+{
+"s": "impression management",
+"qid": "Q1210504",
+"v": [
+"Erving Goffman"
+],
+"vq": [
+"Q314471"
+]
+},
+{
+"s": "promethium",
+"qid": "Q1809",
+"v": [
+"Charles D. Coryell",
+"Jacob Akiba Marinsky",
+"Lawrence E. Glendenin"
+],
+"vq": [
+"Q260328",
+"Q904506",
+"Q904562"
+]
+},
+{
+"s": "Charon",
+"qid": "Q6604",
+"v": [
+"James W. Christy"
+],
+"vq": [
+"Q315845"
+]
+},
+{
+"s": "NGC 300",
+"qid": "Q490599",
+"v": [
+"James Dunlop"
+],
+"vq": [
+"Q375158"
+]
+},
+{
+"s": "phenakistoscope",
+"qid": "Q490049",
+"v": [
+"Joseph Plateau"
+],
+"vq": [
+"Q379993"
+]
+},
+{
+"s": "307261 Mani",
+"qid": "Q150802",
+"v": [
+"Michael E. Brown",
+"Chadwick Trujillo"
+],
+"vq": [
+"Q298913",
+"Q499195"
+]
+},
+{
+"s": "38 Leda",
+"qid": "Q152183",
+"v": [
+"Jean Chacornac"
+],
+"vq": [
+"Q314299"
+]
+},
+{
+"s": "Nordlinger Ries",
+"qid": "Q538553",
+"v": [
+"Eugene Merle Shoemaker"
+],
+"vq": [
+"Q216874"
+]
+},
+{
+"s": "Transcendental Meditation",
+"qid": "Q558571",
+"v": [
+"Maharishi Mahesh Yogi"
+],
+"vq": [
+"Q244968"
+]
+},
+{
+"s": "Jewel Box",
+"qid": "Q725477",
+"v": [
+"Nicolas Louis de Lacaille"
+],
+"vq": [
+"Q202703"
+]
+},
+{
+"s": "Comet West",
+"qid": "Q677840",
+"v": [
+"Richard Martin West"
+],
+"vq": [
+"Q375147"
+]
+},
+{
+"s": "Comet Shoemaker-Levy 9",
+"qid": "Q3076",
+"v": [
+"David H. Levy",
+"Eugene Merle Shoemaker",
+"Carolyn S. Shoemaker"
+],
+"vq": [
+"Q375311",
+"Q216874",
+"Q231618"
+]
+},
+{
+"s": "Atanasoff-Berry Computer",
+"qid": "Q522906",
+"v": [
+"Clifford Berry",
+"John Vincent Atanasoff"
+],
+"vq": [
+"Q366181",
+"Q314308"
+]
+},
+{
+"s": "NGC 4945",
+"qid": "Q530998",
+"v": [
+"James Dunlop"
+],
+"vq": [
+"Q375158"
+]
+},
+{
+"s": "Franz Josef Land",
+"qid": "Q185018",
+"v": [
+"Julius von Payer",
+"Carl Georg Ludwig Wilhelm Weyprecht"
+],
+"vq": [
+"Q223249",
+"Q55074122"
+]
+},
+{
+"s": "phoneme",
+"qid": "Q8183",
+"v": [
+"Jan Baudouin de Courtenay",
+"Mikolaj Kruszewski"
+],
+"vq": [
+"Q335092",
+"Q573860"
+]
+},
+{
+"s": "stethoscope",
+"qid": "Q162339",
+"v": [
+"Rene Laennec"
+],
+"vq": [
+"Q219621"
+]
+},
+{
+"s": "Adelie Land",
+"qid": "Q184319",
+"v": [
+"Jules Dumont d'Urville"
+],
+"vq": [
+"Q204735"
+]
+},
+{
+"s": "Ellsworth Mountains",
+"qid": "Q1139110",
+"v": [
+"Lincoln Ellsworth"
+],
+"vq": [
+"Q379417"
+]
+},
+{
+"s": "Yellowstone volcano",
+"qid": "Q650836",
+"v": [
+"United States Geological Survey"
+],
+"vq": [
+"Q193755"
+]
+},
+{
+"s": "Galactic Center of Milky Way",
+"qid": "Q649112",
+"v": [
+"Harlow Shapley"
+],
+"vq": [
+"Q281170"
+]
+},
+{
+"s": "Hydrus",
+"qid": "Q10416",
+"v": [
+"Petrus Plancius"
+],
+"vq": [
+"Q333534"
+]
+},
+{
+"s": "baozi",
+"qid": "Q1137679",
+"v": [
+"Zhuge Liang"
+],
+"vq": [
+"Q198211"
+]
+},
+{
+"s": "CfA2 Great Wall",
+"qid": "Q1139177",
+"v": [
+"Margaret Geller"
+],
+"vq": [
+"Q266131"
+]
+},
+{
+"s": "polybutadiene",
+"qid": "Q143668",
+"v": [
+"Sergei Vasilyevich Lebedev"
+],
+"vq": [
+"Q289805"
+]
+},
+{
+"s": "19 Fortuna",
+"qid": "Q145557",
+"v": [
+"John Russell Hind"
+],
+"vq": [
+"Q310479"
+]
+},
+{
+"s": "quantum foam",
+"qid": "Q616432",
+"v": [
+"John Archibald Wheeler"
+],
+"vq": [
+"Q202631"
+]
+},
+{
+"s": "Barnard's galaxy",
+"qid": "Q622789",
+"v": [
+"Edward Emerson Barnard"
+],
+"vq": [
+"Q204999"
+]
+},
+{
+"s": "revised Hepburn romanization",
+"qid": "Q667558",
+"v": [
+"James Curtis Hepburn"
+],
+"vq": [
+"Q368162"
+]
+},
+{
+"s": "Dia",
+"qid": "Q190536",
+"v": [
+"David C. Jewitt",
+"Yanga R. Fernandez",
+"Scott S. Sheppard"
+],
+"vq": [
+"Q382992",
+"Q982681",
+"Q310490"
+]
+},
+{
+"s": "samarium",
+"qid": "Q1819",
+"v": [
+"Paul-Emile Lecoq de Boisbaudran"
+],
+"vq": [
+"Q366827"
+]
+},
+{
+"s": "Musca",
+"qid": "Q10435",
+"v": [
+"Nicolas Louis de Lacaille",
+"Petrus Plancius"
+],
+"vq": [
+"Q202703",
+"Q333534"
+]
+},
+{
+"s": "Duverger's law",
+"qid": "Q637376",
+"v": [
+"Maurice Duverger"
+],
+"vq": [
+"Q380297"
+]
+},
+{
+"s": "napalm",
+"qid": "Q181822",
+"v": [
+"Louis Fieser"
+],
+"vq": [
+"Q384156"
+]
+},
+{
+"s": "nitroglycerin",
+"qid": "Q162867",
+"v": [
+"Ascanio Sobrero"
+],
+"vq": [
+"Q351377"
+]
+},
+{
+"s": "NGC 6193",
+"qid": "Q731070",
+"v": [
+"James Dunlop"
+],
+"vq": [
+"Q375158"
+]
+},
+{
+"s": "fortepiano",
+"qid": "Q1521313",
+"v": [
+"Bartolomeo Cristofori"
+],
+"vq": [
+"Q301597"
+]
+},
+{
+"s": "Columba",
+"qid": "Q10425",
+"v": [
+"Petrus Plancius"
+],
+"vq": [
+"Q333534"
+]
+},
+{
+"s": "fingerprint",
+"qid": "Q178022",
+"v": [
+"Johann Christoph Andreas Mayer"
+],
+"vq": [
+"Q216295"
+]
+},
+{
+"s": "Broca's area",
+"qid": "Q728285",
+"v": [
+"Paul Broca"
+],
+"vq": [
+"Q311276"
+]
+},
+{
+"s": "factor analysis",
+"qid": "Q726474",
+"v": [
+"Charles Spearman"
+],
+"vq": [
+"Q356611"
+]
+},
+{
+"s": "polio vaccine",
+"qid": "Q1519099",
+"v": [
+"Jonas Salk"
+],
+"vq": [
+"Q200101"
+]
+},
+{
+"s": "Gantt chart",
+"qid": "Q192847",
+"v": [
+"Henry Gantt",
+"Karol Adamiecki"
+],
+"vq": [
+"Q313947",
+"Q3193535"
+]
+},
+{
+"s": "gram stain",
+"qid": "Q188990",
+"v": [
+"Hans Christian Gram"
+],
+"vq": [
+"Q310005"
+]
+},
+{
+"s": "grapheme",
+"qid": "Q2545446",
+"v": [
+"Jan Baudouin de Courtenay"
+],
+"vq": [
+"Q335092"
+]
+},
+{
+"s": "blank verse",
+"qid": "Q739672",
+"v": [
+"Henry Howard, Earl of Surrey"
+],
+"vq": [
+"Q372211"
+]
+},
+{
+"s": "method acting",
+"qid": "Q560589",
+"v": [
+"Lee Strasberg"
+],
+"vq": [
+"Q297945"
+]
+},
+{
+"s": "Student's t-distribution",
+"qid": "Q576072",
+"v": [
+"William Sealy Gosset"
+],
+"vq": [
+"Q334375"
+]
+},
+{
+"s": "Monoceros",
+"qid": "Q10428",
+"v": [
+"Petrus Plancius"
+],
+"vq": [
+"Q333534"
+]
+},
+{
+"s": "differential cryptanalysis",
+"qid": "Q1224471",
+"v": [
+"Adi Shamir",
+"Eli Biham"
+],
+"vq": [
+"Q320624",
+"Q2142762"
+]
+},
+{
+"s": "anarcho-capitalism",
+"qid": "Q192424",
+"v": [
+"Murray Rothbard"
+],
+"vq": [
+"Q297079"
+]
+},
+{
+"s": "Canes Venatici",
+"qid": "Q10452",
+"v": [
+"Gerard of Cremona"
+],
+"vq": [
+"Q367240"
+]
+},
+{
+"s": "Chamaeleon",
+"qid": "Q10457",
+"v": [
+"Petrus Plancius"
+],
+"vq": [
+"Q333534"
+]
+},
+{
+"s": "Shapley Supercluster",
+"qid": "Q1513087",
+"v": [
+"Harlow Shapley"
+],
+"vq": [
+"Q281170"
+]
+},
+{
+"s": "Stirling engine",
+"qid": "Q186212",
+"v": [
+"Robert Stirling"
+],
+"vq": [
+"Q366209"
+]
+},
+{
+"s": "Logo",
+"qid": "Q201436",
+"v": [
+"Seymour Papert",
+"Wally Feurzeig"
+],
+"vq": [
+"Q335027",
+"Q5814314"
+]
+},
+{
+"s": "Camelopardalis",
+"qid": "Q8832",
+"v": [
+"Petrus Plancius"
+],
+"vq": [
+"Q333534"
+]
+},
+{
+"s": "Cherenkov radiation",
+"qid": "Q192457",
+"v": [
+"Sergey Vavilov"
+],
+"vq": [
+"Q324968"
+]
+},
+{
+"s": "streptomycin",
+"qid": "Q192717",
+"v": [
+"Albert Schatz"
+],
+"vq": [
+"Q429985"
+]
+},
+{
+"s": "Sobolev space",
+"qid": "Q1501536",
+"v": [
+"Sergei Sobolev"
+],
+"vq": [
+"Q323337"
+]
+},
+{
+"s": "11806 Thangjam",
+"qid": "Q1480184",
+"v": [
+"Schelte J. Bus"
+],
+"vq": [
+"Q446449"
+]
+},
+{
+"s": "ecomuseum",
+"qid": "Q1798450",
+"v": [
+"Georges Henri Riviere",
+"Hugues de Varine"
+],
+"vq": [
+"Q353820",
+"Q3787536"
+]
+},
+{
+"s": "Mensa",
+"qid": "Q9289",
+"v": [
+"Nicolas Louis de Lacaille"
+],
+"vq": [
+"Q202703"
+]
+},
+{
+"s": "sextant",
+"qid": "Q179430",
+"v": [
+"Abu-Mahmud Khujandi",
+"John Bird"
+],
+"vq": [
+"Q335123",
+"Q375165"
+]
+},
+{
+"s": "Hippodamian Plan",
+"qid": "Q1256511",
+"v": [
+"Hippodamus of Miletus"
+],
+"vq": [
+"Q298071"
+]
+},
+{
+"s": "NGC 700",
+"qid": "Q1254882",
+"v": [
+"William Parsons, 3rd Earl of Rosse"
+],
+"vq": [
+"Q310121"
+]
+},
+{
+"s": "Themis",
+"qid": "Q1753556",
+"v": [
+"William Henry Pickering"
+],
+"vq": [
+"Q310222"
+]
+},
+{
+"s": "counterfactual conditional",
+"qid": "Q1783264",
+"v": [
+"Nelson Goodman"
+],
+"vq": [
+"Q318048"
+]
+},
+{
+"s": "Race Relations Act 1965",
+"qid": "Q7278915",
+"v": [
+"Frank Soskice, Baron Stow Hill"
+],
+"vq": [
+"Q333387"
+]
+},
+{
+"s": "synthetic rubber",
+"qid": "Q6714735",
+"v": [
+"Wallace Carothers"
+],
+"vq": [
+"Q333724"
+]
+},
+{
+"s": "Microscopium",
+"qid": "Q10492",
+"v": [
+"Nicolas Louis de Lacaille"
+],
+"vq": [
+"Q202703"
+]
+},
+{
+"s": "Sculptor",
+"qid": "Q9286",
+"v": [
+"Nicolas Louis de Lacaille"
+],
+"vq": [
+"Q202703"
+]
+},
+{
+"s": "Machu Picchu",
+"qid": "Q676203",
+"v": [
+"Hiram Bingham III",
+"Agustin Lizarraga"
+],
+"vq": [
+"Q237220",
+"Q106864521"
+]
+},
+{
+"s": "Coma Berenices",
+"qid": "Q9285",
+"v": [
+"Conon of Samos"
+],
+"vq": [
+"Q354377"
+]
+},
+{
+"s": "L'Hopital's rule",
+"qid": "Q190557",
+"v": [
+"Johann Bernoulli"
+],
+"vq": [
+"Q227897"
+]
+},
+{
+"s": "laminated glass",
+"qid": "Q2086307",
+"v": [
+"Edouard Benedictus"
+],
+"vq": [
+"Q274255"
+]
+},
+{
+"s": "Capoid race",
+"qid": "Q2350471",
+"v": [
+"Carleton S. Coon"
+],
+"vq": [
+"Q325049"
+]
+},
+{
+"s": "Carina",
+"qid": "Q10470",
+"v": [
+"Nicolas Louis de Lacaille"
+],
+"vq": [
+"Q202703"
+]
+},
+{
+"s": "Natural Tunnel State Park",
+"qid": "Q6980626",
+"v": [
+"Daniel Boone"
+],
+"vq": [
+"Q316661"
+]
+},
+{
+"s": "hyperloop",
+"qid": "Q13156052",
+"v": [
+"Elon Musk"
+],
+"vq": [
+"Q317521"
+]
+},
+{
+"s": "Planet Nine",
+"qid": "Q22133699",
+"v": [
+"Michael E. Brown",
+"Konstantin Batygin"
+],
+"vq": [
+"Q298913",
+"Q22138400"
+]
+},
+{
+"s": "2012 VP113",
+"qid": "Q15980607",
+"v": [
+"Scott S. Sheppard",
+"Chadwick Trujillo"
+],
+"vq": [
+"Q310490",
+"Q499195"
+]
+},
+{
+"s": "Horologium",
+"qid": "Q10574",
+"v": [
+"Nicolas Louis de Lacaille"
+],
+"vq": [
+"Q202703"
+]
+},
+{
+"s": "Tucana",
+"qid": "Q10567",
+"v": [
+"Petrus Plancius"
+],
+"vq": [
+"Q333534"
+]
+},
+{
+"s": "Reticulum",
+"qid": "Q10498",
+"v": [
+"Nicolas Louis de Lacaille"
+],
+"vq": [
+"Q202703"
+]
+},
+{
+"s": "Ross Ice Shelf",
+"qid": "Q200255",
+"v": [
+"James Clark Ross"
+],
+"vq": [
+"Q200564"
+]
+},
+{
+"s": "Crux",
+"qid": "Q10542",
+"v": [
+"Petrus Plancius",
+"Emery Molyneux"
+],
+"vq": [
+"Q333534",
+"Q2300479"
+]
+},
+{
+"s": "Volans",
+"qid": "Q10437",
+"v": [
+"Petrus Plancius"
+],
+"vq": [
+"Q333534"
+]
+},
+{
+"s": "Phoenix",
+"qid": "Q10441",
+"v": [
+"Petrus Plancius"
+],
+"vq": [
+"Q333534"
+]
+},
+{
+"s": "Shapley 1",
+"qid": "Q1405421",
+"v": [
+"Harlow Shapley"
+],
+"vq": [
+"Q281170"
+]
+},
+{
+"s": "Jacquard loom",
+"qid": "Q1369967",
+"v": [
+"Joseph Marie Jacquard"
+],
+"vq": [
+"Q310833"
+]
+},
+{
+"s": "Fornax",
+"qid": "Q8913",
+"v": [
+"Nicolas Louis de Lacaille"
+],
+"vq": [
+"Q202703"
+]
+},
+{
+"s": "Dorado",
+"qid": "Q8837",
+"v": [
+"Petrus Plancius"
+],
+"vq": [
+"Q333534"
+]
+},
+{
+"s": "Glock",
+"qid": "Q739882",
+"v": [
+"Gaston Glock"
+],
+"vq": [
+"Q112193"
+]
+},
+{
+"s": "Caelum",
+"qid": "Q10488",
+"v": [
+"Nicolas Louis de Lacaille"
+],
+"vq": [
+"Q202703"
+]
+},
+{
+"s": "secret sharing",
+"qid": "Q1386603",
+"v": [
+"Adi Shamir",
+"George Robert Blakley Jr."
+],
+"vq": [
+"Q320624",
+"Q5537041"
+]
+},
+{
+"s": "Kordylewski cloud",
+"qid": "Q1430362",
+"v": [
+"Kazimierz Kordylewski"
+],
+"vq": [
+"Q323723"
+]
+},
+{
+"s": "Grus",
+"qid": "Q10563",
+"v": [
+"Petrus Plancius"
+],
+"vq": [
+"Q333534"
+]
+},
+{
+"s": "Norma",
+"qid": "Q10582",
+"v": [
+"Nicolas Louis de Lacaille"
+],
+"vq": [
+"Q202703"
+]
+},
+{
+"s": "regular expression",
+"qid": "Q185612",
+"v": [
+"Stephen Cole Kleene"
+],
+"vq": [
+"Q335148"
+]
+},
+{
+"s": "transit of Venus",
+"qid": "Q185203",
+"v": [
+"Jeremiah Horrocks"
+],
+"vq": [
+"Q354631"
+]
+},
+{
+"s": "apartheid",
+"qid": "Q11409",
+"v": [
+"Hendrik Frensch Verwoerd"
+],
+"vq": [
+"Q297000"
+]
+},
+{
+"s": "Puppis",
+"qid": "Q9251",
+"v": [
+"Nicolas Louis de Lacaille"
+],
+"vq": [
+"Q202703"
+]
+},
+{
+"s": "Indus",
+"qid": "Q10450",
+"v": [
+"Petrus Plancius"
+],
+"vq": [
+"Q333534"
+]
+},
+{
+"s": "kugelblitz",
+"qid": "Q3003861",
+"v": [
+"John Archibald Wheeler"
+],
+"vq": [
+"Q202631"
+]
+},
+{
+"s": "RSGC1",
+"qid": "Q5178051",
+"v": [
+"et al.",
+"Donald Figer"
+],
+"vq": [
+"Q311624",
+"Q5294354"
+]
+},
+{
+"s": "Telescopium",
+"qid": "Q10546",
+"v": [
+"Nicolas Louis de Lacaille"
+],
+"vq": [
+"Q202703"
+]
+},
+{
+"s": "animation",
+"qid": "Q11425",
+"v": [
+"Emile Reynaud"
+],
+"vq": [
+"Q286445"
+]
+},
+{
+"s": "Ersa",
+"qid": "Q55594492",
+"v": [
+"Scott S. Sheppard"
+],
+"vq": [
+"Q310490"
+]
+},
+{
+"s": "Pandia",
+"qid": "Q55594494",
+"v": [
+"Scott S. Sheppard"
+],
+"vq": [
+"Q310490"
+]
+},
+{
+"s": "Garbage Pail Kids",
+"qid": "Q2605825",
+"v": [
+"Art Spiegelman"
+],
+"vq": [
+"Q325945"
+]
+},
+{
+"s": "Laser Clay Shooting System",
+"qid": "Q6492984",
+"v": [
+"Hiroshi Yamauchi"
+],
+"vq": [
+"Q354768"
+]
+},
+{
+"s": "Archaea",
+"qid": "Q10872",
+"v": [
+"Carl Woese",
+"George E. Fox"
+],
+"vq": [
+"Q310067",
+"Q3101545"
+]
+},
+{
+"s": "Pyxis",
+"qid": "Q10473",
+"v": [
+"Nicolas Louis de Lacaille"
+],
+"vq": [
+"Q202703"
+]
+},
+{
+"s": "Antlia",
+"qid": "Q10481",
+"v": [
+"Nicolas Louis de Lacaille"
+],
+"vq": [
+"Q202703"
+]
+},
+{
+"s": "Octans",
+"qid": "Q10503",
+"v": [
+"Nicolas Louis de Lacaille"
+],
+"vq": [
+"Q202703"
+]
+},
+{
+"s": "Incomplete Scripture of Manichaeism",
+"qid": "Q28598779",
+"v": [
+"Aurel Stein"
+],
+"vq": [
+"Q313061"
+]
+},
+{
+"s": "541132 Leleakuhonua",
+"qid": "Q56855015",
+"v": [
+"Scott S. Sheppard",
+"Chadwick Trujillo",
+"David J. Tholen"
+],
+"vq": [
+"Q310490",
+"Q499195",
+"Q1174839"
+]
+},
+{
+"s": "2018 VG18",
+"qid": "Q59825975",
+"v": [
+"Scott S. Sheppard",
+"Chadwick Trujillo",
+"David J. Tholen"
+],
+"vq": [
+"Q310490",
+"Q499195",
+"Q1174839"
+]
+},
+{
+"s": "2018 AG37",
+"qid": "Q61896559",
+"v": [
+"Scott S. Sheppard",
+"Chadwick Trujillo",
+"David J. Tholen"
+],
+"vq": [
+"Q310490",
+"Q499195",
+"Q1174839"
+]
+},
+{
+"s": "paper",
+"qid": "Q11472",
+"v": [
+"Cai Lun"
+],
+"vq": [
+"Q229235"
+]
+},
+{
+"s": "Pictor",
+"qid": "Q10486",
+"v": [
+"Nicolas Louis de Lacaille"
+],
+"vq": [
+"Q202703"
+]
+},
+{
+"s": "velocity",
+"qid": "Q11465",
+"v": [
+"Pierre Varignon"
+],
+"vq": [
+"Q379219"
+]
+},
+{
+"s": "acceleration",
+"qid": "Q11376",
+"v": [
+"Pierre Varignon"
+],
+"vq": [
+"Q379219"
+]
+},
+{
+"s": "Circinus",
+"qid": "Q10508",
+"v": [
+"Nicolas Louis de Lacaille"
+],
+"vq": [
+"Q202703"
+]
+},
+{
+"s": "Apus",
+"qid": "Q10506",
+"v": [
+"Petrus Plancius"
+],
+"vq": [
+"Q333534"
+]
+},
+{
+"s": "Pavo",
+"qid": "Q10515",
+"v": [
+"Petrus Plancius"
+],
+"vq": [
+"Q333534"
+]
+},
+{
+"s": "cavity magnetron",
+"qid": "Q194154",
+"v": [
+"University of Birmingham"
+],
+"vq": [
+"Q223429"
+]
+},
+{
+"s": "King's Gambit",
+"qid": "Q194506",
+"v": [
+"Luis Ramirez de Lucena"
+],
+"vq": [
+"Q357782"
+]
+},
+{
+"s": "Vela",
+"qid": "Q10521",
+"v": [
+"Nicolas Louis de Lacaille"
+],
+"vq": [
+"Q202703"
+]
+},
+{
+"s": "googol",
+"qid": "Q507",
+"v": [
+"Edward Kasner"
+],
+"vq": [
+"Q441117"
+]
+},
+{
+"s": "googolplex",
+"qid": "Q508",
+"v": [
+"Edward Kasner"
+],
+"vq": [
+"Q441117"
+]
+},
+{
+"s": "cuneiform",
+"qid": "Q401",
+"v": [
+"Sumerians"
+],
+"vq": [
+"Q656043"
+]
+},
+{
+"s": "Hydra",
+"qid": "Q102701",
+"v": [
+"Marc Buie",
+"Alan Stern"
+],
+"vq": [
+"Q1339888",
+"Q2331659"
+]
+},
+{
+"s": "blood pressure",
+"qid": "Q82642",
+"v": [
+"Nikolai Korotkov"
+],
+"vq": [
+"Q918543"
+]
+},
+{
+"s": "cobalt",
+"qid": "Q740",
+"v": [
+"Georg Brandt"
+],
+"vq": [
+"Q473225"
+]
+},
+{
+"s": "loudspeaker",
+"qid": "Q570",
+"v": [
+"Edward Washburn Kellogg",
+"Chester Williams Rice"
+],
+"vq": [
+"Q1293995",
+"Q5093769"
+]
+},
+{
+"s": "Palmyra Atoll",
+"qid": "Q123076",
+"v": [
+"Edmund Fanning"
+],
+"vq": [
+"Q562087"
+]
+},
+{
+"s": "cellulose",
+"qid": "Q80294",
+"v": [
+"Anselme Payen"
+],
+"vq": [
+"Q560917"
+]
+},
+{
+"s": "sonnet",
+"qid": "Q80056",
+"v": [
+"Giacomo da Lentini"
+],
+"vq": [
+"Q1394847"
+]
+},
+{
+"s": "zipper",
+"qid": "Q101761",
+"v": [
+"Whitcomb L. Judson"
+],
+"vq": [
+"Q731876"
+]
+},
+{
+"s": "99942 Apophis",
+"qid": "Q118931",
+"v": [
+"Roy A. Tucker",
+"David J. Tholen"
+],
+"vq": [
+"Q474720",
+"Q1174839"
+]
+},
+{
+"s": "keto-D-fructose",
+"qid": "Q122043",
+"v": [
+"Augustin-Pierre Dubrunfaut"
+],
+"vq": [
+"Q767549"
+]
+},
+{
+"s": "nickel",
+"qid": "Q744",
+"v": [
+"Axel Fredrik Cronstedt"
+],
+"vq": [
+"Q468351"
+]
+},
+{
+"s": "scandium",
+"qid": "Q713",
+"v": [
+"Lars Fredrik Nilson"
+],
+"vq": [
+"Q447875"
+]
+},
+{
+"s": "platinum",
+"qid": "Q880",
+"v": [
+"Julius Caesar Scaliger",
+"Antonio de Ulloa"
+],
+"vq": [
+"Q441066",
+"Q470306"
+]
+},
+{
+"s": "strontium",
+"qid": "Q938",
+"v": [
+"William Cruickshank"
+],
+"vq": [
+"Q902388"
+]
+},
+{
+"s": "Sierra Leone",
+"qid": "Q1044",
+"v": [
+"Pedro de Sintra"
+],
+"vq": [
+"Q1620277"
+]
+},
+{
+"s": "vanadium",
+"qid": "Q722",
+"v": [
+"Andres Manuel del Rio"
+],
+"vq": [
+"Q524465"
+]
+},
+{
+"s": "hadron",
+"qid": "Q101667",
+"v": [
+"Lev Okun"
+],
+"vq": [
+"Q1469536"
+]
+},
+{
+"s": "Lord Howe Island",
+"qid": "Q104784",
+"v": [
+"Henry Lidgbird Ball"
+],
+"vq": [
+"Q1606983"
+]
+},
+{
+"s": "Persepolis",
+"qid": "Q129072",
+"v": [
+"Garcia de Silva Figueroa"
+],
+"vq": [
+"Q2355082"
+]
+},
+{
+"s": "guillotine",
+"qid": "Q128015",
+"v": [
+"Antoine Louis"
+],
+"vq": [
+"Q586650"
+]
+},
+{
+"s": "Cave of Altamira",
+"qid": "Q133575",
+"v": [
+"Marcelino Sanz de Sautuola"
+],
+"vq": [
+"Q2424056"
+]
+},
+{
+"s": "Tiktaalik",
+"qid": "Q131481",
+"v": [
+"Neil H. Shubin",
+"Ted Daeschler"
+],
+"vq": [
+"Q458247",
+"Q7693113"
+]
+},
+{
+"s": "KISS",
+"qid": "Q131560",
+"v": [
+"Kelly Johnson"
+],
+"vq": [
+"Q596353"
+]
+},
+{
+"s": "two-source hypothesis",
+"qid": "Q233047",
+"v": [
+"Christian Hermann Weisse"
+],
+"vq": [
+"Q697259"
+]
+},
+{
+"s": "47 Ursae Majoris b",
+"qid": "Q236661",
+"v": [
+"Geoffrey Marcy"
+],
+"vq": [
+"Q736811"
+]
+},
+{
+"s": "actinium",
+"qid": "Q1121",
+"v": [
+"Andre-Louis Debierne"
+],
+"vq": [
+"Q468371"
+]
+},
+{
+"s": "5335 Damocles",
+"qid": "Q155278",
+"v": [
+"Robert H. McNaught"
+],
+"vq": [
+"Q710381"
+]
+},
+{
+"s": "Godwin's law",
+"qid": "Q154619",
+"v": [
+"Mike Godwin"
+],
+"vq": [
+"Q2071976"
+]
+},
+{
+"s": "cloud seeding",
+"qid": "Q217418",
+"v": [
+"Vincent Schaefer"
+],
+"vq": [
+"Q904877"
+]
+},
+{
+"s": "Network Time Protocol",
+"qid": "Q217491",
+"v": [
+"David L. Mills"
+],
+"vq": [
+"Q3018243"
+]
+},
+{
+"s": "Santiago",
+"qid": "Q108448",
+"v": [
+"Antonio de Noli"
+],
+"vq": [
+"Q496061"
+]
+},
+{
+"s": "actinolite",
+"qid": "Q104692",
+"v": [
+"Richard Kirwan"
+],
+"vq": [
+"Q901070"
+]
+},
+{
+"s": "tantalum",
+"qid": "Q1123",
+"v": [
+"Anders Gustaf Ekeberg"
+],
+"vq": [
+"Q468303"
+]
+},
+{
+"s": "measuring cylinder",
+"qid": "Q213452",
+"v": [
+"Louis-Bernard Guyton de Morveau"
+],
+"vq": [
+"Q540617"
+]
+},
+{
+"s": "Quetzalcoatlus",
+"qid": "Q131205",
+"v": [
+"Douglas A. Lawson"
+],
+"vq": [
+"Q5301184"
+]
+},
+{
+"s": "concentric zone model",
+"qid": "Q219908",
+"v": [
+"Ernest Burgess"
+],
+"vq": [
+"Q990849"
+]
+},
+{
+"s": "Big Four",
+"qid": "Q221905",
+"v": [
+"The Railway Magazine"
+],
+"vq": [
+"Q1071668"
+]
+},
+{
+"s": "ultramarine",
+"qid": "Q219660",
+"v": [
+"Jean-Baptiste Guimet"
+],
+"vq": [
+"Q2745688"
+]
+},
+{
+"s": "NGC 166",
+"qid": "Q258274",
+"v": [
+"Francis Preserved Leavenworth"
+],
+"vq": [
+"Q520937"
+]
+},
+{
+"s": "random forest",
+"qid": "Q245748",
+"v": [
+"Leo Breiman"
+],
+"vq": [
+"Q931461"
+]
+},
+{
+"s": "pentomino",
+"qid": "Q247406",
+"v": [
+"Solomon W. Golomb"
+],
+"vq": [
+"Q1398547"
+]
+},
+{
+"s": "Ommaya reservoir",
+"qid": "Q139032",
+"v": [
+"Ayub K. Ommaya"
+],
+"vq": [
+"Q793337"
+]
+},
+{
+"s": "South Shetland Islands",
+"qid": "Q140948",
+"v": [
+"William Smith"
+],
+"vq": [
+"Q1338318"
+]
+},
+{
+"s": "iodine",
+"qid": "Q1103",
+"v": [
+"Bernard Courtois"
+],
+"vq": [
+"Q468330"
+]
+},
+{
+"s": "Stratego",
+"qid": "Q241538",
+"v": [
+"Jacques Johan Mogendorff"
+],
+"vq": [
+"Q1316355"
+]
+},
+{
+"s": "Kawasaki disease",
+"qid": "Q265936",
+"v": [
+"Tomisaku Kawasaki"
+],
+"vq": [
+"Q468380"
+]
+},
+{
+"s": "70 Virginis b",
+"qid": "Q262067",
+"v": [
+"Geoffrey Marcy"
+],
+"vq": [
+"Q736811"
+]
+},
+{
+"s": "Mousterian",
+"qid": "Q259118",
+"v": [
+"Louis Laurent Gabriel de Mortillet"
+],
+"vq": [
+"Q740782"
+]
+},
+{
+"s": "4th-dimension roller coaster",
+"qid": "Q238337",
+"v": [
+"Arrow Dynamics"
+],
+"vq": [
+"Q702968"
+]
+},
+{
+"s": "IC 1101",
+"qid": "Q754936",
+"v": [
+"Edward D. Swift"
+],
+"vq": [
+"Q738178"
+]
+},
+{
+"s": "I2C bus",
+"qid": "Q750469",
+"v": [
+"NXP Semiconductors"
+],
+"vq": [
+"Q1155668"
+]
+},
+{
+"s": "roentgenium",
+"qid": "Q1272",
+"v": [
+"GSI Helmholtz Centre for Heavy Ion Research"
+],
+"vq": [
+"Q703993"
+]
+},
+{
+"s": "31 Euphrosyne",
+"qid": "Q150863",
+"v": [
+"James Ferguson"
+],
+"vq": [
+"Q445158"
+]
+},
+{
+"s": "anthropic principle",
+"qid": "Q240581",
+"v": [
+"Brandon Carter"
+],
+"vq": [
+"Q898131"
+]
+},
+{
+"s": "Brainfuck",
+"qid": "Q244627",
+"v": [
+"Urban Muller"
+],
+"vq": [
+"Q1053869"
+]
+},
+{
+"s": "Pelton wheel",
+"qid": "Q745900",
+"v": [
+"Lester Allan Pelton"
+],
+"vq": [
+"Q543494"
+]
+},
+{
+"s": "Kaposi's sarcoma",
+"qid": "Q725345",
+"v": [
+"Mor Kaposi"
+],
+"vq": [
+"Q551538"
+]
+},
+{
+"s": "octonion",
+"qid": "Q743418",
+"v": [
+"John T. Graves"
+],
+"vq": [
+"Q940427"
+]
+},
+{
+"s": "seaborgium",
+"qid": "Q1234",
+"v": [
+"Yuri Oganessian"
+],
+"vq": [
+"Q1144326"
+]
+},
+{
+"s": "bohrium",
+"qid": "Q1249",
+"v": [
+"Yuri Oganessian"
+],
+"vq": [
+"Q1144326"
+]
+},
+{
+"s": "dysaethesia aethiopica",
+"qid": "Q2336418",
+"v": [
+"Samuel A. Cartwright"
+],
+"vq": [
+"Q3062557"
+]
+},
+{
+"s": "drapetomania",
+"qid": "Q2351339",
+"v": [
+"Samuel A. Cartwright"
+],
+"vq": [
+"Q3062557"
+]
+},
+{
+"s": "19521 Chaos",
+"qid": "Q146337",
+"v": [
+"Deep Ecliptic Survey",
+"Marc Buie"
+],
+"vq": [
+"Q1182368",
+"Q1339888"
+]
+},
+{
+"s": "polypropylene",
+"qid": "Q146174",
+"v": [
+"J. Paul Hogan"
+],
+"vq": [
+"Q3182261"
+]
+},
+{
+"s": "one-time pad",
+"qid": "Q150474",
+"v": [
+"Gilbert Vernam",
+"Frank Miller"
+],
+"vq": [
+"Q713359",
+"Q16043588"
+]
+},
+{
+"s": "hassium",
+"qid": "Q1252",
+"v": [
+"GSI Helmholtz Centre for Heavy Ion Research"
+],
+"vq": [
+"Q703993"
+]
+},
+{
+"s": "Westerlund 1",
+"qid": "Q2296213",
+"v": [
+"Bengt Westerlund"
+],
+"vq": [
+"Q517894"
+]
+},
+{
+"s": "Interglossa",
+"qid": "Q2314240",
+"v": [
+"Lancelot Hogben"
+],
+"vq": [
+"Q562117"
+]
+},
+{
+"s": "ruthenium",
+"qid": "Q1086",
+"v": [
+"Karl Ernst Claus"
+],
+"vq": [
+"Q554178"
+]
+},
+{
+"s": "916 America",
+"qid": "Q157989",
+"v": [
+"Grigory Neujmin"
+],
+"vq": [
+"Q445187"
+]
+},
+{
+"s": "ballpoint pen",
+"qid": "Q160137",
+"v": [
+"Marcel Bich"
+],
+"vq": [
+"Q1383758"
+]
+},
+{
+"s": "Square",
+"qid": "Q2755328",
+"v": [
+"Vincent Rijmen",
+"Joan Daemen"
+],
+"vq": [
+"Q433933",
+"Q1690741"
+]
+},
+{
+"s": "maxi single",
+"qid": "Q3046922",
+"v": [
+"Tom Moulton"
+],
+"vq": [
+"Q442117"
+]
+},
+{
+"s": "R Scuti",
+"qid": "Q2987424",
+"v": [
+"Edward Pigott"
+],
+"vq": [
+"Q535209"
+]
+},
+{
+"s": "Armenian hypothesis",
+"qid": "Q2457968",
+"v": [
+"Tamaz Gamkrelidze",
+"Vyacheslav Ivanov"
+],
+"vq": [
+"Q701358",
+"Q794031"
+]
+},
+{
+"s": "Jokyo calendar",
+"qid": "Q2353004",
+"v": [
+"Shibukawa Shunkai"
+],
+"vq": [
+"Q786877"
+]
+},
+{
+"s": "pinscreen animation",
+"qid": "Q2381394",
+"v": [
+"Claire Parker",
+"Alexandre Alexeieff"
+],
+"vq": [
+"Q16009678",
+"Q568102"
+]
+},
+{
+"s": "darmstadtium",
+"qid": "Q1266",
+"v": [
+"GSI Helmholtz Centre for Heavy Ion Research"
+],
+"vq": [
+"Q703993"
+]
+},
+{
+"s": "Clipperton Island",
+"qid": "Q161258",
+"v": [
+"Michel Dubocage",
+"Mathieu Martin de Chassiron"
+],
+"vq": [
+"Q3309508",
+"Q18736533"
+]
+},
+{
+"s": "ferrocement",
+"qid": "Q2438447",
+"v": [
+"Joseph-Louis Lambot",
+"Joseph Monier"
+],
+"vq": [
+"Q434153",
+"Q647426"
+]
+},
+{
+"s": "solar thermal energy",
+"qid": "Q303288",
+"v": [
+"Augustin Mouchot",
+"Frank Shuman"
+],
+"vq": [
+"Q713092",
+"Q1444200"
+]
+},
+{
+"s": "2C-B",
+"qid": "Q229942",
+"v": [
+"Alexander Shulgin"
+],
+"vq": [
+"Q506336"
+]
+},
+{
+"s": "3C 273",
+"qid": "Q229318",
+"v": [
+"Maarten Schmidt"
+],
+"vq": [
+"Q547240"
+]
+},
+{
+"s": "vermouth",
+"qid": "Q231088",
+"v": [
+"Antonio Benedetto Carpano"
+],
+"vq": [
+"Q2590726"
+]
+},
+{
+"s": "Lucy",
+"qid": "Q245388",
+"v": [
+"Donald Johanson",
+"Yves Coppens",
+"Maurice Taieb",
+"Tom Gray"
+],
+"vq": [
+"Q503293",
+"Q1382212",
+"Q2341470",
+"Q22278015"
+]
+},
+{
+"s": "structured program theorem",
+"qid": "Q2635326",
+"v": [
+"Corrado Bohm"
+],
+"vq": [
+"Q943361"
+]
+},
+{
+"s": "Morgan's canon",
+"qid": "Q2639448",
+"v": [
+"C. Lloyd Morgan"
+],
+"vq": [
+"Q1129523"
+]
+},
+{
+"s": "15385 Dallolmo",
+"qid": "Q2478868",
+"v": [
+"San Vittore Observatory"
+],
+"vq": [
+"Q1265856"
+]
+},
+{
+"s": "Littlest Pet Shop",
+"qid": "Q3179648",
+"v": [
+"Kenner Products"
+],
+"vq": [
+"Q1738830"
+]
+},
+{
+"s": "Pease 1",
+"qid": "Q2747799",
+"v": [
+"Francis G. Pease"
+],
+"vq": [
+"Q2659638"
+]
+},
+{
+"s": "kwashiorkor",
+"qid": "Q213151",
+"v": [
+"Cicely Williams"
+],
+"vq": [
+"Q5119355"
+]
+},
+{
+"s": "Sakurai's Object",
+"qid": "Q2715720",
+"v": [
+"Yukio Sakurai"
+],
+"vq": [
+"Q4023212"
+]
+},
+{
+"s": "Vegemite",
+"qid": "Q841470",
+"v": [
+"Cyril P. Callister"
+],
+"vq": [
+"Q5200835"
+]
+},
+{
+"s": "plasticine",
+"qid": "Q840688",
+"v": [
+"William Harbutt"
+],
+"vq": [
+"Q8010845"
+]
+},
+{
+"s": "Worcestershire sauce",
+"qid": "Q842618",
+"v": [
+"William Henry Perrins",
+"John Wheeley Lea"
+],
+"vq": [
+"Q8012116",
+"Q15994574"
+]
+},
+{
+"s": "Caesar salad",
+"qid": "Q275508",
+"v": [
+"Caesar Cardini"
+],
+"vq": [
+"Q957053"
+]
+},
+{
+"s": "meitnerium",
+"qid": "Q1258",
+"v": [
+"GSI Helmholtz Centre for Heavy Ion Research"
+],
+"vq": [
+"Q703993"
+]
+},
+{
+"s": "Kingman Reef",
+"qid": "Q130895",
+"v": [
+"Edmund Fanning"
+],
+"vq": [
+"Q562087"
+]
+},
+{
+"s": "W or Z boson",
+"qid": "Q211922",
+"v": [
+"UA1 experiment",
+"UA2 experiment"
+],
+"vq": [
+"Q674528",
+"Q1157111"
+]
+},
+{
+"s": "Gliese 581g",
+"qid": "Q215921",
+"v": [
+"Steven S. Vogt"
+],
+"vq": [
+"Q2347721"
+]
+},
+{
+"s": "Toblerone",
+"qid": "Q215707",
+"v": [
+"Theodor Tobler"
+],
+"vq": [
+"Q2418392"
+]
+},
+{
+"s": "dynamic programming",
+"qid": "Q380679",
+"v": [
+"Richard E. Bellman"
+],
+"vq": [
+"Q441199"
+]
+},
+{
+"s": "action figure",
+"qid": "Q343566",
+"v": [
+"Hasbro"
+],
+"vq": [
+"Q501476"
+]
+},
+{
+"s": "tragedy of the commons",
+"qid": "Q334622",
+"v": [
+"Garrett Hardin"
+],
+"vq": [
+"Q592132"
+]
+},
+{
+"s": "storyboard",
+"qid": "Q334667",
+"v": [
+"Ted Sears"
+],
+"vq": [
+"Q3517047"
+]
+},
+{
+"s": "lava lamp",
+"qid": "Q839679",
+"v": [
+"Edward Craven Walker"
+],
+"vq": [
+"Q463351"
+]
+},
+{
+"s": "Influenza A virus",
+"qid": "Q834390",
+"v": [
+"Christopher Andrewes"
+],
+"vq": [
+"Q1086486"
+]
+},
+{
+"s": "macadam",
+"qid": "Q301766",
+"v": [
+"John Loudon McAdam"
+],
+"vq": [
+"Q437708"
+]
+},
+{
+"s": "Hungarian algorithm",
+"qid": "Q281922",
+"v": [
+"Harold W. Kuhn"
+],
+"vq": [
+"Q454529"
+]
+},
+{
+"s": "Hindutva",
+"qid": "Q281347",
+"v": [
+"Vinayak Damodar Savarkar"
+],
+"vq": [
+"Q471040"
+]
+},
+{
+"s": "flip book",
+"qid": "Q1172965",
+"v": [
+"John Linett Barnes",
+"Pierre-Hubert Desvignes"
+],
+"vq": [
+"Q3181000",
+"Q57207470"
+]
+},
+{
+"s": "disruptive innovation",
+"qid": "Q1192297",
+"v": [
+"Clayton Christensen"
+],
+"vq": [
+"Q5130292"
+]
+},
+{
+"s": "Jebel Irhoud",
+"qid": "Q846913",
+"v": [
+"Jean-Jacques Hublin",
+"Abdelouahed Ben-Ncer"
+],
+"vq": [
+"Q1684915",
+"Q100575023"
+]
+},
+{
+"s": "Wylie transliteration",
+"qid": "Q844833",
+"v": [
+"Turrell V. Wylie"
+],
+"vq": [
+"Q2397157"
+]
+},
+{
+"s": "Fujita scale",
+"qid": "Q380770",
+"v": [
+"Ted Fujita",
+"Allen Pearson"
+],
+"vq": [
+"Q967509",
+"Q4731820"
+]
+},
+{
+"s": "Pollux b",
+"qid": "Q1205308",
+"v": [
+"Artie P. Hatzes"
+],
+"vq": [
+"Q712442"
+]
+},
+{
+"s": "three-sector model",
+"qid": "Q1256893",
+"v": [
+"Jean Fourastie",
+"Colin Clark",
+"Allan George Barnard Fisher"
+],
+"vq": [
+"Q1351843",
+"Q2603996",
+"Q18353372"
+]
+},
+{
+"s": "Diego Ramirez Islands",
+"qid": "Q386111",
+"v": [
+"Garcia de Nodal expedition"
+],
+"vq": [
+"Q2352172"
+]
+},
+{
+"s": "aerogel",
+"qid": "Q381490",
+"v": [
+"Steven Kistler"
+],
+"vq": [
+"Q3296808"
+]
+},
+{
+"s": "Tau Bootis b",
+"qid": "Q1153700",
+"v": [
+"Geoffrey Marcy"
+],
+"vq": [
+"Q736811"
+]
+},
+{
+"s": "swimming stroke",
+"qid": "Q1154385",
+"v": [
+"John Arthur Trudgen"
+],
+"vq": [
+"Q3809047"
+]
+},
+{
+"s": "Gatorade",
+"qid": "Q304992",
+"v": [
+"Robert Cade"
+],
+"vq": [
+"Q2156727"
+]
+},
+{
+"s": "h-index",
+"qid": "Q310663",
+"v": [
+"Jorge E. Hirsch"
+],
+"vq": [
+"Q2742300"
+]
+},
+{
+"s": "Bellamy salute",
+"qid": "Q3293251",
+"v": [
+"Francis Bellamy"
+],
+"vq": [
+"Q3331099"
+]
+},
+{
+"s": "tennessine",
+"qid": "Q1306",
+"v": [
+"Yuri Oganessian"
+],
+"vq": [
+"Q1144326"
+]
+},
+{
+"s": "Liquid Paper",
+"qid": "Q3247134",
+"v": [
+"Bette Nesmith Graham"
+],
+"vq": [
+"Q447773"
+]
+},
+{
+"s": "plumbing",
+"qid": "Q3241671",
+"v": [
+"Egyptians"
+],
+"vq": [
+"Q1061510"
+]
+},
+{
+"s": "rutherfordium",
+"qid": "Q1226",
+"v": [
+"Albert Ghiorso"
+],
+"vq": [
+"Q468345"
+]
+},
+{
+"s": "brutalist architecture",
+"qid": "Q994776",
+"v": [
+"Reyner Banham",
+"Hans Asplund"
+],
+"vq": [
+"Q647075",
+"Q1280613"
+]
+},
+{
+"s": "Robinson projection",
+"qid": "Q963903",
+"v": [
+"Arthur H. Robinson"
+],
+"vq": [
+"Q709647"
+]
+},
+{
+"s": "Lazarus taxon",
+"qid": "Q763978",
+"v": [
+"David Jablonski"
+],
+"vq": [
+"Q1174840"
+]
+},
+{
+"s": "Benty Grange helmet",
+"qid": "Q818353",
+"v": [
+"Thomas Bateman"
+],
+"vq": [
+"Q3990581"
+]
+},
+{
+"s": "Kruskal's algorithm",
+"qid": "Q797860",
+"v": [
+"Joseph Kruskal"
+],
+"vq": [
+"Q983361"
+]
+},
+{
+"s": "Robinson Crusoe Island",
+"qid": "Q329422",
+"v": [
+"Juan Fernandez"
+],
+"vq": [
+"Q960988"
+]
+},
+{
+"s": "Untermensch",
+"qid": "Q326822",
+"v": [
+"Lothrop Stoddard"
+],
+"vq": [
+"Q1871107"
+]
+},
+{
+"s": "Lyman series",
+"qid": "Q871413",
+"v": [
+"Theodore Lyman"
+],
+"vq": [
+"Q970745"
+]
+},
+{
+"s": "Van Maanen's star",
+"qid": "Q868692",
+"v": [
+"Adriaan van Maanen"
+],
+"vq": [
+"Q2013915"
+]
+},
+{
+"s": "Hoag's Object",
+"qid": "Q872197",
+"v": [
+"Arthur Hoag"
+],
+"vq": [
+"Q2306163"
+]
+},
+{
+"s": "copernicium",
+"qid": "Q1278",
+"v": [
+"GSI Helmholtz Centre for Heavy Ion Research"
+],
+"vq": [
+"Q703993"
+]
+},
+{
+"s": "Comet Ikeya-Seki",
+"qid": "Q872242",
+"v": [
+"Tsutomu Seki",
+"Kaoru Ikeya"
+],
+"vq": [
+"Q453649",
+"Q739441"
+]
+},
+{
+"s": "Congo Peafowl",
+"qid": "Q338996",
+"v": [
+"James Chapin"
+],
+"vq": [
+"Q1680964"
+]
+},
+{
+"s": "endianness",
+"qid": "Q339338",
+"v": [
+"Danny Cohen"
+],
+"vq": [
+"Q5220231"
+]
+},
+{
+"s": "NGC 713",
+"qid": "Q1038488",
+"v": [
+"Francis Preserved Leavenworth"
+],
+"vq": [
+"Q520937"
+]
+},
+{
+"s": "praseodymium",
+"qid": "Q1386",
+"v": [
+"Carl Gustaf Mosander"
+],
+"vq": [
+"Q468316"
+]
+},
+{
+"s": "Gesamtkunstwerk",
+"qid": "Q858403",
+"v": [
+"Karl Friedrich Eusebius Trahndorff"
+],
+"vq": [
+"Q735672"
+]
+},
+{
+"s": "pickleball",
+"qid": "Q866224",
+"v": [
+"Joel Pritchard"
+],
+"vq": [
+"Q1249126"
+]
+},
+{
+"s": "europium",
+"qid": "Q1396",
+"v": [
+"Eugene-Anatole Demarcay"
+],
+"vq": [
+"Q725850"
+]
+},
+{
+"s": "Papyrus Jarf A and B",
+"qid": "Q39343893",
+"v": [
+"Pierre Tallet"
+],
+"vq": [
+"Q3387065"
+]
+},
+{
+"s": "Luminator Bernocchi",
+"qid": "Q22703904",
+"v": [
+"Antonio Bernocchi"
+],
+"vq": [
+"Q3619256"
+]
+},
+{
+"s": "NGC 725",
+"qid": "Q1038583",
+"v": [
+"Francis Preserved Leavenworth"
+],
+"vq": [
+"Q520937"
+]
+},
+{
+"s": "NGC 734",
+"qid": "Q1038646",
+"v": [
+"Francis Preserved Leavenworth"
+],
+"vq": [
+"Q520937"
+]
+},
+{
+"s": "NGC 747",
+"qid": "Q1038780",
+"v": [
+"Francis Preserved Leavenworth"
+],
+"vq": [
+"Q520937"
+]
+},
+{
+"s": "white-collar crime",
+"qid": "Q1137778",
+"v": [
+"Edwin Sutherland"
+],
+"vq": [
+"Q599329"
+]
+},
+{
+"s": "Leclanche cell",
+"qid": "Q1128559",
+"v": [
+"Georges Leclanche"
+],
+"vq": [
+"Q717076"
+]
+},
+{
+"s": "Dimorphos",
+"qid": "Q25387442",
+"v": [
+"Petr Pravec"
+],
+"vq": [
+"Q727817"
+]
+},
+{
+"s": "ruby chocolate",
+"qid": "Q42417413",
+"v": [
+"Barry Callebaut"
+],
+"vq": [
+"Q809018"
+]
+},
+{
+"s": "Linux.Encoder.1",
+"qid": "Q22669996",
+"v": [
+"Dr.Web"
+],
+"vq": [
+"Q1233894"
+]
+},
+{
+"s": "sequential proportional approval voting",
+"qid": "Q25303915",
+"v": [
+"Thorvald N. Thiele"
+],
+"vq": [
+"Q1242983"
+]
+},
+{
+"s": "Laniakea Supercluster",
+"qid": "Q17863945",
+"v": [
+"R. Brent Tully",
+"Helene Courtois",
+"Daniel Pomarede",
+"Yehuda Hoffman"
+],
+"vq": [
+"Q535965",
+"Q18326661",
+"Q53953139",
+"Q96864763"
+]
+},
+{
+"s": "Macintosh 128K",
+"qid": "Q1137478",
+"v": [
+"Steve Wozniak"
+],
+"vq": [
+"Q483382"
+]
+},
+{
+"s": "knitting machine",
+"qid": "Q1094365",
+"v": [
+"William Lee"
+],
+"vq": [
+"Q611727"
+]
+},
+{
+"s": "NGC 726",
+"qid": "Q1038593",
+"v": [
+"Frank Muller"
+],
+"vq": [
+"Q936972"
+]
+},
+{
+"s": "NGC 715",
+"qid": "Q1038502",
+"v": [
+"Ormond Stone"
+],
+"vq": [
+"Q945845"
+]
+},
+{
+"s": "Myers-Briggs Type Indicator",
+"qid": "Q897939",
+"v": [
+"Katherine Cook Briggs",
+"Isabel Briggs Myers"
+],
+"vq": [
+"Q2750262",
+"Q3154819"
+]
+},
+{
+"s": "smog tower",
+"qid": "Q60767354",
+"v": [
+"Daan Roosegaarde"
+],
+"vq": [
+"Q5207373"
+]
+},
+{
+"s": "personal space",
+"qid": "Q5839806",
+"v": [
+"Edward T. Hall"
+],
+"vq": [
+"Q725494"
+]
+},
+{
+"s": "Marie Neurath",
+"qid": "Q6762967",
+"v": [
+"International System of Typographic Picture Education"
+],
+"vq": [
+"Q735209"
+]
+},
+{
+"s": "Southern Railway multiple unit numbering and classification",
+"qid": "Q7570379",
+"v": [
+"Southern Railway"
+],
+"vq": [
+"Q741266"
+]
+},
+{
+"s": "massive resistance",
+"qid": "Q6784808",
+"v": [
+"Harry F. Byrd"
+],
+"vq": [
+"Q775382"
+]
+},
+{
+"s": "NGC 739",
+"qid": "Q1038699",
+"v": [
+"Ralph Copeland"
+],
+"vq": [
+"Q945862"
+]
+},
+{
+"s": "Cassegrain mirror system",
+"qid": "Q1048295",
+"v": [
+"Laurent Cassegrain"
+],
+"vq": [
+"Q1352012"
+]
+},
+{
+"s": "pattern language",
+"qid": "Q1294584",
+"v": [
+"Christopher Alexander"
+],
+"vq": [
+"Q455076"
+]
+},
+{
+"s": "bubblegum",
+"qid": "Q1318753",
+"v": [
+"Walter Diemer"
+],
+"vq": [
+"Q7964682"
+]
+},
+{
+"s": "Hodge conjecture",
+"qid": "Q1143138",
+"v": [
+"W. V. D. Hodge"
+],
+"vq": [
+"Q1356359"
+]
+},
+{
+"s": "ground proximity warning system",
+"qid": "Q1138034",
+"v": [
+"C. Donald Bateman"
+],
+"vq": [
+"Q2958935"
+]
+},
+{
+"s": "McIntosh",
+"qid": "Q1144556",
+"v": [
+"John McIntosh"
+],
+"vq": [
+"Q3182058"
+]
+},
+{
+"s": "information hazard",
+"qid": "Q105952144",
+"v": [
+"Nick Bostrom"
+],
+"vq": [
+"Q460475"
+]
+},
+{
+"s": "planetesimal",
+"qid": "Q389824",
+"v": [
+"Thomas Chrowder Chamberlin",
+"Viktor Safronov"
+],
+"vq": [
+"Q981419",
+"Q2599559"
+]
+},
+{
+"s": "ocean thermal energy conversion",
+"qid": "Q1125947",
+"v": [
+"Jacques-Arsene d'Arsonval"
+],
+"vq": [
+"Q547276"
+]
+},
+{
+"s": "Janko keyboard",
+"qid": "Q1107170",
+"v": [
+"Paul von Janko"
+],
+"vq": [
+"Q552053"
+]
+},
+{
+"s": "bar chart",
+"qid": "Q1124595",
+"v": [
+"William Playfair"
+],
+"vq": [
+"Q738532"
+]
+},
+{
+"s": "chlorofluorocarbon",
+"qid": "Q960800",
+"v": [
+"Frederic Swarts"
+],
+"vq": [
+"Q979136"
+]
+},
+{
+"s": "Hayflick limit",
+"qid": "Q899798",
+"v": [
+"Leonard Hayflick"
+],
+"vq": [
+"Q1819009"
+]
+},
+{
+"s": "lanthanum",
+"qid": "Q1801",
+"v": [
+"Carl Gustaf Mosander"
+],
+"vq": [
+"Q468316"
+]
+},
+{
+"s": "Greek fire",
+"qid": "Q179537",
+"v": [
+"Callinicus of Heliopolis"
+],
+"vq": [
+"Q705149"
+]
+},
+{
+"s": "486958 Arrokoth",
+"qid": "Q18325885",
+"v": [
+"Marc Buie",
+"New Horizons KBO Search"
+],
+"vq": [
+"Q1339888",
+"Q114234115"
+]
+},
+{
+"s": "grow light",
+"qid": "Q5611613",
+"v": [
+"Andrei Famintsyn"
+],
+"vq": [
+"Q2067228"
+]
+},
+{
+"s": "Dale-Chall readability formula",
+"qid": "Q5210828",
+"v": [
+"Edgar Dale",
+"Jeanne Chall"
+],
+"vq": [
+"Q2884904",
+"Q15452402"
+]
+},
+{
+"s": "Thomasson",
+"qid": "Q11321390",
+"v": [
+"Genpei Akasegawa"
+],
+"vq": [
+"Q3082929"
+]
+},
+{
+"s": "Cross-polarization",
+"qid": "Q108913365",
+"v": [
+"Alexander Pines",
+"John S. Waugh"
+],
+"vq": [
+"Q908521",
+"Q1701664"
+]
+},
+{
+"s": "Cyrus cylinder",
+"qid": "Q405008",
+"v": [
+"Hormuzd Rassam"
+],
+"vq": [
+"Q1285498"
+]
+},
+{
+"s": "oxycodone",
+"qid": "Q407535",
+"v": [
+"Edmund Speyer",
+"Martin Freund"
+],
+"vq": [
+"Q1286839",
+"Q18025262"
+]
+},
+{
+"s": "Judeopolonia",
+"qid": "Q4205372",
+"v": [
+"Julian Ursyn Niemcewicz"
+],
+"vq": [
+"Q458241"
+]
+},
+{
+"s": "Marauder's Map",
+"qid": "Q3510174",
+"v": [
+"Marauders"
+],
+"vq": [
+"Q1317575"
+]
+},
+{
+"s": "274301 Wikipedia",
+"qid": "Q3913001",
+"v": [
+"Andrushivka Astronomical Observatory"
+],
+"vq": [
+"Q2078697"
+]
+},
+{
+"s": "Westerlund 2",
+"qid": "Q1331013",
+"v": [
+"Bengt Westerlund"
+],
+"vq": [
+"Q517894"
+]
+},
+{
+"s": "duck test",
+"qid": "Q1324171",
+"v": [
+"James Whitcomb Riley"
+],
+"vq": [
+"Q770177"
+]
+},
+{
+"s": "bacteriophage",
+"qid": "Q165028",
+"v": [
+"Felix d'Herelle",
+"Frederick Twort"
+],
+"vq": [
+"Q962057",
+"Q2761784"
+]
+},
+{
+"s": "erbium",
+"qid": "Q1849",
+"v": [
+"Carl Gustaf Mosander"
+],
+"vq": [
+"Q468316"
+]
+},
+{
+"s": "Shogun Warriors",
+"qid": "Q16167313",
+"v": [
+"Popy"
+],
+"vq": [
+"Q3398059"
+]
+},
+{
+"s": "electrostatic precipitator",
+"qid": "Q1326895",
+"v": [
+"Frederick Gardner Cottrell"
+],
+"vq": [
+"Q908538"
+]
+},
+{
+"s": "Silicon Valley",
+"qid": "Q163820",
+"v": [
+"Don Hoefler"
+],
+"vq": [
+"Q1238997"
+]
+},
+{
+"s": "lawrencium",
+"qid": "Q1905",
+"v": [
+"Albert Ghiorso"
+],
+"vq": [
+"Q468345"
+]
+},
+{
+"s": "Vernier scale",
+"qid": "Q14946576",
+"v": [
+"Pierre Vernier"
+],
+"vq": [
+"Q956260"
+]
+},
+{
+"s": "Great Replacement",
+"qid": "Q17629329",
+"v": [
+"Renaud Camus"
+],
+"vq": [
+"Q2566436"
+]
+},
+{
+"s": "Christmas seal",
+"qid": "Q15138174",
+"v": [
+"Einar Holboll"
+],
+"vq": [
+"Q3049449"
+]
+},
+{
+"s": "Rebecca Enonchong",
+"qid": "Q16842701",
+"v": [
+"electronic payment"
+],
+"vq": [
+"Q3323516"
+]
+},
+{
+"s": "Smint",
+"qid": "Q7544790",
+"v": [
+"Chupa Chups"
+],
+"vq": [
+"Q938535"
+]
+},
+{
+"s": "graham cracker",
+"qid": "Q5593383",
+"v": [
+"Sylvester Graham"
+],
+"vq": [
+"Q1350388"
+]
+},
+{
+"s": "Rock 'Em Sock 'Em Robots",
+"qid": "Q7354207",
+"v": [
+"Marvin Glass and Associates"
+],
+"vq": [
+"Q1906072"
+]
+},
+{
+"s": "385695 Clete",
+"qid": "Q2230779",
+"v": [
+"Chadwick Trujillo"
+],
+"vq": [
+"Q499195"
+]
+},
+{
+"s": "earthship",
+"qid": "Q2296205",
+"v": [
+"Mike Reynolds"
+],
+"vq": [
+"Q3313515"
+]
+},
+{
+"s": "Westerlund 1-26",
+"qid": "Q14914833",
+"v": [
+"Bengt Westerlund"
+],
+"vq": [
+"Q517894"
+]
+},
+{
+"s": "amplituhedron",
+"qid": "Q14928243",
+"v": [
+"Nima Arkani-Hamed",
+"Jaroslav Trnka"
+],
+"vq": [
+"Q545142",
+"Q111192446"
+]
+},
+{
+"s": "chocolate chip cookie",
+"qid": "Q14169302",
+"v": [
+"Ruth Graves Wakefield"
+],
+"vq": [
+"Q3453622"
+]
+},
+{
+"s": "S",
+"qid": "Q396845",
+"v": [
+"Petru Maior"
+],
+"vq": [
+"Q897482"
+]
+},
+{
+"s": "monster group",
+"qid": "Q392663",
+"v": [
+"Robert Griess"
+],
+"vq": [
+"Q2157373"
+]
+},
+{
+"s": "Volkswagen emissions scandal",
+"qid": "Q21000630",
+"v": [
+"United States Environmental Protection Agency",
+"California Air Resources Board",
+"International Council on Clean Transportation"
+],
+"vq": [
+"Q460173",
+"Q1026794",
+"Q21002457"
+]
+},
+{
+"s": "quantum suicide",
+"qid": "Q20077590",
+"v": [
+"Hans Moravec"
+],
+"vq": [
+"Q708003"
+]
+},
+{
+"s": "serotonin",
+"qid": "Q167934",
+"v": [
+"Arda Green"
+],
+"vq": [
+"Q638355"
+]
+},
+{
+"s": "Gliese 581 c",
+"qid": "Q170347",
+"v": [
+"High Accuracy Radial Velocity Planet Searcher"
+],
+"vq": [
+"Q568117"
+]
+},
+{
+"s": "Fujiwhara effect",
+"qid": "Q1376614",
+"v": [
+"Sakuhei Fujiwhara"
+],
+"vq": [
+"Q1059342"
+]
+},
+{
+"s": "Elliott wave principle",
+"qid": "Q1332342",
+"v": [
+"Ralph Nelson Elliott"
+],
+"vq": [
+"Q1397181"
+]
+},
+{
+"s": "Mogel-Dellinger effect",
+"qid": "Q1363945",
+"v": [
+"Hans Mogel"
+],
+"vq": [
+"Q1581422"
+]
+},
+{
+"s": "Scott Island",
+"qid": "Q1345909",
+"v": [
+"William Colbeck"
+],
+"vq": [
+"Q3111527"
+]
+},
+{
+"s": "O'Neill cylinder",
+"qid": "Q2043389",
+"v": [
+"Gerard K. O'Neill"
+],
+"vq": [
+"Q538399"
+]
+},
+{
+"s": "165659 Michaelhicks",
+"qid": "Q2085223",
+"v": [
+"Near-Earth Asteroid Tracking"
+],
+"vq": [
+"Q1140499"
+]
+},
+{
+"s": "189930 Jeanneherbert",
+"qid": "Q2085262",
+"v": [
+"David Healy"
+],
+"vq": [
+"Q1174698"
+]
+},
+{
+"s": "positional notation",
+"qid": "Q1747853",
+"v": [
+"Sumerians",
+"Babylonians"
+],
+"vq": [
+"Q656043",
+"Q797930"
+]
+},
+{
+"s": "ethology",
+"qid": "Q7155",
+"v": [
+"Isidore Geoffroy Saint-Hilaire"
+],
+"vq": [
+"Q521190"
+]
+},
+{
+"s": "arc welding",
+"qid": "Q422937",
+"v": [
+"Nikolay Slavyanov"
+],
+"vq": [
+"Q2630661"
+]
+},
+{
+"s": "Sue",
+"qid": "Q1514294",
+"v": [
+"Sue Hendrickson"
+],
+"vq": [
+"Q454737"
+]
+},
+{
+"s": "Resusci Anne",
+"qid": "Q1476188",
+"v": [
+"Peter Safar",
+"Asmund Laerdal"
+],
+"vq": [
+"Q684673",
+"Q4807454"
+]
+},
+{
+"s": "Raven's Progressive Matrices",
+"qid": "Q1510887",
+"v": [
+"John Carlyle Raven"
+],
+"vq": [
+"Q1387249"
+]
+},
+{
+"s": "corrugated galvanised iron",
+"qid": "Q1432769",
+"v": [
+"Henry Robinson Palmer"
+],
+"vq": [
+"Q1607222"
+]
+},
+{
+"s": "Lanzarote",
+"qid": "Q182432",
+"v": [
+"Lancelotto Malocello"
+],
+"vq": [
+"Q537601"
+]
+},
+{
+"s": "JSON",
+"qid": "Q2063",
+"v": [
+"Douglas Crockford"
+],
+"vq": [
+"Q3037998"
+]
+},
+{
+"s": "162173 Ryugu",
+"qid": "Q1385178",
+"v": [
+"Lincoln Near-Earth Asteroid Research"
+],
+"vq": [
+"Q735603"
+]
+},
+{
+"s": "xiao",
+"qid": "Q1394795",
+"v": [
+"Qiang"
+],
+"vq": [
+"Q841325"
+]
+},
+{
+"s": "margarine",
+"qid": "Q4287",
+"v": [
+"Hippolyte Mege-Mouries"
+],
+"vq": [
+"Q554521"
+]
+},
+{
+"s": "Harappa",
+"qid": "Q185562",
+"v": [
+"John Marshall",
+"Rakhaldas Bandyopadhyay"
+],
+"vq": [
+"Q1376456",
+"Q7286651"
+]
+},
+{
+"s": "Maglite",
+"qid": "Q1884262",
+"v": [
+"Anthony Maglica"
+],
+"vq": [
+"Q573560"
+]
+},
+{
+"s": "hyperthermophile",
+"qid": "Q1784119",
+"v": [
+"Thomas D. Brock"
+],
+"vq": [
+"Q677897"
+]
+},
+{
+"s": "Tautavel Man",
+"qid": "Q1920746",
+"v": [
+"Henry de Lumley",
+"Marie-Antoinette de Lumley"
+],
+"vq": [
+"Q1388715",
+"Q28495093"
+]
+},
+{
+"s": "grunerite",
+"qid": "Q420442",
+"v": [
+"Emmanuel-Louis Gruner"
+],
+"vq": [
+"Q3052525"
+]
+},
+{
+"s": "fluoxetine",
+"qid": "Q422244",
+"v": [
+"David T. Wong"
+],
+"vq": [
+"Q5240254"
+]
+},
+{
+"s": "Pareto principle",
+"qid": "Q182667",
+"v": [
+"Joseph M. Juran"
+],
+"vq": [
+"Q536301"
+]
+},
+{
+"s": "reinforced concrete",
+"qid": "Q184190",
+"v": [
+"Joseph Monier"
+],
+"vq": [
+"Q647426"
+]
+},
+{
+"s": "ageism",
+"qid": "Q438946",
+"v": [
+"Robert N. Butler"
+],
+"vq": [
+"Q465106"
+]
+},
+{
+"s": "adjustable wrench",
+"qid": "Q449109",
+"v": [
+"Johan Petter Johansson"
+],
+"vq": [
+"Q1692061"
+]
+},
+{
+"s": "stainless steel",
+"qid": "Q172587",
+"v": [
+"Harry Brearley"
+],
+"vq": [
+"Q470651"
+]
+},
+{
+"s": "Great Comet of 1811",
+"qid": "Q1422215",
+"v": [
+"Honore Flaugergues"
+],
+"vq": [
+"Q492736"
+]
+},
+{
+"s": "Dobsonian telescope",
+"qid": "Q1430326",
+"v": [
+"John Dobson"
+],
+"vq": [
+"Q958609"
+]
+},
+{
+"s": "thermostat",
+"qid": "Q187665",
+"v": [
+"Warren Seymour Johnson"
+],
+"vq": [
+"Q1337499"
+]
+},
+{
+"s": "electromagnet",
+"qid": "Q178032",
+"v": [
+"William Sturgeon"
+],
+"vq": [
+"Q472515"
+]
+},
+{
+"s": "C-41",
+"qid": "Q172852",
+"v": [
+"Kodak"
+],
+"vq": [
+"Q486269"
+]
+},
+{
+"s": "fentanyl",
+"qid": "Q407541",
+"v": [
+"Paul Janssen"
+],
+"vq": [
+"Q1385182"
+]
+},
+{
+"s": "Virgo Supercluster",
+"qid": "Q175760",
+"v": [
+"Gerard de Vaucouleurs"
+],
+"vq": [
+"Q981340"
+]
+},
+{
+"s": "permaculture",
+"qid": "Q4572",
+"v": [
+"Bill Mollison",
+"David Holmgren"
+],
+"vq": [
+"Q554966",
+"Q583264"
+]
+},
+{
+"s": "cyclonite",
+"qid": "Q190020",
+"v": [
+"Georg Friedrich Henning"
+],
+"vq": [
+"Q1504310"
+]
+},
+{
+"s": "Serial ATA",
+"qid": "Q188639",
+"v": [
+"Serial ATA International Organization"
+],
+"vq": [
+"Q1536813"
+]
+},
+{
+"s": "futsal",
+"qid": "Q171401",
+"v": [
+"Juan Carlos Ceriani Gralier"
+],
+"vq": [
+"Q3187604"
+]
+},
+{
+"s": "snooker",
+"qid": "Q11015",
+"v": [
+"Neville Francis Fitzgerald Chamberlain"
+],
+"vq": [
+"Q2565047"
+]
+},
+{
+"s": "terbium",
+"qid": "Q1838",
+"v": [
+"Carl Gustaf Mosander"
+],
+"vq": [
+"Q468316"
+]
+},
+{
+"s": "factitious disorder imposed on another",
+"qid": "Q1414765",
+"v": [
+"Roy Meadow"
+],
+"vq": [
+"Q3121621"
+]
+},
+{
+"s": "orthopedic cast",
+"qid": "Q1526584",
+"v": [
+"Antonius Mathijsen"
+],
+"vq": [
+"Q606673"
+]
+},
+{
+"s": "McGurk effect",
+"qid": "Q1542752",
+"v": [
+"Harry McGurk",
+"John Macdonald"
+],
+"vq": [
+"Q2784387",
+"Q3181977"
+]
+},
+{
+"s": "Lagoon Nebula",
+"qid": "Q11243",
+"v": [
+"Guillaume Le Gentil",
+"Giovan Battista Hodierna"
+],
+"vq": [
+"Q445076",
+"Q55007799"
+]
+},
+{
+"s": "Ollie",
+"qid": "Q2016388",
+"v": [
+"Alan Gelfand"
+],
+"vq": [
+"Q1376733"
+]
+},
+{
+"s": "Newcomb's problem",
+"qid": "Q1930546",
+"v": [
+"William Newcomb"
+],
+"vq": [
+"Q8016090"
+]
+},
+{
+"s": "Mohenjo-daro",
+"qid": "Q5725",
+"v": [
+"John Marshall",
+"Rakhaldas Bandyopadhyay"
+],
+"vq": [
+"Q1376456",
+"Q7286651"
+]
+},
+{
+"s": "headphone",
+"qid": "Q186819",
+"v": [
+"Ernest Mercadier"
+],
+"vq": [
+"Q3057082"
+]
+},
+{
+"s": "Cro-Magnon Man",
+"qid": "Q179234",
+"v": [
+"Louis Lartet"
+],
+"vq": [
+"Q946158"
+]
+},
+{
+"s": "agorism",
+"qid": "Q1989705",
+"v": [
+"Samuel Edward Konkin III"
+],
+"vq": [
+"Q1110509"
+]
+},
+{
+"s": "hovercraft",
+"qid": "Q185757",
+"v": [
+"Christopher Cockerell"
+],
+"vq": [
+"Q469938"
+]
+},
+{
+"s": "spaghetti-tree",
+"qid": "Q185736",
+"v": [
+"Panorama"
+],
+"vq": [
+"Q1247810"
+]
+},
+{
+"s": "Birch and Swinnerton-Dyer conjecture",
+"qid": "Q527863",
+"v": [
+"Bryan Birch",
+"Peter Swinnerton-Dyer"
+],
+"vq": [
+"Q950911",
+"Q1357003"
+]
+},
+{
+"s": "tricycle",
+"qid": "Q536135",
+"v": [
+"Stephan Farffler"
+],
+"vq": [
+"Q1805055"
+]
+},
+{
+"s": "Crab Nebula",
+"qid": "Q10934",
+"v": [
+"John Bevis"
+],
+"vq": [
+"Q437582"
+]
+},
+{
+"s": "smiley",
+"qid": "Q11241",
+"v": [
+"Harvey Ball"
+],
+"vq": [
+"Q771669"
+]
+},
+{
+"s": "electric chair",
+"qid": "Q185639",
+"v": [
+"Harold P. Brown",
+"Alfred P. Southwick"
+],
+"vq": [
+"Q1884150",
+"Q4723256"
+]
+},
+{
+"s": "ukiyo-e",
+"qid": "Q185905",
+"v": [
+"Hishikawa Moronobu"
+],
+"vq": [
+"Q746217"
+]
+},
+{
+"s": "photography",
+"qid": "Q11633",
+"v": [
+"Thomas Wedgwood"
+],
+"vq": [
+"Q933545"
+]
+},
+{
+"s": "originalism",
+"qid": "Q453503",
+"v": [
+"Robert Bork"
+],
+"vq": [
+"Q1365780"
+]
+},
+{
+"s": "Edwards syndrome",
+"qid": "Q457737",
+"v": [
+"John H. Edwards"
+],
+"vq": [
+"Q1385898"
+]
+},
+{
+"s": "Phaistos disc",
+"qid": "Q465338",
+"v": [
+"Luigi Pernier"
+],
+"vq": [
+"Q1612529"
+]
+},
+{
+"s": "neon lamp",
+"qid": "Q622970",
+"v": [
+"Georges Claude"
+],
+"vq": [
+"Q537061"
+]
+},
+{
+"s": "Ross 154",
+"qid": "Q611552",
+"v": [
+"Frank Elmore Ross"
+],
+"vq": [
+"Q1349485"
+]
+},
+{
+"s": "canine distemper",
+"qid": "Q601037",
+"v": [
+"Henri Carre"
+],
+"vq": [
+"Q1605757"
+]
+},
+{
+"s": "Messier 15",
+"qid": "Q11332",
+"v": [
+"Giovanni Domenico Maraldi"
+],
+"vq": [
+"Q722528"
+]
+},
+{
+"s": "101955 Bennu",
+"qid": "Q11558",
+"v": [
+"Lincoln Near-Earth Asteroid Research"
+],
+"vq": [
+"Q735603"
+]
+},
+{
+"s": "pectin",
+"qid": "Q188154",
+"v": [
+"Henri Braconnot"
+],
+"vq": [
+"Q908581"
+]
+},
+{
+"s": "autoclave",
+"qid": "Q188223",
+"v": [
+"Charles Chamberland"
+],
+"vq": [
+"Q1063929"
+]
+},
+{
+"s": "Turner syndrome",
+"qid": "Q202849",
+"v": [
+"Henry Turner"
+],
+"vq": [
+"Q582761"
+]
+},
+{
+"s": "shower",
+"qid": "Q7863",
+"v": [
+"Francois Merry Delabost"
+],
+"vq": [
+"Q3085359"
+]
+},
+{
+"s": "trumpet",
+"qid": "Q8338",
+"v": [
+"Tyrrhenus"
+],
+"vq": [
+"Q1400413"
+]
+},
+{
+"s": "cartridge",
+"qid": "Q37144",
+"v": [
+"Jean Samuel Pauly"
+],
+"vq": [
+"Q546464"
+]
+},
+{
+"s": "Orion Nebula",
+"qid": "Q13903",
+"v": [
+"Nicolas-Claude Fabri de Peiresc"
+],
+"vq": [
+"Q440183"
+]
+},
+{
+"s": "Sicilian Defence",
+"qid": "Q188566",
+"v": [
+"Giulio Cesare Polerio"
+],
+"vq": [
+"Q555315"
+]
+},
+{
+"s": "barbed wire",
+"qid": "Q192065",
+"v": [
+"Joseph Glidden",
+"Lucien B. Smith"
+],
+"vq": [
+"Q719630",
+"Q109767368"
+]
+},
+{
+"s": "photo booth",
+"qid": "Q494312",
+"v": [
+"Anatol Josepho"
+],
+"vq": [
+"Q478552"
+]
+},
+{
+"s": "Bishapur",
+"qid": "Q477898",
+"v": [
+"Roman Ghirshman"
+],
+"vq": [
+"Q1386600"
+]
+},
+{
+"s": "Cox's Orange Pippin",
+"qid": "Q492655",
+"v": [
+"Richard Cox"
+],
+"vq": [
+"Q2149246"
+]
+},
+{
+"s": "field-programmable gate array",
+"qid": "Q190411",
+"v": [
+"Xilinx"
+],
+"vq": [
+"Q1046482"
+]
+},
+{
+"s": "Wollemia nobilis",
+"qid": "Q190510",
+"v": [
+"David Noble"
+],
+"vq": [
+"Q5238056"
+]
+},
+{
+"s": "Schmitt trigger",
+"qid": "Q202957",
+"v": [
+"Otto Schmitt"
+],
+"vq": [
+"Q706821"
+]
+},
+{
+"s": "thalidomide",
+"qid": "Q203174",
+"v": [
+"Heinrich Muckter"
+],
+"vq": [
+"Q1423791"
+]
+},
+{
+"s": "korfball",
+"qid": "Q192937",
+"v": [
+"Nico Broekhuysen"
+],
+"vq": [
+"Q2151278"
+]
+},
+{
+"s": "Hallstatt culture",
+"qid": "Q202165",
+"v": [
+"Bror Emil Hildebrand"
+],
+"vq": [
+"Q990655"
+]
+},
+{
+"s": "M1 Garand",
+"qid": "Q204046",
+"v": [
+"John Garand"
+],
+"vq": [
+"Q1317174"
+]
+},
+{
+"s": "Zipf's law",
+"qid": "Q205472",
+"v": [
+"George Kingsley Zipf"
+],
+"vq": [
+"Q548244"
+]
+},
+{
+"s": "aromatherapy",
+"qid": "Q206202",
+"v": [
+"Rene-Maurice Gattefosse"
+],
+"vq": [
+"Q2144507"
+]
+},
+{
+"s": "alpha-beta pruning",
+"qid": "Q570496",
+"v": [
+"Arthur Samuel",
+"Alexander Brudno"
+],
+"vq": [
+"Q710266",
+"Q4097133"
+]
+},
+{
+"s": "Upsilon Andromedae d",
+"qid": "Q552425",
+"v": [
+"Geoffrey Marcy"
+],
+"vq": [
+"Q736811"
+]
+},
+{
+"s": "Werther's Original",
+"qid": "Q548437",
+"v": [
+"Gustav Nebel"
+],
+"vq": [
+"Q2754296"
+]
+},
+{
+"s": "Tay-Sachs disease",
+"qid": "Q560337",
+"v": [
+"Bernard Sachs",
+"Waren Tay"
+],
+"vq": [
+"Q2898581",
+"Q3089512"
+]
+},
+{
+"s": "Huntington's disease",
+"qid": "Q190564",
+"v": [
+"George Huntington"
+],
+"vq": [
+"Q454311"
+]
+},
+{
+"s": "Levenshtein distance",
+"qid": "Q496939",
+"v": [
+"Vladimir Levenshtein"
+],
+"vq": [
+"Q560858"
+]
+},
+{
+"s": "approval voting",
+"qid": "Q526530",
+"v": [
+"Peter C. Fishburn",
+"Steven Brams"
+],
+"vq": [
+"Q3376572",
+"Q3499190"
+]
+},
+{
+"s": "pencil",
+"qid": "Q14674",
+"v": [
+"Nicolas-Jacques Conte"
+],
+"vq": [
+"Q907411"
+]
+},
+{
+"s": "sudoku",
+"qid": "Q44914",
+"v": [
+"Howard Garns"
+],
+"vq": [
+"Q1631817"
+]
+},
+{
+"s": "Allan Hills 84001",
+"qid": "Q47580",
+"v": [
+"ANSMET"
+],
+"vq": [
+"Q571151"
+]
+},
+{
+"s": "Pepsi",
+"qid": "Q47719",
+"v": [
+"Caleb Bradham"
+],
+"vq": [
+"Q706204"
+]
+},
+{
+"s": "Bluetooth",
+"qid": "Q39531",
+"v": [
+"Jaap Haartsen"
+],
+"vq": [
+"Q2545457"
+]
+},
+{
+"s": "Basic English",
+"qid": "Q26746",
+"v": [
+"Charles Kay Ogden"
+],
+"vq": [
+"Q503276"
+]
+},
+{
+"s": "Gould Belt",
+"qid": "Q24469",
+"v": [
+"Benjamin Apthorp Gould"
+],
+"vq": [
+"Q520915"
+]
+},
+{
+"s": "Black Eye Galaxy",
+"qid": "Q13983",
+"v": [
+"Edward Pigott"
+],
+"vq": [
+"Q535209"
+]
+},
+{
+"s": "Horsehead Nebula",
+"qid": "Q14271",
+"v": [
+"Antonio Mateu Lahoz"
+],
+"vq": [
+"Q3619862"
+]
+},
+{
+"s": "Bouvet Island",
+"qid": "Q23408",
+"v": [
+"Jean-Baptiste Charles Bouvet de Lozier"
+],
+"vq": [
+"Q381005"
+]
+},
+{
+"s": "jackhammer",
+"qid": "Q19766",
+"v": [
+"Charles Brady King"
+],
+"vq": [
+"Q1063795"
+]
+},
+{
+"s": "typewriter",
+"qid": "Q46335",
+"v": [
+"Christopher Latham Sholes",
+"Carlos Glidden",
+"Frank Haven Hall",
+"Samuel W. Soule"
+],
+"vq": [
+"Q453351",
+"Q5042124",
+"Q5487157",
+"Q7412852"
+]
+},
+{
+"s": "Leyden jar",
+"qid": "Q23645",
+"v": [
+"Ewald Georg von Kleist"
+],
+"vq": [
+"Q695938"
+]
+},
+{
+"s": "utility knife",
+"qid": "Q23769",
+"v": [
+"Stanley Black & Decker",
+"Olfa"
+],
+"vq": [
+"Q706094",
+"Q972980"
+]
+},
+{
+"s": "Apgar score",
+"qid": "Q210797",
+"v": [
+"Virginia Apgar"
+],
+"vq": [
+"Q463891"
+]
+},
+{
+"s": "Isaac Asimov",
+"qid": "Q34981",
+"v": [
+"positronic brain",
+"positronic robot"
+],
+"vq": [
+"Q2488408",
+"Q3939311"
+]
+},
+{
+"s": "matryoshka doll",
+"qid": "Q17297",
+"v": [
+"Vasily Zvyozdochkin"
+],
+"vq": [
+"Q7916814"
+]
+},
+{
+"s": "induction motor",
+"qid": "Q207450",
+"v": [
+"Mikhail Dolivo-Dobrovolsky"
+],
+"vq": [
+"Q698816"
+]
+},
+{
+"s": "La Tene culture",
+"qid": "Q208247",
+"v": [
+"Bror Emil Hildebrand"
+],
+"vq": [
+"Q990655"
+]
+},
+{
+"s": "Brinell hardness test",
+"qid": "Q714750",
+"v": [
+"Johan August Brinell"
+],
+"vq": [
+"Q550463"
+]
+},
+{
+"s": "cochlear implant",
+"qid": "Q724965",
+"v": [
+"William F. House"
+],
+"vq": [
+"Q8008807"
+]
+},
+{
+"s": "Messier 32",
+"qid": "Q13720",
+"v": [
+"Guillaume Le Gentil"
+],
+"vq": [
+"Q445076"
+]
+},
+{
+"s": "Eta Carinae",
+"qid": "Q12185",
+"v": [
+"Pieter Dirkszoon Keyser"
+],
+"vq": [
+"Q961926"
+]
+},
+{
+"s": "Ferris wheel",
+"qid": "Q202570",
+"v": [
+"George Washington Gale Ferris, Jr."
+],
+"vq": [
+"Q925160"
+]
+},
+{
+"s": "jet stream",
+"qid": "Q202325",
+"v": [
+"Wasaburo Oishi"
+],
+"vq": [
+"Q3180013"
+]
+},
+{
+"s": "gas turbine",
+"qid": "Q193470",
+"v": [
+"John Barber"
+],
+"vq": [
+"Q1699263"
+]
+},
+{
+"s": "28978 Ixion",
+"qid": "Q15591",
+"v": [
+"Deep Ecliptic Survey",
+"Marc Buie"
+],
+"vq": [
+"Q1182368",
+"Q1339888"
+]
+},
+{
+"s": "Cupid",
+"qid": "Q15655",
+"v": [
+"Jack J. Lissauer",
+"Mark Robert Showalter"
+],
+"vq": [
+"Q3130772",
+"Q5999525"
+]
+},
+{
+"s": "3200 Phaethon",
+"qid": "Q18944",
+"v": [
+"IRAS"
+],
+"vq": [
+"Q724913"
+]
+},
+{
+"s": "factitious disorder imposed on self",
+"qid": "Q642598",
+"v": [
+"Richard Asher"
+],
+"vq": [
+"Q719691"
+]
+},
+{
+"s": "Maillard reaction",
+"qid": "Q647574",
+"v": [
+"Louis Camille Maillard"
+],
+"vq": [
+"Q901889"
+]
+},
+{
+"s": "chiropractic",
+"qid": "Q658096",
+"v": [
+"Daniel David Palmer"
+],
+"vq": [
+"Q943655"
+]
+},
+{
+"s": "ego depletion",
+"qid": "Q656598",
+"v": [
+"Roy F. Baumeister"
+],
+"vq": [
+"Q2170769"
+]
+},
+{
+"s": "Anthe",
+"qid": "Q17788",
+"v": [
+"Cassini"
+],
+"vq": [
+"Q2941291"
+]
+},
+{
+"s": "Polydeuces",
+"qid": "Q17882",
+"v": [
+"Cassini"
+],
+"vq": [
+"Q2941291"
+]
+},
+{
+"s": "genocide",
+"qid": "Q41397",
+"v": [
+"Raphael Lemkin"
+],
+"vq": [
+"Q505586"
+]
+},
+{
+"s": "Pasiphae",
+"qid": "Q17425",
+"v": [
+"Philibert Jacques Melotte"
+],
+"vq": [
+"Q499222"
+]
+},
+{
+"s": "Janus",
+"qid": "Q17754",
+"v": [
+"Audouin Dollfus"
+],
+"vq": [
+"Q704166"
+]
+},
+{
+"s": "laser printer",
+"qid": "Q199769",
+"v": [
+"Gary Starkweather"
+],
+"vq": [
+"Q552080"
+]
+},
+{
+"s": "tuning fork",
+"qid": "Q201898",
+"v": [
+"John Shore"
+],
+"vq": [
+"Q1373295"
+]
+},
+{
+"s": "Seyfert's Sextet",
+"qid": "Q16025",
+"v": [
+"Carl Keenan Seyfert"
+],
+"vq": [
+"Q453675"
+]
+},
+{
+"s": "Macquarie Island",
+"qid": "Q46650",
+"v": [
+"Frederick Hasselborough"
+],
+"vq": [
+"Q2881362"
+]
+},
+{
+"s": "Comet Hyakutake",
+"qid": "Q16741",
+"v": [
+"Yuji Hyakutake"
+],
+"vq": [
+"Q542628"
+]
+},
+{
+"s": "amylase",
+"qid": "Q17153",
+"v": [
+"Anselme Payen"
+],
+"vq": [
+"Q560917"
+]
+},
+{
+"s": "Rosetta Stone",
+"qid": "Q48584",
+"v": [
+"Pierre-Francois Bouchard"
+],
+"vq": [
+"Q1386062"
+]
+},
+{
+"s": "sedevacantism",
+"qid": "Q48124",
+"v": [
+"Joaquin Saenz y Arriaga"
+],
+"vq": [
+"Q3179775"
+]
+},
+{
+"s": "Scoville scale",
+"qid": "Q207047",
+"v": [
+"Wilbur Scoville"
+],
+"vq": [
+"Q739597"
+]
+},
+{
+"s": "electric locomotive",
+"qid": "Q625151",
+"v": [
+"Robert Davidson"
+],
+"vq": [
+"Q2156853"
+]
+},
+{
+"s": "Kessler syndrome",
+"qid": "Q693564",
+"v": [
+"Donald J. Kessler"
+],
+"vq": [
+"Q5294575"
+]
+},
+{
+"s": "electric guitar",
+"qid": "Q78987",
+"v": [
+"George Beauchamp"
+],
+"vq": [
+"Q596713"
+]
+},
+{
+"s": "wax crayon",
+"qid": "Q69158",
+"v": [
+"Edwin Binney"
+],
+"vq": [
+"Q747341"
+]
+},
+{
+"s": "Mab",
+"qid": "Q15667",
+"v": [
+"Jack J. Lissauer",
+"Mark Robert Showalter"
+],
+"vq": [
+"Q3130772",
+"Q5999525"
+]
+},
+{
+"s": "Wade-Giles",
+"qid": "Q208442",
+"v": [
+"Thomas Francis Wade",
+"Herbert Giles"
+],
+"vq": [
+"Q453399",
+"Q713705"
+]
+},
+{
+"s": "Yap",
+"qid": "Q209638",
+"v": [
+"Alvaro de Saavedra"
+],
+"vq": [
+"Q448541"
+]
+},
+{
+"s": "2C-I",
+"qid": "Q209255",
+"v": [
+"Alexander Shulgin"
+],
+"vq": [
+"Q506336"
+]
+},
+{
+"s": "Haumea",
+"qid": "Q601",
+"v": [
+"Pablo Santos-Sanz"
+],
+"vq": [
+"Q53951917"
+]
+},
+{
+"s": "traffic light",
+"qid": "Q8004",
+"v": [
+"J. P. Knight"
+],
+"vq": [
+"Q3805088"
+]
+},
+{
+"s": "Epimetheus",
+"qid": "Q17751",
+"v": [
+"Dick Walker"
+],
+"vq": [
+"Q126681058"
+]
+},
+{
+"s": "Mr. Potato Head",
+"qid": "Q549344",
+"v": [
+"George Lerner"
+],
+"vq": [
+"Q5541677"
+]
+},
+{
+"s": "Williams-Beuren syndrome",
+"qid": "Q558077",
+"v": [
+"John Cyprian Phipps Williams"
+],
+"vq": [
+"Q6103955"
+]
+},
+{
+"s": "hh blood group",
+"qid": "Q545403",
+"v": [
+"Mujibur Rahman"
+],
+"vq": [
+"Q24844347"
+]
+},
+{
+"s": "QR code",
+"qid": "Q12203",
+"v": [
+"Denso Wave",
+"Masahiro Hara"
+],
+"vq": [
+"Q11320880",
+"Q111909214"
+]
+},
+{
+"s": "pethidine",
+"qid": "Q55434",
+"v": [
+"Otto Eisleb"
+],
+"vq": [
+"Q61871473"
+]
+},
+{
+"s": "sleeping car",
+"qid": "Q830565",
+"v": [
+"Theodore Tuttle Woodruff"
+],
+"vq": [
+"Q20738443"
+]
+},
+{
+"s": "backpropagation",
+"qid": "Q798503",
+"v": [
+"Seppo Linnainmaa"
+],
+"vq": [
+"Q23682411"
+]
+},
+{
+"s": "Archaeopteryx",
+"qid": "Q100196",
+"v": [
+"Carl Friedrich Haberlein"
+],
+"vq": [
+"Q123555128"
+]
+},
+{
+"s": "credit default swap",
+"qid": "Q624028",
+"v": [
+"William S. Demchak"
+],
+"vq": [
+"Q21062806"
+]
+},
+{
+"s": "Dr Pepper",
+"qid": "Q623561",
+"v": [
+"Charles Courtice Alderton"
+],
+"vq": [
+"Q24004555"
+]
+},
+{
+"s": "Hawaiian pizza",
+"qid": "Q590076",
+"v": [
+"Sam Panopoulos"
+],
+"vq": [
+"Q30197020"
+]
+},
+{
+"s": "ukulele",
+"qid": "Q61285",
+"v": [
+"Manuel Nunes"
+],
+"vq": [
+"Q21850546"
+]
+},
+{
+"s": "38628 Huya",
+"qid": "Q15606",
+"v": [
+"Ignacio Ramon Ferrin Vazquez"
+],
+"vq": [
+"Q3792265"
+]
+},
+{
+"s": "Messier 38",
+"qid": "Q13880",
+"v": [
+"Giovan Battista Hodierna"
+],
+"vq": [
+"Q55007799"
+]
+},
+{
+"s": "microwave oven",
+"qid": "Q127956",
+"v": [
+"Philippe Siguret"
+],
+"vq": [
+"Q36017824"
+]
+},
+{
+"s": "SN 1987A",
+"qid": "Q584905",
+"v": [
+"Ian Shelton"
+],
+"vq": [
+"Q5982881"
+]
+},
+{
+"s": "anpan",
+"qid": "Q568347",
+"v": [
+"Yasube Kimura"
+],
+"vq": [
+"Q11518803"
+]
+},
+{
+"s": "antiphospholipid syndrome",
+"qid": "Q582207",
+"v": [
+"Graham R. V. Hughes"
+],
+"vq": [
+"Q73300356"
+]
+},
+{
+"s": "HeLa",
+"qid": "Q847482",
+"v": [
+"George Otto Gey"
+],
+"vq": [
+"Q5543064"
+]
+},
+{
+"s": "Bratz",
+"qid": "Q844684",
+"v": [
+"Carter Bryant"
+],
+"vq": [
+"Q122346589"
+]
+},
+{
+"s": "Lascaux",
+"qid": "Q172125",
+"v": [
+"Marcel Ravidat"
+],
+"vq": [
+"Q84258663"
+]
+},
+{
+"s": "greenwashing",
+"qid": "Q983063",
+"v": [
+"Jay Westerveld"
+],
+"vq": [
+"Q6167330"
+]
+},
+{
+"s": "capri pants",
+"qid": "Q1034971",
+"v": [
+"Sonja de Lennart"
+],
+"vq": [
+"Q7561918"
+]
+},
+{
+"s": "emoji",
+"qid": "Q1049294",
+"v": [
+"Shigetaka Kurita"
+],
+"vq": [
+"Q29657254"
+]
+},
+{
+"s": "Berlin International Film Festival",
+"qid": "Q130871",
+"v": [
+"Oscar Martay"
+],
+"vq": [
+"Q19361155"
+]
+},
+{
+"s": "CAP theorem",
+"qid": "Q856032",
+"v": [
+"Eric Brewer"
+],
+"vq": [
+"Q4354667"
+]
+},
+{
+"s": "cracker",
+"qid": "Q856330",
+"v": [
+"Josiah Bent"
+],
+"vq": [
+"Q4769088"
+]
+},
+{
+"s": "PSR B1620-26 b",
+"qid": "Q867906",
+"v": [
+"S. E. Thorsett"
+],
+"vq": [
+"Q7610684"
+]
+},
+{
+"s": "Kyiv cake",
+"qid": "Q899218",
+"v": [
+"Kyiv Roshen Factory"
+],
+"vq": [
+"Q6372068"
+]
+},
+{
+"s": "takoyaki",
+"qid": "Q905527",
+"v": [
+"Aidu-ya"
+],
+"vq": [
+"Q11381240"
+]
+},
+{
+"s": "Bloom filter",
+"qid": "Q885373",
+"v": [
+"Burton Howard Bloom"
+],
+"vq": [
+"Q22981526"
+]
+},
+{
+"s": "Renju",
+"qid": "Q1139103",
+"v": [
+"Shuroku Kuroiwa"
+],
+"vq": [
+"Q11179052"
+]
+},
+{
+"s": "RNA vaccine",
+"qid": "Q85795487",
+"v": [
+"Drew Weissman",
+"Katalin Kariko"
+],
+"vq": [
+"Q88608402",
+"Q88608397"
+]
+},
+{
+"s": "torquoselectivity",
+"qid": "Q7826817",
+"v": [
+"Kendall Houk"
+],
+"vq": [
+"Q6388913"
+]
+},
+{
+"s": "RTS,S",
+"qid": "Q7277881",
+"v": [
+"GlaxoSmithKline Biologicals"
+],
+"vq": [
+"Q7302413"
+]
+},
+{
+"s": "Orthoebolavirus zairense",
+"qid": "Q10538943",
+"v": [
+"Jean-Jacques Muyembe-Tamfum"
+],
+"vq": [
+"Q32678288"
+]
+},
+{
+"s": "Spache Readability Formula",
+"qid": "Q7572757",
+"v": [
+"George Spache"
+],
+"vq": [
+"Q92172025"
+]
+},
+{
+"s": "rape test kit",
+"qid": "Q7293902",
+"v": [
+"Marty Goddard"
+],
+"vq": [
+"Q96475705"
+]
+},
+{
+"s": "Tootsie Roll",
+"qid": "Q7824333",
+"v": [
+"Leo Hirschfield"
+],
+"vq": [
+"Q110622685"
+]
+},
+{
+"s": "blockchain",
+"qid": "Q20514253",
+"v": [
+"Satoshi Nakamoto"
+],
+"vq": [
+"Q13382352"
+]
+},
+{
+"s": "Telesto",
+"qid": "Q17857",
+"v": [
+"Stephen M. Larson",
+"Harold Reitsema",
+"Bradford A. Smith"
+],
+"vq": [
+"Q4254652",
+"Q5662165",
+"Q17711900"
+]
+},
+{
+"s": "Kerberos",
+"qid": "Q105636",
+"v": [
+"Mark Robert Showalter"
+],
+"vq": [
+"Q5999525"
+]
+},
+{
+"s": "Styx",
+"qid": "Q105713",
+"v": [
+"Mark Robert Showalter"
+],
+"vq": [
+"Q5999525"
+]
+},
+{
+"s": "MeToo movement",
+"qid": "Q42133786",
+"v": [
+"Tarana Burke"
+],
+"vq": [
+"Q43177774"
+]
+},
+{
+"s": "taiyaki",
+"qid": "Q181195",
+"v": [
+"Naniwaya Sohonten"
+],
+"vq": [
+"Q22126959"
+]
+},
+{
+"s": "Chanhu-daro",
+"qid": "Q1062208",
+"v": [
+"Nani Gopal Majumdar"
+],
+"vq": [
+"Q19666885"
+]
+},
+{
+"s": "hair clipper",
+"qid": "Q925577",
+"v": [
+"Nikola Bizumic"
+],
+"vq": [
+"Q12756214"
+]
+},
+{
+"s": "Wiswesser Line Notation",
+"qid": "Q907701",
+"v": [
+"William Wiswesser"
+],
+"vq": [
+"Q18609717"
+]
+},
+{
+"s": "Pando",
+"qid": "Q921090",
+"v": [
+"Burton Verne Barnes",
+"Jerry Kemperman"
+],
+"vq": [
+"Q33663331",
+"Q124295552"
+]
+},
+{
+"s": "goalball",
+"qid": "Q647559",
+"v": [
+"Natalie Ornkvist"
+],
+"vq": [
+"Q64353543"
+]
+},
+{
+"s": "chicken tikka masala",
+"qid": "Q654159",
+"v": [
+"Ali Ahmed Aslam"
+],
+"vq": [
+"Q115794015"
+]
+},
+{
+"s": "Camembert",
+"qid": "Q131480",
+"v": [
+"Marie Harel"
+],
+"vq": [
+"Q13417128"
+]
+},
+{
+"s": "Tullimonstrum",
+"qid": "Q134944",
+"v": [
+"Francis Tully"
+],
+"vq": [
+"Q118121048"
+]
+},
+{
+"s": "Jolt Cola",
+"qid": "Q1702681",
+"v": [
+"C. J. Rapp"
+],
+"vq": [
+"Q5006576"
+]
+},
+{
+"s": "Jacobsen syndrome",
+"qid": "Q1677755",
+"v": [
+"Petra Jacobsen"
+],
+"vq": [
+"Q23781981"
+]
+},
+{
+"s": "Lautenwerck",
+"qid": "Q1808586",
+"v": [
+"Georg Gleichmann"
+],
+"vq": [
+"Q75099668"
+]
+},
+{
+"s": "word search",
+"qid": "Q1765598",
+"v": [
+"Jean-Claude Langlois"
+],
+"vq": [
+"Q132083463"
+]
+},
+{
+"s": "vitamin A",
+"qid": "Q18225",
+"v": [
+"Marguerite Davis"
+],
+"vq": [
+"Q6760778"
+]
+},
+{
+"s": "Spenserian stanza",
+"qid": "Q116518",
+"v": [
+"Edmund Spenser"
+],
+"vq": [
+"Q4352055"
+]
+},
+{
+"s": "Lake Chuzenji",
+"qid": "Q117923",
+"v": [
+"Shodo"
+],
+"vq": [
+"Q11400506"
+]
+},
+{
+"s": "kickboxing",
+"qid": "Q178678",
+"v": [
+"Osamu Noguchi"
+],
+"vq": [
+"Q6675243"
+]
+},
+{
+"s": "Iwami Ginzan Silver Mine",
+"qid": "Q174139",
+"v": [
+"Kamiya Jutei"
+],
+"vq": [
+"Q113499232"
+]
+},
+{
+"s": "Clive Sinclair",
+"qid": "Q23889",
+"v": [
+"Sinclair Executive"
+],
+"vq": [
+"Q7522016"
+]
+},
+{
+"s": "Secure QR code",
+"qid": "Q123578266",
+"v": [
+"Denso Wave"
+],
+"vq": [
+"Q11320880"
+]
+},
+{
+"s": "XZ Utils backdoor",
+"qid": "Q125219823",
+"v": [
+"Andres Freund"
+],
+"vq": [
+"Q125226616"
+]
+},
+{
+"s": "Labubu",
+"qid": "Q131324035",
+"v": [
+"Kasing Lung"
+],
+"vq": [
+"Q134962134"
+]
+},
+{
+"s": "VFTS 352",
+"qid": "Q21163380",
+"v": [
+"Paranal Observatory"
+],
+"vq": [
+"Q10914152"
+]
+},
+{
+"s": "Lion of Al-lat",
+"qid": "Q20640455",
+"v": [
+"Michal Gawlikowski"
+],
+"vq": [
+"Q90792265"
+]
+},
+{
+"s": "Nutri-score",
+"qid": "Q46577569",
+"v": [
+"Serge Hercberg"
+],
+"vq": [
+"Q26883886"
+]
+},
+{
+"s": "World Bicycle Day",
+"qid": "Q51974489",
+"v": [
+"Leszek Sibilski"
+],
+"vq": [
+"Q104665645"
+]
+},
+{
+"s": "Hippocamp",
+"qid": "Q13938622",
+"v": [
+"Mark Robert Showalter"
+],
+"vq": [
+"Q5999525"
+]
+},
+{
+"s": "Doggerland",
+"qid": "Q1138308",
+"v": [
+"Bryony Coles"
+],
+"vq": [
+"Q4236418"
+]
+},
+{
+"s": "logistic regression model",
+"qid": "Q1132755",
+"v": [
+"Joseph Berkson"
+],
+"vq": [
+"Q6281486"
+]
+},
+{
+"s": "Chauchat",
+"qid": "Q1068348",
+"v": [
+"Jacques-Louis-Henri Chauchat"
+],
+"vq": [
+"Q18856986"
+]
+},
+{
+"s": "Alpha Persei Cluster",
+"qid": "Q1072618",
+"v": [
+"Giovan Battista Hodierna"
+],
+"vq": [
+"Q55007799"
+]
+},
+{
+"s": "Internet Message Access Protocol",
+"qid": "Q166936",
+"v": [
+"Mark Crispin"
+],
+"vq": [
+"Q6767198"
+]
+},
+{
+"s": "Danish Blue",
+"qid": "Q165855",
+"v": [
+"Marius Boel"
+],
+"vq": [
+"Q19360991"
+]
+},
+{
+"s": "phytoncide",
+"qid": "Q948217",
+"v": [
+"Boris Petrovich Tokin"
+],
+"vq": [
+"Q4459564"
+]
+},
+{
+"s": "Furby",
+"qid": "Q932209",
+"v": [
+"Caleb Chung"
+],
+"vq": [
+"Q23782397"
+]
+},
+{
+"s": "Wiskott-Aldrich syndrome",
+"qid": "Q953638",
+"v": [
+"Alfred Wiskott"
+],
+"vq": [
+"Q94907852"
+]
+},
+{
+"s": "compact cassette",
+"qid": "Q149757",
+"v": [
+"Lou Ottens"
+],
+"vq": [
+"Q15616513"
+]
+},
+{
+"s": "flexagon",
+"qid": "Q1960545",
+"v": [
+"Arthur Harold Stone"
+],
+"vq": [
+"Q3709232"
+]
+},
+{
+"s": "NGC 709",
+"qid": "Q1825416",
+"v": [
+"Bindon Blood Stoney"
+],
+"vq": [
+"Q4914038"
+]
+},
+{
+"s": "145452 Ritona",
+"qid": "Q1944501",
+"v": [
+"Andrew C. Becker",
+"Jeremy Martin Kubica"
+],
+"vq": [
+"Q21207285",
+"Q26786564"
+]
+},
+{
+"s": "Apache Subversion",
+"qid": "Q46794",
+"v": [
+"Jim Blandy"
+],
+"vq": [
+"Q112572648"
+]
+},
+{
+"s": "sewing machine",
+"qid": "Q49013",
+"v": [
+"Thomas Saint"
+],
+"vq": [
+"Q130495495"
+]
+},
+{
+"s": "ouija",
+"qid": "Q672107",
+"v": [
+"Elijah Bond"
+],
+"vq": [
+"Q5360889"
+]
+},
+{
+"s": "tamping machine",
+"qid": "Q750937",
+"v": [
+"Charles-Auguste Scheuchzer"
+],
+"vq": [
+"Q30250573"
+]
+},
+{
+"s": "2x2 Rubik's Cube",
+"qid": "Q1166083",
+"v": [
+"Larry D. Nichols"
+],
+"vq": [
+"Q29127157"
+]
+},
+{
+"s": "hot dog",
+"qid": "Q181055",
+"v": [
+"Charles Feltman"
+],
+"vq": [
+"Q19974480"
+]
+},
+{
+"s": "Kinder Surprise",
+"qid": "Q181042",
+"v": [
+"William Salice"
+],
+"vq": [
+"Q28084111"
+]
+},
+{
+"s": "free energy principle",
+"qid": "Q17014702",
+"v": [
+"Karl J. Friston"
+],
+"vq": [
+"Q6371926"
+]
+},
+{
+"s": "fast radio burst",
+"qid": "Q15809070",
+"v": [
+"Duncan Ross Lorimer"
+],
+"vq": [
+"Q56085294"
+]
+},
+{
+"s": "convolutional neural network",
+"qid": "Q17084460",
+"v": [
+"Kunihiko Fukushima"
+],
+"vq": [
+"Q61904879"
+]
+},
+{
+"s": "Scholz's Star",
+"qid": "Q19306194",
+"v": [
+"Ralf-Dieter Scholz"
+],
+"vq": [
+"Q115666376"
+]
+},
+{
+"s": "Little Trees",
+"qid": "Q1524276",
+"v": [
+"Julius Samann"
+],
+"vq": [
+"Q6310099"
+]
+},
+{
+"s": "processed cheese",
+"qid": "Q1570052",
+"v": [
+"Walter Gerber",
+"Fritz Stettler"
+],
+"vq": [
+"Q15621695",
+"Q94795014"
+]
+},
+{
+"s": "exercise ball",
+"qid": "Q1463093",
+"v": [
+"Aquilino Casani"
+],
+"vq": [
+"Q110503868"
+]
+},
+{
+"s": "Halkett boat",
+"qid": "Q2376013",
+"v": [
+"Peter Halkett"
+],
+"vq": [
+"Q21936954"
+]
+},
+{
+"s": "lithotripsy",
+"qid": "Q2463395",
+"v": [
+"Francois Fournier de Lempdes"
+],
+"vq": [
+"Q108561530"
+]
+},
+{
+"s": "Reese's Peanut Butter Cups",
+"qid": "Q2136612",
+"v": [
+"H. B. Reese"
+],
+"vq": [
+"Q5628080"
+]
+},
+{
+"s": "Pop Rocks",
+"qid": "Q2448091",
+"v": [
+"William A. Mitchell"
+],
+"vq": [
+"Q5989294"
+]
+},
+{
+"s": "Lincoln Logs",
+"qid": "Q2091541",
+"v": [
+"John Lloyd Wright"
+],
+"vq": [
+"Q6245074"
+]
+},
+{
+"s": "cycle of abuse",
+"qid": "Q2054719",
+"v": [
+"Lenore E. Walker"
+],
+"vq": [
+"Q16750992"
+]
+},
+{
+"s": "Sarco pod",
+"qid": "Q65059867",
+"v": [
+"Philip Nitschke"
+],
+"vq": [
+"Q3901471"
+]
+},
+{
+"s": "STAR voting",
+"qid": "Q55632264",
+"v": [
+"Mark Frohnmayer"
+],
+"vq": [
+"Q19662989"
+]
+},
+{
+"s": "mewing",
+"qid": "Q68921987",
+"v": [
+"John Mew"
+],
+"vq": [
+"Q67180061"
+]
+},
+{
+"s": "SARS-CoV-2",
+"qid": "Q82069695",
+"v": [
+"Zhang Jixian"
+],
+"vq": [
+"Q85879768"
+]
+},
+{
+"s": "VHS",
+"qid": "Q183976",
+"v": [
+"Yuma Shiraishi"
+],
+"vq": [
+"Q69759472"
+]
+},
+{
+"s": "iron lung",
+"qid": "Q1313477",
+"v": [
+"Philip Drinker",
+"Louis Agassiz Shaw, Jr."
+],
+"vq": [
+"Q7183470",
+"Q15997088"
+]
+},
+{
+"s": "neutronium",
+"qid": "Q1195471",
+"v": [
+"Andreas von Antropoff"
+],
+"vq": [
+"Q12359105"
+]
+},
+{
+"s": "Mariposa Grove",
+"qid": "Q2717697",
+"v": [
+"Galen Clark"
+],
+"vq": [
+"Q5518351"
+]
+},
+{
+"s": "Tepexpan man",
+"qid": "Q3068249",
+"v": [
+"Helmut de Terra"
+],
+"vq": [
+"Q5709807"
+]
+},
+{
+"s": "McRib",
+"qid": "Q3058650",
+"v": [
+"Rene Arend"
+],
+"vq": [
+"Q16438829"
+]
+},
+{
+"s": "Fettuccine Alfredo",
+"qid": "Q2915859",
+"v": [
+"Alfredo Di Lelio"
+],
+"vq": [
+"Q23930014"
+]
+},
+{
+"s": "Life Savers",
+"qid": "Q3238376",
+"v": [
+"Clarence A. Crane"
+],
+"vq": [
+"Q122908481"
+]
+},
+{
+"s": "antineutron",
+"qid": "Q156530",
+"v": [
+"Bruce Cork"
+],
+"vq": [
+"Q4115407"
+]
+},
+{
+"s": "ibuprofen",
+"qid": "Q186969",
+"v": [
+"Stewart Adams"
+],
+"vq": [
+"Q20984389"
+]
+},
+{
+"s": "generative adversarial network",
+"qid": "Q25104379",
+"v": [
+"Ian Goodfellow"
+],
+"vq": [
+"Q26703063"
+]
+},
+{
+"s": "Xiangliu",
+"qid": "Q27496473",
+"v": [
+"Csaba Kiss",
+"Thomas Muller",
+"Gabor Marton"
+],
+"vq": [
+"Q53989505",
+"Q86734846",
+"Q96018038"
+]
+},
+{
+"s": "raindrop cake",
+"qid": "Q24890727",
+"v": [
+"Kinseiken"
+],
+"vq": [
+"Q131552862"
+]
+},
+{
+"s": "Chauvet Cave",
+"qid": "Q374096",
+"v": [
+"Jean-Marie Chauvet",
+"Eliette Brunel Deschamps"
+],
+"vq": [
+"Q80171248",
+"Q89015834"
+]
+},
+{
+"s": "Acraman crater",
+"qid": "Q342569",
+"v": [
+"George E. Williams"
+],
+"vq": [
+"Q126736707"
+]
+},
+{
+"s": "Bloody Mary",
+"qid": "Q207711",
+"v": [
+"Fernand Petiot"
+],
+"vq": [
+"Q5444529"
+]
+},
+{
+"s": "Tamagotchi",
+"qid": "Q207786",
+"v": [
+"Aki Maita"
+],
+"vq": [
+"Q16508807"
+]
+},
+{
+"s": "Paradise Papers",
+"qid": "Q42722842",
+"v": [
+"International Consortium of Investigative Journalists"
+],
+"vq": [
+"Q16166292"
+]
+},
+{
+"s": "netball",
+"qid": "Q231200",
+"v": [
+"Martina Bergman-Osterberg"
+],
+"vq": [
+"Q4991163"
+]
+},
+{
+"s": "poverty line",
+"qid": "Q205660",
+"v": [
+"London School Board"
+],
+"vq": [
+"Q6432856"
+]
+},
+{
+"s": "Simple Network Management Protocol",
+"qid": "Q184230",
+"v": [
+"Marshall Rose",
+"Keith McCloghrie",
+"Jeff Case",
+"Steve Waldbusser"
+],
+"vq": [
+"Q6773757",
+"Q55960406",
+"Q55960562",
+"Q55960603"
+]
+},
+{
+"s": "Perlin noise",
+"qid": "Q1404167",
+"v": [
+"Ken Perlin"
+],
+"vq": [
+"Q6388302"
+]
+},
+{
+"s": "recurrent neural network",
+"qid": "Q1457734",
+"v": [
+"Shun'ichi Amari"
+],
+"vq": [
+"Q7505004"
+]
+},
+{
+"s": "walker",
+"qid": "Q1444064",
+"v": [
+"Aina Wifalk"
+],
+"vq": [
+"Q18274917"
+]
+},
+{
+"s": "transglutaminases",
+"qid": "Q423646",
+"v": [
+"Mary J. Mycek"
+],
+"vq": [
+"Q113111102"
+]
+},
+{
+"s": "HTTP cookie",
+"qid": "Q178995",
+"v": [
+"Lou Montulli"
+],
+"vq": [
+"Q5927741"
+]
+},
+{
+"s": "Carlsbad Caverns National Park",
+"qid": "Q273195",
+"v": [
+"James Larkin White"
+],
+"vq": [
+"Q6137791"
+]
+},
+{
+"s": "RNA polymerase",
+"qid": "Q272631",
+"v": [
+"Audrey Stevens Niyogi"
+],
+"vq": [
+"Q20248467"
+]
+},
+{
+"s": "Glosa",
+"qid": "Q1138529",
+"v": [
+"Ron Clark",
+"Wendy Ashby"
+],
+"vq": [
+"Q23468470",
+"Q23468751"
+]
+},
+{
+"s": "hydroponics",
+"qid": "Q191667",
+"v": [
+"Chi, Chun-tao"
+],
+"vq": [
+"Q11054345"
+]
+},
+{
+"s": "Premio Suzzara",
+"qid": "Q3910684",
+"v": [
+"Dino Villani"
+],
+"vq": [
+"Q3707971"
+]
+},
+{
+"s": "Postum",
+"qid": "Q3309124",
+"v": [
+"C. W. Post"
+],
+"vq": [
+"Q5006960"
+]
+},
+{
+"s": "Lake Bonney SE",
+"qid": "Q4093352",
+"v": [
+"Charles Bonney"
+],
+"vq": [
+"Q5075671"
+]
+},
+{
+"s": "Specialized English",
+"qid": "Q3307538",
+"v": [
+"Feba Radio"
+],
+"vq": [
+"Q5439708"
+]
+},
+{
+"s": "Cool Whip",
+"qid": "Q5167367",
+"v": [
+"William A. Mitchell"
+],
+"vq": [
+"Q5989294"
+]
+},
+{
+"s": "Tylenol",
+"qid": "Q3245302",
+"v": [
+"Robert L. McNeil, Jr."
+],
+"vq": [
+"Q7346602"
+]
+},
+{
+"s": "stop-motion",
+"qid": "Q308876",
+"v": [
+"Aleksandr Shiryaev"
+],
+"vq": [
+"Q4524496"
+]
+},
+{
+"s": "ultimate",
+"qid": "Q244700",
+"v": [
+"Bernard Hellring"
+],
+"vq": [
+"Q4893218"
+]
+},
+{
+"s": "topoisomerase",
+"qid": "Q407828",
+"v": [
+"James C. Wang"
+],
+"vq": [
+"Q6130824"
+]
+},
+{
+"s": "L-selenocysteine",
+"qid": "Q408663",
+"v": [
+"Thressa Stadtman"
+],
+"vq": [
+"Q18631275"
+]
+},
+{
+"s": "nuclear semiotics",
+"qid": "Q382857",
+"v": [
+"Human Interference Task Force"
+],
+"vq": [
+"Q84081623"
+]
+},
+{
+"s": "interrobang",
+"qid": "Q427676",
+"v": [
+"Martin K. Speckter"
+],
+"vq": [
+"Q6775845"
+]
+},
+{
+"s": "nachos",
+"qid": "Q466430",
+"v": [
+"Ignacio Anaya Garcia"
+],
+"vq": [
+"Q11286449"
+]
+},
+{
+"s": "painite",
+"qid": "Q419868",
+"v": [
+"Arthur Charles Davy Pain"
+],
+"vq": [
+"Q18202236"
+]
+},
+{
+"s": "Biocentric universe",
+"qid": "Q4914709",
+"v": [
+"Robert Lanza"
+],
+"vq": [
+"Q7346716"
+]
+},
+{
+"s": "Teeline Shorthand",
+"qid": "Q4354372",
+"v": [
+"James Hill"
+],
+"vq": [
+"Q11865831"
+]
+},
+{
+"s": "data vault modeling",
+"qid": "Q3318159",
+"v": [
+"Dan Linstedt"
+],
+"vq": [
+"Q21280631"
+]
+},
+{
+"s": "Chorleywood bread process",
+"qid": "Q5105174",
+"v": [
+"British Baking Industries Research Association"
+],
+"vq": [
+"Q114763481"
+]
+},
+{
+"s": "Pandora Papers",
+"qid": "Q108782773",
+"v": [
+"International Consortium of Investigative Journalists"
+],
+"vq": [
+"Q16166292"
+]
+},
+{
+"s": "variational auto-encoder",
+"qid": "Q97311562",
+"v": [
+"Diederik P. Kingma",
+"Max Welling"
+],
+"vq": [
+"Q29022624",
+"Q30278133"
+]
+},
+{
+"s": "Blahaj",
+"qid": "Q107133815",
+"v": [
+"IKEA of Sweden"
+],
+"vq": [
+"Q133251859"
+]
+},
+{
+"s": "Apache Wave",
+"qid": "Q207656",
+"v": [
+"Lars Rasmussen",
+"Jens Eilstrup Rasmussen"
+],
+"vq": [
+"Q4210545",
+"Q16728781"
+]
+},
+{
+"s": "ring chromosome",
+"qid": "Q474261",
+"v": [
+"Lilian Vaughan Morgan"
+],
+"vq": [
+"Q6547714"
+]
+},
+{
+"s": "heapsort",
+"qid": "Q474095",
+"v": [
+"J. W. J. Williams"
+],
+"vq": [
+"Q30693271"
+]
+},
+{
+"s": "finite element method",
+"qid": "Q220184",
+"v": [
+"Leonard Oganesyan"
+],
+"vq": [
+"Q4330969"
+]
+},
+{
+"s": "karaoke",
+"qid": "Q229345",
+"v": [
+"Shigeichi Negishi"
+],
+"vq": [
+"Q124880053"
+]
+},
+{
+"s": "Post-it",
+"qid": "Q181331",
+"v": [
+"Spencer Silver"
+],
+"vq": [
+"Q7576179"
+]
+},
+{
+"s": "aspartame",
+"qid": "Q182040",
+"v": [
+"James M. Schlatter"
+],
+"vq": [
+"Q124100650"
+]
+},
+{
+"s": "jigsaw puzzle",
+"qid": "Q181008",
+"v": [
+"John Spilsbury"
+],
+"vq": [
+"Q6258679"
+]
+},
+{
+"s": "pantyhose",
+"qid": "Q276389",
+"v": [
+"Allen Erwin Gant",
+"Ethel Boone Gant"
+],
+"vq": [
+"Q116031982",
+"Q116032018"
+]
+},
+{
+"s": "cyclic redundancy check",
+"qid": "Q245471",
+"v": [
+"W. Wesley Peterson"
+],
+"vq": [
+"Q3709618"
+]
+},
+{
+"s": "Catalan number",
+"qid": "Q270513",
+"v": [
+"Minggatu"
+],
+"vq": [
+"Q4294055"
+]
+},
+{
+"s": "7 Up",
+"qid": "Q270059",
+"v": [
+"Charles Leiper Grigg"
+],
+"vq": [
+"Q5080193"
+]
+},
+{
+"s": "majority illusion",
+"qid": "Q112072886",
+"v": [
+"Kristina Lerman"
+],
+"vq": [
+"Q59791167"
+]
+},
+{
+"s": "Suisse secrets",
+"qid": "Q110971835",
+"v": [
+"Organized Crime and Corruption Reporting Project"
+],
+"vq": [
+"Q7102061"
+]
+},
+{
+"s": "Log4Shell",
+"qid": "Q110068433",
+"v": [
+"Alibaba Cloud"
+],
+"vq": [
+"Q17062154"
+]
+},
+{
+"s": "ChatGPT",
+"qid": "Q115564437",
+"v": [
+"OpenAI"
+],
+"vq": [
+"Q21708200"
+]
+},
+{
+"s": "tetracycline",
+"qid": "Q193045",
+"v": [
+"Lloyd Conover"
+],
+"vq": [
+"Q6662350"
+]
+},
+{
+"s": "pencil sharpener",
+"qid": "Q193811",
+"v": [
+"Bernard Lassimone"
+],
+"vq": [
+"Q23714992"
+]
+},
+{
+"s": "Crispy Crunch",
+"qid": "Q5186070",
+"v": [
+"Harold Oswin"
+],
+"vq": [
+"Q95663502"
+]
+},
+{
+"s": "CRISPR",
+"qid": "Q412563",
+"v": [
+"Yoshizumi Ishino"
+],
+"vq": [
+"Q21031160"
+]
+},
+{
+"s": "Malus domestica 'Granny Smith'",
+"qid": "Q506040",
+"v": [
+"Maria Ann Smith"
+],
+"vq": [
+"Q6760999"
+]
+},
+{
+"s": "marker pen",
+"qid": "Q493615",
+"v": [
+"Yukio Horie"
+],
+"vq": [
+"Q62117771"
+]
+},
+{
+"s": "death zone",
+"qid": "Q6171655",
+"v": [
+"Edouard Wyss-Dunant"
+],
+"vq": [
+"Q5340231"
+]
+},
+{
+"s": "Easy-Bake Oven",
+"qid": "Q5331055",
+"v": [
+"Ronald Howes"
+],
+"vq": [
+"Q7364946"
+]
+},
+{
+"s": "Far 3 kpc Arm",
+"qid": "Q5434489",
+"v": [
+"Patrick Thaddeus",
+"Thomas M. Dame"
+],
+"vq": [
+"Q15995526",
+"Q16728354"
+]
+},
+{
+"s": "Golden Snitch",
+"qid": "Q6130553",
+"v": [
+"Bowman Wright"
+],
+"vq": [
+"Q18285492"
+]
+},
+{
+"s": "Caucasian",
+"qid": "Q7129609",
+"v": [
+"Gottingen School of History"
+],
+"vq": [
+"Q25324607"
+]
+},
+{
+"s": "Martha Mitchell effect",
+"qid": "Q6774499",
+"v": [
+"Brendan Maher"
+],
+"vq": [
+"Q47665800"
+]
+},
+{
+"s": "allergic rhinitis",
+"qid": "Q272436",
+"v": [
+"John Bostock"
+],
+"vq": [
+"Q6222522"
+]
+},
+{
+"s": "DiGeorge syndrome",
+"qid": "Q525642",
+"v": [
+"Angelo DiGeorge"
+],
+"vq": [
+"Q4762867"
+]
+},
+{
+"s": "Woodhenge",
+"qid": "Q534028",
+"v": [
+"Gilbert Stuart Martin Insall"
+],
+"vq": [
+"Q5561228"
+]
+},
+{
+"s": "keystone species",
+"qid": "Q518808",
+"v": [
+"Robert T. Paine"
+],
+"vq": [
+"Q7350247"
+]
+}
+]

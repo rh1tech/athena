@@ -1,0 +1,67 @@
+  occupation: 8000/21600 subjects
+  http 502, waiting 10 s
+  occupation: 16000/21600 subjects
+occupation: 21035 subjects in 221 s
+  citizenship: 8000/21600 subjects
+  citizenship: 16000/21600 subjects
+citizenship: 20714 subjects in 72 s
+  born: 8000/21600 subjects
+  http 429, waiting 120 s
+  born: 16000/21600 subjects
+born: 21010 subjects in 162 s
+  died: 8000/21600 subjects
+  http 502, waiting 10 s
+  http 502, waiting 10 s
+  http 502, waiting 20 s
+  http 502, waiting 10 s
+  died: 16000/21600 subjects
+died: 10246 subjects in 67 s
+  notable_work: 8000/21600 subjects
+  notable_work: 16000/21600 subjects
+notable_work: 3849 subjects in 33 s
+  field: 8000/21600 subjects
+  http 429, waiting 120 s
+  field: 16000/21600 subjects
+field: 5826 subjects in 164 s
+  http 502, waiting 10 s
+city_country: 5471 subjects in 45 s
+city_region: 5238 subjects in 16 s
+  JSONDecodeError, retry
+  JSONDecodeError, retry
+  JSONDecodeError, retry
+  capital_of: 8000/10431 subjects
+capital_of: 9873 subjects in 229 s
+river_country: 818 subjects in 46 s
+river_mouth: 770 subjects in 2 s
+river_length: 702 subjects in 4 s
+mountain_country: 410 subjects in 57 s
+mountain_height: 378 subjects in 3 s
+lake_country: 238 subjects in 32 s
+island_country: 447 subjects in 62 s
+architect: 1401 subjects in 57 s
+  JSONDecodeError, retry
+  JSONDecodeError, retry
+  http 429, waiting 120 s
+landmark_city: 1420 subjects in 312 s
+opened: 821 subjects in 2 s
+  JSONDecodeError, retry
+inventor: 1676 subjects in 95 s
+  JSONDecodeError, retry
+  JSONDecodeError, retry
+invented_year: 961 subjects in 212 s
+book_author: 1044 subjects in 22 s
+book_year: 912 subjects in 2 s
+  film_director: 8000/8797 subjects
+film_director: 7360 subjects in 48 s
+  film_year: 8000/8797 subjects
+film_year: 7453 subjects in 12 s
+painter: 186 subjects in 20 s
+  JSONDecodeError, retry
+  JSONDecodeError, retry
+  composer: 8000/12456 subjects
+composer: 10419 subjects in 214 s
+band_genre: 1656 subjects in 18 s
+language_country: 316 subjects in 18 s
+sport_players: 106 subjects in 6 s
+moon_of: 164 subjects in 4 s
+part_of_body: 130 subjects in 15 s

@@ -1,0 +1,716 @@
+[
+ {
+  "q": "how many planets are in the solar system",
+  "a": "eight",
+  "alt": [
+   "8"
+  ],
+  "topic": "space"
+ },
+ {
+  "q": "what is the biggest planet",
+  "a": "Jupiter",
+  "alt": [],
+  "topic": "space"
+ },
+ {
+  "q": "what is the smallest planet",
+  "a": "Mercury",
+  "alt": [],
+  "topic": "space"
+ },
+ {
+  "q": "which planet is closest to the sun",
+  "a": "Mercury",
+  "alt": [],
+  "topic": "space"
+ },
+ {
+  "q": "which planet is farthest from the sun",
+  "a": "Neptune",
+  "alt": [],
+  "topic": "space"
+ },
+ {
+  "q": "which planet is known as the red planet",
+  "a": "Mars",
+  "alt": [],
+  "topic": "space"
+ },
+ {
+  "q": "which planet has the most famous rings",
+  "a": "Saturn",
+  "alt": [],
+  "topic": "space"
+ },
+ {
+  "q": "which planet is the hottest",
+  "a": "Venus",
+  "alt": [],
+  "topic": "space"
+ },
+ {
+  "q": "which planet do we live on",
+  "a": "Earth",
+  "alt": [
+   "the Earth"
+  ],
+  "topic": "space"
+ },
+ {
+  "q": "what is the third planet from the sun",
+  "a": "Earth",
+  "alt": [],
+  "topic": "space"
+ },
+ {
+  "q": "what is the first planet from the sun",
+  "a": "Mercury",
+  "alt": [],
+  "topic": "space"
+ },
+ {
+  "q": "what is the second planet from the sun",
+  "a": "Venus",
+  "alt": [],
+  "topic": "space"
+ },
+ {
+  "q": "what is the fourth planet from the sun",
+  "a": "Mars",
+  "alt": [],
+  "topic": "space"
+ },
+ {
+  "q": "what is the fifth planet from the sun",
+  "a": "Jupiter",
+  "alt": [],
+  "topic": "space"
+ },
+ {
+  "q": "what is the sixth planet from the sun",
+  "a": "Saturn",
+  "alt": [],
+  "topic": "space"
+ },
+ {
+  "q": "what is the seventh planet from the sun",
+  "a": "Uranus",
+  "alt": [],
+  "topic": "space"
+ },
+ {
+  "q": "what is the eighth planet from the sun",
+  "a": "Neptune",
+  "alt": [],
+  "topic": "space"
+ },
+ {
+  "q": "which planet spins on its side",
+  "a": "Uranus",
+  "alt": [],
+  "topic": "space"
+ },
+ {
+  "q": "which planet is called earth's twin",
+  "a": "Venus",
+  "alt": [],
+  "topic": "space"
+ },
+ {
+  "q": "is pluto a planet",
+  "a": "No, Pluto is a dwarf planet.",
+  "alt": [
+   "no"
+  ],
+  "topic": "space"
+ },
+ {
+  "q": "what kind of planet is pluto",
+  "a": "a dwarf planet",
+  "alt": [
+   "dwarf planet"
+  ],
+  "topic": "space"
+ },
+ {
+  "q": "what is the sun",
+  "a": "a star",
+  "alt": [
+   "the sun is a star"
+  ],
+  "topic": "space"
+ },
+ {
+  "q": "what is the closest star to earth",
+  "a": "the Sun",
+  "alt": [
+   "Sun"
+  ],
+  "topic": "space"
+ },
+ {
+  "q": "what is the closest star after the sun",
+  "a": "Proxima Centauri",
+  "alt": [],
+  "topic": "space"
+ },
+ {
+  "q": "what is the name of our galaxy",
+  "a": "the Milky Way",
+  "alt": [
+   "Milky Way"
+  ],
+  "topic": "space"
+ },
+ {
+  "q": "what is the nearest big galaxy to ours",
+  "a": "the Andromeda Galaxy",
+  "alt": [
+   "Andromeda"
+  ],
+  "topic": "space"
+ },
+ {
+  "q": "how many moons does earth have",
+  "a": "one",
+  "alt": [
+   "1"
+  ],
+  "topic": "space"
+ },
+ {
+  "q": "how many moons does mars have",
+  "a": "two",
+  "alt": [
+   "2"
+  ],
+  "topic": "space"
+ },
+ {
+  "q": "what are the moons of mars called",
+  "a": "Phobos and Deimos",
+  "alt": [],
+  "topic": "space"
+ },
+ {
+  "q": "how many moons does mercury have",
+  "a": "none",
+  "alt": [
+   "0",
+   "zero"
+  ],
+  "topic": "space"
+ },
+ {
+  "q": "how many moons does venus have",
+  "a": "none",
+  "alt": [
+   "0",
+   "zero"
+  ],
+  "topic": "space"
+ },
+ {
+  "q": "what is the biggest moon in the solar system",
+  "a": "Ganymede",
+  "alt": [],
+  "topic": "space"
+ },
+ {
+  "q": "what is the biggest moon of saturn",
+  "a": "Titan",
+  "alt": [],
+  "topic": "space"
+ },
+ {
+  "q": "which moon has a thick atmosphere",
+  "a": "Titan",
+  "alt": [],
+  "topic": "space"
+ },
+ {
+  "q": "what are the four big moons of jupiter",
+  "a": "Io, Europa, Ganymede and Callisto",
+  "alt": [],
+  "topic": "space"
+ },
+ {
+  "q": "which moon of jupiter has volcanoes",
+  "a": "Io",
+  "alt": [],
+  "topic": "space"
+ },
+ {
+  "q": "what is the biggest moon of neptune",
+  "a": "Triton",
+  "alt": [],
+  "topic": "space"
+ },
+ {
+  "q": "who was the first person on the moon",
+  "a": "Neil Armstrong",
+  "alt": [
+   "Armstrong"
+  ],
+  "topic": "space"
+ },
+ {
+  "q": "who was the second person to walk on the moon",
+  "a": "Buzz Aldrin",
+  "alt": [
+   "Aldrin"
+  ],
+  "topic": "space"
+ },
+ {
+  "q": "in what year did people first land on the moon",
+  "a": "1969",
+  "alt": [],
+  "topic": "space"
+ },
+ {
+  "q": "what was the name of the first moon landing mission",
+  "a": "Apollo 11",
+  "alt": [],
+  "topic": "space"
+ },
+ {
+  "q": "who was the first person in space",
+  "a": "Yuri Gagarin",
+  "alt": [
+   "Gagarin"
+  ],
+  "topic": "space"
+ },
+ {
+  "q": "in what year did yuri gagarin go to space",
+  "a": "1961",
+  "alt": [],
+  "topic": "space"
+ },
+ {
+  "q": "who was the first woman in space",
+  "a": "Valentina Tereshkova",
+  "alt": [
+   "Tereshkova"
+  ],
+  "topic": "space"
+ },
+ {
+  "q": "what was the first satellite in space",
+  "a": "Sputnik 1",
+  "alt": [
+   "Sputnik"
+  ],
+  "topic": "space"
+ },
+ {
+  "q": "in what year was sputnik launched",
+  "a": "1957",
+  "alt": [],
+  "topic": "space"
+ },
+ {
+  "q": "which country launched sputnik",
+  "a": "the Soviet Union",
+  "alt": [
+   "USSR",
+   "Soviet Union"
+  ],
+  "topic": "space"
+ },
+ {
+  "q": "who was the first american in space",
+  "a": "Alan Shepard",
+  "alt": [],
+  "topic": "space"
+ },
+ {
+  "q": "who was the first american to orbit the earth",
+  "a": "John Glenn",
+  "alt": [],
+  "topic": "space"
+ },
+ {
+  "q": "what was the first animal to orbit the earth",
+  "a": "Laika, a dog",
+  "alt": [
+   "Laika",
+   "a dog"
+  ],
+  "topic": "space"
+ },
+ {
+  "q": "what does nasa stand for",
+  "a": "National Aeronautics and Space Administration",
+  "alt": [],
+  "topic": "space"
+ },
+ {
+  "q": "what is the space station that orbits earth called",
+  "a": "the International Space Station",
+  "alt": [
+   "ISS",
+   "International Space Station"
+  ],
+  "topic": "space"
+ },
+ {
+  "q": "what is a light year",
+  "a": "the distance light travels in one year",
+  "alt": [],
+  "topic": "space"
+ },
+ {
+  "q": "how long does light from the sun take to reach earth",
+  "a": "about 8 minutes",
+  "alt": [
+   "8 minutes",
+   "eight minutes"
+  ],
+  "topic": "space"
+ },
+ {
+  "q": "how long does the earth take to go around the sun",
+  "a": "about 365 days",
+  "alt": [
+   "one year",
+   "a year",
+   "365 days"
+  ],
+  "topic": "space"
+ },
+ {
+  "q": "how long does the earth take to spin once",
+  "a": "about 24 hours",
+  "alt": [
+   "one day",
+   "a day",
+   "24 hours"
+  ],
+  "topic": "space"
+ },
+ {
+  "q": "how long does the moon take to go around the earth",
+  "a": "about 27 days",
+  "alt": [
+   "about a month",
+   "27 days"
+  ],
+  "topic": "space"
+ },
+ {
+  "q": "why do we have day and night",
+  "a": "because the Earth spins",
+  "alt": [
+   "the earth spins"
+  ],
+  "topic": "space"
+ },
+ {
+  "q": "why do we have seasons",
+  "a": "because the Earth is tilted",
+  "alt": [
+   "the earth is tilted"
+  ],
+  "topic": "space"
+ },
+ {
+  "q": "what is a shooting star",
+  "a": "a meteor",
+  "alt": [
+   "meteor"
+  ],
+  "topic": "space"
+ },
+ {
+  "q": "what is a comet made of",
+  "a": "ice, dust and rock",
+  "alt": [
+   "ice and dust"
+  ],
+  "topic": "space"
+ },
+ {
+  "q": "what is the most famous comet",
+  "a": "Halley's Comet",
+  "alt": [],
+  "topic": "space"
+ },
+ {
+  "q": "how often does halley's comet come back",
+  "a": "about every 76 years",
+  "alt": [
+   "76 years",
+   "every 76 years"
+  ],
+  "topic": "space"
+ },
+ {
+  "q": "what is an asteroid",
+  "a": "a rock that orbits the sun",
+  "alt": [
+   "a space rock"
+  ],
+  "topic": "space"
+ },
+ {
+  "q": "where is the asteroid belt",
+  "a": "between Mars and Jupiter",
+  "alt": [],
+  "topic": "space"
+ },
+ {
+  "q": "what is a black hole",
+  "a": "a place in space where gravity is so strong that not even light can escape",
+  "alt": [],
+  "topic": "space"
+ },
+ {
+  "q": "what pulls things down to the ground",
+  "a": "gravity",
+  "alt": [],
+  "topic": "space"
+ },
+ {
+  "q": "what is the moon made of",
+  "a": "rock",
+  "alt": [
+   "rock and dust"
+  ],
+  "topic": "space"
+ },
+ {
+  "q": "does the moon make its own light",
+  "a": "No, it reflects light from the Sun.",
+  "alt": [
+   "no"
+  ],
+  "topic": "space"
+ },
+ {
+  "q": "what is a solar eclipse",
+  "a": "when the Moon passes between the Sun and the Earth",
+  "alt": [],
+  "topic": "space"
+ },
+ {
+  "q": "what is a lunar eclipse",
+  "a": "when the Earth's shadow falls on the Moon",
+  "alt": [],
+  "topic": "space"
+ },
+ {
+  "q": "what is the hottest part of the sun",
+  "a": "the core",
+  "alt": [
+   "core"
+  ],
+  "topic": "space"
+ },
+ {
+  "q": "what color is mars",
+  "a": "red",
+  "alt": [
+   "reddish"
+  ],
+  "topic": "space"
+ },
+ {
+  "q": "what is the great red spot",
+  "a": "a giant storm on Jupiter",
+  "alt": [
+   "a storm on Jupiter"
+  ],
+  "topic": "space"
+ },
+ {
+  "q": "what is the sun mostly made of",
+  "a": "hydrogen and helium",
+  "alt": [
+   "hydrogen"
+  ],
+  "topic": "space"
+ },
+ {
+  "q": "what is a group of stars that makes a picture in the sky called",
+  "a": "a constellation",
+  "alt": [
+   "constellation"
+  ],
+  "topic": "space"
+ },
+ {
+  "q": "what is the north star called",
+  "a": "Polaris",
+  "alt": [],
+  "topic": "space"
+ },
+ {
+  "q": "what constellation looks like a hunter",
+  "a": "Orion",
+  "alt": [],
+  "topic": "space"
+ },
+ {
+  "q": "what is the big dipper part of",
+  "a": "the Great Bear",
+  "alt": [
+   "Ursa Major"
+  ],
+  "topic": "space"
+ },
+ {
+  "q": "who is credited with inventing the telescope",
+  "a": "Hans Lippershey",
+  "alt": [
+   "Lippershey"
+  ],
+  "topic": "space"
+ },
+ {
+  "q": "who discovered the four big moons of jupiter",
+  "a": "Galileo Galilei",
+  "alt": [
+   "Galileo"
+  ],
+  "topic": "space"
+ },
+ {
+  "q": "who said the planets go around the sun",
+  "a": "Nicolaus Copernicus",
+  "alt": [
+   "Copernicus"
+  ],
+  "topic": "space"
+ },
+ {
+  "q": "what is the name of the famous space telescope launched in 1990",
+  "a": "the Hubble Space Telescope",
+  "alt": [
+   "Hubble"
+  ],
+  "topic": "space"
+ },
+ {
+  "q": "what is the name of the big space telescope launched in 2021",
+  "a": "the James Webb Space Telescope",
+  "alt": [
+   "James Webb",
+   "JWST"
+  ],
+  "topic": "space"
+ },
+ {
+  "q": "what is an astronaut",
+  "a": "a person who travels into space",
+  "alt": [],
+  "topic": "space"
+ },
+ {
+  "q": "what do russians call an astronaut",
+  "a": "a cosmonaut",
+  "alt": [
+   "cosmonaut"
+  ],
+  "topic": "space"
+ },
+ {
+  "q": "what is a rover",
+  "a": "a robot car that drives on another planet",
+  "alt": [],
+  "topic": "space"
+ },
+ {
+  "q": "what is the name of the rover that landed on mars in 2021",
+  "a": "Perseverance",
+  "alt": [],
+  "topic": "space"
+ },
+ {
+  "q": "what is the milky way",
+  "a": "our galaxy",
+  "alt": [
+   "the galaxy we live in"
+  ],
+  "topic": "space"
+ },
+ {
+  "q": "what is a galaxy",
+  "a": "a huge group of stars",
+  "alt": [],
+  "topic": "space"
+ },
+ {
+  "q": "what is the sun's age",
+  "a": "about 4.6 billion years",
+  "alt": [
+   "4.6 billion years"
+  ],
+  "topic": "space"
+ },
+ {
+  "q": "how old is the earth",
+  "a": "about 4.5 billion years",
+  "alt": [
+   "4.5 billion years"
+  ],
+  "topic": "space"
+ },
+ {
+  "q": "what shape is the earth",
+  "a": "round, like a ball",
+  "alt": [
+   "a sphere",
+   "round"
+  ],
+  "topic": "space"
+ },
+ {
+  "q": "what is the earth's only natural satellite",
+  "a": "the Moon",
+  "alt": [
+   "Moon"
+  ],
+  "topic": "space"
+ },
+ {
+  "q": "is the sun a planet",
+  "a": "No, the Sun is a star.",
+  "alt": [
+   "no"
+  ],
+  "topic": "space"
+ },
+ {
+  "q": "which planet has a day longer than its year",
+  "a": "Venus",
+  "alt": [],
+  "topic": "space"
+ },
+ {
+  "q": "which planets are gas giants",
+  "a": "Jupiter and Saturn",
+  "alt": [],
+  "topic": "space"
+ },
+ {
+  "q": "which planets are ice giants",
+  "a": "Uranus and Neptune",
+  "alt": [],
+  "topic": "space"
+ },
+ {
+  "q": "which planets are rocky",
+  "a": "Mercury, Venus, Earth and Mars",
+  "alt": [],
+  "topic": "space"
+ },
+ {
+  "q": "what is the farthest human-made object from earth",
+  "a": "Voyager 1",
+  "alt": [],
+  "topic": "space"
+ }
+]

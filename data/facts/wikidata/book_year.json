@@ -1,0 +1,9122 @@
+[
+{
+"s": "The Princess and the Pea",
+"qid": "Q11861",
+"v": [
+"1835"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Emperor's New Clothes",
+"qid": "Q11866",
+"v": [
+"1837"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Hansel and Gretel",
+"qid": "Q11829",
+"v": [
+"1812"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Snow White",
+"qid": "Q11831",
+"v": [
+"1812"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Little Mermaid",
+"qid": "Q11859",
+"v": [
+"1837"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Thumbelina",
+"qid": "Q11870",
+"v": [
+"1835"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Steadfast Tin Soldier",
+"qid": "Q11872",
+"v": [
+"1838"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Little Match Girl",
+"qid": "Q11876",
+"v": [
+"1845"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Snow Queen",
+"qid": "Q11880",
+"v": [
+"1844"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Green Book",
+"qid": "Q107790",
+"v": [
+"1975"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Twelve Days of Christmas",
+"qid": "Q112577",
+"v": [
+"1780"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Republic",
+"qid": "Q123397",
+"v": [
+"1963"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Commentarii de Bello Gallico",
+"qid": "Q106199",
+"v": [
+"58 BC"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Epistle to the Galatians",
+"qid": "Q128620",
+"v": [
+"48"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Waiting for Godot",
+"qid": "Q19871",
+"v": [
+"1952"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Vita Nuova",
+"qid": "Q18084",
+"v": [
+"1295"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Lolita",
+"qid": "Q127149",
+"v": [
+"1955"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Lord of the Rings",
+"qid": "Q15228",
+"v": [
+"1954"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Goldilocks and the Three Bears",
+"qid": "Q128917",
+"v": [
+"1837"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Heart of Darkness",
+"qid": "Q129778",
+"v": [
+"1899"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Wonderful Wizard of Oz",
+"qid": "Q130295",
+"v": [
+"1900"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Watchmen",
+"qid": "Q128444",
+"v": [
+"1986"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Grimms' fairy tales",
+"qid": "Q163027",
+"v": [
+"1812"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Leaves of Grass",
+"qid": "Q132042",
+"v": [
+"1855"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Mystery of Edwin Drood",
+"qid": "Q1168105",
+"v": [
+"1870"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Gift of the Magi",
+"qid": "Q1168338",
+"v": [
+"1906"
+],
+"vq": [
+null
+]
+},
+{
+"s": "De mulieribus claris",
+"qid": "Q1169267",
+"v": [
+"1362"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Book of the Law",
+"qid": "Q1169632",
+"v": [
+"1909"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Crime and Punishment",
+"qid": "Q165318",
+"v": [
+"1866"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Prince",
+"qid": "Q131719",
+"v": [
+"1532"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Chasing Vermeer",
+"qid": "Q1170049",
+"v": [
+"2004"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Game of Love and Chance",
+"qid": "Q1170425",
+"v": [
+"1730"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Cold Heart",
+"qid": "Q1171377",
+"v": [
+"1828"
+],
+"vq": [
+null
+]
+},
+{
+"s": "V.",
+"qid": "Q1191071",
+"v": [
+"1963"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Expression of the Emotions in Man and Animals",
+"qid": "Q1192325",
+"v": [
+"1872"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Lathe of Heaven",
+"qid": "Q132062",
+"v": [
+"1971"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Dying of the Light",
+"qid": "Q135165",
+"v": [
+"1977"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Three Musketeers",
+"qid": "Q140527",
+"v": [
+"1844"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Titan's Curse",
+"qid": "Q1140036",
+"v": [
+"2007"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The House of the Seven Gables",
+"qid": "Q1141732",
+"v": [
+"1851"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Beginning Place",
+"qid": "Q1144667",
+"v": [
+"1980"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Howards End",
+"qid": "Q1146642",
+"v": [
+"1910"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Marriage of Figaro",
+"qid": "Q1199684",
+"v": [
+"1778"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Lost Horizon",
+"qid": "Q1199794",
+"v": [
+"1933"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Der Wanderer",
+"qid": "Q1200447",
+"v": [
+"1821"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Nightingale",
+"qid": "Q1200454",
+"v": [
+"1843"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The 39 Clues",
+"qid": "Q130438",
+"v": [
+"2008"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Kalevala",
+"qid": "Q130924",
+"v": [
+"1835"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Anna Karenina",
+"qid": "Q147787",
+"v": [
+"1877"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Gospel of Thomas",
+"qid": "Q131546",
+"v": [
+"100"
+],
+"vq": [
+null
+]
+},
+{
+"s": "One Hundred Years of Solitude",
+"qid": "Q178869",
+"v": [
+"1967"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Mat'",
+"qid": "Q169632",
+"v": [
+"1907"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Pride and Prejudice",
+"qid": "Q170583",
+"v": [
+"1813"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Stranger",
+"qid": "Q163297",
+"v": [
+"1942"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Rules for the Direction of the Mind",
+"qid": "Q1206702",
+"v": [
+"1701"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Monkey's Paw",
+"qid": "Q1210939",
+"v": [
+"1902"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Toilers of the Sea",
+"qid": "Q1211109",
+"v": [
+"1866"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Matched",
+"qid": "Q1211172",
+"v": [
+"2010"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Blind Owl",
+"qid": "Q1211660",
+"v": [
+"1937"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Henry IV, Part 2",
+"qid": "Q1232349",
+"v": [
+"1598"
+],
+"vq": [
+null
+]
+},
+{
+"s": "New Atlantis",
+"qid": "Q1233830",
+"v": [
+"1627"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Massacre at Paris",
+"qid": "Q1239178",
+"v": [
+"1593"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Don Juan",
+"qid": "Q1245187",
+"v": [
+"1900"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Rosemary's Baby",
+"qid": "Q1194339",
+"v": [
+"1967"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Vicar of Wakefield",
+"qid": "Q1196205",
+"v": [
+"1766"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Prophet",
+"qid": "Q1196302",
+"v": [
+"1923"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Brothers Karamazov",
+"qid": "Q183157",
+"v": [
+"1880"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Alchemist",
+"qid": "Q179021",
+"v": [
+"1988"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Why I Am Not a Christian",
+"qid": "Q164543",
+"v": [
+"1957"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Oliver Twist",
+"qid": "Q164974",
+"v": [
+"1839"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Moby-Dick",
+"qid": "Q174596",
+"v": [
+"1851"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Outsiders",
+"qid": "Q1215312",
+"v": [
+"1967"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Landlady",
+"qid": "Q1217594",
+"v": [
+"1959"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Keep the Aspidistra Flying",
+"qid": "Q1217656",
+"v": [
+"1936"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Twits",
+"qid": "Q1217792",
+"v": [
+"1980"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Just So Stories",
+"qid": "Q1247723",
+"v": [
+"1902"
+],
+"vq": [
+null
+]
+},
+{
+"s": "A Modern Utopia",
+"qid": "Q1249074",
+"v": [
+"1905"
+],
+"vq": [
+null
+]
+},
+{
+"s": "William Wilson",
+"qid": "Q1275853",
+"v": [
+"1839"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Son of Neptune",
+"qid": "Q1277076",
+"v": [
+"2011"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Forest of Secrets",
+"qid": "Q1066506",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Venus and Adonis",
+"qid": "Q1066765",
+"v": [
+"1593"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Infinite Jest",
+"qid": "Q1077445",
+"v": [
+"1996"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Hunting of the Snark",
+"qid": "Q1079681",
+"v": [
+"1876"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Pillars of the Earth",
+"qid": "Q1163227",
+"v": [
+"1989"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Clandestine in Chile",
+"qid": "Q1167130",
+"v": [
+"1985"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Tinderbox",
+"qid": "Q1167862",
+"v": [
+"1835"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Swineherd",
+"qid": "Q1196800",
+"v": [
+"1841"
+],
+"vq": [
+null
+]
+},
+{
+"s": "David Copperfield",
+"qid": "Q189811",
+"v": [
+"1850"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Walrus and the Carpenter",
+"qid": "Q1290846",
+"v": [
+"1872"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The English Patient",
+"qid": "Q1292533",
+"v": [
+"1992"
+],
+"vq": [
+null
+]
+},
+{
+"s": "A Murder of Quality",
+"qid": "Q1305005",
+"v": [
+"1962"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Jaws",
+"qid": "Q1322449",
+"v": [
+"1974"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Les Miserables",
+"qid": "Q180736",
+"v": [
+"1862"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Sorrows of Young Werther",
+"qid": "Q151883",
+"v": [
+"1774"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Catcher in the Rye",
+"qid": "Q183883",
+"v": [
+"1951"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Hyouka",
+"qid": "Q1339165",
+"v": [
+"2001"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Pan Tadeusz",
+"qid": "Q1339346",
+"v": [
+"1834"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Heart of a Dog",
+"qid": "Q1345004",
+"v": [
+"1987"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Kubla Khan",
+"qid": "Q1089037",
+"v": [
+"1816"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Power of One",
+"qid": "Q1089763",
+"v": [
+"1989"
+],
+"vq": [
+null
+]
+},
+{
+"s": "An Outcast of the Islands",
+"qid": "Q1090444",
+"v": [
+"1896"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Cancer Ward",
+"qid": "Q1093483",
+"v": [
+"1967"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Maid of Orleans",
+"qid": "Q1125010",
+"v": [
+"1801"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Bald Soprano",
+"qid": "Q1218731",
+"v": [
+"1950"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Red Badge of Courage",
+"qid": "Q1219239",
+"v": [
+"1894"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Fall of the House of Usher",
+"qid": "Q1197735",
+"v": [
+"1839"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Resistible Rise of Arturo Ui",
+"qid": "Q1198320",
+"v": [
+"1957"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Hop-o'-My-Thumb",
+"qid": "Q1199243",
+"v": [
+"1697"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Bluebeard",
+"qid": "Q161138",
+"v": [
+"1697"
+],
+"vq": [
+null
+]
+},
+{
+"s": "War and Peace",
+"qid": "Q161531",
+"v": [
+"1869"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Master and Margarita",
+"qid": "Q188538",
+"v": [
+"1928"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Gulliver's Travels",
+"qid": "Q181488",
+"v": [
+"1726"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Twenty Thousand Leagues Under the Sea",
+"qid": "Q183565",
+"v": [
+"1869"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Invisible Man",
+"qid": "Q1539509",
+"v": [
+"1897"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Hamzanama",
+"qid": "Q1574072",
+"v": [
+"1855"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Playing for Pizza",
+"qid": "Q1577004",
+"v": [
+"2007"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Around the World in Eighty Days",
+"qid": "Q1219561",
+"v": [
+"1872"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The White Guard",
+"qid": "Q1219874",
+"v": [
+"1925"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Dune",
+"qid": "Q190192",
+"v": [
+"1965"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Holes",
+"qid": "Q175421",
+"v": [
+"1998"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Rip Van Winkle",
+"qid": "Q1129589",
+"v": [
+"1818"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Cask of Amontillado",
+"qid": "Q1130590",
+"v": [
+"1846"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Cry of the Icemark",
+"qid": "Q1130859",
+"v": [
+"2005"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Blade of Fire",
+"qid": "Q1130867",
+"v": [
+"2007"
+],
+"vq": [
+null
+]
+},
+{
+"s": "No One Writes to the Colonel",
+"qid": "Q1132408",
+"v": [
+"1961"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Jungle Book",
+"qid": "Q189509",
+"v": [
+"1894"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Angels & Demons",
+"qid": "Q182502",
+"v": [
+"2000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Hyperion",
+"qid": "Q182794",
+"v": [
+"1820"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Metamorphosis",
+"qid": "Q184222",
+"v": [
+"1915"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Rape of Lucrece",
+"qid": "Q1398793",
+"v": [
+"1594"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Il Filostrato",
+"qid": "Q1402912",
+"v": [
+"1337"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Witches",
+"qid": "Q1422745",
+"v": [
+"6777"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Pentamerone",
+"qid": "Q1473417",
+"v": [
+"1634"
+],
+"vq": [
+null
+]
+},
+{
+"s": "sebastian valenzuela",
+"qid": "Q1513486",
+"v": [
+"1905"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Well of Loneliness",
+"qid": "Q1514807",
+"v": [
+"1928"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Wee Free Men",
+"qid": "Q1517543",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Eragon",
+"qid": "Q185449",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "An Old-Fashioned Girl",
+"qid": "Q1448469",
+"v": [
+"1869"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Island of the Blue Dolphins",
+"qid": "Q1453053",
+"v": [
+"1960"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Inkheart",
+"qid": "Q1458903",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Shikasta",
+"qid": "Q1463723",
+"v": [
+"1979"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Treasure Island",
+"qid": "Q185118",
+"v": [
+"1883"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Song of Roland",
+"qid": "Q185427",
+"v": [
+"1100"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Count of Monte Cristo",
+"qid": "Q191838",
+"v": [
+"1844"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Middlesex",
+"qid": "Q1609780",
+"v": [
+"2002"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Sylvie and Bruno",
+"qid": "Q1632505",
+"v": [
+"1889"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Evelina",
+"qid": "Q1635110",
+"v": [
+"1778"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Erewhon",
+"qid": "Q1350048",
+"v": [
+"1872"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Down and Out in Paris and London",
+"qid": "Q1355487",
+"v": [
+"1933"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Age of Extremes",
+"qid": "Q1368077",
+"v": [
+"1994"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Gukansho",
+"qid": "Q1368208",
+"v": [
+"1220"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Edward II",
+"qid": "Q195219",
+"v": [
+"1594"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Fahrenheit 451",
+"qid": "Q202009",
+"v": [
+"1953"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Burmese Days",
+"qid": "Q1762079",
+"v": [
+"1934"
+],
+"vq": [
+null
+]
+},
+{
+"s": "A Feast for Crows",
+"qid": "Q1764445",
+"v": [
+"2005"
+],
+"vq": [
+null
+]
+},
+{
+"s": "All Quiet on the Western Front",
+"qid": "Q207332",
+"v": [
+"1928"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Nineteen Eighty-Four",
+"qid": "Q208460",
+"v": [
+"1949"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Matilda",
+"qid": "Q1426188",
+"v": [
+"1986"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Pedro Paramo Paternina",
+"qid": "Q1427966",
+"v": [
+"1955"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Jo's Boys",
+"qid": "Q1436824",
+"v": [
+"1886"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Wyrd Sisters",
+"qid": "Q1765450",
+"v": [
+"1988"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Hyperion",
+"qid": "Q1798059",
+"v": [
+"1989"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Rikki-Tikki-Tavi",
+"qid": "Q1820680",
+"v": [
+"1893"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Rape of the Lock",
+"qid": "Q1823920",
+"v": [
+"1712"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Of Thee I Sing",
+"qid": "Q1859308",
+"v": [
+"2010"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Charge of the Light Brigade",
+"qid": "Q1867023",
+"v": [
+"1854"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Battle of the Labyrinth",
+"qid": "Q1991641",
+"v": [
+"2008"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Pyramids",
+"qid": "Q1996868",
+"v": [
+"1989"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Sun, Moon, and Talia",
+"qid": "Q2002867",
+"v": [
+"1636"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Left Hand of Darkness",
+"qid": "Q2008211",
+"v": [
+"1969"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Reptile Room",
+"qid": "Q1771382",
+"v": [
+"1999"
+],
+"vq": [
+null
+]
+},
+{
+"s": "A Wizard of Earthsea",
+"qid": "Q1771810",
+"v": [
+"1968"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Like Water for Chocolate",
+"qid": "Q1777072",
+"v": [
+"1989"
+],
+"vq": [
+null
+]
+},
+{
+"s": "A Dog of Flanders",
+"qid": "Q11036624",
+"v": [
+"1872"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Panghuang",
+"qid": "Q11070132",
+"v": [
+"1926"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Web of the City",
+"qid": "Q11084374",
+"v": [
+"1958"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Highwayman",
+"qid": "Q11153710",
+"v": [
+"1906"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Tales from the Vienna Woods",
+"qid": "Q11247830",
+"v": [
+"1931"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Minecart",
+"qid": "Q11322185",
+"v": [
+"1922"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Historia de la Marina Catalana",
+"qid": "Q11925928",
+"v": [
+"1977"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Book of the Consulate of the Sea",
+"qid": "Q11932304",
+"v": [
+"1484"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The History of Little Goody Two-Shoes",
+"qid": "Q12060236",
+"v": [
+"1765"
+],
+"vq": [
+null
+]
+},
+{
+"s": "A Key to Uncle Tom's Cabin",
+"qid": "Q12857642",
+"v": [
+"1853"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Road to Serfdom",
+"qid": "Q1638194",
+"v": [
+"1944"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Marvelous Land of Oz",
+"qid": "Q1659447",
+"v": [
+"1904"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Out of the Silent Planet",
+"qid": "Q1687429",
+"v": [
+"1938"
+],
+"vq": [
+null
+]
+},
+{
+"s": "A Visit from St. Nicholas",
+"qid": "Q1704645",
+"v": [
+"1823"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Satanic Verses",
+"qid": "Q191288",
+"v": [
+"1988"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Hunchback of Notre Dame",
+"qid": "Q191380",
+"v": [
+"1831"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Brave and Bold",
+"qid": "Q12857847",
+"v": [
+"1870"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Magnificent Obsession",
+"qid": "Q12858981",
+"v": [
+"1929"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Storms of My Grandchildren",
+"qid": "Q12859798",
+"v": [
+"2009"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Last Day",
+"qid": "Q13132472",
+"v": [
+"1976"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Codex Huamantla",
+"qid": "Q13400963",
+"v": [
+"1600"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Wonder",
+"qid": "Q13476115",
+"v": [
+"2012"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Story of Mankind",
+"qid": "Q13802568",
+"v": [
+"1921"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Voyage of Slaves",
+"qid": "Q14876643",
+"v": [
+"2006"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Theory of the Earth",
+"qid": "Q15015194",
+"v": [
+"1788"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Allegiant",
+"qid": "Q15238761",
+"v": [
+"2013"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The War of the Worlds",
+"qid": "Q213019",
+"v": [
+"1897"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Brave New World",
+"qid": "Q191949",
+"v": [
+"1932"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Madame Bovary",
+"qid": "Q193417",
+"v": [
+"1857"
+],
+"vq": [
+null
+]
+},
+{
+"s": "And Then There Were None",
+"qid": "Q214132",
+"v": [
+"1939"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Persian inscriptions on Indian monuments",
+"qid": "Q15699892",
+"v": [
+"1956"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Deemster",
+"qid": "Q16385445",
+"v": [
+"1887"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Les Fleurs du mal",
+"qid": "Q216578",
+"v": [
+"1857"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Wuthering Heights",
+"qid": "Q202975",
+"v": [
+"1847"
+],
+"vq": [
+null
+]
+},
+{
+"s": "A Journey to the Centre of the Earth",
+"qid": "Q219457",
+"v": [
+"1864"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Rage",
+"qid": "Q277260",
+"v": [
+"1977"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Fanny Hill",
+"qid": "Q1395765",
+"v": [
+"1748"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Animal Farm",
+"qid": "Q1396889",
+"v": [
+"1945"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Bravoure",
+"qid": "Q107335518",
+"v": [
+"1984"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Meitheis",
+"qid": "Q107669550",
+"v": [
+"1908"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Johnny the Walrus",
+"qid": "Q109973553",
+"v": [
+"2022"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Backrooms",
+"qid": "Q110904767",
+"v": [
+"2019"
+],
+"vq": [
+null
+]
+},
+{
+"s": "La Reine Margot",
+"qid": "Q2020094",
+"v": [
+"1845"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Sourcery",
+"qid": "Q2020225",
+"v": [
+"1988"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Wyrms",
+"qid": "Q2022034",
+"v": [
+"1987"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Liber Abaci",
+"qid": "Q2044496",
+"v": [
+"1202"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Millennial Women",
+"qid": "Q17007125",
+"v": [
+"1978"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Encyclopedia of Malaysia",
+"qid": "Q17050506",
+"v": [
+"1998"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Yellowfang's Secret",
+"qid": "Q17059298",
+"v": [
+"2012"
+],
+"vq": [
+null
+]
+},
+{
+"s": "SCP Foundation",
+"qid": "Q17439649",
+"v": [
+"2008"
+],
+"vq": [
+null
+]
+},
+{
+"s": "General Secretary Xi Jinping important speech series",
+"qid": "Q17500933",
+"v": [
+"2016"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Percy Jackson's Greek Gods",
+"qid": "Q18387659",
+"v": [
+"2014"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Journalists",
+"qid": "Q18407833",
+"v": [
+"2013"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Earth of Mankind",
+"qid": "Q18670097",
+"v": [
+"1980"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Fire and Ice",
+"qid": "Q2066319",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Tombs of Atuan",
+"qid": "Q2070380",
+"v": [
+"1971"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Last Olympian",
+"qid": "Q2077641",
+"v": [
+"2009"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Conqueror Worm",
+"qid": "Q1711962",
+"v": [
+"1843"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Wicked",
+"qid": "Q1735754",
+"v": [
+"1995"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Corsair",
+"qid": "Q1751431",
+"v": [
+"1814"
+],
+"vq": [
+null
+]
+},
+{
+"s": "A Game of Thrones",
+"qid": "Q1751870",
+"v": [
+"1996"
+],
+"vq": [
+null
+]
+},
+{
+"s": "To Kill a Mockingbird",
+"qid": "Q212340",
+"v": [
+"1960"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Canterbury Tales",
+"qid": "Q191663",
+"v": [
+"1387"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Go Set a Watchman",
+"qid": "Q18949486",
+"v": [
+"2015"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Wendigo",
+"qid": "Q19102119",
+"v": [
+"1910"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Maniac Magee",
+"qid": "Q19364554",
+"v": [
+"1990"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Bear",
+"qid": "Q19876383",
+"v": [
+"1976"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Language of the Night",
+"qid": "Q19893660",
+"v": [
+"1979"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Shepherd's Crown",
+"qid": "Q19897982",
+"v": [
+"2015"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Killing Reagan",
+"qid": "Q20047228",
+"v": [
+"2015"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Laudato si'",
+"qid": "Q20064904",
+"v": [
+"2015"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Miracles from Heaven",
+"qid": "Q20720702",
+"v": [
+"2015"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Le Bossu",
+"qid": "Q550049",
+"v": [
+"1857"
+],
+"vq": [
+null
+]
+},
+{
+"s": "New International Encyclopedia",
+"qid": "Q1029706",
+"v": [
+"1902"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Casino Royale",
+"qid": "Q1047711",
+"v": [
+"1953"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Make Way for Ducklings",
+"qid": "Q1886318",
+"v": [
+"1941"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Mas-Kom-Yah",
+"qid": "Q1906637",
+"v": [
+"1975"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Loamhedge",
+"qid": "Q1977275",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Big Mama's Funeral",
+"qid": "Q1977971",
+"v": [
+"1962"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Miserable Mill",
+"qid": "Q1981701",
+"v": [
+"2000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Age of Reason",
+"qid": "Q1983019",
+"v": [
+"1794"
+],
+"vq": [
+null
+]
+},
+{
+"s": "A Fall of Moondust",
+"qid": "Q1986393",
+"v": [
+"1961"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Merchant of Venice",
+"qid": "Q206400",
+"v": [
+"1600"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Timeless Stories of El Salvador",
+"qid": "Q112842248",
+"v": [
+"2020"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Chalice of the Gods",
+"qid": "Q120134887",
+"v": [
+"2023"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Presentation",
+"qid": "Q125857380",
+"v": [
+"1993"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Mister Novelist",
+"qid": "Q127413076",
+"v": [
+"1994"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Militancy in the name of Islam",
+"qid": "Q131359234",
+"v": [
+"2006"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Iran's national records",
+"qid": "Q134406957",
+"v": [
+"2021"
+],
+"vq": [
+null
+]
+},
+{
+"s": "House of Cards",
+"qid": "Q20749261",
+"v": [
+"1989"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Beyond Order",
+"qid": "Q104551679",
+"v": [
+"2021"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Orphans of the Tide",
+"qid": "Q106580670",
+"v": [
+"2020"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Project Hail Mary",
+"qid": "Q106852836",
+"v": [
+"2021"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Death Be Not Proud",
+"qid": "Q2088281",
+"v": [
+"1633"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Lady of Shalott",
+"qid": "Q2091538",
+"v": [
+"1833"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Tirukkural",
+"qid": "Q2167085",
+"v": [
+"1296"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Son of the Shadows",
+"qid": "Q10339147",
+"v": [
+"2000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "A Little Princess",
+"qid": "Q10483376",
+"v": [
+"1905"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Great Gatsby",
+"qid": "Q214371",
+"v": [
+"1925"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Adventures of Huckleberry Finn",
+"qid": "Q215410",
+"v": [
+"1884"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Cyrano de Bergerac",
+"qid": "Q1048916",
+"v": [
+"1897"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Jerusalem Delivered",
+"qid": "Q1053313",
+"v": [
+"1580"
+],
+"vq": [
+null
+]
+},
+{
+"s": "A Dangerous Path",
+"qid": "Q1066435",
+"v": [
+"2004"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Moonrise",
+"qid": "Q1066455",
+"v": [
+"2006"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Don Quixote",
+"qid": "Q480",
+"v": [
+"1605"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Uncle Tom's Cabin",
+"qid": "Q2222",
+"v": [
+"1852"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Gone with the Wind",
+"qid": "Q2870",
+"v": [
+"1936"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Little Prince",
+"qid": "Q25338",
+"v": [
+"1943"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Raven",
+"qid": "Q22726",
+"v": [
+"1845"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Allegory of the Cave",
+"qid": "Q22738",
+"v": [
+"401 BC"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Old Man and the Sea",
+"qid": "Q26505",
+"v": [
+"1952"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Day of the Jackal",
+"qid": "Q26085",
+"v": [
+"1971"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Black Cat",
+"qid": "Q465395",
+"v": [
+"1843"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Charlie and the Chocolate Factory",
+"qid": "Q466605",
+"v": [
+"1964"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Faust",
+"qid": "Q29478",
+"v": [
+"1808"
+],
+"vq": [
+null
+]
+},
+{
+"s": "One Day in the Life of Ivan Denisovich",
+"qid": "Q27321",
+"v": [
+"1962"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Paradise Lost",
+"qid": "Q28754",
+"v": [
+"1667"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Cell",
+"qid": "Q469889",
+"v": [
+"2006"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Light Fantastic",
+"qid": "Q469969",
+"v": [
+"1986"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Shining",
+"qid": "Q470937",
+"v": [
+"1977"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Dispossessed",
+"qid": "Q467720",
+"v": [
+"1974"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Spy Who Came in from the Cold",
+"qid": "Q468071",
+"v": [
+"1963"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Cat's Cradle",
+"qid": "Q41359",
+"v": [
+"1963"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Dracula",
+"qid": "Q41542",
+"v": [
+"1897"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Colour of Magic",
+"qid": "Q32136",
+"v": [
+"1983"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Charlotte's Web",
+"qid": "Q45735",
+"v": [
+"1952"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Secret Garden",
+"qid": "Q472194",
+"v": [
+"1912"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Subtle Knife",
+"qid": "Q472208",
+"v": [
+"1997"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Call of the Wild",
+"qid": "Q476871",
+"v": [
+"1903"
+],
+"vq": [
+null
+]
+},
+{
+"s": "A Brief History of Time",
+"qid": "Q471726",
+"v": [
+"1988"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Lightning Thief",
+"qid": "Q501514",
+"v": [
+"2005"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Berenice",
+"qid": "Q512082",
+"v": [
+"1835"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Homage to Catalonia",
+"qid": "Q514694",
+"v": [
+"1938"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Salmon of Doubt",
+"qid": "Q468135",
+"v": [
+"2002"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Burrow",
+"qid": "Q468834",
+"v": [
+"1928"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Mansfield Park",
+"qid": "Q469690",
+"v": [
+"1814"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Naked Sun",
+"qid": "Q469862",
+"v": [
+"1957"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The House of Hades",
+"qid": "Q2274863",
+"v": [
+"2013"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Farthest Shore",
+"qid": "Q2288175",
+"v": [
+"1972"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Speaker for the Dead",
+"qid": "Q2291295",
+"v": [
+"1986"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Indian Camp",
+"qid": "Q3067537",
+"v": [
+"1924"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Prentice Alvin",
+"qid": "Q3089022",
+"v": [
+"1989"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Scenes of Bohemian Life",
+"qid": "Q3111594",
+"v": [
+"1851"
+],
+"vq": [
+null
+]
+},
+{
+"s": "High Rhulain",
+"qid": "Q3135390",
+"v": [
+"2005"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Seventh Son",
+"qid": "Q3142271",
+"v": [
+"1987"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Jazz",
+"qid": "Q3163324",
+"v": [
+"1992"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Water for Elephants",
+"qid": "Q3179227",
+"v": [
+"2006"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Harry Potter and the Chamber of Secrets",
+"qid": "Q47209",
+"v": [
+"1998"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Quotations from Chairman Mao Tse-tung",
+"qid": "Q36393",
+"v": [
+"1964"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Communist Manifesto",
+"qid": "Q40591",
+"v": [
+"1848"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Guinness World Records",
+"qid": "Q41675",
+"v": [
+"1955"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Harry Potter and the Prisoner of Azkaban",
+"qid": "Q47598",
+"v": [
+"1999"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Daemonologie",
+"qid": "Q3011799",
+"v": [
+"1597"
+],
+"vq": [
+null
+]
+},
+{
+"s": "On Denoting",
+"qid": "Q3020431",
+"v": [
+"1905"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Harrison Bergeron",
+"qid": "Q3025364",
+"v": [
+"1960"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Doomwyte",
+"qid": "Q3036906",
+"v": [
+"2008"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Heartfire",
+"qid": "Q3042041",
+"v": [
+"1998"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Crystal City",
+"qid": "Q3042047",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Pearls of Lutra",
+"qid": "Q3063707",
+"v": [
+"1996"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Mariel of Redwall",
+"qid": "Q3063726",
+"v": [
+"1991"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Outcast of Redwall",
+"qid": "Q3063735",
+"v": [
+"1995"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Bellmaker",
+"qid": "Q3064024",
+"v": [
+"1994"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Didache",
+"qid": "Q210752",
+"v": [
+"1873"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Idiot",
+"qid": "Q210784",
+"v": [
+"1869"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Northanger Abbey",
+"qid": "Q477508",
+"v": [
+"1818"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Robinson Crusoe",
+"qid": "Q483034",
+"v": [
+"1719"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Agnes Grey",
+"qid": "Q517172",
+"v": [
+"1847"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Charlie and the Great Glass Elevator",
+"qid": "Q530406",
+"v": [
+"1972"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Rest of the Robots",
+"qid": "Q2252893",
+"v": [
+"1964"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Fir-Tree",
+"qid": "Q2341648",
+"v": [
+"1844"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Crying of Lot 49",
+"qid": "Q2344707",
+"v": [
+"1966"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Salamandastron",
+"qid": "Q2346562",
+"v": [
+"1992"
+],
+"vq": [
+null
+]
+},
+{
+"s": "La Galatea",
+"qid": "Q2348040",
+"v": [
+"1585"
+],
+"vq": [
+null
+]
+},
+{
+"s": "City of Joy",
+"qid": "Q2311068",
+"v": [
+"1985"
+],
+"vq": [
+null
+]
+},
+{
+"s": "A Painful Case",
+"qid": "Q2334223",
+"v": [
+"1914"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Madness and Civilization",
+"qid": "Q2335578",
+"v": [
+"1961"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Harry Potter and the Philosopher's Stone",
+"qid": "Q43361",
+"v": [
+"1997"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Mein Kampf",
+"qid": "Q48244",
+"v": [
+"1925"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Tragical History of Doctor Faustus",
+"qid": "Q50919",
+"v": [
+"1604"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Harry Potter and the Goblet of Fire",
+"qid": "Q46751",
+"v": [
+"2000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Chicka Chicka Boom Boom",
+"qid": "Q5096168",
+"v": [
+"1989"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Tales of my Mother Goose",
+"qid": "Q5104112",
+"v": [
+"1697"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Contesting the Future of Nuclear Power",
+"qid": "Q5165159",
+"v": [
+"2011"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Critical Path",
+"qid": "Q5186647",
+"v": [
+"1981"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Crossed",
+"qid": "Q5188550",
+"v": [
+"2011"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Dork Diaries",
+"qid": "Q5298035",
+"v": [
+"2009"
+],
+"vq": [
+null
+]
+},
+{
+"s": "My Immortal",
+"qid": "Q21501482",
+"v": [
+"2006"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Story of Babar",
+"qid": "Q21743249",
+"v": [
+"1931"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Outsider in the House",
+"qid": "Q22338845",
+"v": [
+"1997"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Very Hungry Caterpillar",
+"qid": "Q491657",
+"v": [
+"1969"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Starship Troopers",
+"qid": "Q492207",
+"v": [
+"1959"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Tehanu",
+"qid": "Q2261855",
+"v": [
+"1990"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Mangy Parrot",
+"qid": "Q2265827",
+"v": [
+"1816"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Screwtape Letters",
+"qid": "Q2267287",
+"v": [
+"1942"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Bernie Sanders Guide to Political Revolution",
+"qid": "Q39061147",
+"v": [
+"2017"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Ask",
+"qid": "Q41663589",
+"v": [
+"2010"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The President's Keepers",
+"qid": "Q42916154",
+"v": [
+"2017"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Fire and Fury",
+"qid": "Q47053801",
+"v": [
+"2018"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Triss",
+"qid": "Q3204428",
+"v": [
+"2002"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Lord Brocktree",
+"qid": "Q3209154",
+"v": [
+"2000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Black Unicorn",
+"qid": "Q3210036",
+"v": [
+"1987"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Night of January 16th",
+"qid": "Q3211241",
+"v": [
+"1934"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Rakkety Tam",
+"qid": "Q3211639",
+"v": [
+"2004"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Open Boat",
+"qid": "Q3220359",
+"v": [
+"1897"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Marble Faun",
+"qid": "Q3222702",
+"v": [
+"1860"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Legend of Luke",
+"qid": "Q3223417",
+"v": [
+"1999"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Le Papa de Simon",
+"qid": "Q3225179",
+"v": [
+"1879"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Taggerung",
+"qid": "Q3225994",
+"v": [
+"2001"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Red Prophet",
+"qid": "Q3226029",
+"v": [
+"1988"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Night Watch",
+"qid": "Q2410203",
+"v": [
+"2002"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Pippi Longstocking",
+"qid": "Q2446285",
+"v": [
+"1945"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Ship of the Dead",
+"qid": "Q47411206",
+"v": [
+"2017"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Becoming",
+"qid": "Q50282028",
+"v": [
+"2018"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Pollyanna",
+"qid": "Q2348190",
+"v": [
+"1913"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Kidnapped",
+"qid": "Q2349094",
+"v": [
+"1886"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Lost Hero",
+"qid": "Q2356878",
+"v": [
+"2010"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Last of the Mohicans",
+"qid": "Q493574",
+"v": [
+"1824"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Jikji",
+"qid": "Q494611",
+"v": [
+"1377"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Shadow Puppets",
+"qid": "Q2915295",
+"v": [
+"2002"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Shadow of the Hegemon",
+"qid": "Q2915310",
+"v": [
+"2001"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Fevre Dream",
+"qid": "Q2915854",
+"v": [
+"1982"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Lassie Come-Home",
+"qid": "Q2916011",
+"v": [
+"1940"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Going Solo",
+"qid": "Q2917369",
+"v": [
+"1986"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Absolutely True Diary of a Part-Time Indian",
+"qid": "Q2944509",
+"v": [
+"2007"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Snuff",
+"qid": "Q2999009",
+"v": [
+"2011"
+],
+"vq": [
+null
+]
+},
+{
+"s": "A Wrinkle in Time",
+"qid": "Q2268391",
+"v": [
+"1962"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Life and Loves of a She-Devil",
+"qid": "Q3234798",
+"v": [
+"1983"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Stinky Cheese Man and Other Fairly Stupid Tales",
+"qid": "Q3235114",
+"v": [
+"1992"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Daughter of the Forest",
+"qid": "Q3235157",
+"v": [
+"1999"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Ships of Earth",
+"qid": "Q3235281",
+"v": [
+"1994"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Bambi's Children",
+"qid": "Q3235292",
+"v": [
+"1939"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Rising Storm",
+"qid": "Q3235356",
+"v": [
+"2004"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Demigod Files",
+"qid": "Q3235370",
+"v": [
+"2009"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Half of a Yellow Sun",
+"qid": "Q3235393",
+"v": [
+"2006"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Windhaven",
+"qid": "Q3235534",
+"v": [
+"1981"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Sinners in the Hands of an Angry God",
+"qid": "Q3241081",
+"v": [
+"1741"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Tenant of Wildfell Hall",
+"qid": "Q44701",
+"v": [
+"1848"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Hound of the Baskervilles",
+"qid": "Q45192",
+"v": [
+"1902"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Eugene Onegin",
+"qid": "Q50948",
+"v": [
+"1825"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Sribhargavaraghaviyam",
+"qid": "Q3290974",
+"v": [
+"2002"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Strange Pilgrims",
+"qid": "Q3395402",
+"v": [
+"1992"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Lorna Doone",
+"qid": "Q3400981",
+"v": [
+"1869"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Coptic Encyclopedia",
+"qid": "Q3511349",
+"v": [
+"1991"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Daughter of Slava",
+"qid": "Q3512941",
+"v": [
+"1824"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Rogue Crew",
+"qid": "Q3522537",
+"v": [
+"2011"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Sable Quean",
+"qid": "Q3522576",
+"v": [
+"2010"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Isaac Asimov's Utopia",
+"qid": "Q3552769",
+"v": [
+"1996"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Halfway Across the Galaxy and Turn Left",
+"qid": "Q3576837",
+"v": [
+"1985"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Cancioneiro Geral",
+"qid": "Q3655160",
+"v": [
+"1516"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Doctor Sleep",
+"qid": "Q3657739",
+"v": [
+"2013"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Harry Potter and the Half-Blood Prince",
+"qid": "Q46887",
+"v": [
+"2005"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Love in the Time of Cholera",
+"qid": "Q499396",
+"v": [
+"1985"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Grapes of Wrath",
+"qid": "Q215983",
+"v": [
+"1939"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Bard's Oath",
+"qid": "Q4860016",
+"v": [
+"2012"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Behind the Paint",
+"qid": "Q4880881",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Bluestar's Prophecy",
+"qid": "Q4930566",
+"v": [
+"2009"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Bud, Not Buddy",
+"qid": "Q4983750",
+"v": [
+"1999"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Buried Alive",
+"qid": "Q4998827",
+"v": [
+"1996"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Castle Rackrent",
+"qid": "Q5050238",
+"v": [
+"1800"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The World Set Free",
+"qid": "Q5051290",
+"v": [
+"1914"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Catwings",
+"qid": "Q5054219",
+"v": [
+"1988"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Catwings Return",
+"qid": "Q5054220",
+"v": [
+"1989"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Chicka Chicka 1, 2, 3",
+"qid": "Q5096166",
+"v": [
+"2004"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Olympos",
+"qid": "Q2525080",
+"v": [
+"2005"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Sands of Mars",
+"qid": "Q2538493",
+"v": [
+"1951"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Mossflower",
+"qid": "Q2576767",
+"v": [
+"1988"
+],
+"vq": [
+null
+]
+},
+{
+"s": "This Side of Paradise",
+"qid": "Q2581681",
+"v": [
+"1920"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Children of the Mind",
+"qid": "Q2608698",
+"v": [
+"1996"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Sketches by Boz",
+"qid": "Q2609480",
+"v": [
+"1836"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Pere Goriot",
+"qid": "Q240617",
+"v": [
+"1835"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Word for World Is Forest",
+"qid": "Q2447776",
+"v": [
+"1972"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Villette",
+"qid": "Q2449570",
+"v": [
+"1853"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Rocannon's World",
+"qid": "Q2453300",
+"v": [
+"1966"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Mumu",
+"qid": "Q2467862",
+"v": [
+"1854"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Crito",
+"qid": "Q267634",
+"v": [
+"401 BC"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Of Love and Other Demons",
+"qid": "Q267650",
+"v": [
+"1994"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Last Continent",
+"qid": "Q2357179",
+"v": [
+"1998"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Interesting Times",
+"qid": "Q2357201",
+"v": [
+"1994"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Fall of Hyperion",
+"qid": "Q2362526",
+"v": [
+"1990"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Long Patrol",
+"qid": "Q2399558",
+"v": [
+"1997"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Almayer's Folly",
+"qid": "Q2404359",
+"v": [
+"1895"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Great Expectations",
+"qid": "Q219552",
+"v": [
+"1861"
+],
+"vq": [
+null
+]
+},
+{
+"s": "A Long Fatal Love Chase",
+"qid": "Q4657912",
+"v": [
+"1995"
+],
+"vq": [
+null
+]
+},
+{
+"s": "A Web of Air",
+"qid": "Q4660596",
+"v": [
+"2010"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Abandoned Farmhouse",
+"qid": "Q4663367",
+"v": [
+"1980"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Always Coming Home",
+"qid": "Q4677090",
+"v": [
+"1985"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Island Nights' Entertainments",
+"qid": "Q4710615",
+"v": [
+"1893"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Alexander and the Terrible, Horrible, No Good, Very Bad Day",
+"qid": "Q4720469",
+"v": [
+"1972"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Another Country",
+"qid": "Q4770221",
+"v": [
+"1962"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Cecilia",
+"qid": "Q3233990",
+"v": [
+"1782"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Worthing Chronicle",
+"qid": "Q3234035",
+"v": [
+"1983"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Marlfox",
+"qid": "Q3234346",
+"v": [
+"1998"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Named",
+"qid": "Q3234421",
+"v": [
+"2002"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Dark",
+"qid": "Q3234428",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Key",
+"qid": "Q3234437",
+"v": [
+"2005"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Songmaster",
+"qid": "Q3234507",
+"v": [
+"1980"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Call of Earth",
+"qid": "Q3234516",
+"v": [
+"1993"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Memory of Earth",
+"qid": "Q3234544",
+"v": [
+"1992"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Black Cauldron",
+"qid": "Q3234634",
+"v": [
+"1965"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Middlemarch",
+"qid": "Q313129",
+"v": [
+"1871"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Max and Moritz",
+"qid": "Q316894",
+"v": [
+"1865"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Mitpahat Sefarim",
+"qid": "Q23043523",
+"v": [
+"1768"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The World According to Novikoff",
+"qid": "Q23538340",
+"v": [
+"2006"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Fall of Nineveh",
+"qid": "Q24577043",
+"v": [
+"1828"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Hidden Oracle",
+"qid": "Q25438763",
+"v": [
+"2016"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Hillbilly Elegy",
+"qid": "Q27536725",
+"v": [
+"2017"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Rude Boy USA",
+"qid": "Q28044027",
+"v": [
+"2015"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Homeland",
+"qid": "Q28530525",
+"v": [
+"2016"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Turtles All the Way Down",
+"qid": "Q30612665",
+"v": [
+"2017"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Master of Ballantrae",
+"qid": "Q2615930",
+"v": [
+"1889"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Redwall",
+"qid": "Q2617336",
+"v": [
+"1986"
+],
+"vq": [
+null
+]
+},
+{
+"s": "A Clergyman's Daughter",
+"qid": "Q2619167",
+"v": [
+"1935"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Telling",
+"qid": "Q2623688",
+"v": [
+"2000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Last Hero",
+"qid": "Q2624734",
+"v": [
+"2001"
+],
+"vq": [
+null
+]
+},
+{
+"s": "2052 - A Global Forecast for the Next Forty Years",
+"qid": "Q3699291",
+"v": [
+"2012"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Predator's Gold",
+"qid": "Q3753136",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "On the Beach",
+"qid": "Q3819831",
+"v": [
+"1957"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Lawnmower Man",
+"qid": "Q3878483",
+"v": [
+"1980"
+],
+"vq": [
+null
+]
+},
+{
+"s": "No Longer at Ease",
+"qid": "Q3886052",
+"v": [
+"1960"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Saare Jahan se Achcha",
+"qid": "Q3241743",
+"v": [
+"1904"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Calamus",
+"qid": "Q3247297",
+"v": [
+"1860"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Mark of Athena",
+"qid": "Q3283718",
+"v": [
+"2012"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Diary of a Wimpy Kid",
+"qid": "Q3285408",
+"v": [
+"2007"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Midnight",
+"qid": "Q3290838",
+"v": [
+"2005"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Weep Not, Child",
+"qid": "Q3953479",
+"v": [
+"1964"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Jeffrey Bernard Is Unwell",
+"qid": "Q4160241",
+"v": [
+"1989"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Day Before the Revolution",
+"qid": "Q4182240",
+"v": [
+"1974"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Tale of Squirrel Nutkin",
+"qid": "Q4272152",
+"v": [
+"1903"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Final Problem",
+"qid": "Q228119",
+"v": [
+"1893"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Wealth of Nations",
+"qid": "Q233562",
+"v": [
+"1776"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Full Dark, No Stars",
+"qid": "Q244884",
+"v": [
+"2010"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Tender Is the Night",
+"qid": "Q247372",
+"v": [
+"1934"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Christine",
+"qid": "Q250123",
+"v": [
+"1983"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Strange Case of Dr Jekyll and Mr Hyde",
+"qid": "Q217352",
+"v": [
+"1886"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Landnamabok",
+"qid": "Q217835",
+"v": [
+"1200"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Civil Disobedience",
+"qid": "Q331092",
+"v": [
+"1849"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Persuasion",
+"qid": "Q333179",
+"v": [
+"1817"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Amphitryon 38",
+"qid": "Q2844429",
+"v": [
+"1929"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Belinda",
+"qid": "Q2894491",
+"v": [
+"1801"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Ella Enchanted",
+"qid": "Q2911967",
+"v": [
+"1997"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Shadow of the Giant",
+"qid": "Q2915291",
+"v": [
+"2005"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Xenocide",
+"qid": "Q2915294",
+"v": [
+"1991"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Boy in the Striped Pyjamas",
+"qid": "Q322156",
+"v": [
+"2006"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Rumplestiltskin",
+"qid": "Q322188",
+"v": [
+"1812"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Jabberwocky",
+"qid": "Q250371",
+"v": [
+"1871"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Story of Doctor Dolittle",
+"qid": "Q251604",
+"v": [
+"1920"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Thinner",
+"qid": "Q253925",
+"v": [
+"1984"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Wizard's First Rule",
+"qid": "Q255711",
+"v": [
+"1994"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Arthashastra",
+"qid": "Q323133",
+"v": [
+"301 BC"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Adventures of Tom Sawyer",
+"qid": "Q326914",
+"v": [
+"1876"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Wintersmith",
+"qid": "Q2468631",
+"v": [
+"2006"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Making Money",
+"qid": "Q2469019",
+"v": [
+"2007"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Into the Wild",
+"qid": "Q2499667",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Tales from Earthsea",
+"qid": "Q2499675",
+"v": [
+"2001"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Stumbling on Happiness",
+"qid": "Q2509382",
+"v": [
+"2006"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Rise of Endymion",
+"qid": "Q2521688",
+"v": [
+"1997"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Becket ou l'Honneur de Dieu",
+"qid": "Q2725345",
+"v": [
+"1959"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Ilium",
+"qid": "Q2725656",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Ender's Shadow",
+"qid": "Q2746500",
+"v": [
+"1999"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Green Eggs and Ham",
+"qid": "Q2759523",
+"v": [
+"1960"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Lavinia",
+"qid": "Q2811112",
+"v": [
+"2008"
+],
+"vq": [
+null
+]
+},
+{
+"s": "A Very Old Man with Enormous Wings",
+"qid": "Q4340672",
+"v": [
+"1968"
+],
+"vq": [
+null
+]
+},
+{
+"s": "A Lost Wand",
+"qid": "Q4504963",
+"v": [
+"1872"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Inferno",
+"qid": "Q4509219",
+"v": [
+"1304"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Westing Game",
+"qid": "Q4549494",
+"v": [
+"1978"
+],
+"vq": [
+null
+]
+},
+{
+"s": "A Child's Garden of Verses",
+"qid": "Q4655846",
+"v": [
+"1885"
+],
+"vq": [
+null
+]
+},
+{
+"s": "A Darkling Plain",
+"qid": "Q4656261",
+"v": [
+"2006"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Giver",
+"qid": "Q258953",
+"v": [
+"1993"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Jungle",
+"qid": "Q260205",
+"v": [
+"1905"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Through the Looking-Glass",
+"qid": "Q220331",
+"v": [
+"1871"
+],
+"vq": [
+null
+]
+},
+{
+"s": "A Study in Scarlet",
+"qid": "Q223131",
+"v": [
+"1887"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Pilgrim's Progress",
+"qid": "Q268211",
+"v": [
+"1678"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Therese Raquin",
+"qid": "Q268545",
+"v": [
+"1869"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Heidi",
+"qid": "Q271697",
+"v": [
+"1880"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Yearling",
+"qid": "Q429806",
+"v": [
+"1938"
+],
+"vq": [
+null
+]
+},
+{
+"s": "A Storm of Swords",
+"qid": "Q431927",
+"v": [
+"2000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Lord of the Flies",
+"qid": "Q271764",
+"v": [
+"1954"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Evangeline",
+"qid": "Q2625102",
+"v": [
+"1847"
+],
+"vq": [
+null
+]
+},
+{
+"s": "News of a Kidnapping",
+"qid": "Q2626841",
+"v": [
+"1996"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Nation",
+"qid": "Q2640690",
+"v": [
+"2008"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Endymion",
+"qid": "Q2656138",
+"v": [
+"1996"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Dexter in the Dark",
+"qid": "Q2700672",
+"v": [
+"2007"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Of Mice and Men",
+"qid": "Q457977",
+"v": [
+"1937"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Dubliners",
+"qid": "Q459592",
+"v": [
+"1914"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Der Zauberlehrling",
+"qid": "Q260514",
+"v": [
+"1797"
+],
+"vq": [
+null
+]
+},
+{
+"s": "A Modest Proposal",
+"qid": "Q264143",
+"v": [
+"1729"
+],
+"vq": [
+null
+]
+},
+{
+"s": "World Poverty and Human Rights",
+"qid": "Q265394",
+"v": [
+"2002"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Slaughterhouse-Five",
+"qid": "Q265954",
+"v": [
+"1969"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Live and Let Die",
+"qid": "Q368432",
+"v": [
+"1954"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Gulag Archipelago",
+"qid": "Q369944",
+"v": [
+"1973"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Host",
+"qid": "Q464220",
+"v": [
+"2008"
+],
+"vq": [
+null
+]
+},
+{
+"s": "In Search of Lost Time",
+"qid": "Q464928",
+"v": [
+"2000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "A Tale of Two Cities",
+"qid": "Q308918",
+"v": [
+"1859"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Eldest",
+"qid": "Q308982",
+"v": [
+"2005"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Phantom of the Opera",
+"qid": "Q272506",
+"v": [
+"1910"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Sense and Sensibility",
+"qid": "Q274744",
+"v": [
+"1811"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Gambler",
+"qid": "Q223688",
+"v": [
+"1867"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Emma",
+"qid": "Q223880",
+"v": [
+"1815"
+],
+"vq": [
+null
+]
+},
+{
+"s": "A Portrait of the Artist as a Young Man",
+"qid": "Q465360",
+"v": [
+"1918"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Atlas Shrugged",
+"qid": "Q374098",
+"v": [
+"1957"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Life of Pi",
+"qid": "Q374204",
+"v": [
+"2001"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Vande Mataram",
+"qid": "Q279417",
+"v": [
+"1882"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Song of Hiawatha",
+"qid": "Q279486",
+"v": [
+"1855"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Bridges of Madison County",
+"qid": "Q284395",
+"v": [
+"1992"
+],
+"vq": [
+null
+]
+},
+{
+"s": "An Inspector Calls",
+"qid": "Q375090",
+"v": [
+"1946"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Naked Lunch",
+"qid": "Q379286",
+"v": [
+"1959"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Little Lord Fauntleroy",
+"qid": "Q387480",
+"v": [
+"1885"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Canterville Ghost",
+"qid": "Q288020",
+"v": [
+"1812"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Siege of Numantia",
+"qid": "Q290051",
+"v": [
+"1585"
+],
+"vq": [
+null
+]
+},
+{
+"s": "A Clash of Kings",
+"qid": "Q300370",
+"v": [
+"1998"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Gods Themselves",
+"qid": "Q389750",
+"v": [
+"1972"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Perelandra",
+"qid": "Q392170",
+"v": [
+"1943"
+],
+"vq": [
+null
+]
+},
+{
+"s": "I, Robot",
+"qid": "Q393018",
+"v": [
+"1950"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Dream of the Red Chamber",
+"qid": "Q8265",
+"v": [
+"1792"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Finnegans Wake",
+"qid": "Q6507",
+"v": [
+"1939"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Ulysses",
+"qid": "Q6511",
+"v": [
+"1922"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Romance of the Three Kingdoms",
+"qid": "Q70806",
+"v": [
+"1350"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Water Margin",
+"qid": "Q70827",
+"v": [
+"1400"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Four Ways to Forgiveness",
+"qid": "Q73588",
+"v": [
+"1995"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Hundred and One Dalmatians",
+"qid": "Q8563",
+"v": [
+"1956"
+],
+"vq": [
+null
+]
+},
+{
+"s": "From the Earth to the Moon",
+"qid": "Q53592",
+"v": [
+"1865"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Breaking Dawn",
+"qid": "Q53945",
+"v": [
+"2008"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Picture of Dorian Gray",
+"qid": "Q82464",
+"v": [
+"1890"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Da Vinci Code",
+"qid": "Q81689",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Alice's Adventures in Wonderland",
+"qid": "Q92640",
+"v": [
+"1865"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Sceptical Chymist",
+"qid": "Q60161",
+"v": [
+"1661"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Inheritance",
+"qid": "Q60672",
+"v": [
+"2011"
+],
+"vq": [
+null
+]
+},
+{
+"s": "A Christmas Carol",
+"qid": "Q62879",
+"v": [
+"1843"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Diary of Anne Frank",
+"qid": "Q6911",
+"v": [
+"1947"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Long Day's Journey into Night",
+"qid": "Q618430",
+"v": [
+"1956"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Things Fall Apart",
+"qid": "Q622400",
+"v": [
+"1958"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Hobbit",
+"qid": "Q74287",
+"v": [
+"1937"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Castle of Otranto",
+"qid": "Q548576",
+"v": [
+"1764"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Brisingr",
+"qid": "Q718289",
+"v": [
+"2008"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Salome",
+"qid": "Q723407",
+"v": [
+"2000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Lord Jim",
+"qid": "Q727408",
+"v": [
+"1900"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Call for the Dead",
+"qid": "Q652350",
+"v": [
+"1961"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Fault in Our Stars",
+"qid": "Q658375",
+"v": [
+"2012"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Journey to the West",
+"qid": "Q70784",
+"v": [
+"1592"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Green Mansions",
+"qid": "Q605921",
+"v": [
+"1904"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Tacuinum Sanitatis",
+"qid": "Q608662",
+"v": [
+"1531"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Facts in the Case of M. Valdemar",
+"qid": "Q612026",
+"v": [
+"1845"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Fountainhead",
+"qid": "Q612688",
+"v": [
+"1943"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Story of a Shipwrecked Sailor",
+"qid": "Q820591",
+"v": [
+"1955"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Death of a Salesman",
+"qid": "Q820862",
+"v": [
+"1949"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Yongle Encyclopedia",
+"qid": "Q696077",
+"v": [
+"1408"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Artemis Fowl",
+"qid": "Q706725",
+"v": [
+"2001"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Other Wind",
+"qid": "Q717326",
+"v": [
+"2001"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Forrest Gump",
+"qid": "Q552213",
+"v": [
+"1986"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Annabel Lee",
+"qid": "Q564072",
+"v": [
+"1849"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Anne of Green Gables",
+"qid": "Q565911",
+"v": [
+"1908"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Murder on the Orient Express",
+"qid": "Q845889",
+"v": [
+"1934"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Nicholas Nickleby",
+"qid": "Q847642",
+"v": [
+"1839"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Daisy Miller",
+"qid": "Q574887",
+"v": [
+"1879"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Tale of Peter Rabbit",
+"qid": "Q580463",
+"v": [
+"1902"
+],
+"vq": [
+null
+]
+},
+{
+"s": "La Celestina",
+"qid": "Q583705",
+"v": [
+"1500"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Shulchan Aruch",
+"qid": "Q822206",
+"v": [
+"1565"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Worm Ouroboros",
+"qid": "Q826727",
+"v": [
+"1922"
+],
+"vq": [
+null
+]
+},
+{
+"s": "First Folio",
+"qid": "Q833645",
+"v": [
+"1623"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Divergent",
+"qid": "Q627192",
+"v": [
+"2011"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Kite Runner",
+"qid": "Q637839",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Tell-Tale Heart",
+"qid": "Q762206",
+"v": [
+"1843"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Masque of the Red Death",
+"qid": "Q766086",
+"v": [
+"1842"
+],
+"vq": [
+null
+]
+},
+{
+"s": "A Sentimental Journey Through France and Italy",
+"qid": "Q768792",
+"v": [
+"1768"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Little Women",
+"qid": "Q523076",
+"v": [
+"1868"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Bambi, A Life in the Woods",
+"qid": "Q742753",
+"v": [
+"1923"
+],
+"vq": [
+null
+]
+},
+{
+"s": "On the Road",
+"qid": "Q743180",
+"v": [
+"1957"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Neuromancer",
+"qid": "Q662029",
+"v": [
+"1984"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Ozymandias",
+"qid": "Q662166",
+"v": [
+"1818"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Carrie",
+"qid": "Q623394",
+"v": [
+"1974"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Turn of the Screw",
+"qid": "Q625923",
+"v": [
+"1898"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Planet of Exile",
+"qid": "Q588035",
+"v": [
+"1966"
+],
+"vq": [
+null
+]
+},
+{
+"s": "City of Bones",
+"qid": "Q589106",
+"v": [
+"2007"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Legacy of Heorot",
+"qid": "Q589959",
+"v": [
+"1987"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Night",
+"qid": "Q592503",
+"v": [
+"1956"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Flowers for Algernon",
+"qid": "Q837934",
+"v": [
+"1959"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Bridge to Terabithia",
+"qid": "Q838776",
+"v": [
+"1977"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Flatland",
+"qid": "Q728312",
+"v": [
+"1884"
+],
+"vq": [
+null
+]
+},
+{
+"s": "I Am Legend",
+"qid": "Q734493",
+"v": [
+"1954"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Shakespeare's sonnets",
+"qid": "Q662550",
+"v": [
+"1609"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Martin the Warrior",
+"qid": "Q664389",
+"v": [
+"1993"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Swiss Family Robinson",
+"qid": "Q665715",
+"v": [
+"1812"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Martian Chronicles",
+"qid": "Q918052",
+"v": [
+"1950"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Fox and the Hound",
+"qid": "Q918060",
+"v": [
+"1967"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Silas Marner",
+"qid": "Q638327",
+"v": [
+"1861"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Areopagitica",
+"qid": "Q642635",
+"v": [
+"1644"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Henry VI, Part 1",
+"qid": "Q643236",
+"v": [
+"1623"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Metro 2033",
+"qid": "Q916423",
+"v": [
+"2007"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Silmarillion",
+"qid": "Q79762",
+"v": [
+"1977"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Harry Potter and the Order of the Phoenix",
+"qid": "Q80817",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Pyramid Texts",
+"qid": "Q645882",
+"v": [
+"1894"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Three Little Pigs",
+"qid": "Q651532",
+"v": [
+"1853"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Unbearable Lightness of Being",
+"qid": "Q917055",
+"v": [
+"1984"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Old Possum's Book of Practical Cats",
+"qid": "Q671859",
+"v": [
+"1939"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Bad Beginning",
+"qid": "Q678277",
+"v": [
+"1999"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Going Postal",
+"qid": "Q595128",
+"v": [
+"2004"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Young Goodman Brown",
+"qid": "Q595934",
+"v": [
+"1835"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Mortal Engines",
+"qid": "Q595950",
+"v": [
+"2001"
+],
+"vq": [
+null
+]
+},
+{
+"s": "A Connecticut Yankee in King Arthur's Court",
+"qid": "Q848612",
+"v": [
+"1889"
+],
+"vq": [
+null
+]
+},
+{
+"s": "One Flew Over the Cuckoo's Nest",
+"qid": "Q857313",
+"v": [
+"1962"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Portrait of a Lady",
+"qid": "Q861017",
+"v": [
+"1881"
+],
+"vq": [
+null
+]
+},
+{
+"s": "It",
+"qid": "Q602288",
+"v": [
+"1986"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Three Character Classic",
+"qid": "Q603260",
+"v": [
+"1873"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Mattimeo",
+"qid": "Q683464",
+"v": [
+"1989"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Kitab-i-Aqdas",
+"qid": "Q687339",
+"v": [
+"1872"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Men at Arms",
+"qid": "Q690744",
+"v": [
+"1993"
+],
+"vq": [
+null
+]
+},
+{
+"s": "A Clockwork Orange",
+"qid": "Q692557",
+"v": [
+"1962"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Alvin Journeyman",
+"qid": "Q934580",
+"v": [
+"1995"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Chronicle of a Death Foretold",
+"qid": "Q935935",
+"v": [
+"1981"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Wind in the Willows",
+"qid": "Q936276",
+"v": [
+"1908"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Lost World",
+"qid": "Q785255",
+"v": [
+"1912"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Sandman",
+"qid": "Q798227",
+"v": [
+"1817"
+],
+"vq": [
+null
+]
+},
+{
+"s": "My Sister's Keeper",
+"qid": "Q814765",
+"v": [
+"2004"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Ender's Game",
+"qid": "Q816016",
+"v": [
+"1985"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Walden",
+"qid": "Q863534",
+"v": [
+"1854"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The End",
+"qid": "Q936672",
+"v": [
+"2006"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Watership Down",
+"qid": "Q936801",
+"v": [
+"1972"
+],
+"vq": [
+null
+]
+},
+{
+"s": "City of Illusions",
+"qid": "Q948372",
+"v": [
+"1967"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Marshfield Dreams",
+"qid": "Q6773912",
+"v": [
+"2005"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Max the Mighty",
+"qid": "Q6795420",
+"v": [
+"1998"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Moving Day",
+"qid": "Q6927051",
+"v": [
+"2006"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Mr Stink",
+"qid": "Q6929465",
+"v": [
+"2012"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Brideshead Revisited",
+"qid": "Q6992413",
+"v": [
+"1945"
+],
+"vq": [
+null
+]
+},
+{
+"s": "News from Nowhere",
+"qid": "Q7019506",
+"v": [
+"1890"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Non-Nuclear Futures",
+"qid": "Q7048785",
+"v": [
+"1975"
+],
+"vq": [
+null
+]
+},
+{
+"s": "On Human Nature",
+"qid": "Q7091018",
+"v": [
+"1978"
+],
+"vq": [
+null
+]
+},
+{
+"s": "One Fine Day",
+"qid": "Q7092637",
+"v": [
+"1971"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Operating Manual for Spaceship Earth",
+"qid": "Q7096686",
+"v": [
+"1968"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Ordinary Things",
+"qid": "Q7100842",
+"v": [
+"1997"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Bleak House",
+"qid": "Q883305",
+"v": [
+"1853"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Tin Drum",
+"qid": "Q899334",
+"v": [
+"1959"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Te Deum",
+"qid": "Q743376",
+"v": [
+"414"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Nutcracker and the Mouse King",
+"qid": "Q744557",
+"v": [
+"1816"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Darkly Dreaming Dexter",
+"qid": "Q840125",
+"v": [
+"2004"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Ivanhoe",
+"qid": "Q840974",
+"v": [
+"1819"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Ligeia",
+"qid": "Q948786",
+"v": [
+"1838"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Lisey's Story",
+"qid": "Q957123",
+"v": [
+"2006"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Coming Up for Air",
+"qid": "Q967866",
+"v": [
+"1939"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Cat in the Hat",
+"qid": "Q973053",
+"v": [
+"1957"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Lazarillo de Tormes",
+"qid": "Q770895",
+"v": [
+"1554"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Fear and Loathing in Las Vegas",
+"qid": "Q772435",
+"v": [
+"1971"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Poems by Currer, Ellis, and Acton Bell",
+"qid": "Q772985",
+"v": [
+"1846"
+],
+"vq": [
+null
+]
+},
+{
+"s": "I Shall Wear Midnight",
+"qid": "Q980558",
+"v": [
+"2010"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Conan the Indomitable",
+"qid": "Q5158169",
+"v": [
+"1989"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Stuart Little",
+"qid": "Q5241443",
+"v": [
+"1945"
+],
+"vq": [
+null
+]
+},
+{
+"s": "De doctrina Christiana",
+"qid": "Q5244902",
+"v": [
+"397"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Parallel Lives",
+"qid": "Q842337",
+"v": [
+"110"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Mort",
+"qid": "Q843400",
+"v": [
+"1987"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Common Sense",
+"qid": "Q843940",
+"v": [
+"1776"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Sea of Monsters",
+"qid": "Q901384",
+"v": [
+"2006"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Scarlet Letter",
+"qid": "Q907568",
+"v": [
+"1850"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Totem and Taboo",
+"qid": "Q910769",
+"v": [
+"1910"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Pakistan Declaration",
+"qid": "Q7125566",
+"v": [
+"1933"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Paul Revere's Ride",
+"qid": "Q7153196",
+"v": [
+"1861"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Little House in the Big Woods",
+"qid": "Q7173181",
+"v": [
+"1932"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Plausible Prejudices",
+"qid": "Q7202881",
+"v": [
+"1985"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Pocket Ref",
+"qid": "Q7206419",
+"v": [
+"2010"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Ragged Dick",
+"qid": "Q7282890",
+"v": [
+"1868"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Reached",
+"qid": "Q7300209",
+"v": [
+"2012"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Refugee Boy",
+"qid": "Q7307650",
+"v": [
+"2001"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Relatively Speaking",
+"qid": "Q7310817",
+"v": [
+"1999"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Malay Dilemma",
+"qid": "Q7327537",
+"v": [
+"1970"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Rise of a Hero",
+"qid": "Q7335947",
+"v": [
+"2005"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Rose in Bloom",
+"qid": "Q7368002",
+"v": [
+"1876"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Saints",
+"qid": "Q7402404",
+"v": [
+"1984"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Scrivener's Moon",
+"qid": "Q7439250",
+"v": [
+"2011"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Shiloh",
+"qid": "Q7496714",
+"v": [
+"1991"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Spider Boy",
+"qid": "Q7577015",
+"v": [
+"1997"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Spider Kiss",
+"qid": "Q7577028",
+"v": [
+"1961"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Starlight",
+"qid": "Q7602070",
+"v": [
+"2006"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Book of Shadows",
+"qid": "Q745760",
+"v": [
+"1940"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Wind's Twelve Quarters",
+"qid": "Q747087",
+"v": [
+"1975"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Principia Discordia",
+"qid": "Q749274",
+"v": [
+"1963"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Atra-Hasis",
+"qid": "Q757719",
+"v": [
+"1600 BC"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Life & Times of Michael K",
+"qid": "Q761474",
+"v": [
+"1983"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Stoner",
+"qid": "Q7619282",
+"v": [
+"1965"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Stranger with My Face",
+"qid": "Q7621571",
+"v": [
+"1981"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Ten, Nine, Eight",
+"qid": "Q7699104",
+"v": [
+"1983"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Angel's Command",
+"qid": "Q7713731",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Art of Worldly Wisdom",
+"qid": "Q7714518",
+"v": [
+"1647"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Assault on Truth",
+"qid": "Q7714703",
+"v": [
+"1984"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Autobiography of Calvin Coolidge",
+"qid": "Q7714960",
+"v": [
+"1929"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Black Pearl",
+"qid": "Q7718412",
+"v": [
+"1967"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Book of Tea",
+"qid": "Q7719311",
+"v": [
+"1906"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Cartoon History of the Universe",
+"qid": "Q7721462",
+"v": [
+"1990"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Chaos",
+"qid": "Q7722127",
+"v": [
+"1920"
+],
+"vq": [
+null
+]
+},
+{
+"s": "First they came...",
+"qid": "Q864983",
+"v": [
+"1950"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Prince and the Pauper",
+"qid": "Q869725",
+"v": [
+"1881"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Black Beauty",
+"qid": "Q880092",
+"v": [
+"1877"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Dead Calm",
+"qid": "Q5245113",
+"v": [
+"1963"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Dead Children Playing",
+"qid": "Q5245129",
+"v": [
+"2007"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Die Sexualitat im Kulturkampf",
+"qid": "Q5274433",
+"v": [
+"1930"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Dragon and Phoenix",
+"qid": "Q5305309",
+"v": [
+"1999"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Earthborn",
+"qid": "Q5327194",
+"v": [
+"1995"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Earthfall",
+"qid": "Q5327216",
+"v": [
+"1995"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Epistles of Wisdom",
+"qid": "Q5383624",
+"v": [
+"1009"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Facta",
+"qid": "Q5394522",
+"v": [
+"1969"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Evil Genius",
+"qid": "Q5418432",
+"v": [
+"2005"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Eye for Eye",
+"qid": "Q5422656",
+"v": [
+"1987"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Fading Echoes",
+"qid": "Q5429261",
+"v": [
+"2010"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Fall of a Kingdom",
+"qid": "Q5432168",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Danton's Death",
+"qid": "Q920590",
+"v": [
+"1835"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Discourses on Livy",
+"qid": "Q924424",
+"v": [
+"1531"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Eric",
+"qid": "Q927768",
+"v": [
+"1990"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Fever Crumb",
+"qid": "Q5446066",
+"v": [
+"2009"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Fig Pudding",
+"qid": "Q5447676",
+"v": [
+"1995"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Firestar's Quest",
+"qid": "Q5451961",
+"v": [
+"2007"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Flying Solo",
+"qid": "Q5463520",
+"v": [
+"1998"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Forging the Sword",
+"qid": "Q5469687",
+"v": [
+"2006"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Foundations of Geopolitics",
+"qid": "Q5474568",
+"v": [
+"1997"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Freak the Mighty",
+"qid": "Q5494209",
+"v": [
+"1993"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Genius Squad",
+"qid": "Q5533277",
+"v": [
+"2008"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The History Boys",
+"qid": "Q5572447",
+"v": [
+"2004"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Goodnight Moon",
+"qid": "Q5583528",
+"v": [
+"1947"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Grandpa Never Lies",
+"qid": "Q5595517",
+"v": [
+"2000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Gray's Anatomy for Students",
+"qid": "Q5598115",
+"v": [
+"2004"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Unlimited Dream Company",
+"qid": "Q7771659",
+"v": [
+"1979"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Village Blacksmith",
+"qid": "Q7772646",
+"v": [
+"1840"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Wolves in the Walls",
+"qid": "Q7775455",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Wreck of the Zanzibar",
+"qid": "Q7776283",
+"v": [
+"1995"
+],
+"vq": [
+null
+]
+},
+{
+"s": "YIVO Encyclopedia of Jews in Eastern Europe",
+"qid": "Q7776467",
+"v": [
+"2008"
+],
+"vq": [
+null
+]
+},
+{
+"s": "To Helen",
+"qid": "Q7810956",
+"v": [
+"1831"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Tommy Trouble and the Magic Marble",
+"qid": "Q7819957",
+"v": [
+"2000"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Twelve Years a Slave",
+"qid": "Q7857661",
+"v": [
+"1853"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Night Flights",
+"qid": "Q77683851",
+"v": [
+"2018"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Illustrated World of Mortal Engines",
+"qid": "Q82203050",
+"v": [
+"2011"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Diary of the Rose",
+"qid": "Q85806956",
+"v": [
+"1976"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Wonderful Alexander and the Catwings",
+"qid": "Q85951172",
+"v": [
+"1994"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Encyclopedia of Christianity",
+"qid": "Q86094630",
+"v": [
+"1998"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Rumi ghazal 163",
+"qid": "Q96403101",
+"v": [
+"1247"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Too Much and Never Enough",
+"qid": "Q96419560",
+"v": [
+"2020"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Wave in the Mind",
+"qid": "Q97224818",
+"v": [
+"2004"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Circus Surprise",
+"qid": "Q7723098",
+"v": [
+"2001"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Clean Tech Revolution",
+"qid": "Q7723337",
+"v": [
+"2007"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Perks of Being a Wallflower",
+"qid": "Q7723889",
+"v": [
+"1999"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Courtship of Miles Standish",
+"qid": "Q7727869",
+"v": [
+"1858"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Dirty Energy Dilemma",
+"qid": "Q7730268",
+"v": [
+"2008"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Elephant Whisperer",
+"qid": "Q7731765",
+"v": [
+"2009"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Elf on the Shelf",
+"qid": "Q7731795",
+"v": [
+"2005"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Enemy",
+"qid": "Q7732179",
+"v": [
+"2009"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Eye of the Heron",
+"qid": "Q7732925",
+"v": [
+"1978"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Gates of the Forest",
+"qid": "Q7735937",
+"v": [
+"1966"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Genetical Theory of Natural Selection",
+"qid": "Q7736096",
+"v": [
+"1930"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Il Canzoniere",
+"qid": "Q777574",
+"v": [
+"1336"
+],
+"vq": [
+null
+]
+},
+{
+"s": "A Planet Called Treason",
+"qid": "Q780585",
+"v": [
+"1979"
+],
+"vq": [
+null
+]
+},
+{
+"s": "A Sound of Thunder",
+"qid": "Q783017",
+"v": [
+"1952"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Book of Common Prayer",
+"qid": "Q784710",
+"v": [
+"1549"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Uncle Daddy",
+"qid": "Q7882719",
+"v": [
+"2001"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Under the Lilacs",
+"qid": "Q7883341",
+"v": [
+"1878"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Walking Trees",
+"qid": "Q7962479",
+"v": [
+"1990"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Where the Red Fern Grows",
+"qid": "Q7993463",
+"v": [
+"1961"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Winning the Oil Endgame",
+"qid": "Q8025716",
+"v": [
+"2005"
+],
+"vq": [
+null
+]
+},
+{
+"s": "You Are Old, Father William",
+"qid": "Q8056885",
+"v": [
+"1866"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Adventures of Pinocchio",
+"qid": "Q8065468",
+"v": [
+"1883"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Miracles of Our Lady",
+"qid": "Q9033089",
+"v": [
+"1300"
+],
+"vq": [
+null
+]
+},
+{
+"s": "12 Rules for Life",
+"qid": "Q51530290",
+"v": [
+"2018"
+],
+"vq": [
+null
+]
+},
+{
+"s": "On the Edge of Magellanic Clouds",
+"qid": "Q54857171",
+"v": [
+"1998"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Last Girl",
+"qid": "Q56886127",
+"v": [
+"2017"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Frere d'ame",
+"qid": "Q58798753",
+"v": [
+"2018"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Thing Explainer",
+"qid": "Q60740291",
+"v": [
+"2015"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Ishi in Two Worlds",
+"qid": "Q65118959",
+"v": [
+"1961"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Irreducible Mind",
+"qid": "Q6073572",
+"v": [
+"2007"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Jewish Publication Society of America Version",
+"qid": "Q6189916",
+"v": [
+"1917"
+],
+"vq": [
+null
+]
+},
+{
+"s": "John Brown's Body",
+"qid": "Q6223425",
+"v": [
+"1928"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Kat Kong",
+"qid": "Q6374963",
+"v": [
+"1993"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Kristubhagavatam",
+"qid": "Q6438457",
+"v": [
+"1977"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Woman in the Dunes",
+"qid": "Q6455599",
+"v": [
+"1962"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Little Foxes",
+"qid": "Q6650095",
+"v": [
+"1984"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Seven Spiritual Laws of Success",
+"qid": "Q6658193",
+"v": [
+"1994"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Lost Boys",
+"qid": "Q6683886",
+"v": [
+"1992"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Malafrena",
+"qid": "Q6740961",
+"v": [
+"1979"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Great Redwall Feast",
+"qid": "Q7737906",
+"v": [
+"1996"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Handsomest Drowned Man in the World",
+"qid": "Q7738740",
+"v": [
+"1968"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Interesting Narrative of the Life of Olaudah Equiano",
+"qid": "Q7742270",
+"v": [
+"1789"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Last Dragonlord",
+"qid": "Q7745720",
+"v": [
+"1998"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Love Dare",
+"qid": "Q7748899",
+"v": [
+"2008"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Mask of Sanity",
+"qid": "Q7750519",
+"v": [
+"1941"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Meaning of Meaning",
+"qid": "Q7750820",
+"v": [
+"1923"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The New American Poetry 1945-1960",
+"qid": "Q7753501",
+"v": [
+"1960"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Old Tobacco Shop",
+"qid": "Q7754922",
+"v": [
+"1921"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The One O'Clock Chop",
+"qid": "Q7755048",
+"v": [
+"2007"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Ones Who Walk Away from Omelas",
+"qid": "Q7755107",
+"v": [
+"1973"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Philadelphia Story",
+"qid": "Q7756900",
+"v": [
+"1939"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Reagan Diaries",
+"qid": "Q7759550",
+"v": [
+"2007"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Redwall Cookbook",
+"qid": "Q7759995",
+"v": [
+"2005"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Sandman",
+"qid": "Q7762231",
+"v": [
+"2008"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Story of a Bad Boy",
+"qid": "Q7766815",
+"v": [
+"1870"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Twilight Comes Twice",
+"qid": "Q7857982",
+"v": [
+"1997"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Harold and the Purple Crayon",
+"qid": "Q5662880",
+"v": [
+"1955"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Hart's Hope",
+"qid": "Q5674021",
+"v": [
+"1983"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Hatchet",
+"qid": "Q5681091",
+"v": [
+"1987"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Hello, Harvest Moon",
+"qid": "Q5708498",
+"v": [
+"2003"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Henry Huggins",
+"qid": "Q5723398",
+"v": [
+"1950"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Homecoming",
+"qid": "Q5889384",
+"v": [
+"1968"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Hot Sleep",
+"qid": "Q5910399",
+"v": [
+"1979"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Hotel for Dogs",
+"qid": "Q5912205",
+"v": [
+"1971"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Insurgent",
+"qid": "Q5918512",
+"v": [
+"2012"
+],
+"vq": [
+null
+]
+},
+{
+"s": "How to Create a Mind",
+"qid": "Q5918529",
+"v": [
+"2012"
+],
+"vq": [
+null
+]
+},
+{
+"s": "I Am Wings",
+"qid": "Q5976119",
+"v": [
+"1994"
+],
+"vq": [
+null
+]
+},
+{
+"s": "In Mortal Hands",
+"qid": "Q6010034",
+"v": [
+"2009"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Infernal Devices",
+"qid": "Q6029482",
+"v": [
+"2005"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Where the Wild Things Are",
+"qid": "Q13912",
+"v": [
+"1963"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Struwwelpeter",
+"qid": "Q27912",
+"v": [
+"1845"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Sound and the Fury",
+"qid": "Q135515",
+"v": [
+"1929"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Resurrection",
+"qid": "Q146866",
+"v": [
+"1899"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The History of the Decline and Fall of the Roman Empire",
+"qid": "Q313030",
+"v": [
+"1776"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Book of Veles",
+"qid": "Q997854",
+"v": [
+"1950"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Le Morte d'Arthur",
+"qid": "Q1136104",
+"v": [
+"1485"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Jurassic Park",
+"qid": "Q756866",
+"v": [
+"1990"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Gospel of Marcion",
+"qid": "Q779950",
+"v": [
+"140"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Trumpet of the Swan",
+"qid": "Q854213",
+"v": [
+"1970"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Silence of the Lambs",
+"qid": "Q897685",
+"v": [
+"1988"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Pickwick Papers",
+"qid": "Q460583",
+"v": [
+"1836"
+],
+"vq": [
+null
+]
+},
+{
+"s": "American Psycho",
+"qid": "Q466504",
+"v": [
+"1991"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Lion, the Witch, and the Wardrobe",
+"qid": "Q485093",
+"v": [
+"1950"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Another",
+"qid": "Q567884",
+"v": [
+"2009"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Psycho",
+"qid": "Q1275361",
+"v": [
+"1959"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Big Sleep",
+"qid": "Q1649862",
+"v": [
+"1939"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Way of Kings",
+"qid": "Q2136877",
+"v": [
+"2010"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Ready Player One",
+"qid": "Q3906523",
+"v": [
+"2011"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Alyosha the Pot",
+"qid": "Q4063807",
+"v": [
+"1911"
+],
+"vq": [
+null
+]
+},
+{
+"s": "God Sees the Truth, but Waits",
+"qid": "Q4088983",
+"v": [
+"1872"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Hairy Maclary from Donaldson's Dairy",
+"qid": "Q5639616",
+"v": [
+"1983"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Harmonium",
+"qid": "Q5659368",
+"v": [
+"1923"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Adventures of Super Diaper Baby",
+"qid": "Q7712656",
+"v": [
+"2002"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Gods Are Not To Blame",
+"qid": "Q7736935",
+"v": [
+"1971"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Mouse and His Child",
+"qid": "Q7752509",
+"v": [
+"1967"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Totem and Ore",
+"qid": "Q7828301",
+"v": [
+"2006"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Izumo Fudoki",
+"qid": "Q11395858",
+"v": [
+"733"
+],
+"vq": [
+null
+]
+},
+{
+"s": "A Hologram for the King",
+"qid": "Q16583894",
+"v": [
+"2012"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Faizan-e-Sunnat",
+"qid": "Q16727000",
+"v": [
+"2013"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Lamentations of a Sinner",
+"qid": "Q16934372",
+"v": [
+"1547"
+],
+"vq": [
+null
+]
+},
+{
+"s": "With Chronos' Permit",
+"qid": "Q24347131",
+"v": [
+"1995"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Gospel in Brief",
+"qid": "Q48728924",
+"v": [
+"1892"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Speech",
+"qid": "Q85808522",
+"v": [
+"2011"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Speak No Evil",
+"qid": "Q107377333",
+"v": [
+"2018"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Angel Maker",
+"qid": "Q130376528",
+"v": [
+"2005"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Shadow Ticket",
+"qid": "Q136389082",
+"v": [
+"2025"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Tarikh-e-Mirza",
+"qid": "Q137572340",
+"v": [
+"1923"
+],
+"vq": [
+null
+]
+}
+]

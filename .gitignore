@@ -1,0 +1,22 @@
+# Athena
+# Datasets, tokenized shards, checkpoints and exported models are large and
+# regenerable; they live outside git (synced between the Mac and the server).
+/out/
+/data/raw/
+/data/shards/
+*.pt
+*.bin
+*.model
+*.vocab
+__pycache__/
+.venv/
+.DS_Store
+/ref/athena
+# generated chat sets and article extracts (data/gen_*.py rebuild them)
+/data/sft*/
+/data/wiki/
+# firmware builds and release images (firmware/build.sh, release.sh)
+/firmware/build-*/
+/firmware/build-*.log
+/firmware/build/
+/firmware/release/

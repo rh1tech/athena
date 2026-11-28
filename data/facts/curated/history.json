@@ -1,0 +1,668 @@
+[
+ {
+  "q": "who was the first president of the united states",
+  "a": "George Washington",
+  "alt": [
+   "Washington"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "who wrote the american declaration of independence",
+  "a": "Thomas Jefferson",
+  "alt": [
+   "Jefferson"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "in what year was the american declaration of independence signed",
+  "a": "1776",
+  "alt": [],
+  "topic": "history"
+ },
+ {
+  "q": "who was president during the american civil war",
+  "a": "Abraham Lincoln",
+  "alt": [
+   "Lincoln"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "in what year did the american civil war end",
+  "a": "1865",
+  "alt": [],
+  "topic": "history"
+ },
+ {
+  "q": "in what year did columbus first reach the americas",
+  "a": "1492",
+  "alt": [],
+  "topic": "history"
+ },
+ {
+  "q": "who sailed to america in 1492",
+  "a": "Christopher Columbus",
+  "alt": [
+   "Columbus"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "who was the first to sail around the world",
+  "a": "Ferdinand Magellan's expedition",
+  "alt": [
+   "Magellan"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "in what year did world war one start",
+  "a": "1914",
+  "alt": [],
+  "topic": "history"
+ },
+ {
+  "q": "in what year did world war one end",
+  "a": "1918",
+  "alt": [],
+  "topic": "history"
+ },
+ {
+  "q": "in what year did world war two start",
+  "a": "1939",
+  "alt": [],
+  "topic": "history"
+ },
+ {
+  "q": "in what year did world war two end",
+  "a": "1945",
+  "alt": [],
+  "topic": "history"
+ },
+ {
+  "q": "in what year did the berlin wall fall",
+  "a": "1989",
+  "alt": [],
+  "topic": "history"
+ },
+ {
+  "q": "in what year did the titanic sink",
+  "a": "1912",
+  "alt": [],
+  "topic": "history"
+ },
+ {
+  "q": "what did the titanic hit",
+  "a": "an iceberg",
+  "alt": [
+   "iceberg"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "who was the first emperor of rome",
+  "a": "Augustus",
+  "alt": [],
+  "topic": "history"
+ },
+ {
+  "q": "who was julius caesar",
+  "a": "a Roman general and leader",
+  "alt": [],
+  "topic": "history"
+ },
+ {
+  "q": "who built the pyramids of giza",
+  "a": "the ancient Egyptians",
+  "alt": [
+   "ancient Egyptians",
+   "Egyptians"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "what were egyptian kings called",
+  "a": "pharaohs",
+  "alt": [
+   "pharaoh"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "who was the famous boy king of egypt",
+  "a": "Tutankhamun",
+  "alt": [
+   "King Tut"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "what is the oldest of the seven wonders of the ancient world",
+  "a": "the Great Pyramid of Giza",
+  "alt": [
+   "Great Pyramid"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "which is the only ancient wonder still standing",
+  "a": "the Great Pyramid of Giza",
+  "alt": [
+   "Great Pyramid"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "who were the vikings",
+  "a": "sea raiders and traders from Scandinavia",
+  "alt": [],
+  "topic": "history"
+ },
+ {
+  "q": "where did the vikings come from",
+  "a": "Scandinavia",
+  "alt": [
+   "Norway, Denmark and Sweden"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "who was napoleon",
+  "a": "a French emperor and general",
+  "alt": [],
+  "topic": "history"
+ },
+ {
+  "q": "at what battle was napoleon finally defeated",
+  "a": "the Battle of Waterloo",
+  "alt": [
+   "Waterloo"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "in what year was the battle of waterloo",
+  "a": "1815",
+  "alt": [],
+  "topic": "history"
+ },
+ {
+  "q": "who was the queen of england for 63 years in the 1800s",
+  "a": "Queen Victoria",
+  "alt": [
+   "Victoria"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "who was the longest-reigning british monarch",
+  "a": "Queen Elizabeth II",
+  "alt": [
+   "Elizabeth II"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "in what year did the french revolution begin",
+  "a": "1789",
+  "alt": [],
+  "topic": "history"
+ },
+ {
+  "q": "who painted the mona lisa",
+  "a": "Leonardo da Vinci",
+  "alt": [
+   "da Vinci",
+   "Leonardo"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "who painted the ceiling of the sistine chapel",
+  "a": "Michelangelo",
+  "alt": [],
+  "topic": "history"
+ },
+ {
+  "q": "who painted the starry night",
+  "a": "Vincent van Gogh",
+  "alt": [
+   "van Gogh"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "who wrote romeo and juliet",
+  "a": "William Shakespeare",
+  "alt": [
+   "Shakespeare"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "who wrote hamlet",
+  "a": "William Shakespeare",
+  "alt": [
+   "Shakespeare"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "who wrote the odyssey",
+  "a": "Homer",
+  "alt": [],
+  "topic": "history"
+ },
+ {
+  "q": "who wrote alice in wonderland",
+  "a": "Lewis Carroll",
+  "alt": [],
+  "topic": "history"
+ },
+ {
+  "q": "who wrote harry potter",
+  "a": "J. K. Rowling",
+  "alt": [
+   "Rowling"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "who wrote the hobbit",
+  "a": "J. R. R. Tolkien",
+  "alt": [
+   "Tolkien"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "who wrote oliver twist",
+  "a": "Charles Dickens",
+  "alt": [
+   "Dickens"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "who wrote the adventures of tom sawyer",
+  "a": "Mark Twain",
+  "alt": [
+   "Twain"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "who wrote pride and prejudice",
+  "a": "Jane Austen",
+  "alt": [
+   "Austen"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "who wrote don quixote",
+  "a": "Miguel de Cervantes",
+  "alt": [
+   "Cervantes"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "who wrote war and peace",
+  "a": "Leo Tolstoy",
+  "alt": [
+   "Tolstoy"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "who wrote the jungle book",
+  "a": "Rudyard Kipling",
+  "alt": [
+   "Kipling"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "who wrote treasure island",
+  "a": "Robert Louis Stevenson",
+  "alt": [
+   "Stevenson"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "who wrote the little prince",
+  "a": "Antoine de Saint-Exupery",
+  "alt": [
+   "Saint-Exupery"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "who wrote charlie and the chocolate factory",
+  "a": "Roald Dahl",
+  "alt": [
+   "Dahl"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "who wrote winnie the pooh",
+  "a": "A. A. Milne",
+  "alt": [
+   "Milne"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "who wrote the cat in the hat",
+  "a": "Dr. Seuss",
+  "alt": [],
+  "topic": "history"
+ },
+ {
+  "q": "who wrote peter pan",
+  "a": "J. M. Barrie",
+  "alt": [
+   "Barrie"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "who wrote frankenstein",
+  "a": "Mary Shelley",
+  "alt": [
+   "Shelley"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "who wrote dracula",
+  "a": "Bram Stoker",
+  "alt": [
+   "Stoker"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "who wrote twenty thousand leagues under the sea",
+  "a": "Jules Verne",
+  "alt": [
+   "Verne"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "who wrote the time machine",
+  "a": "H. G. Wells",
+  "alt": [
+   "Wells"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "who wrote 1984",
+  "a": "George Orwell",
+  "alt": [
+   "Orwell"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "who wrote robinson crusoe",
+  "a": "Daniel Defoe",
+  "alt": [
+   "Defoe"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "who wrote gulliver's travels",
+  "a": "Jonathan Swift",
+  "alt": [
+   "Swift"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "who wrote the famous fairy tales the little mermaid and the ugly duckling",
+  "a": "Hans Christian Andersen",
+  "alt": [
+   "Andersen"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "who collected the fairy tales snow white and hansel and gretel",
+  "a": "the Brothers Grimm",
+  "alt": [
+   "Grimm"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "who was martin luther king jr",
+  "a": "an American leader who fought for equal rights",
+  "alt": [],
+  "topic": "history"
+ },
+ {
+  "q": "what is martin luther king's famous speech called",
+  "a": "I Have a Dream",
+  "alt": [],
+  "topic": "history"
+ },
+ {
+  "q": "who was nelson mandela",
+  "a": "the first black president of South Africa",
+  "alt": [],
+  "topic": "history"
+ },
+ {
+  "q": "who was mahatma gandhi",
+  "a": "the leader of India's peaceful fight for independence",
+  "alt": [],
+  "topic": "history"
+ },
+ {
+  "q": "in what year did india become independent",
+  "a": "1947",
+  "alt": [],
+  "topic": "history"
+ },
+ {
+  "q": "who was the first man to reach the south pole",
+  "a": "Roald Amundsen",
+  "alt": [
+   "Amundsen"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "who were the first people to climb mount everest",
+  "a": "Edmund Hillary and Tenzing Norgay",
+  "alt": [
+   "Hillary and Tenzing"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "in what year was mount everest first climbed",
+  "a": "1953",
+  "alt": [],
+  "topic": "history"
+ },
+ {
+  "q": "who were the first to fly a powered airplane",
+  "a": "the Wright brothers",
+  "alt": [
+   "Wright brothers"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "in what year did the wright brothers first fly",
+  "a": "1903",
+  "alt": [],
+  "topic": "history"
+ },
+ {
+  "q": "who was the first person to fly alone across the atlantic",
+  "a": "Charles Lindbergh",
+  "alt": [
+   "Lindbergh"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "who was the first woman to fly alone across the atlantic",
+  "a": "Amelia Earhart",
+  "alt": [
+   "Earhart"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "what was the stone age",
+  "a": "the time long ago when people made tools from stone",
+  "alt": [],
+  "topic": "history"
+ },
+ {
+  "q": "what came after the stone age",
+  "a": "the Bronze Age",
+  "alt": [
+   "Bronze Age"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "what came after the bronze age",
+  "a": "the Iron Age",
+  "alt": [
+   "Iron Age"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "who built the great wall of china",
+  "a": "the ancient Chinese, over many centuries",
+  "alt": [
+   "the Chinese"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "what city was buried by the volcano vesuvius",
+  "a": "Pompeii",
+  "alt": [],
+  "topic": "history"
+ },
+ {
+  "q": "in what year did vesuvius bury pompeii",
+  "a": "79 AD",
+  "alt": [
+   "79"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "what language did the ancient romans speak",
+  "a": "Latin",
+  "alt": [],
+  "topic": "history"
+ },
+ {
+  "q": "what was the name of the ship the pilgrims sailed to america",
+  "a": "the Mayflower",
+  "alt": [
+   "Mayflower"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "in what year did the mayflower sail",
+  "a": "1620",
+  "alt": [],
+  "topic": "history"
+ },
+ {
+  "q": "who was cleopatra",
+  "a": "the last queen of ancient Egypt",
+  "alt": [],
+  "topic": "history"
+ },
+ {
+  "q": "who was alexander the great",
+  "a": "a king of Macedonia who built a huge empire",
+  "alt": [],
+  "topic": "history"
+ },
+ {
+  "q": "who was genghis khan",
+  "a": "the founder of the Mongol Empire",
+  "alt": [],
+  "topic": "history"
+ },
+ {
+  "q": "what were the olympic games first held in",
+  "a": "ancient Greece",
+  "alt": [
+   "Greece"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "in what year were the first modern olympic games",
+  "a": "1896",
+  "alt": [],
+  "topic": "history"
+ },
+ {
+  "q": "where were the first modern olympic games held",
+  "a": "Athens",
+  "alt": [],
+  "topic": "history"
+ },
+ {
+  "q": "what is the magna carta",
+  "a": "an English charter from 1215 that limited the king's power",
+  "alt": [],
+  "topic": "history"
+ },
+ {
+  "q": "in what year was the magna carta signed",
+  "a": "1215",
+  "alt": [],
+  "topic": "history"
+ },
+ {
+  "q": "in what year did the soviet union break up",
+  "a": "1991",
+  "alt": [],
+  "topic": "history"
+ },
+ {
+  "q": "who was the first person to walk in space",
+  "a": "Alexei Leonov",
+  "alt": [
+   "Leonov"
+  ],
+  "topic": "history"
+ },
+ {
+  "q": "in what year did the first iphone come out",
+  "a": "2007",
+  "alt": [],
+  "topic": "history"
+ },
+ {
+  "q": "in what year did the world wide web start",
+  "a": "1991",
+  "alt": [],
+  "topic": "history"
+ }
+]

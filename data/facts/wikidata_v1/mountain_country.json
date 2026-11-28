@@ -1,0 +1,3914 @@
+[
+{
+"s": "Mount Everest",
+"qid": "Q513",
+"v": [
+"People's Republic of China",
+"Nepal"
+],
+"vq": [
+"Q148",
+"Q837"
+]
+},
+{
+"s": "Mount Vesuvius",
+"qid": "Q524",
+"v": [
+"Italy"
+],
+"vq": [
+"Q38"
+]
+},
+{
+"s": "Mont Blanc",
+"qid": "Q583",
+"v": [
+"Italy",
+"France"
+],
+"vq": [
+"Q38",
+"Q142"
+]
+},
+{
+"s": "Khan Tengri",
+"qid": "Q211529",
+"v": [
+"People's Republic of China",
+"Kazakhstan",
+"Kyrgyzstan"
+],
+"vq": [
+"Q148",
+"Q232",
+"Q813"
+]
+},
+{
+"s": "Klyuchevskaya Sopka",
+"qid": "Q210252",
+"v": [
+"Russia"
+],
+"vq": [
+"Q159"
+]
+},
+{
+"s": "Triglav",
+"qid": "Q1024",
+"v": [
+"Slovenia"
+],
+"vq": [
+"Q215"
+]
+},
+{
+"s": "Pinatubo",
+"qid": "Q1451",
+"v": [
+"Philippines"
+],
+"vq": [
+"Q928"
+]
+},
+{
+"s": "Grossglockner",
+"qid": "Q3388",
+"v": [
+"Austria"
+],
+"vq": [
+"Q40"
+]
+},
+{
+"s": "Zugspitze",
+"qid": "Q3375",
+"v": [
+"Austria",
+"Germany"
+],
+"vq": [
+"Q40",
+"Q183"
+]
+},
+{
+"s": "Mount Davis",
+"qid": "Q3660",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Llullaillaco",
+"qid": "Q214916",
+"v": [
+"Chile",
+"Argentina"
+],
+"vq": [
+"Q298",
+"Q414"
+]
+},
+{
+"s": "Mayon Volcano",
+"qid": "Q1484",
+"v": [
+"Philippines"
+],
+"vq": [
+"Q928"
+]
+},
+{
+"s": "Piz Buin",
+"qid": "Q16588",
+"v": [
+"Switzerland",
+"Austria"
+],
+"vq": [
+"Q39",
+"Q40"
+]
+},
+{
+"s": "Born",
+"qid": "Q16616",
+"v": [
+"Switzerland"
+],
+"vq": [
+"Q39"
+]
+},
+{
+"s": "Table Mountain",
+"qid": "Q213360",
+"v": [
+"South Africa"
+],
+"vq": [
+"Q258"
+]
+},
+{
+"s": "Nanda Devi",
+"qid": "Q213262",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Dom",
+"qid": "Q15117",
+"v": [
+"Switzerland"
+],
+"vq": [
+"Q39"
+]
+},
+{
+"s": "Mount Pilatus",
+"qid": "Q15265",
+"v": [
+"Switzerland"
+],
+"vq": [
+"Q39"
+]
+},
+{
+"s": "Saltoro Kangri",
+"qid": "Q728639",
+"v": [
+"India",
+"Pakistan"
+],
+"vq": [
+"Q668",
+"Q843"
+]
+},
+{
+"s": "Pico da Neblina",
+"qid": "Q739484",
+"v": [
+"Brazil",
+"Venezuela"
+],
+"vq": [
+"Q155",
+"Q717"
+]
+},
+{
+"s": "Matterhorn",
+"qid": "Q1374",
+"v": [
+"Italy",
+"Switzerland"
+],
+"vq": [
+"Q38",
+"Q39"
+]
+},
+{
+"s": "Mount Whitney",
+"qid": "Q235539",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Mount Kailash",
+"qid": "Q229107",
+"v": [
+"People's Republic of China"
+],
+"vq": [
+"Q148"
+]
+},
+{
+"s": "Mount Saint Elias",
+"qid": "Q770496",
+"v": [
+"United States",
+"Canada"
+],
+"vq": [
+"Q30",
+"Q16"
+]
+},
+{
+"s": "Gangkhar Puensum",
+"qid": "Q219986",
+"v": [
+"Bhutan"
+],
+"vq": [
+"Q917"
+]
+},
+{
+"s": "Dufourspitze",
+"qid": "Q3403",
+"v": [
+"Switzerland"
+],
+"vq": [
+"Q39"
+]
+},
+{
+"s": "Eiger",
+"qid": "Q4425",
+"v": [
+"Switzerland"
+],
+"vq": [
+"Q39"
+]
+},
+{
+"s": "Victoria Peak",
+"qid": "Q17541",
+"v": [
+"People's Republic of China"
+],
+"vq": [
+"Q148"
+]
+},
+{
+"s": "Snowdon",
+"qid": "Q217142",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Mount Fitz Roy",
+"qid": "Q215138",
+"v": [
+"Argentina",
+"Chile"
+],
+"vq": [
+"Q414",
+"Q298"
+]
+},
+{
+"s": "Purple Mountain",
+"qid": "Q833990",
+"v": [
+"People's Republic of China"
+],
+"vq": [
+"Q148"
+]
+},
+{
+"s": "Citlaltepetl",
+"qid": "Q238147",
+"v": [
+"Mexico"
+],
+"vq": [
+"Q96"
+]
+},
+{
+"s": "Mount Othrys",
+"qid": "Q775676",
+"v": [
+"Greece"
+],
+"vq": [
+"Q41"
+]
+},
+{
+"s": "Ismoil Somoni Peak",
+"qid": "Q41413",
+"v": [
+"Tajikistan"
+],
+"vq": [
+"Q863"
+]
+},
+{
+"s": "Eagle Mountain",
+"qid": "Q252204",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "The Cobbler",
+"qid": "Q41210",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Wank",
+"qid": "Q833896",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "Ausangate",
+"qid": "Q777794",
+"v": [
+"Peru"
+],
+"vq": [
+"Q419"
+]
+},
+{
+"s": "Momhil Sar",
+"qid": "Q685488",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Pica d'Estats",
+"qid": "Q1537733",
+"v": [
+"Spain",
+"France"
+],
+"vq": [
+"Q29",
+"Q142"
+]
+},
+{
+"s": "Mount Roraima",
+"qid": "Q4777",
+"v": [
+"Brazil",
+"Venezuela",
+"Guyana"
+],
+"vq": [
+"Q155",
+"Q717",
+"Q734"
+]
+},
+{
+"s": "Chimborazo",
+"qid": "Q14081",
+"v": [
+"Ecuador"
+],
+"vq": [
+"Q736"
+]
+},
+{
+"s": "Hoher Dachstein",
+"qid": "Q686841",
+"v": [
+"Austria"
+],
+"vq": [
+"Q40"
+]
+},
+{
+"s": "Mount Alvernia",
+"qid": "Q746274",
+"v": [
+"The Bahamas"
+],
+"vq": [
+"Q778"
+]
+},
+{
+"s": "Batura Sar",
+"qid": "Q811064",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Barren Island",
+"qid": "Q248212",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Novarupta",
+"qid": "Q692922",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Mount Fuji",
+"qid": "Q39231",
+"v": [
+"Japan"
+],
+"vq": [
+"Q17"
+]
+},
+{
+"s": "Matajur",
+"qid": "Q1481385",
+"v": [
+"Slovenia",
+"Italy"
+],
+"vq": [
+"Q215",
+"Q38"
+]
+},
+{
+"s": "Mount Gongga",
+"qid": "Q1537157",
+"v": [
+"People's Republic of China"
+],
+"vq": [
+"Q148"
+]
+},
+{
+"s": "Keokradong",
+"qid": "Q1515977",
+"v": [
+"Bangladesh"
+],
+"vq": [
+"Q902"
+]
+},
+{
+"s": "Mount Royal",
+"qid": "Q1757764",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Gasherbrum V",
+"qid": "Q1495157",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Muztagh Tower",
+"qid": "Q1501059",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Katahdin",
+"qid": "Q1858056",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Damavand",
+"qid": "Q40758",
+"v": [
+"Iran"
+],
+"vq": [
+"Q794"
+]
+},
+{
+"s": "Siula Grande",
+"qid": "Q1507682",
+"v": [
+"Peru"
+],
+"vq": [
+"Q419"
+]
+},
+{
+"s": "Gasherbrum IV",
+"qid": "Q834454",
+"v": [
+"Pakistan",
+"People's Republic of China"
+],
+"vq": [
+"Q843",
+"Q148"
+]
+},
+{
+"s": "Mount Sunflower",
+"qid": "Q1587215",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Baintha Brakk",
+"qid": "Q1893268",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Breithorn",
+"qid": "Q16540",
+"v": [
+"Italy",
+"Switzerland"
+],
+"vq": [
+"Q38",
+"Q39"
+]
+},
+{
+"s": "Janq'u Uma",
+"qid": "Q33211",
+"v": [
+"Bolivia"
+],
+"vq": [
+"Q750"
+]
+},
+{
+"s": "Ol Doinyo Lengai",
+"qid": "Q746787",
+"v": [
+"Tanzania"
+],
+"vq": [
+"Q924"
+]
+},
+{
+"s": "Roter Berg, Vienna",
+"qid": "Q1600359",
+"v": [
+"Austria"
+],
+"vq": [
+"Q40"
+]
+},
+{
+"s": "Petit Ballon",
+"qid": "Q1721201",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Chopicalqui",
+"qid": "Q1928597",
+"v": [
+"Peru"
+],
+"vq": [
+"Q419"
+]
+},
+{
+"s": "Gurla Mandhata",
+"qid": "Q1555230",
+"v": [
+"People's Republic of China"
+],
+"vq": [
+"Q148"
+]
+},
+{
+"s": "Cerro Bonete",
+"qid": "Q859712",
+"v": [
+"Argentina"
+],
+"vq": [
+"Q414"
+]
+},
+{
+"s": "Mount Hermon",
+"qid": "Q215471",
+"v": [
+"Israeli-occupied territories"
+],
+"vq": [
+"Q575187"
+]
+},
+{
+"s": "Moldoveanu Peak",
+"qid": "Q746524",
+"v": [
+"Romania"
+],
+"vq": [
+"Q218"
+]
+},
+{
+"s": "Mount Mabu",
+"qid": "Q1613668",
+"v": [
+"Mozambique"
+],
+"vq": [
+"Q1029"
+]
+},
+{
+"s": "Kula Kangri",
+"qid": "Q866771",
+"v": [
+"People's Republic of China",
+"Bhutan"
+],
+"vq": [
+"Q148",
+"Q917"
+]
+},
+{
+"s": "Squak Mountain",
+"qid": "Q7581914",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Teapot Rock",
+"qid": "Q7691715",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Huandoy",
+"qid": "Q1632785",
+"v": [
+"Peru"
+],
+"vq": [
+"Q419"
+]
+},
+{
+"s": "Galeras",
+"qid": "Q235062",
+"v": [
+"Colombia"
+],
+"vq": [
+"Q739"
+]
+},
+{
+"s": "Skyang Kangri",
+"qid": "Q864756",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Mount Hiei",
+"qid": "Q748040",
+"v": [
+"Japan"
+],
+"vq": [
+"Q17"
+]
+},
+{
+"s": "Mount Arafat",
+"qid": "Q216894",
+"v": [
+"Saudi Arabia"
+],
+"vq": [
+"Q851"
+]
+},
+{
+"s": "Imbabura Volcano",
+"qid": "Q1659771",
+"v": [
+"Ecuador"
+],
+"vq": [
+"Q736"
+]
+},
+{
+"s": "K6",
+"qid": "Q1584568",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Thor Peak",
+"qid": "Q1853477",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Mount Asgard",
+"qid": "Q1854144",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Mount Buninyong",
+"qid": "Q1614253",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Ngadi Chuli",
+"qid": "Q1754634",
+"v": [
+"Nepal"
+],
+"vq": [
+"Q837"
+]
+},
+{
+"s": "Rinjani",
+"qid": "Q847323",
+"v": [
+"Indonesia"
+],
+"vq": [
+"Q252"
+]
+},
+{
+"s": "Mont Aigoual",
+"qid": "Q1836325",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Mount Redoubt",
+"qid": "Q840735",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Mount Shasta",
+"qid": "Q748355",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Sheshan Hill",
+"qid": "Q7495625",
+"v": [
+"People's Republic of China"
+],
+"vq": [
+"Q148"
+]
+},
+{
+"s": "Saser Kangri",
+"qid": "Q2102394",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Masherbrum",
+"qid": "Q854295",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Ojos del Salado",
+"qid": "Q233836",
+"v": [
+"Chile",
+"Argentina"
+],
+"vq": [
+"Q298",
+"Q414"
+]
+},
+{
+"s": "Coma Pedrosa",
+"qid": "Q62467",
+"v": [
+"Andorra"
+],
+"vq": [
+"Q228"
+]
+},
+{
+"s": "Dovrefjell",
+"qid": "Q2100974",
+"v": [
+"Norway"
+],
+"vq": [
+"Q20"
+]
+},
+{
+"s": "Mount Batur",
+"qid": "Q43876",
+"v": [
+"Indonesia"
+],
+"vq": [
+"Q252"
+]
+},
+{
+"s": "Mount Tai",
+"qid": "Q216059",
+"v": [
+"People's Republic of China"
+],
+"vq": [
+"Q148"
+]
+},
+{
+"s": "Antofalla",
+"qid": "Q312866",
+"v": [
+"Argentina"
+],
+"vq": [
+"Q414"
+]
+},
+{
+"s": "Sia Kangri",
+"qid": "Q841373",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Mount Unapproachable",
+"qid": "Q8883694",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Mount Curdie",
+"qid": "Q10342169",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Mount Sir Thomas",
+"qid": "Q10534257",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Mount Kintore",
+"qid": "Q10534479",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Mount Crombie",
+"qid": "Q10534797",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Mount Morris",
+"qid": "Q10535034",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Santorini caldera",
+"qid": "Q2071883",
+"v": [
+"Greece"
+],
+"vq": [
+"Q41"
+]
+},
+{
+"s": "Nevado Sajama",
+"qid": "Q272593",
+"v": [
+"Bolivia"
+],
+"vq": [
+"Q750"
+]
+},
+{
+"s": "Mount Hood",
+"qid": "Q275662",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Mount Kinabalu",
+"qid": "Q60967",
+"v": [
+"Malaysia"
+],
+"vq": [
+"Q833"
+]
+},
+{
+"s": "Hohentwiel",
+"qid": "Q700092",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "Distaghil Sar",
+"qid": "Q782496",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Baltoro Kangri",
+"qid": "Q805801",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Mount Ararat",
+"qid": "Q72303",
+"v": [
+"Turkey"
+],
+"vq": [
+"Q43"
+]
+},
+{
+"s": "Traunstein",
+"qid": "Q700658",
+"v": [
+"Austria"
+],
+"vq": [
+"Q40"
+]
+},
+{
+"s": "Mount Hillaby",
+"qid": "Q1854502",
+"v": [
+"Barbados"
+],
+"vq": [
+"Q244"
+]
+},
+{
+"s": "Mount Tamalpais",
+"qid": "Q785665",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Mount Monadnock",
+"qid": "Q289542",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Sunnegga",
+"qid": "Q1771753",
+"v": [
+"Switzerland"
+],
+"vq": [
+"Q39"
+]
+},
+{
+"s": "Noshaq",
+"qid": "Q271700",
+"v": [
+"Pakistan",
+"Afghanistan"
+],
+"vq": [
+"Q843",
+"Q889"
+]
+},
+{
+"s": "Pinnacle Point",
+"qid": "Q1814354",
+"v": [
+"South Africa"
+],
+"vq": [
+"Q258"
+]
+},
+{
+"s": "Mount Banahaw",
+"qid": "Q806074",
+"v": [
+"Philippines"
+],
+"vq": [
+"Q928"
+]
+},
+{
+"s": "Spruce Knob",
+"qid": "Q1815535",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Shispare",
+"qid": "Q1550815",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Kanjut Sar",
+"qid": "Q1552100",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Mount Tabwemasana",
+"qid": "Q1542459",
+"v": [
+"Vanuatu"
+],
+"vq": [
+"Q686"
+]
+},
+{
+"s": "Mount Scopus",
+"qid": "Q312818",
+"v": [
+"Palestine",
+"Israel"
+],
+"vq": [
+"Q219060",
+"Q801"
+]
+},
+{
+"s": "San Pablo Volcanic Field",
+"qid": "Q7415060",
+"v": [
+"Philippines"
+],
+"vq": [
+"Q928"
+]
+},
+{
+"s": "Marchspitze",
+"qid": "Q1766896",
+"v": [
+"Austria"
+],
+"vq": [
+"Q40"
+]
+},
+{
+"s": "Longworth Peak",
+"qid": "Q115152151",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Mount of Temptation",
+"qid": "Q10742877",
+"v": [
+"Palestine"
+],
+"vq": [
+"Q219060"
+]
+},
+{
+"s": "Mount Silverthrone",
+"qid": "Q751870",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Carrauntoohil",
+"qid": "Q503368",
+"v": [
+"Ireland"
+],
+"vq": [
+"Q27"
+]
+},
+{
+"s": "Kongur Tiube",
+"qid": "Q20190948",
+"v": [
+"People's Republic of China"
+],
+"vq": [
+"Q148"
+]
+},
+{
+"s": "Tupungato Volcano",
+"qid": "Q756244",
+"v": [
+"Argentina"
+],
+"vq": [
+"Q414"
+]
+},
+{
+"s": "Parinacota",
+"qid": "Q255010",
+"v": [
+"Chile",
+"Bolivia"
+],
+"vq": [
+"Q298",
+"Q750"
+]
+},
+{
+"s": "Malubiting",
+"qid": "Q1803926",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "K2",
+"qid": "Q43512",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Mount Makiling",
+"qid": "Q1551536",
+"v": [
+"Philippines"
+],
+"vq": [
+"Q928"
+]
+},
+{
+"s": "Ramada Norte",
+"qid": "Q7288711",
+"v": [
+"Argentina"
+],
+"vq": [
+"Q414"
+]
+},
+{
+"s": "Yushan Main Peak",
+"qid": "Q500275",
+"v": [
+"Taiwan"
+],
+"vq": [
+"Q865"
+]
+},
+{
+"s": "Puncak Jaya",
+"qid": "Q1045888",
+"v": [
+"Indonesia"
+],
+"vq": [
+"Q252"
+]
+},
+{
+"s": "Thangjing Hill",
+"qid": "Q26780100",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Mount Koubru",
+"qid": "Q85786608",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Teenjurey View Point",
+"qid": "Q107669533",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Mount Manipur",
+"qid": "Q108917796",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Pumori",
+"qid": "Q1137644",
+"v": [
+"People's Republic of China",
+"Nepal"
+],
+"vq": [
+"Q148",
+"Q837"
+]
+},
+{
+"s": "Krafla",
+"qid": "Q752994",
+"v": [
+"Iceland"
+],
+"vq": [
+"Q189"
+]
+},
+{
+"s": "Bietschhorn",
+"qid": "Q15289",
+"v": [
+"Switzerland"
+],
+"vq": [
+"Q39"
+]
+},
+{
+"s": "Jungfrau",
+"qid": "Q15312",
+"v": [
+"Switzerland"
+],
+"vq": [
+"Q39"
+]
+},
+{
+"s": "Mount Sanqing",
+"qid": "Q873358",
+"v": [
+"People's Republic of China"
+],
+"vq": [
+"Q148"
+]
+},
+{
+"s": "Fellhorn",
+"qid": "Q554414",
+"v": [
+"Austria",
+"Germany"
+],
+"vq": [
+"Q40",
+"Q183"
+]
+},
+{
+"s": "Hkakabo Razi",
+"qid": "Q870063",
+"v": [
+"Myanmar"
+],
+"vq": [
+"Q836"
+]
+},
+{
+"s": "Scafell Pike",
+"qid": "Q1146222",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Hochfrottspitze",
+"qid": "Q315335",
+"v": [
+"Austria",
+"Germany"
+],
+"vq": [
+"Q40",
+"Q183"
+]
+},
+{
+"s": "Mount Bintumani",
+"qid": "Q769525",
+"v": [
+"Sierra Leone"
+],
+"vq": [
+"Q1044"
+]
+},
+{
+"s": "Mount Ophir",
+"qid": "Q113372328",
+"v": [
+"Indonesia"
+],
+"vq": [
+"Q252"
+]
+},
+{
+"s": "Mount Logan",
+"qid": "Q120306",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Mount Tongariro",
+"qid": "Q122795",
+"v": [
+"New Zealand"
+],
+"vq": [
+"Q664"
+]
+},
+{
+"s": "Jengish Chokusu",
+"qid": "Q332762",
+"v": [
+"People's Republic of China",
+"Kyrgyzstan"
+],
+"vq": [
+"Q148",
+"Q813"
+]
+},
+{
+"s": "Doddabetta",
+"qid": "Q336749",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Pico Turquino",
+"qid": "Q1145743",
+"v": [
+"Cuba"
+],
+"vq": [
+"Q241"
+]
+},
+{
+"s": "Daniel",
+"qid": "Q365773",
+"v": [
+"Austria"
+],
+"vq": [
+"Q40"
+]
+},
+{
+"s": "Cerro Bonete",
+"qid": "Q21044229",
+"v": [
+"Bolivia"
+],
+"vq": [
+"Q750"
+]
+},
+{
+"s": "Mount Edziza",
+"qid": "Q1950454",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Blackcomb Peak",
+"qid": "Q880777",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Bukit Kutu",
+"qid": "Q20468030",
+"v": [
+"Malaysia"
+],
+"vq": [
+"Q833"
+]
+},
+{
+"s": "Penteliko Mountain",
+"qid": "Q1125206",
+"v": [
+"Greece"
+],
+"vq": [
+"Q41"
+]
+},
+{
+"s": "Mount Mitchell",
+"qid": "Q615337",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Mount Frissell",
+"qid": "Q1950492",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Changtse",
+"qid": "Q595929",
+"v": [
+"People's Republic of China"
+],
+"vq": [
+"Q148"
+]
+},
+{
+"s": "Black Mountain",
+"qid": "Q880428",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Mount Sinai",
+"qid": "Q377485",
+"v": [
+"Egypt"
+],
+"vq": [
+"Q79"
+]
+},
+{
+"s": "Charles Mound",
+"qid": "Q1065571",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Pic Palas",
+"qid": "Q3382327",
+"v": [
+"Spain",
+"France"
+],
+"vq": [
+"Q29",
+"Q142"
+]
+},
+{
+"s": "Mount Rodney",
+"qid": "Q24679026",
+"v": [
+"Grenada"
+],
+"vq": [
+"Q769"
+]
+},
+{
+"s": "Mercedario",
+"qid": "Q906336",
+"v": [
+"Argentina"
+],
+"vq": [
+"Q414"
+]
+},
+{
+"s": "Tromsdalstinden",
+"qid": "Q2487508",
+"v": [
+"Norway"
+],
+"vq": [
+"Q20"
+]
+},
+{
+"s": "Hochvogel",
+"qid": "Q455546",
+"v": [
+"Austria",
+"Germany"
+],
+"vq": [
+"Q40",
+"Q183"
+]
+},
+{
+"s": "Auf der Kehr",
+"qid": "Q1427430",
+"v": [
+"Austria"
+],
+"vq": [
+"Q40"
+]
+},
+{
+"s": "Hohes Licht",
+"qid": "Q524774",
+"v": [
+"Austria"
+],
+"vq": [
+"Q40"
+]
+},
+{
+"s": "Vistea Mare",
+"qid": "Q1075652",
+"v": [
+"Romania"
+],
+"vq": [
+"Q218"
+]
+},
+{
+"s": "Kata Tjuta",
+"qid": "Q279980",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Monte Cimone",
+"qid": "Q1945818",
+"v": [
+"Italy"
+],
+"vq": [
+"Q38"
+]
+},
+{
+"s": "Pico Ruivo",
+"qid": "Q473169",
+"v": [
+"Portugal"
+],
+"vq": [
+"Q45"
+]
+},
+{
+"s": "Monte Vettore",
+"qid": "Q2417486",
+"v": [
+"Italy"
+],
+"vq": [
+"Q38"
+]
+},
+{
+"s": "Mount Tagapo",
+"qid": "Q16935423",
+"v": [
+"Philippines"
+],
+"vq": [
+"Q928"
+]
+},
+{
+"s": "Passu Sar",
+"qid": "Q280192",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Breed's Hill",
+"qid": "Q2483089",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Givat HaMoreh",
+"qid": "Q1092415",
+"v": [
+"Israel"
+],
+"vq": [
+"Q801"
+]
+},
+{
+"s": "Namcha Barwa",
+"qid": "Q1050238",
+"v": [
+"People's Republic of China"
+],
+"vq": [
+"Q148"
+]
+},
+{
+"s": "Kit Carson Peak",
+"qid": "Q3382311",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Queen Mary's Peak",
+"qid": "Q2062890",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Solimana",
+"qid": "Q2812161",
+"v": [
+"Peru"
+],
+"vq": [
+"Q419"
+]
+},
+{
+"s": "Molamenqing",
+"qid": "Q4300251",
+"v": [
+"People's Republic of China"
+],
+"vq": [
+"Q148"
+]
+},
+{
+"s": "Trettachspitze",
+"qid": "Q450837",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "Skil Brum",
+"qid": "Q2004606",
+"v": [
+"People's Republic of China",
+"Pakistan"
+],
+"vq": [
+"Q148",
+"Q843"
+]
+},
+{
+"s": "Mount Elbrus",
+"qid": "Q43105",
+"v": [
+"Russia"
+],
+"vq": [
+"Q159"
+]
+},
+{
+"s": "Villarrica Volcano",
+"qid": "Q1048225",
+"v": [
+"Chile"
+],
+"vq": [
+"Q298"
+]
+},
+{
+"s": "Mount Adams",
+"qid": "Q267646",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Chogolisa",
+"qid": "Q1061065",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Del Veladero",
+"qid": "Q3555285",
+"v": [
+"Argentina"
+],
+"vq": [
+"Q414"
+]
+},
+{
+"s": "Incahuasi",
+"qid": "Q1478849",
+"v": [
+"Chile",
+"Argentina"
+],
+"vq": [
+"Q298",
+"Q414"
+]
+},
+{
+"s": "Punta La Marmora",
+"qid": "Q385753",
+"v": [
+"Italy"
+],
+"vq": [
+"Q38"
+]
+},
+{
+"s": "Uzlomac",
+"qid": "Q3560932",
+"v": [
+"Bosnia and Herzegovina"
+],
+"vq": [
+"Q225"
+]
+},
+{
+"s": "Budj Bim",
+"qid": "Q260465",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Khunyang Chhish",
+"qid": "Q1480438",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Mountain of Smoke",
+"qid": "Q1032812",
+"v": [
+"Bahrain"
+],
+"vq": [
+"Q398"
+]
+},
+{
+"s": "Marapi",
+"qid": "Q1960702",
+"v": [
+"Indonesia"
+],
+"vq": [
+"Q252"
+]
+},
+{
+"s": "Kelut",
+"qid": "Q513216",
+"v": [
+"Indonesia"
+],
+"vq": [
+"Q252"
+]
+},
+{
+"s": "Peak la Selle",
+"qid": "Q1971319",
+"v": [
+"Haiti"
+],
+"vq": [
+"Q790"
+]
+},
+{
+"s": "Mount Fraser",
+"qid": "Q1950476",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Mount Stromlo",
+"qid": "Q1041646",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Pen y Fan",
+"qid": "Q1325530",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Garibaldi Volcanic Belt",
+"qid": "Q5523303",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Nazko Cone",
+"qid": "Q6568057",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Mount Frank Rae",
+"qid": "Q6920797",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Mount Overill",
+"qid": "Q6922625",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Bockkarkopf",
+"qid": "Q573647",
+"v": [
+"Austria",
+"Germany"
+],
+"vq": [
+"Q40",
+"Q183"
+]
+},
+{
+"s": "King Peak",
+"qid": "Q59320",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Tipas",
+"qid": "Q422807",
+"v": [
+"Argentina"
+],
+"vq": [
+"Q414"
+]
+},
+{
+"s": "Cerro El Muerto",
+"qid": "Q1324394",
+"v": [
+"Chile",
+"Argentina"
+],
+"vq": [
+"Q298",
+"Q414"
+]
+},
+{
+"s": "Sakesar",
+"qid": "Q3633994",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Ampato",
+"qid": "Q474428",
+"v": [
+"Peru"
+],
+"vq": [
+"Q419"
+]
+},
+{
+"s": "Diana's Peak",
+"qid": "Q3376351",
+"v": [
+"Saint Helena, Ascension and Tristan da Cunha"
+],
+"vq": [
+"Q192184"
+]
+},
+{
+"s": "Gyachung Kang",
+"qid": "Q582128",
+"v": [
+"People's Republic of China",
+"Nepal"
+],
+"vq": [
+"Q148",
+"Q837"
+]
+},
+{
+"s": "Mount Ashibetsu",
+"qid": "Q6919492",
+"v": [
+"Japan"
+],
+"vq": [
+"Q17"
+]
+},
+{
+"s": "Mount Tengu",
+"qid": "Q6924077",
+"v": [
+"Japan"
+],
+"vq": [
+"Q17"
+]
+},
+{
+"s": "K12",
+"qid": "Q1148854",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Biberkopf",
+"qid": "Q504504",
+"v": [
+"Austria",
+"Germany"
+],
+"vq": [
+"Q40",
+"Q183"
+]
+},
+{
+"s": "Mount Olympus",
+"qid": "Q80344",
+"v": [
+"Greece"
+],
+"vq": [
+"Q41"
+]
+},
+{
+"s": "Doyle's Delight",
+"qid": "Q47490",
+"v": [
+"Belize"
+],
+"vq": [
+"Q242"
+]
+},
+{
+"s": "Adam's Peak",
+"qid": "Q60789",
+"v": [
+"Sri Lanka"
+],
+"vq": [
+"Q854"
+]
+},
+{
+"s": "Mount Rushmore",
+"qid": "Q83497",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Nevado Tres Cruces",
+"qid": "Q584570",
+"v": [
+"Chile",
+"Argentina"
+],
+"vq": [
+"Q298",
+"Q414"
+]
+},
+{
+"s": "Mount Whymper",
+"qid": "Q3248878",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Tseax Cone",
+"qid": "Q3306298",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Mount Price",
+"qid": "Q3308349",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Annapurna II",
+"qid": "Q449534",
+"v": [
+"Nepal"
+],
+"vq": [
+"Q837"
+]
+},
+{
+"s": "Jbel Toubkal",
+"qid": "Q503433",
+"v": [
+"Morocco"
+],
+"vq": [
+"Q1028"
+]
+},
+{
+"s": "Cotacachi",
+"qid": "Q1136571",
+"v": [
+"Ecuador"
+],
+"vq": [
+"Q736"
+]
+},
+{
+"s": "Mount Abram",
+"qid": "Q6919234",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Mount Clay",
+"qid": "Q6920171",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Mount Oread",
+"qid": "Q6922597",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Palomar Mountain",
+"qid": "Q7128608",
+"v": [
+"United States",
+"Mexico"
+],
+"vq": [
+"Q30",
+"Q96"
+]
+},
+{
+"s": "Pidurutalagala",
+"qid": "Q1146327",
+"v": [
+"Sri Lanka"
+],
+"vq": [
+"Q854"
+]
+},
+{
+"s": "Mount Bulusan",
+"qid": "Q473435",
+"v": [
+"Philippines"
+],
+"vq": [
+"Q928"
+]
+},
+{
+"s": "Jabal al-Nour",
+"qid": "Q1033157",
+"v": [
+"Saudi Arabia"
+],
+"vq": [
+"Q851"
+]
+},
+{
+"s": "Gasherbrum III",
+"qid": "Q1137636",
+"v": [
+"People's Republic of China",
+"Pakistan"
+],
+"vq": [
+"Q148",
+"Q843"
+]
+},
+{
+"s": "Shishapangma",
+"qid": "Q105124",
+"v": [
+"People's Republic of China"
+],
+"vq": [
+"Q148"
+]
+},
+{
+"s": "Kanchenjunga",
+"qid": "Q82019",
+"v": [
+"India",
+"Nepal"
+],
+"vq": [
+"Q668",
+"Q837"
+]
+},
+{
+"s": "Augustine Volcano",
+"qid": "Q1193964",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Cumbre Vieja",
+"qid": "Q1143757",
+"v": [
+"Spain"
+],
+"vq": [
+"Q29"
+]
+},
+{
+"s": "San Gorgonio Mountain",
+"qid": "Q3364408",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Trou aux Cerfs",
+"qid": "Q429442",
+"v": [
+"Mauritius"
+],
+"vq": [
+"Q1027"
+]
+},
+{
+"s": "Mount Fure",
+"qid": "Q3299347",
+"v": [
+"Japan"
+],
+"vq": [
+"Q17"
+]
+},
+{
+"s": "Mount Yudono",
+"qid": "Q3322191",
+"v": [
+"Japan"
+],
+"vq": [
+"Q17"
+]
+},
+{
+"s": "Diran",
+"qid": "Q1227385",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Pallastunturi",
+"qid": "Q3361507",
+"v": [
+"Finland"
+],
+"vq": [
+"Q33"
+]
+},
+{
+"s": "Laguna Caldera",
+"qid": "Q6472796",
+"v": [
+"Philippines"
+],
+"vq": [
+"Q928"
+]
+},
+{
+"s": "Mount Sembrano",
+"qid": "Q6923558",
+"v": [
+"Philippines"
+],
+"vq": [
+"Q928"
+]
+},
+{
+"s": "Baekdu Mountain",
+"qid": "Q107635",
+"v": [
+"People's Republic of China",
+"North Korea"
+],
+"vq": [
+"Q148",
+"Q423"
+]
+},
+{
+"s": "Mount Takao",
+"qid": "Q1329959",
+"v": [
+"Japan"
+],
+"vq": [
+"Q17"
+]
+},
+{
+"s": "Tangkuban Perahu",
+"qid": "Q1190569",
+"v": [
+"Indonesia"
+],
+"vq": [
+"Q252"
+]
+},
+{
+"s": "Mount Kyllini",
+"qid": "Q1232572",
+"v": [
+"Greece"
+],
+"vq": [
+"Q41"
+]
+},
+{
+"s": "Himalchuli",
+"qid": "Q1145646",
+"v": [
+"Nepal"
+],
+"vq": [
+"Q837"
+]
+},
+{
+"s": "Vignemale",
+"qid": "Q1348903",
+"v": [
+"Spain",
+"France"
+],
+"vq": [
+"Q29",
+"Q142"
+]
+},
+{
+"s": "Malika Parbat",
+"qid": "Q3305550",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Mount Woodroffe",
+"qid": "Q1364517",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Mount Athos",
+"qid": "Q130321",
+"v": [
+"Greece"
+],
+"vq": [
+"Q41"
+]
+},
+{
+"s": "Illampu",
+"qid": "Q1139395",
+"v": [
+"Bolivia"
+],
+"vq": [
+"Q750"
+]
+},
+{
+"s": "Mount Tate",
+"qid": "Q2977103",
+"v": [
+"Japan"
+],
+"vq": [
+"Q17"
+]
+},
+{
+"s": "Luosto",
+"qid": "Q1255080",
+"v": [
+"Finland"
+],
+"vq": [
+"Q33"
+]
+},
+{
+"s": "Stanley Peak",
+"qid": "Q3244437",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Mount Whymper",
+"qid": "Q3248871",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Ultar",
+"qid": "Q2305854",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Trivor",
+"qid": "Q2344946",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Nuptse",
+"qid": "Q1139538",
+"v": [
+"Nepal"
+],
+"vq": [
+"Q837"
+]
+},
+{
+"s": "Mount Haguro",
+"qid": "Q3090765",
+"v": [
+"Japan"
+],
+"vq": [
+"Q17"
+]
+},
+{
+"s": "Mount Gassan",
+"qid": "Q3174863",
+"v": [
+"Japan"
+],
+"vq": [
+"Q17"
+]
+},
+{
+"s": "Kamet",
+"qid": "Q1141272",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Mount Cayley volcanic field",
+"qid": "Q2948599",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Ben Nevis",
+"qid": "Q104674",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Bare Mountain",
+"qid": "Q2884413",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "White Butte",
+"qid": "Q590820",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Mount Baker",
+"qid": "Q594387",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Mount Parnassus",
+"qid": "Q105261",
+"v": [
+"Greece"
+],
+"vq": [
+"Q41"
+]
+},
+{
+"s": "Manaslu",
+"qid": "Q170070",
+"v": [
+"Nepal"
+],
+"vq": [
+"Q837"
+]
+},
+{
+"s": "Mount Rainier",
+"qid": "Q194057",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Aiguille de Chambeyron",
+"qid": "Q2827877",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Seoraksan",
+"qid": "Q482644",
+"v": [
+"South Korea"
+],
+"vq": [
+"Q884"
+]
+},
+{
+"s": "Mukeshpuri",
+"qid": "Q3243486",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Mount Scenery",
+"qid": "Q1301834",
+"v": [
+"Netherlands"
+],
+"vq": [
+"Q55"
+]
+},
+{
+"s": "Monte San Lorenzo",
+"qid": "Q3089010",
+"v": [
+"Argentina",
+"Chile"
+],
+"vq": [
+"Q414",
+"Q298"
+]
+},
+{
+"s": "Mount Tabor",
+"qid": "Q193785",
+"v": [
+"Israel"
+],
+"vq": [
+"Q801"
+]
+},
+{
+"s": "Jebel Barkal",
+"qid": "Q499019",
+"v": [
+"Sudan"
+],
+"vq": [
+"Q1049"
+]
+},
+{
+"s": "Mount Bromo",
+"qid": "Q679590",
+"v": [
+"Indonesia"
+],
+"vq": [
+"Q252"
+]
+},
+{
+"s": "Har HaMenuchot",
+"qid": "Q335336",
+"v": [
+"Israel"
+],
+"vq": [
+"Q801"
+]
+},
+{
+"s": "Kings Peak",
+"qid": "Q14711746",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Mount Nebo",
+"qid": "Q680161",
+"v": [
+"Jordan"
+],
+"vq": [
+"Q810"
+]
+},
+{
+"s": "Jannu",
+"qid": "Q1237414",
+"v": [
+"Nepal"
+],
+"vq": [
+"Q837"
+]
+},
+{
+"s": "Nanga Parbat",
+"qid": "Q130736",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Mount Meager",
+"qid": "Q667502",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Har Hotzvim",
+"qid": "Q2901143",
+"v": [
+"Israel"
+],
+"vq": [
+"Q801"
+]
+},
+{
+"s": "Monte Pissis",
+"qid": "Q586212",
+"v": [
+"Argentina"
+],
+"vq": [
+"Q414"
+]
+},
+{
+"s": "Tambora",
+"qid": "Q168714",
+"v": [
+"Indonesia"
+],
+"vq": [
+"Q252"
+]
+},
+{
+"s": "Tievebaun Mountain",
+"qid": "Q16896649",
+"v": [
+"Ireland"
+],
+"vq": [
+"Q27"
+]
+},
+{
+"s": "Yucca Mountain",
+"qid": "Q14705316",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Makalu",
+"qid": "Q169986",
+"v": [
+"People's Republic of China",
+"Nepal"
+],
+"vq": [
+"Q148",
+"Q837"
+]
+},
+{
+"s": "Krottenkopf",
+"qid": "Q661135",
+"v": [
+"Austria"
+],
+"vq": [
+"Q40"
+]
+},
+{
+"s": "Noppenspitze",
+"qid": "Q1422936",
+"v": [
+"Austria"
+],
+"vq": [
+"Q40"
+]
+},
+{
+"s": "Cotopaxi volcano",
+"qid": "Q181476",
+"v": [
+"Ecuador"
+],
+"vq": [
+"Q736"
+]
+},
+{
+"s": "Chomo Lonzo",
+"qid": "Q541641",
+"v": [
+"People's Republic of China"
+],
+"vq": [
+"Q148"
+]
+},
+{
+"s": "Mount Currie",
+"qid": "Q11196096",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Kelly Hills",
+"qid": "Q11384704",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Gill Pinnacle",
+"qid": "Q12858350",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Pikes Peak",
+"qid": "Q665321",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Meron",
+"qid": "Q540520",
+"v": [
+"Israel"
+],
+"vq": [
+"Q801"
+]
+},
+{
+"s": "Mount Suribachi",
+"qid": "Q1373738",
+"v": [
+"Japan"
+],
+"vq": [
+"Q17"
+]
+},
+{
+"s": "Mount Elbert",
+"qid": "Q657225",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Mount Conner",
+"qid": "Q1419721",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Tilla Jogian",
+"qid": "Q1383096",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Mount Aragats",
+"qid": "Q203568",
+"v": [
+"Armenia"
+],
+"vq": [
+"Q399"
+]
+},
+{
+"s": "Mount Garibaldi",
+"qid": "Q183027",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Muztagh Ata",
+"qid": "Q630579",
+"v": [
+"People's Republic of China"
+],
+"vq": [
+"Q148"
+]
+},
+{
+"s": "Kongur Tagh",
+"qid": "Q646398",
+"v": [
+"People's Republic of China"
+],
+"vq": [
+"Q148"
+]
+},
+{
+"s": "Deomali",
+"qid": "Q15724311",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Mont Ventoux",
+"qid": "Q209064",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Mauna Kea",
+"qid": "Q131230",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Annapurna I",
+"qid": "Q16466024",
+"v": [
+"Nepal"
+],
+"vq": [
+"Q837"
+]
+},
+{
+"s": "Anahim Volcanic Belt",
+"qid": "Q4750906",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Tilla Charouni",
+"qid": "Q13140010",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Kuwohi",
+"qid": "Q685166",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Azure Mountain",
+"qid": "Q4833102",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Bear Mountain",
+"qid": "Q4876497",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Bull Hill",
+"qid": "Q4996571",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Mount Washington",
+"qid": "Q572801",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Boundary Peak",
+"qid": "Q573205",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Gasherbrum II",
+"qid": "Q186853",
+"v": [
+"People's Republic of China",
+"Pakistan"
+],
+"vq": [
+"Q148",
+"Q843"
+]
+},
+{
+"s": "Dramadol",
+"qid": "Q5305747",
+"v": [
+"Montenegro",
+"Serbia"
+],
+"vq": [
+"Q236",
+"Q403"
+]
+},
+{
+"s": "Mount Kenya",
+"qid": "Q172070",
+"v": [
+"Kenya"
+],
+"vq": [
+"Q114"
+]
+},
+{
+"s": "Catbells",
+"qid": "Q5051616",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Monte Titano",
+"qid": "Q158526",
+"v": [
+"San Marino"
+],
+"vq": [
+"Q238"
+]
+},
+{
+"s": "Chambers Pillar",
+"qid": "Q5069658",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Everard Ranges",
+"qid": "Q5416913",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Mount Kosciuszko",
+"qid": "Q178167",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Gasherbrum",
+"qid": "Q187138",
+"v": [
+"People's Republic of China",
+"Pakistan"
+],
+"vq": [
+"Q148",
+"Q843"
+]
+},
+{
+"s": "Broad Peak",
+"qid": "Q180996",
+"v": [
+"People's Republic of China",
+"Pakistan"
+],
+"vq": [
+"Q148",
+"Q843"
+]
+},
+{
+"s": "Lhotse",
+"qid": "Q168702",
+"v": [
+"People's Republic of China",
+"Nepal"
+],
+"vq": [
+"Q148",
+"Q837"
+]
+},
+{
+"s": "Tungurahua volcano",
+"qid": "Q207421",
+"v": [
+"Ecuador"
+],
+"vq": [
+"Q736"
+]
+},
+{
+"s": "Mount Agung",
+"qid": "Q158470",
+"v": [
+"Indonesia"
+],
+"vq": [
+"Q252"
+]
+},
+{
+"s": "Jack Hills",
+"qid": "Q4571428",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Central Mount Stuart",
+"qid": "Q5061464",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Nevado de Cachi",
+"qid": "Q4531383",
+"v": [
+"Argentina"
+],
+"vq": [
+"Q414"
+]
+},
+{
+"s": "Cerro del Nacimiento",
+"qid": "Q5065021",
+"v": [
+"Argentina"
+],
+"vq": [
+"Q414"
+]
+},
+{
+"s": "Harmukh Mountain",
+"qid": "Q5054992",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Illimani",
+"qid": "Q148521",
+"v": [
+"Bolivia"
+],
+"vq": [
+"Q750"
+]
+},
+{
+"s": "Mount of Olives",
+"qid": "Q205976",
+"v": [
+"Israel"
+],
+"vq": [
+"Q801"
+]
+},
+{
+"s": "Mount Herzl",
+"qid": "Q206161",
+"v": [
+"Israel"
+],
+"vq": [
+"Q801"
+]
+},
+{
+"s": "Dhaulagiri",
+"qid": "Q165440",
+"v": [
+"Nepal"
+],
+"vq": [
+"Q837"
+]
+},
+{
+"s": "Fansipan",
+"qid": "Q123782",
+"v": [
+"Vietnam"
+],
+"vq": [
+"Q881"
+]
+},
+{
+"s": "Cho Oyu",
+"qid": "Q170089",
+"v": [
+"People's Republic of China",
+"Nepal"
+],
+"vq": [
+"Q148",
+"Q837"
+]
+},
+{
+"s": "Terich Mir",
+"qid": "Q207132",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Cheaha Mountain",
+"qid": "Q927744",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Monte Falterona",
+"qid": "Q749841",
+"v": [
+"Italy"
+],
+"vq": [
+"Q38"
+]
+},
+{
+"s": "Mont Sokbaro",
+"qid": "Q923330",
+"v": [
+"Togo",
+"Benin"
+],
+"vq": [
+"Q945",
+"Q962"
+]
+},
+{
+"s": "Bretterspitze",
+"qid": "Q910959",
+"v": [
+"Austria"
+],
+"vq": [
+"Q40"
+]
+},
+{
+"s": "Korab",
+"qid": "Q912579",
+"v": [
+"North Macedonia",
+"Albania"
+],
+"vq": [
+"Q221",
+"Q222"
+]
+},
+{
+"s": "Panorama Point",
+"qid": "Q947553",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Nemrut",
+"qid": "Q948747",
+"v": [
+"Turkey"
+],
+"vq": [
+"Q43"
+]
+},
+{
+"s": "Koli",
+"qid": "Q13360737",
+"v": [
+"Finland"
+],
+"vq": [
+"Q33"
+]
+},
+{
+"s": "Tofana di Rozes",
+"qid": "Q24764881",
+"v": [
+"Italy"
+],
+"vq": [
+"Q38"
+]
+},
+{
+"s": "Sulaiman-Too",
+"qid": "Q750190",
+"v": [
+"Kyrgyzstan"
+],
+"vq": [
+"Q813"
+]
+},
+{
+"s": "Mount Pico",
+"qid": "Q928681",
+"v": [
+"Portugal"
+],
+"vq": [
+"Q45"
+]
+},
+{
+"s": "The Wrekin",
+"qid": "Q2914585",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Cerros de Mavecure",
+"qid": "Q982632",
+"v": [
+"Colombia"
+],
+"vq": [
+"Q739"
+]
+},
+{
+"s": "Kanjiroba",
+"qid": "Q19459405",
+"v": [
+"Nepal"
+],
+"vq": [
+"Q837"
+]
+},
+{
+"s": "Plomb du Cantal",
+"qid": "Q991088",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Hayli Gubbi",
+"qid": "Q1058401",
+"v": [
+"Ethiopia"
+],
+"vq": [
+"Q115"
+]
+},
+{
+"s": "Mamostong Kangri",
+"qid": "Q937361",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Rakaposhi",
+"qid": "Q933778",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Haramosh Peak",
+"qid": "Q944184",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+}
+]

@@ -1,0 +1,5840 @@
+[
+ {
+  "name": "Afghanistan",
+  "aliases": [],
+  "official": "Islamic Republic of Afghanistan",
+  "capital": [
+   "Kabul"
+  ],
+  "continent": [
+   "Asia"
+  ],
+  "region": "Southern Asia",
+  "neighbours": [
+   "China",
+   "Iran",
+   "Pakistan",
+   "Tajikistan",
+   "Turkmenistan",
+   "Uzbekistan"
+  ],
+  "landlocked": true,
+  "languages": [
+   "Pashto",
+   "Dari"
+  ],
+  "currency": [
+   "Afghan afghani"
+  ],
+  "tld": [
+   ".af"
+  ],
+  "people": "Afghan",
+  "area_km2": 652230
+ },
+ {
+  "name": "Albania",
+  "aliases": [],
+  "official": "Republic of Albania",
+  "capital": [
+   "Tirana"
+  ],
+  "continent": [
+   "Europe"
+  ],
+  "region": "Southeast Europe",
+  "neighbours": [
+   "Greece",
+   "Montenegro",
+   "North Macedonia"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Albanian"
+  ],
+  "currency": [
+   "Albanian lek"
+  ],
+  "tld": [
+   ".al"
+  ],
+  "people": "Albanian",
+  "area_km2": 28748
+ },
+ {
+  "name": "Algeria",
+  "aliases": [],
+  "official": "People's Democratic Republic of Algeria",
+  "capital": [
+   "Algiers"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Northern Africa",
+  "neighbours": [
+   "Libya",
+   "Mali",
+   "Mauritania",
+   "Morocco",
+   "Niger",
+   "Tunisia"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Arabic"
+  ],
+  "currency": [
+   "Algerian dinar"
+  ],
+  "tld": [
+   ".dz"
+  ],
+  "people": "Algerian",
+  "area_km2": 2381741
+ },
+ {
+  "name": "Andorra",
+  "aliases": [],
+  "official": "Principality of Andorra",
+  "capital": [
+   "Andorra la Vella"
+  ],
+  "continent": [
+   "Europe"
+  ],
+  "region": "Southern Europe",
+  "neighbours": [
+   "France",
+   "Spain"
+  ],
+  "landlocked": true,
+  "languages": [
+   "Catalan"
+  ],
+  "currency": [
+   "Euro"
+  ],
+  "tld": [
+   ".ad"
+  ],
+  "people": "Andorran",
+  "area_km2": 468
+ },
+ {
+  "name": "Angola",
+  "aliases": [],
+  "official": "Republic of Angola",
+  "capital": [
+   "Luanda"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Middle Africa",
+  "neighbours": [
+   "Democratic Republic of the Congo",
+   "Namibia",
+   "Republic of the Congo",
+   "Zambia"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Portuguese"
+  ],
+  "currency": [
+   "Angolan kwanza"
+  ],
+  "tld": [
+   ".ao"
+  ],
+  "people": "Angolan",
+  "area_km2": 1246700
+ },
+ {
+  "name": "Antigua and Barbuda",
+  "aliases": [],
+  "official": "Antigua and Barbuda",
+  "capital": [
+   "Saint John's"
+  ],
+  "continent": [
+   "North America"
+  ],
+  "region": "Caribbean",
+  "neighbours": [],
+  "landlocked": false,
+  "languages": [
+   "English"
+  ],
+  "currency": [
+   "Eastern Caribbean dollar"
+  ],
+  "tld": [
+   ".ag"
+  ],
+  "people": "Antiguan, Barbudan",
+  "area_km2": 442
+ },
+ {
+  "name": "Argentina",
+  "aliases": [],
+  "official": "Argentine Republic",
+  "capital": [
+   "Buenos Aires"
+  ],
+  "continent": [
+   "South America"
+  ],
+  "region": "South America",
+  "neighbours": [
+   "Bolivia",
+   "Brazil",
+   "Chile",
+   "Paraguay",
+   "Uruguay"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Guarani",
+   "Spanish"
+  ],
+  "currency": [
+   "Argentine peso"
+  ],
+  "tld": [
+   ".ar"
+  ],
+  "people": "Argentine",
+  "area_km2": 2780400
+ },
+ {
+  "name": "Armenia",
+  "aliases": [],
+  "official": "Republic of Armenia",
+  "capital": [
+   "Yerevan"
+  ],
+  "continent": [
+   "Asia"
+  ],
+  "region": "Western Asia",
+  "neighbours": [
+   "Azerbaijan",
+   "Georgia",
+   "Iran",
+   "Turkey"
+  ],
+  "landlocked": true,
+  "languages": [
+   "Armenian"
+  ],
+  "currency": [
+   "Armenian dram"
+  ],
+  "tld": [
+   ".am"
+  ],
+  "people": "Armenian",
+  "area_km2": 29743
+ },
+ {
+  "name": "Australia",
+  "aliases": [],
+  "official": "Commonwealth of Australia",
+  "capital": [
+   "Canberra"
+  ],
+  "continent": [
+   "Oceania"
+  ],
+  "region": "Australia and New Zealand",
+  "neighbours": [],
+  "landlocked": false,
+  "languages": [
+   "English"
+  ],
+  "currency": [
+   "Australian dollar"
+  ],
+  "tld": [
+   ".au"
+  ],
+  "people": "Australian",
+  "area_km2": 7692024
+ },
+ {
+  "name": "Austria",
+  "aliases": [],
+  "official": "Republic of Austria",
+  "capital": [
+   "Vienna"
+  ],
+  "continent": [
+   "Europe"
+  ],
+  "region": "Central Europe",
+  "neighbours": [
+   "Czech Republic",
+   "Germany",
+   "Hungary",
+   "Italy",
+   "Liechtenstein",
+   "Slovakia",
+   "Slovenia",
+   "Switzerland"
+  ],
+  "landlocked": true,
+  "languages": [
+   "Austro-Bavarian German"
+  ],
+  "currency": [
+   "Euro"
+  ],
+  "tld": [
+   ".at"
+  ],
+  "people": "Austrian",
+  "area_km2": 83871
+ },
+ {
+  "name": "Azerbaijan",
+  "aliases": [],
+  "official": "Republic of Azerbaijan",
+  "capital": [
+   "Baku"
+  ],
+  "continent": [
+   "Asia",
+   "Europe"
+  ],
+  "region": "Western Asia",
+  "neighbours": [
+   "Armenia",
+   "Georgia",
+   "Iran",
+   "Russia",
+   "Turkey"
+  ],
+  "landlocked": true,
+  "languages": [
+   "Azerbaijani",
+   "Russian"
+  ],
+  "currency": [
+   "Azerbaijani manat"
+  ],
+  "tld": [
+   ".az"
+  ],
+  "people": "Azerbaijani",
+  "area_km2": 86600
+ },
+ {
+  "name": "Bahamas",
+  "aliases": [
+   "the bahamas"
+  ],
+  "official": "Commonwealth of the Bahamas",
+  "capital": [
+   "Nassau"
+  ],
+  "continent": [
+   "North America"
+  ],
+  "region": "Caribbean",
+  "neighbours": [],
+  "landlocked": false,
+  "languages": [
+   "English"
+  ],
+  "currency": [
+   "Bahamian dollar",
+   "United States dollar"
+  ],
+  "tld": [
+   ".bs"
+  ],
+  "people": "Bahamian",
+  "area_km2": 13943
+ },
+ {
+  "name": "Bahrain",
+  "aliases": [],
+  "official": "Kingdom of Bahrain",
+  "capital": [
+   "Manama"
+  ],
+  "continent": [
+   "Asia"
+  ],
+  "region": "Western Asia",
+  "neighbours": [],
+  "landlocked": false,
+  "languages": [
+   "Arabic"
+  ],
+  "currency": [
+   "Bahraini dinar"
+  ],
+  "tld": [
+   ".bh"
+  ],
+  "people": "Bahraini",
+  "area_km2": 765
+ },
+ {
+  "name": "Bangladesh",
+  "aliases": [],
+  "official": "People's Republic of Bangladesh",
+  "capital": [
+   "Dhaka"
+  ],
+  "continent": [
+   "Asia"
+  ],
+  "region": "Southern Asia",
+  "neighbours": [
+   "India",
+   "Myanmar"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Bengali"
+  ],
+  "currency": [
+   "Bangladeshi taka"
+  ],
+  "tld": [
+   ".bd"
+  ],
+  "people": "Bangladeshi",
+  "area_km2": 147570
+ },
+ {
+  "name": "Barbados",
+  "aliases": [],
+  "official": "Barbados",
+  "capital": [
+   "Bridgetown"
+  ],
+  "continent": [
+   "North America"
+  ],
+  "region": "Caribbean",
+  "neighbours": [],
+  "landlocked": false,
+  "languages": [
+   "English"
+  ],
+  "currency": [
+   "Barbadian dollar"
+  ],
+  "tld": [
+   ".bb"
+  ],
+  "people": "Barbadian",
+  "area_km2": 430
+ },
+ {
+  "name": "Belarus",
+  "aliases": [],
+  "official": "Republic of Belarus",
+  "capital": [
+   "Minsk"
+  ],
+  "continent": [
+   "Europe"
+  ],
+  "region": "Eastern Europe",
+  "neighbours": [
+   "Latvia",
+   "Lithuania",
+   "Poland",
+   "Russia",
+   "Ukraine"
+  ],
+  "landlocked": true,
+  "languages": [
+   "Belarusian",
+   "Russian"
+  ],
+  "currency": [
+   "Belarusian ruble"
+  ],
+  "tld": [
+   ".by"
+  ],
+  "people": "Belarusian",
+  "area_km2": 207600
+ },
+ {
+  "name": "Belgium",
+  "aliases": [],
+  "official": "Kingdom of Belgium",
+  "capital": [
+   "Brussels"
+  ],
+  "continent": [
+   "Europe"
+  ],
+  "region": "Western Europe",
+  "neighbours": [
+   "France",
+   "Germany",
+   "Luxembourg",
+   "Netherlands"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Dutch",
+   "French",
+   "German"
+  ],
+  "currency": [
+   "Euro"
+  ],
+  "tld": [
+   ".be"
+  ],
+  "people": "Belgian",
+  "area_km2": 30528
+ },
+ {
+  "name": "Belize",
+  "aliases": [],
+  "official": "Belize",
+  "capital": [
+   "Belmopan"
+  ],
+  "continent": [
+   "North America"
+  ],
+  "region": "Central America",
+  "neighbours": [
+   "Guatemala",
+   "Mexico"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Belizean Creole",
+   "English",
+   "Spanish"
+  ],
+  "currency": [
+   "Belize dollar"
+  ],
+  "tld": [
+   ".bz"
+  ],
+  "people": "Belizean",
+  "area_km2": 22966
+ },
+ {
+  "name": "Benin",
+  "aliases": [],
+  "official": "Republic of Benin",
+  "capital": [
+   "Porto-Novo"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Western Africa",
+  "neighbours": [
+   "Burkina Faso",
+   "Niger",
+   "Nigeria",
+   "Togo"
+  ],
+  "landlocked": false,
+  "languages": [
+   "French"
+  ],
+  "currency": [
+   "West African CFA franc"
+  ],
+  "tld": [
+   ".bj"
+  ],
+  "people": "Beninese",
+  "area_km2": 112622
+ },
+ {
+  "name": "Bhutan",
+  "aliases": [],
+  "official": "Kingdom of Bhutan",
+  "capital": [
+   "Thimphu"
+  ],
+  "continent": [
+   "Asia"
+  ],
+  "region": "Southern Asia",
+  "neighbours": [
+   "China",
+   "India"
+  ],
+  "landlocked": true,
+  "languages": [
+   "Dzongkha"
+  ],
+  "currency": [
+   "Bhutanese ngultrum",
+   "Indian rupee"
+  ],
+  "tld": [
+   ".bt"
+  ],
+  "people": "Bhutanese",
+  "area_km2": 38394
+ },
+ {
+  "name": "Bolivia",
+  "aliases": [],
+  "official": "Plurinational State of Bolivia",
+  "capital": [
+   "Sucre",
+   "La Paz"
+  ],
+  "continent": [
+   "South America"
+  ],
+  "region": "South America",
+  "neighbours": [
+   "Argentina",
+   "Brazil",
+   "Chile",
+   "Paraguay",
+   "Peru"
+  ],
+  "landlocked": true,
+  "languages": [
+   "Spanish",
+   "Quechua",
+   "Aymara"
+  ],
+  "currency": [
+   "Bolivian boliviano"
+  ],
+  "tld": [
+   ".bo"
+  ],
+  "people": "Bolivian",
+  "area_km2": 1098581
+ },
+ {
+  "name": "Bosnia and Herzegovina",
+  "aliases": [],
+  "official": "Bosnia and Herzegovina",
+  "capital": [
+   "Sarajevo"
+  ],
+  "continent": [
+   "Europe"
+  ],
+  "region": "Southeast Europe",
+  "neighbours": [
+   "Croatia",
+   "Montenegro",
+   "Serbia"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Bosnian",
+   "Croatian",
+   "Serbian"
+  ],
+  "currency": [
+   "Bosnia and Herzegovina convertible mark"
+  ],
+  "tld": [
+   ".ba"
+  ],
+  "people": "Bosnian, Herzegovinian",
+  "area_km2": 51209
+ },
+ {
+  "name": "Botswana",
+  "aliases": [],
+  "official": "Republic of Botswana",
+  "capital": [
+   "Gaborone"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Southern Africa",
+  "neighbours": [
+   "Namibia",
+   "South Africa",
+   "Zambia",
+   "Zimbabwe"
+  ],
+  "landlocked": true,
+  "languages": [
+   "English",
+   "Tswana"
+  ],
+  "currency": [
+   "Botswana pula"
+  ],
+  "tld": [
+   ".bw"
+  ],
+  "people": "Motswana",
+  "area_km2": 582000
+ },
+ {
+  "name": "Brazil",
+  "aliases": [],
+  "official": "Federative Republic of Brazil",
+  "capital": [
+   "Brasilia"
+  ],
+  "continent": [
+   "South America"
+  ],
+  "region": "South America",
+  "neighbours": [
+   "Argentina",
+   "Bolivia",
+   "Colombia",
+   "Guyana",
+   "Paraguay",
+   "Peru",
+   "Suriname",
+   "Uruguay",
+   "Venezuela"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Portuguese"
+  ],
+  "currency": [
+   "Brazilian real"
+  ],
+  "tld": [
+   ".br"
+  ],
+  "people": "Brazilian",
+  "area_km2": 8515767
+ },
+ {
+  "name": "Brunei",
+  "aliases": [],
+  "official": "Nation of Brunei, Abode of Peace",
+  "capital": [
+   "Bandar Seri Begawan"
+  ],
+  "continent": [
+   "Asia"
+  ],
+  "region": "South-Eastern Asia",
+  "neighbours": [
+   "Malaysia"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Malay"
+  ],
+  "currency": [
+   "Brunei dollar",
+   "Singapore dollar"
+  ],
+  "tld": [
+   ".bn"
+  ],
+  "people": "Bruneian",
+  "area_km2": 5765
+ },
+ {
+  "name": "Bulgaria",
+  "aliases": [],
+  "official": "Republic of Bulgaria",
+  "capital": [
+   "Sofia"
+  ],
+  "continent": [
+   "Europe"
+  ],
+  "region": "Southeast Europe",
+  "neighbours": [
+   "Greece",
+   "North Macedonia",
+   "Romania",
+   "Serbia",
+   "Turkey"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Bulgarian"
+  ],
+  "currency": [
+   "Euro"
+  ],
+  "tld": [
+   ".bg"
+  ],
+  "people": "Bulgarian",
+  "area_km2": 110879
+ },
+ {
+  "name": "Burkina Faso",
+  "aliases": [],
+  "official": "Burkina Faso",
+  "capital": [
+   "Ouagadougou"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Western Africa",
+  "neighbours": [
+   "Benin",
+   "Ghana",
+   "Ivory Coast",
+   "Mali",
+   "Niger",
+   "Togo"
+  ],
+  "landlocked": true,
+  "languages": [
+   "French"
+  ],
+  "currency": [
+   "West African CFA franc"
+  ],
+  "tld": [
+   ".bf"
+  ],
+  "people": "Burkinabe",
+  "area_km2": 272967
+ },
+ {
+  "name": "Burundi",
+  "aliases": [],
+  "official": "Republic of Burundi",
+  "capital": [
+   "Gitega"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Eastern Africa",
+  "neighbours": [
+   "Democratic Republic of the Congo",
+   "Rwanda",
+   "Tanzania"
+  ],
+  "landlocked": true,
+  "languages": [
+   "French",
+   "Kirundi"
+  ],
+  "currency": [
+   "Burundian franc"
+  ],
+  "tld": [
+   ".bi"
+  ],
+  "people": "Burundian",
+  "area_km2": 27834
+ },
+ {
+  "name": "Cambodia",
+  "aliases": [],
+  "official": "Kingdom of Cambodia",
+  "capital": [
+   "Phnom Penh"
+  ],
+  "continent": [
+   "Asia"
+  ],
+  "region": "South-Eastern Asia",
+  "neighbours": [
+   "Laos",
+   "Thailand",
+   "Vietnam"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Khmer"
+  ],
+  "currency": [
+   "Cambodian riel",
+   "United States dollar"
+  ],
+  "tld": [
+   ".kh"
+  ],
+  "people": "Cambodian",
+  "area_km2": 181035
+ },
+ {
+  "name": "Cameroon",
+  "aliases": [],
+  "official": "Republic of Cameroon",
+  "capital": [
+   "Yaounde"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Middle Africa",
+  "neighbours": [
+   "Central African Republic",
+   "Chad",
+   "Equatorial Guinea",
+   "Gabon",
+   "Nigeria",
+   "Republic of the Congo"
+  ],
+  "landlocked": false,
+  "languages": [
+   "English",
+   "French"
+  ],
+  "currency": [
+   "Central African CFA franc"
+  ],
+  "tld": [
+   ".cm"
+  ],
+  "people": "Cameroonian",
+  "area_km2": 475442
+ },
+ {
+  "name": "Canada",
+  "aliases": [],
+  "official": "Canada",
+  "capital": [
+   "Ottawa"
+  ],
+  "continent": [
+   "North America"
+  ],
+  "region": "North America",
+  "neighbours": [
+   "United States"
+  ],
+  "landlocked": false,
+  "languages": [
+   "English",
+   "French"
+  ],
+  "currency": [
+   "Canadian dollar"
+  ],
+  "tld": [
+   ".ca"
+  ],
+  "people": "Canadian",
+  "area_km2": 9984670
+ },
+ {
+  "name": "Cape Verde",
+  "aliases": [
+   "cabo verde"
+  ],
+  "official": "Republic of Cabo Verde",
+  "capital": [
+   "Praia"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Western Africa",
+  "neighbours": [],
+  "landlocked": false,
+  "languages": [
+   "Portuguese"
+  ],
+  "currency": [
+   "Cape Verdean escudo"
+  ],
+  "tld": [
+   ".cv"
+  ],
+  "people": "Cape Verdian",
+  "area_km2": 4033
+ },
+ {
+  "name": "Central African Republic",
+  "aliases": [
+   "the central african republic",
+   "car"
+  ],
+  "official": "Central African Republic",
+  "capital": [
+   "Bangui"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Middle Africa",
+  "neighbours": [
+   "Cameroon",
+   "Chad",
+   "Democratic Republic of the Congo",
+   "Republic of the Congo",
+   "South Sudan",
+   "Sudan"
+  ],
+  "landlocked": true,
+  "languages": [
+   "French",
+   "Sango"
+  ],
+  "currency": [
+   "Central African CFA franc"
+  ],
+  "tld": [
+   ".cf"
+  ],
+  "people": "Central African",
+  "area_km2": 622984
+ },
+ {
+  "name": "Chad",
+  "aliases": [],
+  "official": "Republic of Chad",
+  "capital": [
+   "N'Djamena"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Middle Africa",
+  "neighbours": [
+   "Cameroon",
+   "Central African Republic",
+   "Libya",
+   "Niger",
+   "Nigeria",
+   "Sudan"
+  ],
+  "landlocked": true,
+  "languages": [
+   "Arabic",
+   "French"
+  ],
+  "currency": [
+   "Central African CFA franc"
+  ],
+  "tld": [
+   ".td"
+  ],
+  "people": "Chadian",
+  "area_km2": 1284000
+ },
+ {
+  "name": "Chile",
+  "aliases": [],
+  "official": "Republic of Chile",
+  "capital": [
+   "Santiago"
+  ],
+  "continent": [
+   "South America"
+  ],
+  "region": "South America",
+  "neighbours": [
+   "Argentina",
+   "Bolivia",
+   "Peru"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Spanish"
+  ],
+  "currency": [
+   "Chilean peso"
+  ],
+  "tld": [
+   ".cl"
+  ],
+  "people": "Chilean",
+  "area_km2": 756102
+ },
+ {
+  "name": "China",
+  "aliases": [],
+  "official": "People's Republic of China",
+  "capital": [
+   "Beijing"
+  ],
+  "continent": [
+   "Asia"
+  ],
+  "region": "Eastern Asia",
+  "neighbours": [
+   "Afghanistan",
+   "Bhutan",
+   "India",
+   "Kazakhstan",
+   "Kyrgyzstan",
+   "Laos",
+   "Mongolia",
+   "Myanmar",
+   "Nepal",
+   "North Korea",
+   "Pakistan",
+   "Russia",
+   "Tajikistan",
+   "Vietnam"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Chinese"
+  ],
+  "currency": [
+   "Chinese yuan"
+  ],
+  "tld": [
+   ".cn"
+  ],
+  "people": "Chinese",
+  "area_km2": 9706961
+ },
+ {
+  "name": "Colombia",
+  "aliases": [],
+  "official": "Republic of Colombia",
+  "capital": [
+   "Bogota"
+  ],
+  "continent": [
+   "South America"
+  ],
+  "region": "South America",
+  "neighbours": [
+   "Brazil",
+   "Ecuador",
+   "Panama",
+   "Peru",
+   "Venezuela"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Spanish"
+  ],
+  "currency": [
+   "Colombian peso"
+  ],
+  "tld": [
+   ".co"
+  ],
+  "people": "Colombian",
+  "area_km2": 1141748
+ },
+ {
+  "name": "Comoros",
+  "aliases": [],
+  "official": "Union of the Comoros",
+  "capital": [
+   "Moroni"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Eastern Africa",
+  "neighbours": [],
+  "landlocked": false,
+  "languages": [
+   "Arabic",
+   "French",
+   "Comorian"
+  ],
+  "currency": [
+   "Comorian franc"
+  ],
+  "tld": [
+   ".km"
+  ],
+  "people": "Comoran",
+  "area_km2": 1862
+ },
+ {
+  "name": "Costa Rica",
+  "aliases": [],
+  "official": "Republic of Costa Rica",
+  "capital": [
+   "San Jose"
+  ],
+  "continent": [
+   "North America"
+  ],
+  "region": "Central America",
+  "neighbours": [
+   "Nicaragua",
+   "Panama"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Spanish"
+  ],
+  "currency": [
+   "Costa Rican colon"
+  ],
+  "tld": [
+   ".cr"
+  ],
+  "people": "Costa Rican",
+  "area_km2": 51100
+ },
+ {
+  "name": "Croatia",
+  "aliases": [],
+  "official": "Republic of Croatia",
+  "capital": [
+   "Zagreb"
+  ],
+  "continent": [
+   "Europe"
+  ],
+  "region": "Southeast Europe",
+  "neighbours": [
+   "Bosnia and Herzegovina",
+   "Hungary",
+   "Montenegro",
+   "Serbia",
+   "Slovenia"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Croatian"
+  ],
+  "currency": [
+   "Euro"
+  ],
+  "tld": [
+   ".hr"
+  ],
+  "people": "Croatian",
+  "area_km2": 56594
+ },
+ {
+  "name": "Cuba",
+  "aliases": [],
+  "official": "Republic of Cuba",
+  "capital": [
+   "Havana"
+  ],
+  "continent": [
+   "North America"
+  ],
+  "region": "Caribbean",
+  "neighbours": [],
+  "landlocked": false,
+  "languages": [
+   "Spanish"
+  ],
+  "currency": [
+   "Cuban peso"
+  ],
+  "tld": [
+   ".cu"
+  ],
+  "people": "Cuban",
+  "area_km2": 109884
+ },
+ {
+  "name": "Cyprus",
+  "aliases": [],
+  "official": "Republic of Cyprus",
+  "capital": [
+   "Nicosia"
+  ],
+  "continent": [
+   "Europe"
+  ],
+  "region": "Southern Europe",
+  "neighbours": [],
+  "landlocked": false,
+  "languages": [
+   "Greek",
+   "Turkish"
+  ],
+  "currency": [
+   "Euro"
+  ],
+  "tld": [
+   ".cy"
+  ],
+  "people": "Cypriot",
+  "area_km2": 9251
+ },
+ {
+  "name": "Czech Republic",
+  "aliases": [
+   "czechia"
+  ],
+  "official": "Czech Republic",
+  "capital": [
+   "Prague"
+  ],
+  "continent": [
+   "Europe"
+  ],
+  "region": "Central Europe",
+  "neighbours": [
+   "Austria",
+   "Germany",
+   "Poland",
+   "Slovakia"
+  ],
+  "landlocked": true,
+  "languages": [
+   "Czech",
+   "Slovak"
+  ],
+  "currency": [
+   "Czech koruna"
+  ],
+  "tld": [
+   ".cz"
+  ],
+  "people": "Czech",
+  "area_km2": 78865
+ },
+ {
+  "name": "Democratic Republic of the Congo",
+  "aliases": [
+   "dr congo",
+   "drc",
+   "congo kinshasa"
+  ],
+  "official": "Democratic Republic of the Congo",
+  "capital": [
+   "Kinshasa"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Middle Africa",
+  "neighbours": [
+   "Angola",
+   "Burundi",
+   "Central African Republic",
+   "Republic of the Congo",
+   "Rwanda",
+   "South Sudan",
+   "Tanzania",
+   "Uganda",
+   "Zambia"
+  ],
+  "landlocked": false,
+  "languages": [
+   "French",
+   "Kikongo",
+   "Lingala"
+  ],
+  "currency": [
+   "Congolese franc"
+  ],
+  "tld": [
+   ".cd"
+  ],
+  "people": "Congolese",
+  "area_km2": 2344858
+ },
+ {
+  "name": "Denmark",
+  "aliases": [],
+  "official": "Kingdom of Denmark",
+  "capital": [
+   "Copenhagen"
+  ],
+  "continent": [
+   "Europe"
+  ],
+  "region": "Northern Europe",
+  "neighbours": [
+   "Germany"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Danish"
+  ],
+  "currency": [
+   "Danish krone"
+  ],
+  "tld": [
+   ".dk"
+  ],
+  "people": "Danish",
+  "area_km2": 43094
+ },
+ {
+  "name": "Djibouti",
+  "aliases": [],
+  "official": "Republic of Djibouti",
+  "capital": [
+   "Djibouti"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Eastern Africa",
+  "neighbours": [
+   "Eritrea",
+   "Ethiopia",
+   "Somalia"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Arabic",
+   "French"
+  ],
+  "currency": [
+   "Djiboutian franc"
+  ],
+  "tld": [
+   ".dj"
+  ],
+  "people": "Djibouti",
+  "area_km2": 23200
+ },
+ {
+  "name": "Dominica",
+  "aliases": [],
+  "official": "Commonwealth of Dominica",
+  "capital": [
+   "Roseau"
+  ],
+  "continent": [
+   "North America"
+  ],
+  "region": "Caribbean",
+  "neighbours": [],
+  "landlocked": false,
+  "languages": [
+   "English"
+  ],
+  "currency": [
+   "Eastern Caribbean dollar"
+  ],
+  "tld": [
+   ".dm"
+  ],
+  "people": "Dominican",
+  "area_km2": 751
+ },
+ {
+  "name": "Dominican Republic",
+  "aliases": [],
+  "official": "Dominican Republic",
+  "capital": [
+   "Santo Domingo"
+  ],
+  "continent": [
+   "North America"
+  ],
+  "region": "Caribbean",
+  "neighbours": [
+   "Haiti"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Spanish"
+  ],
+  "currency": [
+   "Dominican peso"
+  ],
+  "tld": [
+   ".do"
+  ],
+  "people": "Dominican",
+  "area_km2": 48671
+ },
+ {
+  "name": "Ecuador",
+  "aliases": [],
+  "official": "Republic of Ecuador",
+  "capital": [
+   "Quito"
+  ],
+  "continent": [
+   "South America"
+  ],
+  "region": "South America",
+  "neighbours": [
+   "Colombia",
+   "Peru"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Spanish"
+  ],
+  "currency": [
+   "United States dollar"
+  ],
+  "tld": [
+   ".ec"
+  ],
+  "people": "Ecuadorean",
+  "area_km2": 276841
+ },
+ {
+  "name": "Egypt",
+  "aliases": [],
+  "official": "Arab Republic of Egypt",
+  "capital": [
+   "Cairo"
+  ],
+  "continent": [
+   "Africa",
+   "Asia"
+  ],
+  "region": "Northern Africa",
+  "neighbours": [
+   "Israel",
+   "Libya",
+   "Palestine",
+   "Sudan"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Arabic"
+  ],
+  "currency": [
+   "Egyptian pound"
+  ],
+  "tld": [
+   ".eg"
+  ],
+  "people": "Egyptian",
+  "area_km2": 1002450
+ },
+ {
+  "name": "El Salvador",
+  "aliases": [],
+  "official": "Republic of El Salvador",
+  "capital": [
+   "San Salvador"
+  ],
+  "continent": [
+   "North America"
+  ],
+  "region": "Central America",
+  "neighbours": [
+   "Guatemala",
+   "Honduras"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Spanish"
+  ],
+  "currency": [
+   "United States dollar"
+  ],
+  "tld": [
+   ".sv"
+  ],
+  "people": "Salvadoran",
+  "area_km2": 21041
+ },
+ {
+  "name": "Equatorial Guinea",
+  "aliases": [],
+  "official": "Republic of Equatorial Guinea",
+  "capital": [
+   "Ciudad de la Paz"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Middle Africa",
+  "neighbours": [
+   "Cameroon",
+   "Gabon"
+  ],
+  "landlocked": false,
+  "languages": [
+   "French",
+   "Portuguese",
+   "Spanish"
+  ],
+  "currency": [
+   "Central African CFA franc"
+  ],
+  "tld": [
+   ".gq"
+  ],
+  "people": "Equatorial Guinean",
+  "area_km2": 28051
+ },
+ {
+  "name": "Eritrea",
+  "aliases": [],
+  "official": "State of Eritrea",
+  "capital": [
+   "Asmara"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Eastern Africa",
+  "neighbours": [
+   "Djibouti",
+   "Ethiopia",
+   "Sudan"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Arabic",
+   "English",
+   "Tigrinya"
+  ],
+  "currency": [
+   "Eritrean nakfa"
+  ],
+  "tld": [
+   ".er"
+  ],
+  "people": "Eritrean",
+  "area_km2": 117600
+ },
+ {
+  "name": "Estonia",
+  "aliases": [],
+  "official": "Republic of Estonia",
+  "capital": [
+   "Tallinn"
+  ],
+  "continent": [
+   "Europe"
+  ],
+  "region": "Northern Europe",
+  "neighbours": [
+   "Latvia",
+   "Russia"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Estonian"
+  ],
+  "currency": [
+   "Euro"
+  ],
+  "tld": [
+   ".ee"
+  ],
+  "people": "Estonian",
+  "area_km2": 45227
+ },
+ {
+  "name": "Eswatini",
+  "aliases": [
+   "swaziland"
+  ],
+  "official": "Kingdom of Eswatini",
+  "capital": [
+   "Lobamba"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Southern Africa",
+  "neighbours": [
+   "Mozambique",
+   "South Africa"
+  ],
+  "landlocked": true,
+  "languages": [
+   "English",
+   "Swazi"
+  ],
+  "currency": [
+   "Swazi lilangeni",
+   "South African rand"
+  ],
+  "tld": [
+   ".sz"
+  ],
+  "people": "Swazi",
+  "area_km2": 17364
+ },
+ {
+  "name": "Ethiopia",
+  "aliases": [],
+  "official": "Federal Democratic Republic of Ethiopia",
+  "capital": [
+   "Addis Ababa"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Eastern Africa",
+  "neighbours": [
+   "Djibouti",
+   "Eritrea",
+   "Kenya",
+   "Somalia",
+   "South Sudan",
+   "Sudan"
+  ],
+  "landlocked": true,
+  "languages": [
+   "Amharic"
+  ],
+  "currency": [
+   "Ethiopian birr"
+  ],
+  "tld": [
+   ".et"
+  ],
+  "people": "Ethiopian",
+  "area_km2": 1104300
+ },
+ {
+  "name": "Fiji",
+  "aliases": [],
+  "official": "Republic of Fiji",
+  "capital": [
+   "Suva"
+  ],
+  "continent": [
+   "Oceania"
+  ],
+  "region": "Melanesia",
+  "neighbours": [],
+  "landlocked": false,
+  "languages": [
+   "English",
+   "Fijian",
+   "Fiji Hindi"
+  ],
+  "currency": [
+   "Fijian dollar"
+  ],
+  "tld": [
+   ".fj"
+  ],
+  "people": "Fijian",
+  "area_km2": 18272
+ },
+ {
+  "name": "Finland",
+  "aliases": [],
+  "official": "Republic of Finland",
+  "capital": [
+   "Helsinki"
+  ],
+  "continent": [
+   "Europe"
+  ],
+  "region": "Northern Europe",
+  "neighbours": [
+   "Norway",
+   "Russia",
+   "Sweden"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Finnish",
+   "Swedish"
+  ],
+  "currency": [
+   "Euro"
+  ],
+  "tld": [
+   ".fi"
+  ],
+  "people": "Finnish",
+  "area_km2": 338424
+ },
+ {
+  "name": "France",
+  "aliases": [],
+  "official": "French Republic",
+  "capital": [
+   "Paris"
+  ],
+  "continent": [
+   "Europe"
+  ],
+  "region": "Western Europe",
+  "neighbours": [
+   "Andorra",
+   "Belgium",
+   "Germany",
+   "Italy",
+   "Luxembourg",
+   "Monaco",
+   "Spain",
+   "Switzerland"
+  ],
+  "landlocked": false,
+  "languages": [
+   "French"
+  ],
+  "currency": [
+   "Euro"
+  ],
+  "tld": [
+   ".fr"
+  ],
+  "people": "French",
+  "area_km2": 551695
+ },
+ {
+  "name": "Gabon",
+  "aliases": [],
+  "official": "Gabonese Republic",
+  "capital": [
+   "Libreville"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Middle Africa",
+  "neighbours": [
+   "Cameroon",
+   "Equatorial Guinea",
+   "Republic of the Congo"
+  ],
+  "landlocked": false,
+  "languages": [
+   "French"
+  ],
+  "currency": [
+   "Central African CFA franc"
+  ],
+  "tld": [
+   ".ga"
+  ],
+  "people": "Gabonese",
+  "area_km2": 267668
+ },
+ {
+  "name": "Gambia",
+  "aliases": [
+   "the gambia"
+  ],
+  "official": "Republic of the Gambia",
+  "capital": [
+   "Banjul"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Western Africa",
+  "neighbours": [
+   "Senegal"
+  ],
+  "landlocked": false,
+  "languages": [
+   "English"
+  ],
+  "currency": [
+   "dalasi"
+  ],
+  "tld": [
+   ".gm"
+  ],
+  "people": "Gambian",
+  "area_km2": 10689
+ },
+ {
+  "name": "Georgia",
+  "aliases": [],
+  "official": "Georgia",
+  "capital": [
+   "Tbilisi"
+  ],
+  "continent": [
+   "Asia",
+   "Europe"
+  ],
+  "region": "Western Asia",
+  "neighbours": [
+   "Armenia",
+   "Azerbaijan",
+   "Russia",
+   "Turkey"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Georgian"
+  ],
+  "currency": [
+   "lari"
+  ],
+  "tld": [
+   ".ge"
+  ],
+  "people": "Georgian",
+  "area_km2": 69700
+ },
+ {
+  "name": "Germany",
+  "aliases": [],
+  "official": "Federal Republic of Germany",
+  "capital": [
+   "Berlin"
+  ],
+  "continent": [
+   "Europe"
+  ],
+  "region": "Western Europe",
+  "neighbours": [
+   "Austria",
+   "Belgium",
+   "Czech Republic",
+   "Denmark",
+   "France",
+   "Luxembourg",
+   "Netherlands",
+   "Poland",
+   "Switzerland"
+  ],
+  "landlocked": false,
+  "languages": [
+   "German"
+  ],
+  "currency": [
+   "Euro"
+  ],
+  "tld": [
+   ".de"
+  ],
+  "people": "German",
+  "area_km2": 357114
+ },
+ {
+  "name": "Ghana",
+  "aliases": [],
+  "official": "Republic of Ghana",
+  "capital": [
+   "Accra"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Western Africa",
+  "neighbours": [
+   "Burkina Faso",
+   "Ivory Coast",
+   "Togo"
+  ],
+  "landlocked": false,
+  "languages": [
+   "English"
+  ],
+  "currency": [
+   "Ghanaian cedi"
+  ],
+  "tld": [
+   ".gh"
+  ],
+  "people": "Ghanaian",
+  "area_km2": 238533
+ },
+ {
+  "name": "Greece",
+  "aliases": [],
+  "official": "Hellenic Republic",
+  "capital": [
+   "Athens"
+  ],
+  "continent": [
+   "Europe"
+  ],
+  "region": "Southern Europe",
+  "neighbours": [
+   "Albania",
+   "Bulgaria",
+   "North Macedonia",
+   "Turkey"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Greek"
+  ],
+  "currency": [
+   "Euro"
+  ],
+  "tld": [
+   ".gr"
+  ],
+  "people": "Greek",
+  "area_km2": 131990
+ },
+ {
+  "name": "Grenada",
+  "aliases": [],
+  "official": "Grenada",
+  "capital": [
+   "St. George's"
+  ],
+  "continent": [
+   "North America"
+  ],
+  "region": "Caribbean",
+  "neighbours": [],
+  "landlocked": false,
+  "languages": [
+   "English"
+  ],
+  "currency": [
+   "Eastern Caribbean dollar"
+  ],
+  "tld": [
+   ".gd"
+  ],
+  "people": "Grenadian",
+  "area_km2": 344
+ },
+ {
+  "name": "Guatemala",
+  "aliases": [],
+  "official": "Republic of Guatemala",
+  "capital": [
+   "Guatemala City"
+  ],
+  "continent": [
+   "North America"
+  ],
+  "region": "Central America",
+  "neighbours": [
+   "Belize",
+   "El Salvador",
+   "Honduras",
+   "Mexico"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Spanish"
+  ],
+  "currency": [
+   "Guatemalan quetzal"
+  ],
+  "tld": [
+   ".gt"
+  ],
+  "people": "Guatemalan",
+  "area_km2": 108889
+ },
+ {
+  "name": "Guinea",
+  "aliases": [],
+  "official": "Republic of Guinea",
+  "capital": [
+   "Conakry"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Western Africa",
+  "neighbours": [
+   "Guinea-Bissau",
+   "Ivory Coast",
+   "Liberia",
+   "Mali",
+   "Senegal",
+   "Sierra Leone"
+  ],
+  "landlocked": false,
+  "languages": [
+   "French"
+  ],
+  "currency": [
+   "Guinean franc"
+  ],
+  "tld": [
+   ".gn"
+  ],
+  "people": "Guinean",
+  "area_km2": 245857
+ },
+ {
+  "name": "Guinea-Bissau",
+  "aliases": [],
+  "official": "Republic of Guinea-Bissau",
+  "capital": [
+   "Bissau"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Western Africa",
+  "neighbours": [
+   "Guinea",
+   "Senegal"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Portuguese",
+   "Upper Guinea Creole"
+  ],
+  "currency": [
+   "West African CFA franc"
+  ],
+  "tld": [
+   ".gw"
+  ],
+  "people": "Guinea-Bissauan",
+  "area_km2": 36125
+ },
+ {
+  "name": "Guyana",
+  "aliases": [],
+  "official": "Co-operative Republic of Guyana",
+  "capital": [
+   "Georgetown"
+  ],
+  "continent": [
+   "South America"
+  ],
+  "region": "South America",
+  "neighbours": [
+   "Brazil",
+   "Suriname",
+   "Venezuela"
+  ],
+  "landlocked": false,
+  "languages": [
+   "English"
+  ],
+  "currency": [
+   "Guyanese dollar"
+  ],
+  "tld": [
+   ".gy"
+  ],
+  "people": "Guyanese",
+  "area_km2": 214969
+ },
+ {
+  "name": "Haiti",
+  "aliases": [],
+  "official": "Republic of Haiti",
+  "capital": [
+   "Port-au-Prince"
+  ],
+  "continent": [
+   "North America"
+  ],
+  "region": "Caribbean",
+  "neighbours": [
+   "Dominican Republic"
+  ],
+  "landlocked": false,
+  "languages": [
+   "French",
+   "Haitian Creole"
+  ],
+  "currency": [
+   "Haitian gourde"
+  ],
+  "tld": [
+   ".ht"
+  ],
+  "people": "Haitian",
+  "area_km2": 27750
+ },
+ {
+  "name": "Honduras",
+  "aliases": [],
+  "official": "Republic of Honduras",
+  "capital": [
+   "Tegucigalpa"
+  ],
+  "continent": [
+   "North America"
+  ],
+  "region": "Central America",
+  "neighbours": [
+   "El Salvador",
+   "Guatemala",
+   "Nicaragua"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Spanish"
+  ],
+  "currency": [
+   "Honduran lempira"
+  ],
+  "tld": [
+   ".hn"
+  ],
+  "people": "Honduran",
+  "area_km2": 112492
+ },
+ {
+  "name": "Hungary",
+  "aliases": [],
+  "official": "Hungary",
+  "capital": [
+   "Budapest"
+  ],
+  "continent": [
+   "Europe"
+  ],
+  "region": "Central Europe",
+  "neighbours": [
+   "Austria",
+   "Croatia",
+   "Romania",
+   "Serbia",
+   "Slovakia",
+   "Slovenia",
+   "Ukraine"
+  ],
+  "landlocked": true,
+  "languages": [
+   "Hungarian"
+  ],
+  "currency": [
+   "Hungarian forint"
+  ],
+  "tld": [
+   ".hu"
+  ],
+  "people": "Hungarian",
+  "area_km2": 93028
+ },
+ {
+  "name": "Iceland",
+  "aliases": [],
+  "official": "Iceland",
+  "capital": [
+   "Reykjavik"
+  ],
+  "continent": [
+   "Europe"
+  ],
+  "region": "Northern Europe",
+  "neighbours": [],
+  "landlocked": false,
+  "languages": [
+   "Icelandic"
+  ],
+  "currency": [
+   "Icelandic krona"
+  ],
+  "tld": [
+   ".is"
+  ],
+  "people": "Icelander",
+  "area_km2": 103000
+ },
+ {
+  "name": "India",
+  "aliases": [],
+  "official": "Republic of India",
+  "capital": [
+   "New Delhi"
+  ],
+  "continent": [
+   "Asia"
+  ],
+  "region": "Southern Asia",
+  "neighbours": [
+   "Bangladesh",
+   "Bhutan",
+   "China",
+   "Myanmar",
+   "Nepal",
+   "Pakistan"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Hindi",
+   "English"
+  ],
+  "currency": [
+   "Indian rupee"
+  ],
+  "tld": [
+   ".in"
+  ],
+  "people": "Indian",
+  "area_km2": 3287590
+ },
+ {
+  "name": "Indonesia",
+  "aliases": [],
+  "official": "Republic of Indonesia",
+  "capital": [
+   "Jakarta"
+  ],
+  "continent": [
+   "Asia"
+  ],
+  "region": "South-Eastern Asia",
+  "neighbours": [
+   "Malaysia",
+   "Papua New Guinea",
+   "Timor-Leste"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Indonesian"
+  ],
+  "currency": [
+   "Indonesian rupiah"
+  ],
+  "tld": [
+   ".id"
+  ],
+  "people": "Indonesian",
+  "area_km2": 1904569
+ },
+ {
+  "name": "Iran",
+  "aliases": [],
+  "official": "Islamic Republic of Iran",
+  "capital": [
+   "Tehran"
+  ],
+  "continent": [
+   "Asia"
+  ],
+  "region": "Southern Asia",
+  "neighbours": [
+   "Afghanistan",
+   "Armenia",
+   "Azerbaijan",
+   "Iraq",
+   "Pakistan",
+   "Turkey",
+   "Turkmenistan"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Persian (Farsi)"
+  ],
+  "currency": [
+   "Iranian rial"
+  ],
+  "tld": [
+   ".ir"
+  ],
+  "people": "Iranian",
+  "area_km2": 1648195
+ },
+ {
+  "name": "Iraq",
+  "aliases": [],
+  "official": "Republic of Iraq",
+  "capital": [
+   "Baghdad"
+  ],
+  "continent": [
+   "Asia"
+  ],
+  "region": "Western Asia",
+  "neighbours": [
+   "Iran",
+   "Jordan",
+   "Kuwait",
+   "Saudi Arabia",
+   "Syria",
+   "Turkey"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Arabic",
+   "Aramaic",
+   "Sorani"
+  ],
+  "currency": [
+   "Iraqi dinar"
+  ],
+  "tld": [
+   ".iq"
+  ],
+  "people": "Iraqi",
+  "area_km2": 438317
+ },
+ {
+  "name": "Ireland",
+  "aliases": [],
+  "official": "Republic of Ireland",
+  "capital": [
+   "Dublin"
+  ],
+  "continent": [
+   "Europe"
+  ],
+  "region": "Northern Europe",
+  "neighbours": [
+   "United Kingdom"
+  ],
+  "landlocked": false,
+  "languages": [
+   "English",
+   "Irish"
+  ],
+  "currency": [
+   "Euro"
+  ],
+  "tld": [
+   ".ie"
+  ],
+  "people": "Irish",
+  "area_km2": 70273
+ },
+ {
+  "name": "Israel",
+  "aliases": [],
+  "official": "State of Israel",
+  "capital": [
+   "Jerusalem"
+  ],
+  "continent": [
+   "Asia"
+  ],
+  "region": "Western Asia",
+  "neighbours": [
+   "Egypt",
+   "Jordan",
+   "Lebanon",
+   "Palestine",
+   "Syria"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Arabic",
+   "Hebrew"
+  ],
+  "currency": [
+   "Israeli new shekel"
+  ],
+  "tld": [
+   ".il"
+  ],
+  "people": "Israeli",
+  "area_km2": 20770
+ },
+ {
+  "name": "Italy",
+  "aliases": [],
+  "official": "Italian Republic",
+  "capital": [
+   "Rome"
+  ],
+  "continent": [
+   "Europe"
+  ],
+  "region": "Southern Europe",
+  "neighbours": [
+   "Austria",
+   "France",
+   "San Marino",
+   "Slovenia",
+   "Switzerland",
+   "Vatican City"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Italian"
+  ],
+  "currency": [
+   "Euro"
+  ],
+  "tld": [
+   ".it"
+  ],
+  "people": "Italian",
+  "area_km2": 301336
+ },
+ {
+  "name": "Ivory Coast",
+  "aliases": [
+   "cote d'ivoire"
+  ],
+  "official": "Republic of Cote d'Ivoire",
+  "capital": [
+   "Yamoussoukro"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Western Africa",
+  "neighbours": [
+   "Burkina Faso",
+   "Ghana",
+   "Guinea",
+   "Liberia",
+   "Mali"
+  ],
+  "landlocked": false,
+  "languages": [
+   "French"
+  ],
+  "currency": [
+   "West African CFA franc"
+  ],
+  "tld": [
+   ".ci"
+  ],
+  "people": "Ivorian",
+  "area_km2": 322463
+ },
+ {
+  "name": "Jamaica",
+  "aliases": [],
+  "official": "Jamaica",
+  "capital": [
+   "Kingston"
+  ],
+  "continent": [
+   "North America"
+  ],
+  "region": "Caribbean",
+  "neighbours": [],
+  "landlocked": false,
+  "languages": [
+   "English",
+   "Jamaican Patois"
+  ],
+  "currency": [
+   "Jamaican dollar"
+  ],
+  "tld": [
+   ".jm"
+  ],
+  "people": "Jamaican",
+  "area_km2": 10991
+ },
+ {
+  "name": "Japan",
+  "aliases": [],
+  "official": "Japan",
+  "capital": [
+   "Tokyo"
+  ],
+  "continent": [
+   "Asia"
+  ],
+  "region": "Eastern Asia",
+  "neighbours": [],
+  "landlocked": false,
+  "languages": [
+   "Japanese"
+  ],
+  "currency": [
+   "Japanese yen"
+  ],
+  "tld": [
+   ".jp"
+  ],
+  "people": "Japanese",
+  "area_km2": 377930
+ },
+ {
+  "name": "Jordan",
+  "aliases": [],
+  "official": "Hashemite Kingdom of Jordan",
+  "capital": [
+   "Amman"
+  ],
+  "continent": [
+   "Asia"
+  ],
+  "region": "Western Asia",
+  "neighbours": [
+   "Iraq",
+   "Israel",
+   "Palestine",
+   "Saudi Arabia",
+   "Syria"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Arabic"
+  ],
+  "currency": [
+   "Jordanian dinar"
+  ],
+  "tld": [
+   ".jo"
+  ],
+  "people": "Jordanian",
+  "area_km2": 89342
+ },
+ {
+  "name": "Kazakhstan",
+  "aliases": [],
+  "official": "Republic of Kazakhstan",
+  "capital": [
+   "Astana"
+  ],
+  "continent": [
+   "Asia",
+   "Europe"
+  ],
+  "region": "Central Asia",
+  "neighbours": [
+   "China",
+   "Kyrgyzstan",
+   "Russia",
+   "Turkmenistan",
+   "Uzbekistan"
+  ],
+  "landlocked": true,
+  "languages": [
+   "Kazakh",
+   "Russian"
+  ],
+  "currency": [
+   "Kazakhstani tenge"
+  ],
+  "tld": [
+   ".kz"
+  ],
+  "people": "Kazakhstani",
+  "area_km2": 2724900
+ },
+ {
+  "name": "Kenya",
+  "aliases": [],
+  "official": "Republic of Kenya",
+  "capital": [
+   "Nairobi"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Eastern Africa",
+  "neighbours": [
+   "Ethiopia",
+   "Somalia",
+   "South Sudan",
+   "Tanzania",
+   "Uganda"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Swahili",
+   "English"
+  ],
+  "currency": [
+   "Kenyan shilling"
+  ],
+  "tld": [
+   ".ke"
+  ],
+  "people": "Kenyan",
+  "area_km2": 580367
+ },
+ {
+  "name": "Kiribati",
+  "aliases": [],
+  "official": "Independent and Sovereign Republic of Kiribati",
+  "capital": [
+   "South Tarawa"
+  ],
+  "continent": [
+   "Oceania"
+  ],
+  "region": "Micronesia",
+  "neighbours": [],
+  "landlocked": false,
+  "languages": [
+   "English",
+   "Gilbertese"
+  ],
+  "currency": [
+   "Australian dollar",
+   "Kiribati dollar"
+  ],
+  "tld": [
+   ".ki"
+  ],
+  "people": "I-Kiribati",
+  "area_km2": 811
+ },
+ {
+  "name": "Kuwait",
+  "aliases": [],
+  "official": "State of Kuwait",
+  "capital": [
+   "Kuwait City"
+  ],
+  "continent": [
+   "Asia"
+  ],
+  "region": "Western Asia",
+  "neighbours": [
+   "Iraq",
+   "Saudi Arabia"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Arabic"
+  ],
+  "currency": [
+   "Kuwaiti dinar"
+  ],
+  "tld": [
+   ".kw"
+  ],
+  "people": "Kuwaiti",
+  "area_km2": 17818
+ },
+ {
+  "name": "Kyrgyzstan",
+  "aliases": [],
+  "official": "Kyrgyz Republic",
+  "capital": [
+   "Bishkek"
+  ],
+  "continent": [
+   "Asia"
+  ],
+  "region": "Central Asia",
+  "neighbours": [
+   "China",
+   "Kazakhstan",
+   "Tajikistan",
+   "Uzbekistan"
+  ],
+  "landlocked": true,
+  "languages": [
+   "Kyrgyz",
+   "Russian"
+  ],
+  "currency": [
+   "Kyrgyzstani som"
+  ],
+  "tld": [
+   ".kg"
+  ],
+  "people": "Kirghiz",
+  "area_km2": 199951
+ },
+ {
+  "name": "Laos",
+  "aliases": [],
+  "official": "Lao People's Democratic Republic",
+  "capital": [
+   "Vientiane"
+  ],
+  "continent": [
+   "Asia"
+  ],
+  "region": "South-Eastern Asia",
+  "neighbours": [
+   "Cambodia",
+   "China",
+   "Myanmar",
+   "Thailand",
+   "Vietnam"
+  ],
+  "landlocked": true,
+  "languages": [
+   "Lao"
+  ],
+  "currency": [
+   "Lao kip"
+  ],
+  "tld": [
+   ".la"
+  ],
+  "people": "Laotian",
+  "area_km2": 236800
+ },
+ {
+  "name": "Latvia",
+  "aliases": [],
+  "official": "Republic of Latvia",
+  "capital": [
+   "Riga"
+  ],
+  "continent": [
+   "Europe"
+  ],
+  "region": "Northern Europe",
+  "neighbours": [
+   "Belarus",
+   "Estonia",
+   "Lithuania",
+   "Russia"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Latvian"
+  ],
+  "currency": [
+   "Euro"
+  ],
+  "tld": [
+   ".lv"
+  ],
+  "people": "Latvian",
+  "area_km2": 64559
+ },
+ {
+  "name": "Lebanon",
+  "aliases": [],
+  "official": "Lebanese Republic",
+  "capital": [
+   "Beirut"
+  ],
+  "continent": [
+   "Asia"
+  ],
+  "region": "Western Asia",
+  "neighbours": [
+   "Israel",
+   "Syria"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Arabic",
+   "French"
+  ],
+  "currency": [
+   "Lebanese pound"
+  ],
+  "tld": [
+   ".lb"
+  ],
+  "people": "Lebanese",
+  "area_km2": 10452
+ },
+ {
+  "name": "Lesotho",
+  "aliases": [],
+  "official": "Kingdom of Lesotho",
+  "capital": [
+   "Maseru"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Southern Africa",
+  "neighbours": [
+   "South Africa"
+  ],
+  "landlocked": true,
+  "languages": [
+   "English",
+   "Sotho"
+  ],
+  "currency": [
+   "Lesotho loti",
+   "South African rand"
+  ],
+  "tld": [
+   ".ls"
+  ],
+  "people": "Mosotho",
+  "area_km2": 30355
+ },
+ {
+  "name": "Liberia",
+  "aliases": [],
+  "official": "Republic of Liberia",
+  "capital": [
+   "Monrovia"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Western Africa",
+  "neighbours": [
+   "Guinea",
+   "Ivory Coast",
+   "Sierra Leone"
+  ],
+  "landlocked": false,
+  "languages": [
+   "English"
+  ],
+  "currency": [
+   "Liberian dollar"
+  ],
+  "tld": [
+   ".lr"
+  ],
+  "people": "Liberian",
+  "area_km2": 111369
+ },
+ {
+  "name": "Libya",
+  "aliases": [],
+  "official": "State of Libya",
+  "capital": [
+   "Tripoli"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Northern Africa",
+  "neighbours": [
+   "Algeria",
+   "Chad",
+   "Egypt",
+   "Niger",
+   "Sudan",
+   "Tunisia"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Arabic"
+  ],
+  "currency": [
+   "Libyan dinar"
+  ],
+  "tld": [
+   ".ly"
+  ],
+  "people": "Libyan",
+  "area_km2": 1759540
+ },
+ {
+  "name": "Liechtenstein",
+  "aliases": [],
+  "official": "Principality of Liechtenstein",
+  "capital": [
+   "Vaduz"
+  ],
+  "continent": [
+   "Europe"
+  ],
+  "region": "Western Europe",
+  "neighbours": [
+   "Austria",
+   "Switzerland"
+  ],
+  "landlocked": true,
+  "languages": [
+   "German"
+  ],
+  "currency": [
+   "Swiss franc"
+  ],
+  "tld": [
+   ".li"
+  ],
+  "people": "Liechtensteiner",
+  "area_km2": 160
+ },
+ {
+  "name": "Lithuania",
+  "aliases": [],
+  "official": "Republic of Lithuania",
+  "capital": [
+   "Vilnius"
+  ],
+  "continent": [
+   "Europe"
+  ],
+  "region": "Northern Europe",
+  "neighbours": [
+   "Belarus",
+   "Latvia",
+   "Poland",
+   "Russia"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Lithuanian"
+  ],
+  "currency": [
+   "Euro"
+  ],
+  "tld": [
+   ".lt"
+  ],
+  "people": "Lithuanian",
+  "area_km2": 65300
+ },
+ {
+  "name": "Luxembourg",
+  "aliases": [],
+  "official": "Grand Duchy of Luxembourg",
+  "capital": [
+   "Luxembourg"
+  ],
+  "continent": [
+   "Europe"
+  ],
+  "region": "Western Europe",
+  "neighbours": [
+   "Belgium",
+   "France",
+   "Germany"
+  ],
+  "landlocked": true,
+  "languages": [
+   "German",
+   "French",
+   "Luxembourgish"
+  ],
+  "currency": [
+   "Euro"
+  ],
+  "tld": [
+   ".lu"
+  ],
+  "people": "Luxembourger",
+  "area_km2": 2586
+ },
+ {
+  "name": "Madagascar",
+  "aliases": [],
+  "official": "Republic of Madagascar",
+  "capital": [
+   "Antananarivo"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Eastern Africa",
+  "neighbours": [],
+  "landlocked": false,
+  "languages": [
+   "French",
+   "Malagasy"
+  ],
+  "currency": [
+   "Malagasy ariary"
+  ],
+  "tld": [
+   ".mg"
+  ],
+  "people": "Malagasy",
+  "area_km2": 587041
+ },
+ {
+  "name": "Malawi",
+  "aliases": [],
+  "official": "Republic of Malawi",
+  "capital": [
+   "Lilongwe"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Eastern Africa",
+  "neighbours": [
+   "Mozambique",
+   "Tanzania",
+   "Zambia"
+  ],
+  "landlocked": true,
+  "languages": [
+   "English",
+   "Chewa"
+  ],
+  "currency": [
+   "Malawian kwacha"
+  ],
+  "tld": [
+   ".mw"
+  ],
+  "people": "Malawian",
+  "area_km2": 118484
+ },
+ {
+  "name": "Malaysia",
+  "aliases": [],
+  "official": "Malaysia",
+  "capital": [
+   "Kuala Lumpur"
+  ],
+  "continent": [
+   "Asia"
+  ],
+  "region": "South-Eastern Asia",
+  "neighbours": [
+   "Brunei",
+   "Indonesia",
+   "Thailand"
+  ],
+  "landlocked": false,
+  "languages": [
+   "English",
+   "Malay"
+  ],
+  "currency": [
+   "Malaysian ringgit"
+  ],
+  "tld": [
+   ".my"
+  ],
+  "people": "Malaysian",
+  "area_km2": 330803
+ },
+ {
+  "name": "Maldives",
+  "aliases": [
+   "the maldives"
+  ],
+  "official": "Republic of the Maldives",
+  "capital": [
+   "Male"
+  ],
+  "continent": [
+   "Asia"
+  ],
+  "region": "Southern Asia",
+  "neighbours": [],
+  "landlocked": false,
+  "languages": [
+   "Maldivian"
+  ],
+  "currency": [
+   "Maldivian rufiyaa"
+  ],
+  "tld": [
+   ".mv"
+  ],
+  "people": "Maldivan",
+  "area_km2": 300
+ },
+ {
+  "name": "Mali",
+  "aliases": [],
+  "official": "Republic of Mali",
+  "capital": [
+   "Bamako"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Western Africa",
+  "neighbours": [
+   "Algeria",
+   "Burkina Faso",
+   "Guinea",
+   "Ivory Coast",
+   "Mauritania",
+   "Niger",
+   "Senegal"
+  ],
+  "landlocked": true,
+  "languages": [
+   "French"
+  ],
+  "currency": [
+   "West African CFA franc"
+  ],
+  "tld": [
+   ".ml"
+  ],
+  "people": "Malian",
+  "area_km2": 1240192
+ },
+ {
+  "name": "Malta",
+  "aliases": [],
+  "official": "Republic of Malta",
+  "capital": [
+   "Valletta"
+  ],
+  "continent": [
+   "Europe"
+  ],
+  "region": "Southern Europe",
+  "neighbours": [],
+  "landlocked": false,
+  "languages": [
+   "English",
+   "Maltese"
+  ],
+  "currency": [
+   "Euro"
+  ],
+  "tld": [
+   ".mt"
+  ],
+  "people": "Maltese",
+  "area_km2": 316
+ },
+ {
+  "name": "Marshall Islands",
+  "aliases": [],
+  "official": "Republic of the Marshall Islands",
+  "capital": [
+   "Majuro"
+  ],
+  "continent": [
+   "Oceania"
+  ],
+  "region": "Micronesia",
+  "neighbours": [],
+  "landlocked": false,
+  "languages": [
+   "English",
+   "Marshallese"
+  ],
+  "currency": [
+   "United States dollar"
+  ],
+  "tld": [
+   ".mh"
+  ],
+  "people": "Marshallese",
+  "area_km2": 181
+ },
+ {
+  "name": "Mauritania",
+  "aliases": [],
+  "official": "Islamic Republic of Mauritania",
+  "capital": [
+   "Nouakchott"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Western Africa",
+  "neighbours": [
+   "Algeria",
+   "Mali",
+   "Senegal"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Arabic"
+  ],
+  "currency": [
+   "Mauritanian ouguiya"
+  ],
+  "tld": [
+   ".mr"
+  ],
+  "people": "Mauritanian",
+  "area_km2": 1030700
+ },
+ {
+  "name": "Mauritius",
+  "aliases": [],
+  "official": "Republic of Mauritius",
+  "capital": [
+   "Port Louis"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Eastern Africa",
+  "neighbours": [],
+  "landlocked": false,
+  "languages": [
+   "English",
+   "French",
+   "Mauritian Creole"
+  ],
+  "currency": [
+   "Mauritian rupee"
+  ],
+  "tld": [
+   ".mu"
+  ],
+  "people": "Mauritian",
+  "area_km2": 2040
+ },
+ {
+  "name": "Mexico",
+  "aliases": [],
+  "official": "United Mexican States",
+  "capital": [
+   "Mexico City"
+  ],
+  "continent": [
+   "North America"
+  ],
+  "region": "North America",
+  "neighbours": [
+   "Belize",
+   "Guatemala",
+   "United States"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Spanish"
+  ],
+  "currency": [
+   "Mexican peso"
+  ],
+  "tld": [
+   ".mx"
+  ],
+  "people": "Mexican",
+  "area_km2": 1964375
+ },
+ {
+  "name": "Micronesia",
+  "aliases": [],
+  "official": "Federated States of Micronesia",
+  "capital": [
+   "Palikir"
+  ],
+  "continent": [
+   "Oceania"
+  ],
+  "region": "Micronesia",
+  "neighbours": [],
+  "landlocked": false,
+  "languages": [
+   "English"
+  ],
+  "currency": [
+   "United States dollar"
+  ],
+  "tld": [
+   ".fm"
+  ],
+  "people": "Micronesian",
+  "area_km2": 702
+ },
+ {
+  "name": "Moldova",
+  "aliases": [],
+  "official": "Republic of Moldova",
+  "capital": [
+   "Chisinau"
+  ],
+  "continent": [
+   "Europe"
+  ],
+  "region": "Eastern Europe",
+  "neighbours": [
+   "Romania",
+   "Ukraine"
+  ],
+  "landlocked": true,
+  "languages": [
+   "Moldavian"
+  ],
+  "currency": [
+   "Moldovan leu"
+  ],
+  "tld": [
+   ".md"
+  ],
+  "people": "Moldovan",
+  "area_km2": 33846
+ },
+ {
+  "name": "Monaco",
+  "aliases": [],
+  "official": "Principality of Monaco",
+  "capital": [
+   "Monaco"
+  ],
+  "continent": [
+   "Europe"
+  ],
+  "region": "Western Europe",
+  "neighbours": [
+   "France"
+  ],
+  "landlocked": false,
+  "languages": [
+   "French"
+  ],
+  "currency": [
+   "Euro"
+  ],
+  "tld": [
+   ".mc"
+  ],
+  "people": "Monegasque",
+  "area_km2": 2
+ },
+ {
+  "name": "Mongolia",
+  "aliases": [],
+  "official": "Mongolia",
+  "capital": [
+   "Ulaanbaatar"
+  ],
+  "continent": [
+   "Asia"
+  ],
+  "region": "Eastern Asia",
+  "neighbours": [
+   "China",
+   "Russia"
+  ],
+  "landlocked": true,
+  "languages": [
+   "Mongolian"
+  ],
+  "currency": [
+   "Mongolian togrog"
+  ],
+  "tld": [
+   ".mn"
+  ],
+  "people": "Mongolian",
+  "area_km2": 1564110
+ },
+ {
+  "name": "Montenegro",
+  "aliases": [],
+  "official": "Montenegro",
+  "capital": [
+   "Podgorica"
+  ],
+  "continent": [
+   "Europe"
+  ],
+  "region": "Southeast Europe",
+  "neighbours": [
+   "Albania",
+   "Bosnia and Herzegovina",
+   "Croatia",
+   "Serbia"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Montenegrin"
+  ],
+  "currency": [
+   "Euro"
+  ],
+  "tld": [
+   ".me"
+  ],
+  "people": "Montenegrin",
+  "area_km2": 13812
+ },
+ {
+  "name": "Morocco",
+  "aliases": [],
+  "official": "Kingdom of Morocco",
+  "capital": [
+   "Rabat"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Northern Africa",
+  "neighbours": [
+   "Algeria",
+   "Spain"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Arabic",
+   "Berber"
+  ],
+  "currency": [
+   "Moroccan dirham"
+  ],
+  "tld": [
+   ".ma"
+  ],
+  "people": "Moroccan",
+  "area_km2": 446550
+ },
+ {
+  "name": "Mozambique",
+  "aliases": [],
+  "official": "Republic of Mozambique",
+  "capital": [
+   "Maputo"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Eastern Africa",
+  "neighbours": [
+   "Eswatini",
+   "Malawi",
+   "South Africa",
+   "Tanzania",
+   "Zambia",
+   "Zimbabwe"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Portuguese"
+  ],
+  "currency": [
+   "Mozambican metical"
+  ],
+  "tld": [
+   ".mz"
+  ],
+  "people": "Mozambican",
+  "area_km2": 801590
+ },
+ {
+  "name": "Myanmar",
+  "aliases": [
+   "burma"
+  ],
+  "official": "Republic of the Union of Myanmar",
+  "capital": [
+   "Naypyidaw"
+  ],
+  "continent": [
+   "Asia"
+  ],
+  "region": "South-Eastern Asia",
+  "neighbours": [
+   "Bangladesh",
+   "China",
+   "India",
+   "Laos",
+   "Thailand"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Burmese"
+  ],
+  "currency": [
+   "Burmese kyat"
+  ],
+  "tld": [
+   ".mm"
+  ],
+  "people": "Burmese",
+  "area_km2": 676578
+ },
+ {
+  "name": "Namibia",
+  "aliases": [],
+  "official": "Republic of Namibia",
+  "capital": [
+   "Windhoek"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Southern Africa",
+  "neighbours": [
+   "Angola",
+   "Botswana",
+   "South Africa",
+   "Zambia"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Afrikaans",
+   "German",
+   "English"
+  ],
+  "currency": [
+   "Namibian dollar",
+   "South African rand"
+  ],
+  "tld": [
+   ".na"
+  ],
+  "people": "Namibian",
+  "area_km2": 825615
+ },
+ {
+  "name": "Nauru",
+  "aliases": [],
+  "official": "Republic of Nauru",
+  "capital": [
+   "Yaren"
+  ],
+  "continent": [
+   "Oceania"
+  ],
+  "region": "Micronesia",
+  "neighbours": [],
+  "landlocked": false,
+  "languages": [
+   "English",
+   "Nauru"
+  ],
+  "currency": [
+   "Australian dollar"
+  ],
+  "tld": [
+   ".nr"
+  ],
+  "people": "Nauruan",
+  "area_km2": 21
+ },
+ {
+  "name": "Nepal",
+  "aliases": [],
+  "official": "Federal Democratic Republic of Nepal",
+  "capital": [
+   "Kathmandu"
+  ],
+  "continent": [
+   "Asia"
+  ],
+  "region": "Southern Asia",
+  "neighbours": [
+   "China",
+   "India"
+  ],
+  "landlocked": true,
+  "languages": [
+   "Nepali"
+  ],
+  "currency": [
+   "Nepalese rupee"
+  ],
+  "tld": [
+   ".np"
+  ],
+  "people": "Nepalese",
+  "area_km2": 147181
+ },
+ {
+  "name": "Netherlands",
+  "aliases": [
+   "holland",
+   "the netherlands"
+  ],
+  "official": "Kingdom of the Netherlands",
+  "capital": [
+   "Amsterdam"
+  ],
+  "continent": [
+   "Europe"
+  ],
+  "region": "Western Europe",
+  "neighbours": [
+   "Belgium",
+   "Germany"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Dutch"
+  ],
+  "currency": [
+   "Euro"
+  ],
+  "tld": [
+   ".nl"
+  ],
+  "people": "Dutch",
+  "area_km2": 41850
+ },
+ {
+  "name": "New Zealand",
+  "aliases": [],
+  "official": "New Zealand",
+  "capital": [
+   "Wellington"
+  ],
+  "continent": [
+   "Oceania"
+  ],
+  "region": "Australia and New Zealand",
+  "neighbours": [],
+  "landlocked": false,
+  "languages": [
+   "English",
+   "Maori"
+  ],
+  "currency": [
+   "New Zealand dollar"
+  ],
+  "tld": [
+   ".nz"
+  ],
+  "people": "New Zealander",
+  "area_km2": 270467
+ },
+ {
+  "name": "Nicaragua",
+  "aliases": [],
+  "official": "Republic of Nicaragua",
+  "capital": [
+   "Managua"
+  ],
+  "continent": [
+   "North America"
+  ],
+  "region": "Central America",
+  "neighbours": [
+   "Costa Rica",
+   "Honduras"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Spanish"
+  ],
+  "currency": [
+   "Nicaraguan cordoba"
+  ],
+  "tld": [
+   ".ni"
+  ],
+  "people": "Nicaraguan",
+  "area_km2": 130373
+ },
+ {
+  "name": "Niger",
+  "aliases": [],
+  "official": "Republic of Niger",
+  "capital": [
+   "Niamey"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Western Africa",
+  "neighbours": [
+   "Algeria",
+   "Benin",
+   "Burkina Faso",
+   "Chad",
+   "Libya",
+   "Mali",
+   "Nigeria"
+  ],
+  "landlocked": true,
+  "languages": [
+   "French"
+  ],
+  "currency": [
+   "West African CFA franc"
+  ],
+  "tld": [
+   ".ne"
+  ],
+  "people": "Nigerien",
+  "area_km2": 1267000
+ },
+ {
+  "name": "Nigeria",
+  "aliases": [],
+  "official": "Federal Republic of Nigeria",
+  "capital": [
+   "Abuja"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Western Africa",
+  "neighbours": [
+   "Benin",
+   "Cameroon",
+   "Chad",
+   "Niger"
+  ],
+  "landlocked": false,
+  "languages": [
+   "English"
+  ],
+  "currency": [
+   "Nigerian naira"
+  ],
+  "tld": [
+   ".ng"
+  ],
+  "people": "Nigerian",
+  "area_km2": 923768
+ },
+ {
+  "name": "North Korea",
+  "aliases": [
+   "dprk"
+  ],
+  "official": "Democratic People's Republic of Korea",
+  "capital": [
+   "Pyongyang"
+  ],
+  "continent": [
+   "Asia"
+  ],
+  "region": "Eastern Asia",
+  "neighbours": [
+   "China",
+   "Russia",
+   "South Korea"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Korean"
+  ],
+  "currency": [
+   "North Korean won"
+  ],
+  "tld": [
+   ".kp"
+  ],
+  "people": "North Korean",
+  "area_km2": 120538
+ },
+ {
+  "name": "North Macedonia",
+  "aliases": [],
+  "official": "Republic of North Macedonia",
+  "capital": [
+   "Skopje"
+  ],
+  "continent": [
+   "Europe"
+  ],
+  "region": "Southeast Europe",
+  "neighbours": [
+   "Albania",
+   "Bulgaria",
+   "Greece",
+   "Serbia"
+  ],
+  "landlocked": true,
+  "languages": [
+   "Macedonian"
+  ],
+  "currency": [
+   "denar"
+  ],
+  "tld": [
+   ".mk"
+  ],
+  "people": "Macedonian",
+  "area_km2": 25713
+ },
+ {
+  "name": "Norway",
+  "aliases": [],
+  "official": "Kingdom of Norway",
+  "capital": [
+   "Oslo"
+  ],
+  "continent": [
+   "Europe"
+  ],
+  "region": "Northern Europe",
+  "neighbours": [
+   "Finland",
+   "Russia",
+   "Sweden"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Norwegian Nynorsk",
+   "Norwegian Bokmal",
+   "Sami"
+  ],
+  "currency": [
+   "Norwegian krone"
+  ],
+  "tld": [
+   ".no"
+  ],
+  "people": "Norwegian",
+  "area_km2": 323802
+ },
+ {
+  "name": "Oman",
+  "aliases": [],
+  "official": "Sultanate of Oman",
+  "capital": [
+   "Muscat"
+  ],
+  "continent": [
+   "Asia"
+  ],
+  "region": "Western Asia",
+  "neighbours": [
+   "Saudi Arabia",
+   "United Arab Emirates",
+   "Yemen"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Arabic"
+  ],
+  "currency": [
+   "Omani rial"
+  ],
+  "tld": [
+   ".om"
+  ],
+  "people": "Omani",
+  "area_km2": 309500
+ },
+ {
+  "name": "Pakistan",
+  "aliases": [],
+  "official": "Islamic Republic of Pakistan",
+  "capital": [
+   "Islamabad"
+  ],
+  "continent": [
+   "Asia"
+  ],
+  "region": "Southern Asia",
+  "neighbours": [
+   "Afghanistan",
+   "China",
+   "India",
+   "Iran"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Urdu",
+   "English"
+  ],
+  "currency": [
+   "Pakistani rupee"
+  ],
+  "tld": [
+   ".pk"
+  ],
+  "people": "Pakistani",
+  "area_km2": 881912
+ },
+ {
+  "name": "Palau",
+  "aliases": [],
+  "official": "Republic of Palau",
+  "capital": [
+   "Ngerulmud"
+  ],
+  "continent": [
+   "Oceania"
+  ],
+  "region": "Micronesia",
+  "neighbours": [],
+  "landlocked": false,
+  "languages": [
+   "English",
+   "Palauan"
+  ],
+  "currency": [
+   "United States dollar"
+  ],
+  "tld": [
+   ".pw"
+  ],
+  "people": "Palauan",
+  "area_km2": 459
+ },
+ {
+  "name": "Palestine",
+  "aliases": [],
+  "official": "State of Palestine",
+  "capital": [
+   "Ramallah"
+  ],
+  "continent": [
+   "Asia"
+  ],
+  "region": "Western Asia",
+  "neighbours": [
+   "Egypt",
+   "Israel",
+   "Jordan"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Arabic"
+  ],
+  "currency": [
+   "Egyptian pound",
+   "Israeli new shekel"
+  ],
+  "tld": [
+   ".ps"
+  ],
+  "people": "Palestinian",
+  "area_km2": 6220
+ },
+ {
+  "name": "Panama",
+  "aliases": [],
+  "official": "Republic of Panama",
+  "capital": [
+   "Panama City"
+  ],
+  "continent": [
+   "North America"
+  ],
+  "region": "Central America",
+  "neighbours": [
+   "Colombia",
+   "Costa Rica"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Spanish"
+  ],
+  "currency": [
+   "Panamanian balboa",
+   "United States dollar"
+  ],
+  "tld": [
+   ".pa"
+  ],
+  "people": "Panamanian",
+  "area_km2": 75417
+ },
+ {
+  "name": "Papua New Guinea",
+  "aliases": [],
+  "official": "Independent State of Papua New Guinea",
+  "capital": [
+   "Port Moresby"
+  ],
+  "continent": [
+   "Oceania"
+  ],
+  "region": "Melanesia",
+  "neighbours": [
+   "Indonesia"
+  ],
+  "landlocked": false,
+  "languages": [
+   "English",
+   "Hiri Motu",
+   "Tok Pisin"
+  ],
+  "currency": [
+   "Papua New Guinean kina"
+  ],
+  "tld": [
+   ".pg"
+  ],
+  "people": "Papua New Guinean",
+  "area_km2": 462840
+ },
+ {
+  "name": "Paraguay",
+  "aliases": [],
+  "official": "Republic of Paraguay",
+  "capital": [
+   "Asuncion"
+  ],
+  "continent": [
+   "South America"
+  ],
+  "region": "South America",
+  "neighbours": [
+   "Argentina",
+   "Bolivia",
+   "Brazil"
+  ],
+  "landlocked": true,
+  "languages": [
+   "Spanish",
+   "Guarani"
+  ],
+  "currency": [
+   "Paraguayan guarani"
+  ],
+  "tld": [
+   ".py"
+  ],
+  "people": "Paraguayan",
+  "area_km2": 406752
+ },
+ {
+  "name": "Peru",
+  "aliases": [],
+  "official": "Republic of Peru",
+  "capital": [
+   "Lima"
+  ],
+  "continent": [
+   "South America"
+  ],
+  "region": "South America",
+  "neighbours": [
+   "Bolivia",
+   "Brazil",
+   "Chile",
+   "Colombia",
+   "Ecuador"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Spanish",
+   "Quechua"
+  ],
+  "currency": [
+   "Peruvian sol"
+  ],
+  "tld": [
+   ".pe"
+  ],
+  "people": "Peruvian",
+  "area_km2": 1285216
+ },
+ {
+  "name": "Philippines",
+  "aliases": [
+   "the philippines"
+  ],
+  "official": "Republic of the Philippines",
+  "capital": [
+   "Manila"
+  ],
+  "continent": [
+   "Asia"
+  ],
+  "region": "South-Eastern Asia",
+  "neighbours": [],
+  "landlocked": false,
+  "languages": [
+   "Filipino",
+   "English"
+  ],
+  "currency": [
+   "Philippine peso"
+  ],
+  "tld": [
+   ".ph"
+  ],
+  "people": "Filipino",
+  "area_km2": 342353
+ },
+ {
+  "name": "Poland",
+  "aliases": [],
+  "official": "Republic of Poland",
+  "capital": [
+   "Warsaw"
+  ],
+  "continent": [
+   "Europe"
+  ],
+  "region": "Central Europe",
+  "neighbours": [
+   "Belarus",
+   "Czech Republic",
+   "Germany",
+   "Lithuania",
+   "Russia",
+   "Slovakia",
+   "Ukraine"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Polish"
+  ],
+  "currency": [
+   "Polish zoty"
+  ],
+  "tld": [
+   ".pl"
+  ],
+  "people": "Polish",
+  "area_km2": 312679
+ },
+ {
+  "name": "Portugal",
+  "aliases": [],
+  "official": "Portuguese Republic",
+  "capital": [
+   "Lisbon"
+  ],
+  "continent": [
+   "Europe"
+  ],
+  "region": "Southern Europe",
+  "neighbours": [
+   "Spain"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Portuguese"
+  ],
+  "currency": [
+   "Euro"
+  ],
+  "tld": [
+   ".pt"
+  ],
+  "people": "Portuguese",
+  "area_km2": 92090
+ },
+ {
+  "name": "Qatar",
+  "aliases": [],
+  "official": "State of Qatar",
+  "capital": [
+   "Doha"
+  ],
+  "continent": [
+   "Asia"
+  ],
+  "region": "Western Asia",
+  "neighbours": [
+   "Saudi Arabia"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Arabic"
+  ],
+  "currency": [
+   "Qatari riyal"
+  ],
+  "tld": [
+   ".qa"
+  ],
+  "people": "Qatari",
+  "area_km2": 11586
+ },
+ {
+  "name": "Republic of the Congo",
+  "aliases": [
+   "congo brazzaville",
+   "congo republic"
+  ],
+  "official": "Republic of the Congo",
+  "capital": [
+   "Brazzaville"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Middle Africa",
+  "neighbours": [
+   "Angola",
+   "Cameroon",
+   "Central African Republic",
+   "Democratic Republic of the Congo",
+   "Gabon"
+  ],
+  "landlocked": false,
+  "languages": [
+   "French",
+   "Kikongo",
+   "Lingala"
+  ],
+  "currency": [
+   "Central African CFA franc"
+  ],
+  "tld": [
+   ".cg"
+  ],
+  "people": "Congolese",
+  "area_km2": 342000
+ },
+ {
+  "name": "Romania",
+  "aliases": [],
+  "official": "Romania",
+  "capital": [
+   "Bucharest"
+  ],
+  "continent": [
+   "Europe"
+  ],
+  "region": "Southeast Europe",
+  "neighbours": [
+   "Bulgaria",
+   "Hungary",
+   "Moldova",
+   "Serbia",
+   "Ukraine"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Romanian"
+  ],
+  "currency": [
+   "Romanian leu"
+  ],
+  "tld": [
+   ".ro"
+  ],
+  "people": "Romanian",
+  "area_km2": 238391
+ },
+ {
+  "name": "Russia",
+  "aliases": [],
+  "official": "Russian Federation",
+  "capital": [
+   "Moscow"
+  ],
+  "continent": [
+   "Europe",
+   "Asia"
+  ],
+  "region": "Eastern Europe",
+  "neighbours": [
+   "Azerbaijan",
+   "Belarus",
+   "China",
+   "Estonia",
+   "Finland",
+   "Georgia",
+   "Kazakhstan",
+   "Latvia",
+   "Lithuania",
+   "Mongolia",
+   "North Korea",
+   "Norway",
+   "Poland",
+   "Ukraine"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Russian"
+  ],
+  "currency": [
+   "Russian ruble"
+  ],
+  "tld": [
+   ".ru"
+  ],
+  "people": "Russian",
+  "area_km2": 17098242
+ },
+ {
+  "name": "Rwanda",
+  "aliases": [],
+  "official": "Republic of Rwanda",
+  "capital": [
+   "Kigali"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Eastern Africa",
+  "neighbours": [
+   "Burundi",
+   "Democratic Republic of the Congo",
+   "Tanzania",
+   "Uganda"
+  ],
+  "landlocked": true,
+  "languages": [
+   "English",
+   "French",
+   "Kinyarwanda"
+  ],
+  "currency": [
+   "Rwandan franc"
+  ],
+  "tld": [
+   ".rw"
+  ],
+  "people": "Rwandan",
+  "area_km2": 26338
+ },
+ {
+  "name": "Saint Kitts and Nevis",
+  "aliases": [],
+  "official": "Federation of Saint Christopher and Nevis",
+  "capital": [
+   "Basseterre"
+  ],
+  "continent": [
+   "North America"
+  ],
+  "region": "Caribbean",
+  "neighbours": [],
+  "landlocked": false,
+  "languages": [
+   "English"
+  ],
+  "currency": [
+   "Eastern Caribbean dollar"
+  ],
+  "tld": [
+   ".kn"
+  ],
+  "people": "Kittitian or Nevisian",
+  "area_km2": 261
+ },
+ {
+  "name": "Saint Lucia",
+  "aliases": [],
+  "official": "Saint Lucia",
+  "capital": [
+   "Castries"
+  ],
+  "continent": [
+   "North America"
+  ],
+  "region": "Caribbean",
+  "neighbours": [],
+  "landlocked": false,
+  "languages": [
+   "English"
+  ],
+  "currency": [
+   "Eastern Caribbean dollar"
+  ],
+  "tld": [
+   ".lc"
+  ],
+  "people": "Saint Lucian",
+  "area_km2": 616
+ },
+ {
+  "name": "Saint Vincent and the Grenadines",
+  "aliases": [],
+  "official": "Saint Vincent and the Grenadines",
+  "capital": [
+   "Kingstown"
+  ],
+  "continent": [
+   "North America"
+  ],
+  "region": "Caribbean",
+  "neighbours": [],
+  "landlocked": false,
+  "languages": [
+   "English"
+  ],
+  "currency": [
+   "Eastern Caribbean dollar"
+  ],
+  "tld": [
+   ".vc"
+  ],
+  "people": "Saint Vincentian",
+  "area_km2": 389
+ },
+ {
+  "name": "Samoa",
+  "aliases": [],
+  "official": "Independent State of Samoa",
+  "capital": [
+   "Apia"
+  ],
+  "continent": [
+   "Oceania"
+  ],
+  "region": "Polynesia",
+  "neighbours": [],
+  "landlocked": false,
+  "languages": [
+   "English",
+   "Samoan"
+  ],
+  "currency": [
+   "Samoan tala"
+  ],
+  "tld": [
+   ".ws"
+  ],
+  "people": "Samoan",
+  "area_km2": 2842
+ },
+ {
+  "name": "San Marino",
+  "aliases": [],
+  "official": "Most Serene Republic of San Marino",
+  "capital": [
+   "City of San Marino"
+  ],
+  "continent": [
+   "Europe"
+  ],
+  "region": "Southern Europe",
+  "neighbours": [
+   "Italy"
+  ],
+  "landlocked": true,
+  "languages": [
+   "Italian"
+  ],
+  "currency": [
+   "Euro"
+  ],
+  "tld": [
+   ".sm"
+  ],
+  "people": "Sammarinese",
+  "area_km2": 61
+ },
+ {
+  "name": "Sao Tome and Principe",
+  "aliases": [],
+  "official": "Democratic Republic of Sao Tome and Principe",
+  "capital": [
+   "Sao Tome"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Middle Africa",
+  "neighbours": [],
+  "landlocked": false,
+  "languages": [
+   "Portuguese"
+  ],
+  "currency": [
+   "Sao Tome and Principe dobra"
+  ],
+  "tld": [
+   ".st"
+  ],
+  "people": "Sao Tomean",
+  "area_km2": 964
+ },
+ {
+  "name": "Saudi Arabia",
+  "aliases": [],
+  "official": "Kingdom of Saudi Arabia",
+  "capital": [
+   "Riyadh"
+  ],
+  "continent": [
+   "Asia"
+  ],
+  "region": "Western Asia",
+  "neighbours": [
+   "Iraq",
+   "Jordan",
+   "Kuwait",
+   "Oman",
+   "Qatar",
+   "United Arab Emirates",
+   "Yemen"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Arabic"
+  ],
+  "currency": [
+   "Saudi riyal"
+  ],
+  "tld": [
+   ".sa"
+  ],
+  "people": "Saudi Arabian",
+  "area_km2": 2149690
+ },
+ {
+  "name": "Senegal",
+  "aliases": [],
+  "official": "Republic of Senegal",
+  "capital": [
+   "Dakar"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Western Africa",
+  "neighbours": [
+   "Gambia",
+   "Guinea",
+   "Guinea-Bissau",
+   "Mali",
+   "Mauritania"
+  ],
+  "landlocked": false,
+  "languages": [
+   "French"
+  ],
+  "currency": [
+   "West African CFA franc"
+  ],
+  "tld": [
+   ".sn"
+  ],
+  "people": "Senegalese",
+  "area_km2": 196722
+ },
+ {
+  "name": "Serbia",
+  "aliases": [],
+  "official": "Republic of Serbia",
+  "capital": [
+   "Belgrade"
+  ],
+  "continent": [
+   "Europe"
+  ],
+  "region": "Southeast Europe",
+  "neighbours": [
+   "Bosnia and Herzegovina",
+   "Bulgaria",
+   "Croatia",
+   "Hungary",
+   "Montenegro",
+   "North Macedonia",
+   "Romania"
+  ],
+  "landlocked": true,
+  "languages": [
+   "Serbian"
+  ],
+  "currency": [
+   "Serbian dinar"
+  ],
+  "tld": [
+   ".rs"
+  ],
+  "people": "Serbian",
+  "area_km2": 88361
+ },
+ {
+  "name": "Seychelles",
+  "aliases": [],
+  "official": "Republic of Seychelles",
+  "capital": [
+   "Victoria"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Eastern Africa",
+  "neighbours": [],
+  "landlocked": false,
+  "languages": [
+   "Seychellois Creole",
+   "English",
+   "French"
+  ],
+  "currency": [
+   "Seychellois rupee"
+  ],
+  "tld": [
+   ".sc"
+  ],
+  "people": "Seychellois",
+  "area_km2": 452
+ },
+ {
+  "name": "Sierra Leone",
+  "aliases": [],
+  "official": "Republic of Sierra Leone",
+  "capital": [
+   "Freetown"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Western Africa",
+  "neighbours": [
+   "Guinea",
+   "Liberia"
+  ],
+  "landlocked": false,
+  "languages": [
+   "English"
+  ],
+  "currency": [
+   "Sierra Leonean leone"
+  ],
+  "tld": [
+   ".sl"
+  ],
+  "people": "Sierra Leonean",
+  "area_km2": 71740
+ },
+ {
+  "name": "Singapore",
+  "aliases": [],
+  "official": "Republic of Singapore",
+  "capital": [
+   "Singapore"
+  ],
+  "continent": [
+   "Asia"
+  ],
+  "region": "South-Eastern Asia",
+  "neighbours": [],
+  "landlocked": false,
+  "languages": [
+   "English",
+   "Malay",
+   "Mandarin",
+   "Tamil"
+  ],
+  "currency": [
+   "Singapore dollar"
+  ],
+  "tld": [
+   ".sg"
+  ],
+  "people": "Singaporean",
+  "area_km2": 710
+ },
+ {
+  "name": "Slovakia",
+  "aliases": [],
+  "official": "Slovak Republic",
+  "capital": [
+   "Bratislava"
+  ],
+  "continent": [
+   "Europe"
+  ],
+  "region": "Central Europe",
+  "neighbours": [
+   "Austria",
+   "Czech Republic",
+   "Hungary",
+   "Poland",
+   "Ukraine"
+  ],
+  "landlocked": true,
+  "languages": [
+   "Slovak"
+  ],
+  "currency": [
+   "Euro"
+  ],
+  "tld": [
+   ".sk"
+  ],
+  "people": "Slovak",
+  "area_km2": 49037
+ },
+ {
+  "name": "Slovenia",
+  "aliases": [],
+  "official": "Republic of Slovenia",
+  "capital": [
+   "Ljubljana"
+  ],
+  "continent": [
+   "Europe"
+  ],
+  "region": "Central Europe",
+  "neighbours": [
+   "Austria",
+   "Croatia",
+   "Hungary",
+   "Italy"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Slovene"
+  ],
+  "currency": [
+   "Euro"
+  ],
+  "tld": [
+   ".si"
+  ],
+  "people": "Slovene",
+  "area_km2": 20273
+ },
+ {
+  "name": "Solomon Islands",
+  "aliases": [],
+  "official": "Solomon Islands",
+  "capital": [
+   "Honiara"
+  ],
+  "continent": [
+   "Oceania"
+  ],
+  "region": "Melanesia",
+  "neighbours": [],
+  "landlocked": false,
+  "languages": [
+   "English"
+  ],
+  "currency": [
+   "Solomon Islands dollar"
+  ],
+  "tld": [
+   ".sb"
+  ],
+  "people": "Solomon Islander",
+  "area_km2": 28896
+ },
+ {
+  "name": "Somalia",
+  "aliases": [],
+  "official": "Federal Republic of Somalia",
+  "capital": [
+   "Mogadishu"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Eastern Africa",
+  "neighbours": [
+   "Djibouti",
+   "Ethiopia",
+   "Kenya"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Arabic",
+   "Somali"
+  ],
+  "currency": [
+   "Somali shilling"
+  ],
+  "tld": [
+   ".so"
+  ],
+  "people": "Somali",
+  "area_km2": 637657
+ },
+ {
+  "name": "South Africa",
+  "aliases": [],
+  "official": "Republic of South Africa",
+  "capital": [
+   "Pretoria",
+   "Cape Town",
+   "Bloemfontein"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Southern Africa",
+  "neighbours": [
+   "Botswana",
+   "Eswatini",
+   "Lesotho",
+   "Mozambique",
+   "Namibia",
+   "Zimbabwe"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Zulu",
+   "Xhosa",
+   "Afrikaans",
+   "English"
+  ],
+  "currency": [
+   "South African rand"
+  ],
+  "tld": [
+   ".za"
+  ],
+  "people": "South African",
+  "area_km2": 1221037
+ },
+ {
+  "name": "South Korea",
+  "aliases": [
+   "korea"
+  ],
+  "official": "Republic of Korea",
+  "capital": [
+   "Seoul"
+  ],
+  "continent": [
+   "Asia"
+  ],
+  "region": "Eastern Asia",
+  "neighbours": [
+   "North Korea"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Korean"
+  ],
+  "currency": [
+   "South Korean won"
+  ],
+  "tld": [
+   ".kr"
+  ],
+  "people": "South Korean",
+  "area_km2": 100210
+ },
+ {
+  "name": "South Sudan",
+  "aliases": [],
+  "official": "Republic of South Sudan",
+  "capital": [
+   "Juba"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Middle Africa",
+  "neighbours": [
+   "Central African Republic",
+   "Democratic Republic of the Congo",
+   "Ethiopia",
+   "Kenya",
+   "Sudan",
+   "Uganda"
+  ],
+  "landlocked": true,
+  "languages": [
+   "English"
+  ],
+  "currency": [
+   "South Sudanese pound"
+  ],
+  "tld": [
+   ".ss"
+  ],
+  "people": "South Sudanese",
+  "area_km2": 619745
+ },
+ {
+  "name": "Spain",
+  "aliases": [],
+  "official": "Kingdom of Spain",
+  "capital": [
+   "Madrid"
+  ],
+  "continent": [
+   "Europe"
+  ],
+  "region": "Southern Europe",
+  "neighbours": [
+   "Andorra",
+   "France",
+   "Morocco",
+   "Portugal"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Spanish"
+  ],
+  "currency": [
+   "Euro"
+  ],
+  "tld": [
+   ".es"
+  ],
+  "people": "Spanish",
+  "area_km2": 505992
+ },
+ {
+  "name": "Sri Lanka",
+  "aliases": [],
+  "official": "Democratic Socialist Republic of Sri Lanka",
+  "capital": [
+   "Sri Jayawardenepura Kotte",
+   "Colombo"
+  ],
+  "continent": [
+   "Asia"
+  ],
+  "region": "Southern Asia",
+  "neighbours": [],
+  "landlocked": false,
+  "languages": [
+   "Sinhala",
+   "Tamil"
+  ],
+  "currency": [
+   "Sri Lankan rupee"
+  ],
+  "tld": [
+   ".lk"
+  ],
+  "people": "Sri Lankan",
+  "area_km2": 65610
+ },
+ {
+  "name": "Sudan",
+  "aliases": [],
+  "official": "Republic of the Sudan",
+  "capital": [
+   "Khartoum"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Northern Africa",
+  "neighbours": [
+   "Central African Republic",
+   "Chad",
+   "Egypt",
+   "Eritrea",
+   "Ethiopia",
+   "Libya",
+   "South Sudan"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Arabic",
+   "English"
+  ],
+  "currency": [
+   "Sudanese pound"
+  ],
+  "tld": [
+   ".sd"
+  ],
+  "people": "Sudanese",
+  "area_km2": 1886068
+ },
+ {
+  "name": "Suriname",
+  "aliases": [],
+  "official": "Republic of Suriname",
+  "capital": [
+   "Paramaribo"
+  ],
+  "continent": [
+   "South America"
+  ],
+  "region": "South America",
+  "neighbours": [
+   "Brazil",
+   "Guyana"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Dutch"
+  ],
+  "currency": [
+   "Surinamese dollar"
+  ],
+  "tld": [
+   ".sr"
+  ],
+  "people": "Surinamer",
+  "area_km2": 163820
+ },
+ {
+  "name": "Sweden",
+  "aliases": [],
+  "official": "Kingdom of Sweden",
+  "capital": [
+   "Stockholm"
+  ],
+  "continent": [
+   "Europe"
+  ],
+  "region": "Northern Europe",
+  "neighbours": [
+   "Finland",
+   "Norway"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Swedish"
+  ],
+  "currency": [
+   "Swedish krona"
+  ],
+  "tld": [
+   ".se"
+  ],
+  "people": "Swedish",
+  "area_km2": 450295
+ },
+ {
+  "name": "Switzerland",
+  "aliases": [],
+  "official": "Swiss Confederation",
+  "capital": [
+   "Bern"
+  ],
+  "continent": [
+   "Europe"
+  ],
+  "region": "Western Europe",
+  "neighbours": [
+   "Austria",
+   "France",
+   "Germany",
+   "Italy",
+   "Liechtenstein"
+  ],
+  "landlocked": true,
+  "languages": [
+   "German",
+   "French",
+   "Italian",
+   "Romansh"
+  ],
+  "currency": [
+   "Swiss franc"
+  ],
+  "tld": [
+   ".ch"
+  ],
+  "people": "Swiss",
+  "area_km2": 41284
+ },
+ {
+  "name": "Syria",
+  "aliases": [],
+  "official": "Syrian Arab Republic",
+  "capital": [
+   "Damascus"
+  ],
+  "continent": [
+   "Asia"
+  ],
+  "region": "Western Asia",
+  "neighbours": [
+   "Iraq",
+   "Israel",
+   "Jordan",
+   "Lebanon",
+   "Turkey"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Arabic"
+  ],
+  "currency": [
+   "Syrian pound"
+  ],
+  "tld": [
+   ".sy"
+  ],
+  "people": "Syrian",
+  "area_km2": 185180
+ },
+ {
+  "name": "Tajikistan",
+  "aliases": [],
+  "official": "Republic of Tajikistan",
+  "capital": [
+   "Dushanbe"
+  ],
+  "continent": [
+   "Asia"
+  ],
+  "region": "Central Asia",
+  "neighbours": [
+   "Afghanistan",
+   "China",
+   "Kyrgyzstan",
+   "Uzbekistan"
+  ],
+  "landlocked": true,
+  "languages": [
+   "Russian",
+   "Tajik"
+  ],
+  "currency": [
+   "Tajikistani somoni"
+  ],
+  "tld": [
+   ".tj"
+  ],
+  "people": "Tadzhik",
+  "area_km2": 143100
+ },
+ {
+  "name": "Tanzania",
+  "aliases": [],
+  "official": "United Republic of Tanzania",
+  "capital": [
+   "Dodoma"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Eastern Africa",
+  "neighbours": [
+   "Burundi",
+   "Democratic Republic of the Congo",
+   "Kenya",
+   "Malawi",
+   "Mozambique",
+   "Rwanda",
+   "Uganda",
+   "Zambia"
+  ],
+  "landlocked": false,
+  "languages": [
+   "English",
+   "Swahili"
+  ],
+  "currency": [
+   "Tanzanian shilling"
+  ],
+  "tld": [
+   ".tz"
+  ],
+  "people": "Tanzanian",
+  "area_km2": 945087
+ },
+ {
+  "name": "Thailand",
+  "aliases": [],
+  "official": "Kingdom of Thailand",
+  "capital": [
+   "Bangkok"
+  ],
+  "continent": [
+   "Asia"
+  ],
+  "region": "South-Eastern Asia",
+  "neighbours": [
+   "Cambodia",
+   "Laos",
+   "Malaysia",
+   "Myanmar"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Thai"
+  ],
+  "currency": [
+   "Thai baht"
+  ],
+  "tld": [
+   ".th"
+  ],
+  "people": "Thai",
+  "area_km2": 513120
+ },
+ {
+  "name": "Timor-Leste",
+  "aliases": [
+   "east timor"
+  ],
+  "official": "Democratic Republic of Timor-Leste",
+  "capital": [
+   "Dili"
+  ],
+  "continent": [
+   "Asia"
+  ],
+  "region": "South-Eastern Asia",
+  "neighbours": [
+   "Indonesia"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Portuguese",
+   "Tetum"
+  ],
+  "currency": [
+   "United States dollar"
+  ],
+  "tld": [
+   ".tl"
+  ],
+  "people": "East Timorese",
+  "area_km2": 14874
+ },
+ {
+  "name": "Togo",
+  "aliases": [],
+  "official": "Togolese Republic",
+  "capital": [
+   "Lome"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Western Africa",
+  "neighbours": [
+   "Benin",
+   "Burkina Faso",
+   "Ghana"
+  ],
+  "landlocked": false,
+  "languages": [
+   "French"
+  ],
+  "currency": [
+   "West African CFA franc"
+  ],
+  "tld": [
+   ".tg"
+  ],
+  "people": "Togolese",
+  "area_km2": 56785
+ },
+ {
+  "name": "Tonga",
+  "aliases": [],
+  "official": "Kingdom of Tonga",
+  "capital": [
+   "Nuku'alofa"
+  ],
+  "continent": [
+   "Oceania"
+  ],
+  "region": "Polynesia",
+  "neighbours": [],
+  "landlocked": false,
+  "languages": [
+   "English",
+   "Tongan"
+  ],
+  "currency": [
+   "Tongan paanga"
+  ],
+  "tld": [
+   ".to"
+  ],
+  "people": "Tongan",
+  "area_km2": 747
+ },
+ {
+  "name": "Trinidad and Tobago",
+  "aliases": [],
+  "official": "Republic of Trinidad and Tobago",
+  "capital": [
+   "Port of Spain"
+  ],
+  "continent": [
+   "North America"
+  ],
+  "region": "Caribbean",
+  "neighbours": [],
+  "landlocked": false,
+  "languages": [
+   "English"
+  ],
+  "currency": [
+   "Trinidad and Tobago dollar"
+  ],
+  "tld": [
+   ".tt"
+  ],
+  "people": "Trinidadian",
+  "area_km2": 5130
+ },
+ {
+  "name": "Tunisia",
+  "aliases": [],
+  "official": "Tunisian Republic",
+  "capital": [
+   "Tunis"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Northern Africa",
+  "neighbours": [
+   "Algeria",
+   "Libya"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Arabic"
+  ],
+  "currency": [
+   "Tunisian dinar"
+  ],
+  "tld": [
+   ".tn"
+  ],
+  "people": "Tunisian",
+  "area_km2": 163610
+ },
+ {
+  "name": "Turkey",
+  "aliases": [
+   "turkiye"
+  ],
+  "official": "Republic of Turkiye",
+  "capital": [
+   "Ankara"
+  ],
+  "continent": [
+   "Asia",
+   "Europe"
+  ],
+  "region": "Western Asia",
+  "neighbours": [
+   "Armenia",
+   "Azerbaijan",
+   "Bulgaria",
+   "Georgia",
+   "Greece",
+   "Iran",
+   "Iraq",
+   "Syria"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Turkish"
+  ],
+  "currency": [
+   "Turkish lira"
+  ],
+  "tld": [
+   ".tr"
+  ],
+  "people": "Turkish",
+  "area_km2": 783562
+ },
+ {
+  "name": "Turkmenistan",
+  "aliases": [],
+  "official": "Turkmenistan",
+  "capital": [
+   "Ashgabat"
+  ],
+  "continent": [
+   "Asia"
+  ],
+  "region": "Central Asia",
+  "neighbours": [
+   "Afghanistan",
+   "Iran",
+   "Kazakhstan",
+   "Uzbekistan"
+  ],
+  "landlocked": true,
+  "languages": [
+   "Russian",
+   "Turkmen"
+  ],
+  "currency": [
+   "Turkmenistan manat"
+  ],
+  "tld": [
+   ".tm"
+  ],
+  "people": "Turkmen",
+  "area_km2": 488100
+ },
+ {
+  "name": "Tuvalu",
+  "aliases": [],
+  "official": "Tuvalu",
+  "capital": [
+   "Funafuti"
+  ],
+  "continent": [
+   "Oceania"
+  ],
+  "region": "Polynesia",
+  "neighbours": [],
+  "landlocked": false,
+  "languages": [
+   "English",
+   "Tuvaluan"
+  ],
+  "currency": [
+   "Australian dollar",
+   "Tuvaluan dollar"
+  ],
+  "tld": [
+   ".tv"
+  ],
+  "people": "Tuvaluan",
+  "area_km2": 26
+ },
+ {
+  "name": "Uganda",
+  "aliases": [],
+  "official": "Republic of Uganda",
+  "capital": [
+   "Kampala"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Eastern Africa",
+  "neighbours": [
+   "Democratic Republic of the Congo",
+   "Kenya",
+   "Rwanda",
+   "South Sudan",
+   "Tanzania"
+  ],
+  "landlocked": true,
+  "languages": [
+   "English",
+   "Swahili"
+  ],
+  "currency": [
+   "Ugandan shilling"
+  ],
+  "tld": [
+   ".ug"
+  ],
+  "people": "Ugandan",
+  "area_km2": 241550
+ },
+ {
+  "name": "Ukraine",
+  "aliases": [],
+  "official": "Ukraine",
+  "capital": [
+   "Kyiv"
+  ],
+  "continent": [
+   "Europe"
+  ],
+  "region": "Eastern Europe",
+  "neighbours": [
+   "Belarus",
+   "Hungary",
+   "Moldova",
+   "Poland",
+   "Romania",
+   "Russia",
+   "Slovakia"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Ukrainian"
+  ],
+  "currency": [
+   "Ukrainian hryvnia"
+  ],
+  "tld": [
+   ".ua"
+  ],
+  "people": "Ukrainian",
+  "area_km2": 603500
+ },
+ {
+  "name": "United Arab Emirates",
+  "aliases": [
+   "uae",
+   "the uae",
+   "emirates"
+  ],
+  "official": "United Arab Emirates",
+  "capital": [
+   "Abu Dhabi"
+  ],
+  "continent": [
+   "Asia"
+  ],
+  "region": "Western Asia",
+  "neighbours": [
+   "Oman",
+   "Saudi Arabia"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Arabic"
+  ],
+  "currency": [
+   "United Arab Emirates dirham"
+  ],
+  "tld": [
+   ".ae"
+  ],
+  "people": "Emirati",
+  "area_km2": 83600
+ },
+ {
+  "name": "United Kingdom",
+  "aliases": [
+   "uk",
+   "the uk",
+   "britain",
+   "great britain",
+   "the united kingdom"
+  ],
+  "official": "United Kingdom of Great Britain and Northern Ireland",
+  "capital": [
+   "London"
+  ],
+  "continent": [
+   "Europe"
+  ],
+  "region": "Northern Europe",
+  "neighbours": [
+   "Ireland"
+  ],
+  "landlocked": false,
+  "languages": [
+   "English"
+  ],
+  "currency": [
+   "British pound"
+  ],
+  "tld": [
+   ".uk"
+  ],
+  "people": "British",
+  "area_km2": 242900
+ },
+ {
+  "name": "United States",
+  "aliases": [
+   "usa",
+   "the usa",
+   "us",
+   "the us",
+   "america",
+   "the united states",
+   "united states of america"
+  ],
+  "official": "United States of America",
+  "capital": [
+   "Washington D.C."
+  ],
+  "continent": [
+   "North America"
+  ],
+  "region": "North America",
+  "neighbours": [
+   "Canada",
+   "Mexico"
+  ],
+  "landlocked": false,
+  "languages": [
+   "English"
+  ],
+  "currency": [
+   "United States dollar"
+  ],
+  "tld": [
+   ".us"
+  ],
+  "people": "American",
+  "area_km2": 9372610
+ },
+ {
+  "name": "Uruguay",
+  "aliases": [],
+  "official": "Oriental Republic of Uruguay",
+  "capital": [
+   "Montevideo"
+  ],
+  "continent": [
+   "South America"
+  ],
+  "region": "South America",
+  "neighbours": [
+   "Argentina",
+   "Brazil"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Spanish"
+  ],
+  "currency": [
+   "Uruguayan peso"
+  ],
+  "tld": [
+   ".uy"
+  ],
+  "people": "Uruguayan",
+  "area_km2": 181034
+ },
+ {
+  "name": "Uzbekistan",
+  "aliases": [],
+  "official": "Republic of Uzbekistan",
+  "capital": [
+   "Tashkent"
+  ],
+  "continent": [
+   "Asia"
+  ],
+  "region": "Central Asia",
+  "neighbours": [
+   "Afghanistan",
+   "Kazakhstan",
+   "Kyrgyzstan",
+   "Tajikistan",
+   "Turkmenistan"
+  ],
+  "landlocked": true,
+  "languages": [
+   "Russian",
+   "Uzbek"
+  ],
+  "currency": [
+   "Uzbekistani som"
+  ],
+  "tld": [
+   ".uz"
+  ],
+  "people": "Uzbekistani",
+  "area_km2": 447400
+ },
+ {
+  "name": "Vanuatu",
+  "aliases": [],
+  "official": "Republic of Vanuatu",
+  "capital": [
+   "Port Vila"
+  ],
+  "continent": [
+   "Oceania"
+  ],
+  "region": "Melanesia",
+  "neighbours": [],
+  "landlocked": false,
+  "languages": [
+   "Bislama",
+   "English",
+   "French"
+  ],
+  "currency": [
+   "Vanuatu vatu"
+  ],
+  "tld": [
+   ".vu"
+  ],
+  "people": "Ni-Vanuatu",
+  "area_km2": 12189
+ },
+ {
+  "name": "Vatican City",
+  "aliases": [
+   "the vatican",
+   "vatican",
+   "holy see"
+  ],
+  "official": "Vatican City State",
+  "capital": [
+   "Vatican City"
+  ],
+  "continent": [
+   "Europe"
+  ],
+  "region": "Southern Europe",
+  "neighbours": [
+   "Italy"
+  ],
+  "landlocked": true,
+  "languages": [
+   "Italian",
+   "Latin"
+  ],
+  "currency": [
+   "Euro"
+  ],
+  "tld": [
+   ".va"
+  ],
+  "people": "Vatican",
+  "area_km2": 0
+ },
+ {
+  "name": "Venezuela",
+  "aliases": [],
+  "official": "Bolivarian Republic of Venezuela",
+  "capital": [
+   "Caracas"
+  ],
+  "continent": [
+   "South America"
+  ],
+  "region": "South America",
+  "neighbours": [
+   "Brazil",
+   "Colombia",
+   "Guyana"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Spanish"
+  ],
+  "currency": [
+   "Venezuelan bolivar soberano"
+  ],
+  "tld": [
+   ".ve"
+  ],
+  "people": "Venezuelan",
+  "area_km2": 916445
+ },
+ {
+  "name": "Vietnam",
+  "aliases": [],
+  "official": "Socialist Republic of Vietnam",
+  "capital": [
+   "Hanoi"
+  ],
+  "continent": [
+   "Asia"
+  ],
+  "region": "South-Eastern Asia",
+  "neighbours": [
+   "Cambodia",
+   "China",
+   "Laos"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Vietnamese"
+  ],
+  "currency": [
+   "Vietnamese ong"
+  ],
+  "tld": [
+   ".vn"
+  ],
+  "people": "Vietnamese",
+  "area_km2": 331212
+ },
+ {
+  "name": "Yemen",
+  "aliases": [],
+  "official": "Republic of Yemen",
+  "capital": [
+   "Sana'a"
+  ],
+  "continent": [
+   "Asia"
+  ],
+  "region": "Western Asia",
+  "neighbours": [
+   "Oman",
+   "Saudi Arabia"
+  ],
+  "landlocked": false,
+  "languages": [
+   "Arabic"
+  ],
+  "currency": [
+   "Yemeni rial"
+  ],
+  "tld": [
+   ".ye"
+  ],
+  "people": "Yemeni",
+  "area_km2": 527968
+ },
+ {
+  "name": "Zambia",
+  "aliases": [],
+  "official": "Republic of Zambia",
+  "capital": [
+   "Lusaka"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Eastern Africa",
+  "neighbours": [
+   "Angola",
+   "Botswana",
+   "Democratic Republic of the Congo",
+   "Malawi",
+   "Mozambique",
+   "Namibia",
+   "Tanzania",
+   "Zimbabwe"
+  ],
+  "landlocked": true,
+  "languages": [
+   "English"
+  ],
+  "currency": [
+   "Zambian kwacha"
+  ],
+  "tld": [
+   ".zm"
+  ],
+  "people": "Zambian",
+  "area_km2": 752612
+ },
+ {
+  "name": "Zimbabwe",
+  "aliases": [],
+  "official": "Republic of Zimbabwe",
+  "capital": [
+   "Harare"
+  ],
+  "continent": [
+   "Africa"
+  ],
+  "region": "Eastern Africa",
+  "neighbours": [
+   "Botswana",
+   "Mozambique",
+   "South Africa",
+   "Zambia"
+  ],
+  "landlocked": true,
+  "languages": [
+   "Chibarwe",
+   "English",
+   "Kalanga"
+  ],
+  "currency": [
+   "Botswana pula",
+   "Chinese yuan"
+  ],
+  "tld": [
+   ".zw"
+  ],
+  "people": "Zimbabwean",
+  "area_km2": 390757
+ }
+]

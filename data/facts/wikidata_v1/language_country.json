@@ -1,0 +1,3444 @@
+[
+{
+"s": "English",
+"qid": "Q1860",
+"v": [
+"Palau",
+"Nauru",
+"Marshall Islands",
+"Federated States of Micronesia"
+],
+"vq": [
+"Q695",
+"Q697",
+"Q709",
+"Q702"
+]
+},
+{
+"s": "French",
+"qid": "Q150",
+"v": [
+"Mauritania",
+"Canada",
+"United States",
+"Mauritius"
+],
+"vq": [
+"Q1025",
+"Q16",
+"Q30",
+"Q1027"
+]
+},
+{
+"s": "Luxembourgish",
+"qid": "Q9051",
+"v": [
+"Luxembourg",
+"France",
+"Germany",
+"Belgium"
+],
+"vq": [
+"Q32",
+"Q142",
+"Q183",
+"Q31"
+]
+},
+{
+"s": "Nauruan",
+"qid": "Q13307",
+"v": [
+"Nauru"
+],
+"vq": [
+"Q697"
+]
+},
+{
+"s": "Bezhta",
+"qid": "Q33054",
+"v": [
+"Russia",
+"Georgia"
+],
+"vq": [
+"Q159",
+"Q230"
+]
+},
+{
+"s": "Dzongkha",
+"qid": "Q33081",
+"v": [
+"India",
+"Bhutan"
+],
+"vq": [
+"Q668",
+"Q917"
+]
+},
+{
+"s": "French Sign Language",
+"qid": "Q33302",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Hungarian",
+"qid": "Q9067",
+"v": [
+"Serbia",
+"Hungary",
+"Austria",
+"Croatia"
+],
+"vq": [
+"Q403",
+"Q28",
+"Q40",
+"Q224"
+]
+},
+{
+"s": "Slovak",
+"qid": "Q9058",
+"v": [
+"Ukraine",
+"Hungary",
+"Slovakia",
+"Romania"
+],
+"vq": [
+"Q212",
+"Q28",
+"Q214",
+"Q218"
+]
+},
+{
+"s": "Karelian",
+"qid": "Q33557",
+"v": [
+"Russia",
+"Finland"
+],
+"vq": [
+"Q159",
+"Q33"
+]
+},
+{
+"s": "Czech",
+"qid": "Q9056",
+"v": [
+"Czech Republic"
+],
+"vq": [
+"Q213"
+]
+},
+{
+"s": "Igbo",
+"qid": "Q33578",
+"v": [
+"Nigeria"
+],
+"vq": [
+"Q1033"
+]
+},
+{
+"s": "Gen",
+"qid": "Q33450",
+"v": [
+"Benin",
+"Togo"
+],
+"vq": [
+"Q962",
+"Q945"
+]
+},
+{
+"s": "Harsusi",
+"qid": "Q33423",
+"v": [
+"Oman"
+],
+"vq": [
+"Q842"
+]
+},
+{
+"s": "Shehri",
+"qid": "Q33445",
+"v": [
+"Oman"
+],
+"vq": [
+"Q842"
+]
+},
+{
+"s": "Badeshi",
+"qid": "Q33028",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Nigerian Pidgin",
+"qid": "Q33655",
+"v": [
+"Nigeria"
+],
+"vq": [
+"Q1033"
+]
+},
+{
+"s": "Goaria",
+"qid": "Q33269",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Guinea-Bissau Creole",
+"qid": "Q33339",
+"v": [
+"Senegal",
+"Guinea-Bissau"
+],
+"vq": [
+"Q1041",
+"Q1007"
+]
+},
+{
+"s": "Moghol",
+"qid": "Q13336",
+"v": [
+"Iran",
+"Afghanistan"
+],
+"vq": [
+"Q794",
+"Q889"
+]
+},
+{
+"s": "Mon",
+"qid": "Q13349",
+"v": [
+"Myanmar",
+"Thailand"
+],
+"vq": [
+"Q836",
+"Q869"
+]
+},
+{
+"s": "Hiri Motu",
+"qid": "Q33617",
+"v": [
+"Papua New Guinea"
+],
+"vq": [
+"Q691"
+]
+},
+{
+"s": "Fijian",
+"qid": "Q33295",
+"v": [
+"Fiji"
+],
+"vq": [
+"Q712"
+]
+},
+{
+"s": "Beja",
+"qid": "Q33025",
+"v": [
+"Eritrea",
+"Sudan",
+"Egypt"
+],
+"vq": [
+"Q986",
+"Q1049",
+"Q79"
+]
+},
+{
+"s": "Koyra Chiini",
+"qid": "Q33600",
+"v": [
+"Mali"
+],
+"vq": [
+"Q912"
+]
+},
+{
+"s": "Gilaki",
+"qid": "Q33657",
+"v": [
+"Iran"
+],
+"vq": [
+"Q794"
+]
+},
+{
+"s": "Javanese",
+"qid": "Q33549",
+"v": [
+"Indonesia",
+"Malaysia",
+"Singapore"
+],
+"vq": [
+"Q252",
+"Q833",
+"Q334"
+]
+},
+{
+"s": "Arabic",
+"qid": "Q13955",
+"v": [
+"Spain",
+"Turkey",
+"Egypt",
+"Kenya"
+],
+"vq": [
+"Q29",
+"Q43",
+"Q79",
+"Q114"
+]
+},
+{
+"s": "Mauritian Creole",
+"qid": "Q33661",
+"v": [
+"Mauritius"
+],
+"vq": [
+"Q1027"
+]
+},
+{
+"s": "Chuukese",
+"qid": "Q33161",
+"v": [
+"Federated States of Micronesia"
+],
+"vq": [
+"Q702"
+]
+},
+{
+"s": "Haitian Creole",
+"qid": "Q33491",
+"v": [
+"Haiti"
+],
+"vq": [
+"Q790"
+]
+},
+{
+"s": "Fon",
+"qid": "Q33291",
+"v": [
+"Benin",
+"Togo"
+],
+"vq": [
+"Q962",
+"Q945"
+]
+},
+{
+"s": "Bashkir",
+"qid": "Q13389",
+"v": [
+"Estonia",
+"Kazakhstan",
+"Russia",
+"Ukraine"
+],
+"vq": [
+"Q191",
+"Q232",
+"Q159",
+"Q212"
+]
+},
+{
+"s": "Iraqw",
+"qid": "Q33595",
+"v": [
+"Tanzania"
+],
+"vq": [
+"Q924"
+]
+},
+{
+"s": "Basaa",
+"qid": "Q33093",
+"v": [
+"Cameroon"
+],
+"vq": [
+"Q1009"
+]
+},
+{
+"s": "Mescalero-Chiricahua",
+"qid": "Q13368",
+"v": [
+"United States",
+"Mexico"
+],
+"vq": [
+"Q30",
+"Q96"
+]
+},
+{
+"s": "Mazanderani",
+"qid": "Q13356",
+"v": [
+"Iran"
+],
+"vq": [
+"Q794"
+]
+},
+{
+"s": "Mehri",
+"qid": "Q13361",
+"v": [
+"Yemen",
+"Oman"
+],
+"vq": [
+"Q805",
+"Q842"
+]
+},
+{
+"s": "Navajo",
+"qid": "Q13310",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Northern Sotho",
+"qid": "Q33890",
+"v": [
+"South Africa"
+],
+"vq": [
+"Q258"
+]
+},
+{
+"s": "Papiamento",
+"qid": "Q33856",
+"v": [
+"Bonaire",
+"Aruba"
+],
+"vq": [
+"Q25396",
+"Q21203"
+]
+},
+{
+"s": "Tabasaran",
+"qid": "Q34079",
+"v": [
+"Russia"
+],
+"vq": [
+"Q159"
+]
+},
+{
+"s": "Sundanese",
+"qid": "Q34002",
+"v": [
+"Malaysia",
+"Indonesia",
+"Singapore"
+],
+"vq": [
+"Q833",
+"Q252",
+"Q334"
+]
+},
+{
+"s": "Tonga",
+"qid": "Q34101",
+"v": [
+"Zimbabwe",
+"Zambia"
+],
+"vq": [
+"Q954",
+"Q953"
+]
+},
+{
+"s": "Turoyo",
+"qid": "Q34040",
+"v": [
+"Syria",
+"Turkey"
+],
+"vq": [
+"Q858",
+"Q43"
+]
+},
+{
+"s": "Meitei",
+"qid": "Q33868",
+"v": [
+"India",
+"Bangladesh",
+"Myanmar"
+],
+"vq": [
+"Q668",
+"Q902",
+"Q836"
+]
+},
+{
+"s": "Tswana",
+"qid": "Q34137",
+"v": [
+"South Africa",
+"Namibia",
+"Botswana",
+"Zimbabwe"
+],
+"vq": [
+"Q258",
+"Q1030",
+"Q963",
+"Q954"
+]
+},
+{
+"s": "Swazi",
+"qid": "Q34014",
+"v": [
+"South Africa",
+"Eswatini",
+"Mozambique"
+],
+"vq": [
+"Q258",
+"Q1050",
+"Q1029"
+]
+},
+{
+"s": "Gonja",
+"qid": "Q35267",
+"v": [
+"Ghana"
+],
+"vq": [
+"Q117"
+]
+},
+{
+"s": "Oromo",
+"qid": "Q33864",
+"v": [
+"Ethiopia",
+"Somalia",
+"Kenya"
+],
+"vq": [
+"Q115",
+"Q1045",
+"Q114"
+]
+},
+{
+"s": "Tammari",
+"qid": "Q35186",
+"v": [
+"Benin",
+"Togo"
+],
+"vq": [
+"Q962",
+"Q945"
+]
+},
+{
+"s": "Seychellois Creole",
+"qid": "Q34015",
+"v": [
+"Seychelles"
+],
+"vq": [
+"Q1042"
+]
+},
+{
+"s": "Esan",
+"qid": "Q35268",
+"v": [
+"Nigeria"
+],
+"vq": [
+"Q1033"
+]
+},
+{
+"s": "Chinook Jargon",
+"qid": "Q35173",
+"v": [
+"Canada",
+"United States"
+],
+"vq": [
+"Q16",
+"Q30"
+]
+},
+{
+"s": "Sandawe",
+"qid": "Q34016",
+"v": [
+"Tanzania"
+],
+"vq": [
+"Q924"
+]
+},
+{
+"s": "Picard",
+"qid": "Q34024",
+"v": [
+"Belgium",
+"France"
+],
+"vq": [
+"Q31",
+"Q142"
+]
+},
+{
+"s": "Persian",
+"qid": "Q9168",
+"v": [
+"Kuwait",
+"Pakistan",
+"Tajikistan",
+"United Arab Emirates"
+],
+"vq": [
+"Q817",
+"Q843",
+"Q863",
+"Q878"
+]
+},
+{
+"s": "Burji",
+"qid": "Q34999",
+"v": [
+"Ethiopia",
+"Kenya"
+],
+"vq": [
+"Q115",
+"Q114"
+]
+},
+{
+"s": "Luba-Kasai",
+"qid": "Q34173",
+"v": [
+"Democratic Republic of the Congo",
+"Angola"
+],
+"vq": [
+"Q974",
+"Q916"
+]
+},
+{
+"s": "Dendi",
+"qid": "Q35164",
+"v": [
+"Nigeria",
+"Benin"
+],
+"vq": [
+"Q1033",
+"Q962"
+]
+},
+{
+"s": "Cia-Cia",
+"qid": "Q35284",
+"v": [
+"Indonesia"
+],
+"vq": [
+"Q252"
+]
+},
+{
+"s": "Khinalug",
+"qid": "Q35278",
+"v": [
+"Azerbaijan"
+],
+"vq": [
+"Q227"
+]
+},
+{
+"s": "Khmer",
+"qid": "Q9205",
+"v": [
+"Vietnam",
+"Cambodia"
+],
+"vq": [
+"Q881",
+"Q424"
+]
+},
+{
+"s": "Mandarin",
+"qid": "Q9192",
+"v": [
+"People's Republic of China",
+"Indonesia",
+"Singapore",
+"Malaysia"
+],
+"vq": [
+"Q148",
+"Q252",
+"Q334",
+"Q833"
+]
+},
+{
+"s": "Guarani",
+"qid": "Q35876",
+"v": [
+"Brazil",
+"Argentina",
+"Paraguay",
+"Bolivia"
+],
+"vq": [
+"Q155",
+"Q414",
+"Q733",
+"Q750"
+]
+},
+{
+"s": "Ebira",
+"qid": "Q35363",
+"v": [
+"Nigeria"
+],
+"vq": [
+"Q1033"
+]
+},
+{
+"s": "Waray",
+"qid": "Q34279",
+"v": [
+"Philippines"
+],
+"vq": [
+"Q928"
+]
+},
+{
+"s": "Budukh",
+"qid": "Q35397",
+"v": [
+"Azerbaijan"
+],
+"vq": [
+"Q227"
+]
+},
+{
+"s": "Edo",
+"qid": "Q35375",
+"v": [
+"Nigeria"
+],
+"vq": [
+"Q1033"
+]
+},
+{
+"s": "Efik",
+"qid": "Q35377",
+"v": [
+"Nigeria"
+],
+"vq": [
+"Q1033"
+]
+},
+{
+"s": "Yuchi",
+"qid": "Q34204",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Tigrinya",
+"qid": "Q34124",
+"v": [
+"Ethiopia",
+"Eritrea"
+],
+"vq": [
+"Q115",
+"Q986"
+]
+},
+{
+"s": "Nuosu",
+"qid": "Q34235",
+"v": [
+"People's Republic of China"
+],
+"vq": [
+"Q148"
+]
+},
+{
+"s": "Waigali",
+"qid": "Q34196",
+"v": [
+"Afghanistan"
+],
+"vq": [
+"Q889"
+]
+},
+{
+"s": "Thai",
+"qid": "Q9217",
+"v": [
+"Malaysia",
+"Cambodia",
+"Thailand",
+"Myanmar"
+],
+"vq": [
+"Q833",
+"Q424",
+"Q869",
+"Q836"
+]
+},
+{
+"s": "Lao",
+"qid": "Q9211",
+"v": [
+"Cambodia",
+"Laos"
+],
+"vq": [
+"Q424",
+"Q819"
+]
+},
+{
+"s": "Maranao",
+"qid": "Q33800",
+"v": [
+"Philippines"
+],
+"vq": [
+"Q928"
+]
+},
+{
+"s": "Odia",
+"qid": "Q33810",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Lozi",
+"qid": "Q33628",
+"v": [
+"South Africa",
+"Namibia",
+"Zimbabwe",
+"Botswana"
+],
+"vq": [
+"Q258",
+"Q1030",
+"Q954",
+"Q963"
+]
+},
+{
+"s": "Bikol",
+"qid": "Q35455",
+"v": [
+"Philippines"
+],
+"vq": [
+"Q928"
+]
+},
+{
+"s": "Kambaata",
+"qid": "Q35664",
+"v": [
+"Ethiopia"
+],
+"vq": [
+"Q115"
+]
+},
+{
+"s": "Ge'ez",
+"qid": "Q35667",
+"v": [
+"Ethiopia",
+"Eritrea"
+],
+"vq": [
+"Q115",
+"Q986"
+]
+},
+{
+"s": "Hanga",
+"qid": "Q35426",
+"v": [
+"Ghana"
+],
+"vq": [
+"Q117"
+]
+},
+{
+"s": "Isoko",
+"qid": "Q35414",
+"v": [
+"Nigeria"
+],
+"vq": [
+"Q1033"
+]
+},
+{
+"s": "Berba",
+"qid": "Q34961",
+"v": [
+"Benin",
+"Burkina Faso",
+"Togo"
+],
+"vq": [
+"Q962",
+"Q965",
+"Q945"
+]
+},
+{
+"s": "Boko",
+"qid": "Q34983",
+"v": [
+"Benin",
+"Nigeria"
+],
+"vq": [
+"Q962",
+"Q1033"
+]
+},
+{
+"s": "Tsonga",
+"qid": "Q34327",
+"v": [
+"South Africa",
+"Zimbabwe",
+"Mozambique",
+"Eswatini"
+],
+"vq": [
+"Q258",
+"Q954",
+"Q1029",
+"Q1050"
+]
+},
+{
+"s": "Ilocano",
+"qid": "Q35936",
+"v": [
+"Philippines"
+],
+"vq": [
+"Q928"
+]
+},
+{
+"s": "Yobe",
+"qid": "Q35913",
+"v": [
+"Togo",
+"Benin"
+],
+"vq": [
+"Q945",
+"Q962"
+]
+},
+{
+"s": "Kurdish language",
+"qid": "Q36368",
+"v": [
+"Turkey",
+"Armenia",
+"Azerbaijan",
+"Georgia"
+],
+"vq": [
+"Q43",
+"Q399",
+"Q227",
+"Q230"
+]
+},
+{
+"s": "Nchumbulu",
+"qid": "Q36143",
+"v": [
+"Ghana"
+],
+"vq": [
+"Q117"
+]
+},
+{
+"s": "Basa-Benue",
+"qid": "Q34898",
+"v": [
+"Nigeria"
+],
+"vq": [
+"Q1033"
+]
+},
+{
+"s": "Bauchi",
+"qid": "Q34974",
+"v": [
+"Nigeria"
+],
+"vq": [
+"Q1033"
+]
+},
+{
+"s": "Etruscan",
+"qid": "Q35726",
+"v": [
+"Ancient Rome"
+],
+"vq": [
+"Q1747689"
+]
+},
+{
+"s": "Konni",
+"qid": "Q35680",
+"v": [
+"Ghana"
+],
+"vq": [
+"Q117"
+]
+},
+{
+"s": "Bago-Kusuntu",
+"qid": "Q34878",
+"v": [
+"Togo"
+],
+"vq": [
+"Q945"
+]
+},
+{
+"s": "Kabiye",
+"qid": "Q35475",
+"v": [
+"Togo",
+"Benin"
+],
+"vq": [
+"Q945",
+"Q962"
+]
+},
+{
+"s": "Miyako",
+"qid": "Q36218",
+"v": [
+"Japan"
+],
+"vq": [
+"Q17"
+]
+},
+{
+"s": "Lithuanian",
+"qid": "Q9083",
+"v": [
+"Poland",
+"Lithuania",
+"Belarus"
+],
+"vq": [
+"Q36",
+"Q37",
+"Q184"
+]
+},
+{
+"s": "Libido",
+"qid": "Q35691",
+"v": [
+"Ethiopia"
+],
+"vq": [
+"Q115"
+]
+},
+{
+"s": "Kapampangan",
+"qid": "Q36121",
+"v": [
+"Philippines"
+],
+"vq": [
+"Q928"
+]
+},
+{
+"s": "Latvian",
+"qid": "Q9078",
+"v": [
+"Latvia"
+],
+"vq": [
+"Q211"
+]
+},
+{
+"s": "Northern Ndebele",
+"qid": "Q35613",
+"v": [
+"Zimbabwe",
+"Botswana"
+],
+"vq": [
+"Q954",
+"Q963"
+]
+},
+{
+"s": "Ladin",
+"qid": "Q36202",
+"v": [
+"Italy"
+],
+"vq": [
+"Q38"
+]
+},
+{
+"s": "Aguna",
+"qid": "Q34733",
+"v": [
+"Benin",
+"Togo"
+],
+"vq": [
+"Q962",
+"Q945"
+]
+},
+{
+"s": "Cebuano",
+"qid": "Q33239",
+"v": [
+"Philippines"
+],
+"vq": [
+"Q928"
+]
+},
+{
+"s": "Idoma",
+"qid": "Q35478",
+"v": [
+"Nigeria"
+],
+"vq": [
+"Q1033"
+]
+},
+{
+"s": "Chickasaw",
+"qid": "Q33192",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Latin",
+"qid": "Q397",
+"v": [
+"Vatican City"
+],
+"vq": [
+"Q237"
+]
+},
+{
+"s": "Tem",
+"qid": "Q36531",
+"v": [
+"Togo",
+"Benin"
+],
+"vq": [
+"Q945",
+"Q962"
+]
+},
+{
+"s": "Kogo",
+"qid": "Q34866",
+"v": [
+"Cameroon"
+],
+"vq": [
+"Q1009"
+]
+},
+{
+"s": "Maguindanao",
+"qid": "Q33717",
+"v": [
+"Philippines"
+],
+"vq": [
+"Q928"
+]
+},
+{
+"s": "Karay-a",
+"qid": "Q33720",
+"v": [
+"Philippines"
+],
+"vq": [
+"Q928"
+]
+},
+{
+"s": "Minyanka",
+"qid": "Q36187",
+"v": [
+"Mali"
+],
+"vq": [
+"Q912"
+]
+},
+{
+"s": "Tasawaq",
+"qid": "Q36564",
+"v": [
+"Niger"
+],
+"vq": [
+"Q1032"
+]
+},
+{
+"s": "Karachay-Balkar",
+"qid": "Q33714",
+"v": [
+"Russia"
+],
+"vq": [
+"Q159"
+]
+},
+{
+"s": "Gadal",
+"qid": "Q36570",
+"v": [
+"Niger"
+],
+"vq": [
+"Q1032"
+]
+},
+{
+"s": "Luba-Katanga",
+"qid": "Q36157",
+"v": [
+"Democratic Republic of the Congo"
+],
+"vq": [
+"Q974"
+]
+},
+{
+"s": "Nzema",
+"qid": "Q36337",
+"v": [
+"Ghana",
+"Ivory Coast"
+],
+"vq": [
+"Q117",
+"Q1008"
+]
+},
+{
+"s": "Hawaiian Pidgin",
+"qid": "Q35602",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Tarifit",
+"qid": "Q34174",
+"v": [
+"Morocco",
+"Algeria"
+],
+"vq": [
+"Q1028",
+"Q262"
+]
+},
+{
+"s": "Belarusian",
+"qid": "Q9091",
+"v": [
+"Canada",
+"Poland",
+"United States",
+"Lithuania"
+],
+"vq": [
+"Q16",
+"Q36",
+"Q30",
+"Q37"
+]
+},
+{
+"s": "Malay",
+"qid": "Q9237",
+"v": [
+"Egypt",
+"Singapore",
+"Bahrain",
+"Indonesia"
+],
+"vq": [
+"Q79",
+"Q334",
+"Q398",
+"Q252"
+]
+},
+{
+"s": "Kasem",
+"qid": "Q35552",
+"v": [
+"Ghana",
+"Burkina Faso"
+],
+"vq": [
+"Q117",
+"Q965"
+]
+},
+{
+"s": "Jenjo",
+"qid": "Q35558",
+"v": [
+"Nigeria"
+],
+"vq": [
+"Q1033"
+]
+},
+{
+"s": "Waci",
+"qid": "Q36987",
+"v": [
+"Togo",
+"Benin"
+],
+"vq": [
+"Q945",
+"Q962"
+]
+},
+{
+"s": "Yom",
+"qid": "Q36893",
+"v": [
+"Benin"
+],
+"vq": [
+"Q962"
+]
+},
+{
+"s": "Sorani",
+"qid": "Q36811",
+"v": [
+"Iraq",
+"Iran"
+],
+"vq": [
+"Q796",
+"Q794"
+]
+},
+{
+"s": "Gwich'in",
+"qid": "Q21057",
+"v": [
+"United States",
+"Canada"
+],
+"vq": [
+"Q30",
+"Q16"
+]
+},
+{
+"s": "Istriot",
+"qid": "Q35845",
+"v": [
+"Croatia"
+],
+"vq": [
+"Q224"
+]
+},
+{
+"s": "Canadian English",
+"qid": "Q44676",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Macedonian",
+"qid": "Q9296",
+"v": [
+"Greece",
+"Bulgaria",
+"North Macedonia",
+"Albania"
+],
+"vq": [
+"Q41",
+"Q219",
+"Q221",
+"Q222"
+]
+},
+{
+"s": "Itsekiri",
+"qid": "Q36045",
+"v": [
+"Nigeria"
+],
+"vq": [
+"Q1033"
+]
+},
+{
+"s": "Kryts",
+"qid": "Q35861",
+"v": [
+"Azerbaijan"
+],
+"vq": [
+"Q227"
+]
+},
+{
+"s": "Mokole",
+"qid": "Q36047",
+"v": [
+"Benin"
+],
+"vq": [
+"Q962"
+]
+},
+{
+"s": "American Sign Language",
+"qid": "Q14759",
+"v": [
+"United States",
+"Canada"
+],
+"vq": [
+"Q30",
+"Q16"
+]
+},
+{
+"s": "Gedeo",
+"qid": "Q56622",
+"v": [
+"Ethiopia"
+],
+"vq": [
+"Q115"
+]
+},
+{
+"s": "Alaba-K'abeena",
+"qid": "Q56652",
+"v": [
+"Ethiopia"
+],
+"vq": [
+"Q115"
+]
+},
+{
+"s": "Angevin",
+"qid": "Q56782",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Southern Ndebele",
+"qid": "Q36785",
+"v": [
+"South Africa"
+],
+"vq": [
+"Q258"
+]
+},
+{
+"s": "Khwarshi",
+"qid": "Q56425",
+"v": [
+"Russia"
+],
+"vq": [
+"Q159"
+]
+},
+{
+"s": "Kunigami",
+"qid": "Q56558",
+"v": [
+"Japan"
+],
+"vq": [
+"Q17"
+]
+},
+{
+"s": "Hunzib",
+"qid": "Q56564",
+"v": [
+"Georgia",
+"Russia"
+],
+"vq": [
+"Q230",
+"Q159"
+]
+},
+{
+"s": "Nicaraguan Sign Language",
+"qid": "Q33765",
+"v": [
+"Nicaragua"
+],
+"vq": [
+"Q811"
+]
+},
+{
+"s": "Indonesian",
+"qid": "Q9240",
+"v": [
+"Indonesia"
+],
+"vq": [
+"Q252"
+]
+},
+{
+"s": "Tupi",
+"qid": "Q56944",
+"v": [
+"Brazil"
+],
+"vq": [
+"Q155"
+]
+},
+{
+"s": "Central Siberian Yupik",
+"qid": "Q27993",
+"v": [
+"Russia",
+"United States"
+],
+"vq": [
+"Q159",
+"Q30"
+]
+},
+{
+"s": "Godoberi",
+"qid": "Q56515",
+"v": [
+"Russia"
+],
+"vq": [
+"Q159"
+]
+},
+{
+"s": "Botlikh",
+"qid": "Q56560",
+"v": [
+"Russia"
+],
+"vq": [
+"Q159"
+]
+},
+{
+"s": "Soga",
+"qid": "Q33784",
+"v": [
+"Uganda"
+],
+"vq": [
+"Q1036"
+]
+},
+{
+"s": "Afro-Seminole Creole",
+"qid": "Q27867",
+"v": [
+"Mexico"
+],
+"vq": [
+"Q96"
+]
+},
+{
+"s": "Sukte",
+"qid": "Q56357",
+"v": [
+"India",
+"Myanmar"
+],
+"vq": [
+"Q668",
+"Q836"
+]
+},
+{
+"s": "Koch",
+"qid": "Q56431",
+"v": [
+"India",
+"Bangladesh"
+],
+"vq": [
+"Q668",
+"Q902"
+]
+},
+{
+"s": "Hadiyya",
+"qid": "Q56613",
+"v": [
+"Ethiopia"
+],
+"vq": [
+"Q115"
+]
+},
+{
+"s": "Adele",
+"qid": "Q27740",
+"v": [
+"Ghana",
+"Togo"
+],
+"vq": [
+"Q117",
+"Q945"
+]
+},
+{
+"s": "Assyrian Neo-Aramaic",
+"qid": "Q29440",
+"v": [
+"Turkey",
+"Georgia",
+"Armenia",
+"Iran"
+],
+"vq": [
+"Q43",
+"Q230",
+"Q399",
+"Q794"
+]
+},
+{
+"s": "Inuinnaqtun",
+"qid": "Q28070",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Niuean",
+"qid": "Q33790",
+"v": [
+"Niue"
+],
+"vq": [
+"Q34020"
+]
+},
+{
+"s": "Pennsylvania German",
+"qid": "Q22711",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Chamalal",
+"qid": "Q56567",
+"v": [
+"Russia"
+],
+"vq": [
+"Q159"
+]
+},
+{
+"s": "Spanish",
+"qid": "Q1321",
+"v": [
+"Spain",
+"United States",
+"Mexico",
+"Andorra"
+],
+"vq": [
+"Q29",
+"Q30",
+"Q96",
+"Q228"
+]
+},
+{
+"s": "Anus",
+"qid": "Q23855",
+"v": [
+"Indonesia"
+],
+"vq": [
+"Q252"
+]
+},
+{
+"s": "Altai",
+"qid": "Q28176",
+"v": [
+"Russia"
+],
+"vq": [
+"Q159"
+]
+},
+{
+"s": "Piedmontese",
+"qid": "Q15085",
+"v": [
+"Italy"
+],
+"vq": [
+"Q38"
+]
+},
+{
+"s": "Luwian",
+"qid": "Q10713",
+"v": [
+"Arzawa",
+"Hatti"
+],
+"vq": [
+"Q649262",
+"Q4496560"
+]
+},
+{
+"s": "Khoekhoe",
+"qid": "Q13301",
+"v": [
+"South Africa",
+"Botswana",
+"Namibia"
+],
+"vq": [
+"Q258",
+"Q963",
+"Q1030"
+]
+},
+{
+"s": "Ndam",
+"qid": "Q56283",
+"v": [
+"Chad"
+],
+"vq": [
+"Q657"
+]
+},
+{
+"s": "Nynorsk",
+"qid": "Q25164",
+"v": [
+"Norway"
+],
+"vq": [
+"Q20"
+]
+},
+{
+"s": "Serbian",
+"qid": "Q9299",
+"v": [
+"North Macedonia",
+"Croatia",
+"Bosnia and Herzegovina",
+"Montenegro"
+],
+"vq": [
+"Q221",
+"Q224",
+"Q225",
+"Q236"
+]
+},
+{
+"s": "Hindi",
+"qid": "Q1568",
+"v": [
+"India",
+"Fiji",
+"Nepal",
+"Pakistan"
+],
+"vq": [
+"Q668",
+"Q712",
+"Q837",
+"Q843"
+]
+},
+{
+"s": "Hebrew",
+"qid": "Q9288",
+"v": [
+"Israel"
+],
+"vq": [
+"Q801"
+]
+},
+{
+"s": "Bade",
+"qid": "Q56239",
+"v": [
+"Nigeria"
+],
+"vq": [
+"Q1033"
+]
+},
+{
+"s": "Kamwe",
+"qid": "Q56271",
+"v": [
+"Nigeria"
+],
+"vq": [
+"Q1033"
+]
+},
+{
+"s": "Palatinate German",
+"qid": "Q23014",
+"v": [
+"France",
+"Germany"
+],
+"vq": [
+"Q142",
+"Q183"
+]
+},
+{
+"s": "Hassaniya Arabic",
+"qid": "Q56231",
+"v": [
+"Algeria",
+"Morocco",
+"Mali",
+"Mauritania"
+],
+"vq": [
+"Q262",
+"Q1028",
+"Q912",
+"Q1025"
+]
+},
+{
+"s": "Valencian",
+"qid": "Q32641",
+"v": [
+"Spain"
+],
+"vq": [
+"Q29"
+]
+},
+{
+"s": "Gilbertese",
+"qid": "Q30898",
+"v": [
+"Kiribati"
+],
+"vq": [
+"Q710"
+]
+},
+{
+"s": "Fiji Hindi",
+"qid": "Q46728",
+"v": [
+"Fiji"
+],
+"vq": [
+"Q712"
+]
+},
+{
+"s": "Silesian",
+"qid": "Q30319",
+"v": [
+"Poland",
+"Czech Republic"
+],
+"vq": [
+"Q36",
+"Q213"
+]
+},
+{
+"s": "Dhatki",
+"qid": "Q32480",
+"v": [
+"India",
+"Pakistan"
+],
+"vq": [
+"Q668",
+"Q843"
+]
+},
+{
+"s": "Parthian",
+"qid": "Q25953",
+"v": [
+"Khorasan Province",
+"Sasanian Empire",
+"Parthian Empire"
+],
+"vq": [
+"Q6178890",
+"Q83891",
+"Q1986139"
+]
+},
+{
+"s": "Faroese",
+"qid": "Q25258",
+"v": [
+"Faroe Islands",
+"Kingdom of Denmark"
+],
+"vq": [
+"Q4628",
+"Q756617"
+]
+},
+{
+"s": "Sogdian",
+"qid": "Q205979",
+"v": [
+"People's Republic of China",
+"Sogdia",
+"Tajik Soviet Socialist Republic",
+"Uzbek Soviet Socialist Republic"
+],
+"vq": [
+"Q148",
+"Q486244",
+"Q199711",
+"Q484578"
+]
+},
+{
+"s": "Abenaki",
+"qid": "Q197936",
+"v": [
+"Canada",
+"United States"
+],
+"vq": [
+"Q16",
+"Q30"
+]
+},
+{
+"s": "Punjabi",
+"qid": "Q58635",
+"v": [
+"Canada",
+"Spain",
+"United States",
+"Kenya"
+],
+"vq": [
+"Q16",
+"Q29",
+"Q30",
+"Q114"
+]
+},
+{
+"s": "Kven",
+"qid": "Q165795",
+"v": [
+"Norway"
+],
+"vq": [
+"Q20"
+]
+},
+{
+"s": "Ottawa",
+"qid": "Q133678",
+"v": [
+"Canada",
+"United States"
+],
+"vq": [
+"Q16",
+"Q30"
+]
+},
+{
+"s": "Western Armenian",
+"qid": "Q180945",
+"v": [
+"Turkey",
+"Armenia",
+"Lebanon",
+"Syria"
+],
+"vq": [
+"Q43",
+"Q399",
+"Q822",
+"Q858"
+]
+},
+{
+"s": "Sorbian",
+"qid": "Q25442",
+"v": [
+"Germany",
+"Poland"
+],
+"vq": [
+"Q183",
+"Q36"
+]
+},
+{
+"s": "Samogitian",
+"qid": "Q213434",
+"v": [
+"Lithuania"
+],
+"vq": [
+"Q37"
+]
+},
+{
+"s": "Onondaga",
+"qid": "Q1077450",
+"v": [
+"United States",
+"Canada"
+],
+"vq": [
+"Q30",
+"Q16"
+]
+},
+{
+"s": "Louisiana Creole",
+"qid": "Q1185127",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Khitan",
+"qid": "Q1064482",
+"v": [
+"Mongolia",
+"Liao dynasty",
+"Jin dynasty",
+"Qara Khitai"
+],
+"vq": [
+"Q711",
+"Q4958",
+"Q5066",
+"Q862304"
+]
+},
+{
+"s": "Northern Zaza",
+"qid": "Q3944007",
+"v": [
+"Turkey"
+],
+"vq": [
+"Q43"
+]
+},
+{
+"s": "Abanyom",
+"qid": "Q7502",
+"v": [
+"Nigeria"
+],
+"vq": [
+"Q1033"
+]
+},
+{
+"s": "Swiss Standard German",
+"qid": "Q1366643",
+"v": [
+"Switzerland"
+],
+"vq": [
+"Q39"
+]
+},
+{
+"s": "Burgundian",
+"qid": "Q508332",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Standard Chinese",
+"qid": "Q727694",
+"v": [
+"People's Republic of China",
+"Indonesia",
+"Singapore",
+"Malaysia"
+],
+"vq": [
+"Q148",
+"Q252",
+"Q334",
+"Q833"
+]
+},
+{
+"s": "A'Tong",
+"qid": "Q5646",
+"v": [
+"India",
+"Bangladesh"
+],
+"vq": [
+"Q668",
+"Q902"
+]
+},
+{
+"s": "Westphalian",
+"qid": "Q505655",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "Munichi",
+"qid": "Q3915654",
+"v": [
+"Peru"
+],
+"vq": [
+"Q419"
+]
+},
+{
+"s": "Kallawaya",
+"qid": "Q266417",
+"v": [
+"Bolivia"
+],
+"vq": [
+"Q750"
+]
+},
+{
+"s": "Musi",
+"qid": "Q615660",
+"v": [
+"Indonesia"
+],
+"vq": [
+"Q252"
+]
+},
+{
+"s": "Ngizim",
+"qid": "Q3914924",
+"v": [
+"Nigeria"
+],
+"vq": [
+"Q1033"
+]
+},
+{
+"s": "Tyefo",
+"qid": "Q3914874",
+"v": [
+"Burkina Faso"
+],
+"vq": [
+"Q965"
+]
+},
+{
+"s": "Odual",
+"qid": "Q3813392",
+"v": [
+"Nigeria"
+],
+"vq": [
+"Q1033"
+]
+},
+{
+"s": "Oro",
+"qid": "Q3813396",
+"v": [
+"Nigeria"
+],
+"vq": [
+"Q1033"
+]
+},
+{
+"s": "Ogbia",
+"qid": "Q3813400",
+"v": [
+"Nigeria"
+],
+"vq": [
+"Q1033"
+]
+},
+{
+"s": "Eleme",
+"qid": "Q3914427",
+"v": [
+"Nigeria"
+],
+"vq": [
+"Q1033"
+]
+},
+{
+"s": "Gade",
+"qid": "Q3914459",
+"v": [
+"Nigeria"
+],
+"vq": [
+"Q1033"
+]
+},
+{
+"s": "Portuguese Sign Language",
+"qid": "Q3915472",
+"v": [
+"Portugal"
+],
+"vq": [
+"Q45"
+]
+},
+{
+"s": "Hinglish",
+"qid": "Q1499115",
+"v": [
+"United Kingdom",
+"India"
+],
+"vq": [
+"Q145",
+"Q668"
+]
+},
+{
+"s": "Tangale",
+"qid": "Q529921",
+"v": [
+"Nigeria"
+],
+"vq": [
+"Q1033"
+]
+},
+{
+"s": "Singapore English",
+"qid": "Q3610939",
+"v": [
+"Singapore"
+],
+"vq": [
+"Q334"
+]
+},
+{
+"s": "South African Sign Language",
+"qid": "Q3322093",
+"v": [
+"South Africa"
+],
+"vq": [
+"Q258"
+]
+},
+{
+"s": "Mire",
+"qid": "Q3441359",
+"v": [
+"Chad"
+],
+"vq": [
+"Q657"
+]
+},
+{
+"s": "Lemerig",
+"qid": "Q2028448",
+"v": [
+"Vanuatu"
+],
+"vq": [
+"Q686"
+]
+},
+{
+"s": "Austrian German",
+"qid": "Q306626",
+"v": [
+"Austria"
+],
+"vq": [
+"Q40"
+]
+},
+{
+"s": "Swabian",
+"qid": "Q327274",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "Upper Saxon",
+"qid": "Q699284",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "Chokwe",
+"qid": "Q2422065",
+"v": [
+"Angola",
+"Democratic Republic of the Congo"
+],
+"vq": [
+"Q916",
+"Q974"
+]
+},
+{
+"s": "Muthuvan",
+"qid": "Q3327420",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Nimadi",
+"qid": "Q3502294",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Biblical Hebrew",
+"qid": "Q1982248",
+"v": [
+"United Kingdom of Israel"
+],
+"vq": [
+"Q3185305"
+]
+},
+{
+"s": "Tsamai",
+"qid": "Q2371358",
+"v": [
+"Ethiopia"
+],
+"vq": [
+"Q115"
+]
+},
+{
+"s": "Palenquero",
+"qid": "Q36665",
+"v": [
+"Colombia"
+],
+"vq": [
+"Q739"
+]
+},
+{
+"s": "Catalan",
+"qid": "Q7026",
+"v": [
+"Spain",
+"Andorra",
+"France",
+"Italy"
+],
+"vq": [
+"Q29",
+"Q228",
+"Q142",
+"Q38"
+]
+},
+{
+"s": "Urhobo",
+"qid": "Q36663",
+"v": [
+"Nigeria"
+],
+"vq": [
+"Q1033"
+]
+},
+{
+"s": "Udi",
+"qid": "Q36867",
+"v": [
+"Azerbaijan",
+"Georgia",
+"Russia"
+],
+"vq": [
+"Q227",
+"Q230",
+"Q159"
+]
+},
+{
+"s": "Tampulma",
+"qid": "Q36590",
+"v": [
+"Ghana"
+],
+"vq": [
+"Q117"
+]
+},
+{
+"s": "Phoenician",
+"qid": "Q36734",
+"v": [
+"Phoenicia"
+],
+"vq": [
+"Q41642"
+]
+},
+{
+"s": "Italian Sign Language",
+"qid": "Q375619",
+"v": [
+"Italy"
+],
+"vq": [
+"Q38"
+]
+},
+{
+"s": "Dijim-Bwilim",
+"qid": "Q3438350",
+"v": [
+"Nigeria"
+],
+"vq": [
+"Q1033"
+]
+},
+{
+"s": "Warji",
+"qid": "Q3440381",
+"v": [
+"Nigeria"
+],
+"vq": [
+"Q1033"
+]
+},
+{
+"s": "Yue Chinese",
+"qid": "Q7033959",
+"v": [
+"People's Republic of China",
+"Malaysia",
+"Brunei"
+],
+"vq": [
+"Q148",
+"Q833",
+"Q921"
+]
+},
+{
+"s": "Pitjantjatjara",
+"qid": "Q2982063",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Dehwari",
+"qid": "Q5704314",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Loarki",
+"qid": "Q6663513",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Main-Franconian",
+"qid": "Q497345",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "Kawishana",
+"qid": "Q6379993",
+"v": [
+"Brazil"
+],
+"vq": [
+"Q155"
+]
+},
+{
+"s": "Mawayana",
+"qid": "Q6794377",
+"v": [
+"Brazil",
+"Suriname"
+],
+"vq": [
+"Q155",
+"Q730"
+]
+},
+{
+"s": "Mara",
+"qid": "Q4175893",
+"v": [
+"India",
+"Myanmar"
+],
+"vq": [
+"Q668",
+"Q836"
+]
+},
+{
+"s": "Wagdi",
+"qid": "Q7959490",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Norwegian",
+"qid": "Q9043",
+"v": [
+"Norway"
+],
+"vq": [
+"Q20"
+]
+},
+{
+"s": "Chirag",
+"qid": "Q5101803",
+"v": [
+"Russia"
+],
+"vq": [
+"Q159"
+]
+},
+{
+"s": "Cuiba",
+"qid": "Q2980421",
+"v": [
+"Colombia",
+"Venezuela"
+],
+"vq": [
+"Q739",
+"Q717"
+]
+},
+{
+"s": "Younian dialect",
+"qid": "Q58820663",
+"v": [
+"People's Republic of China"
+],
+"vq": [
+"Q148"
+]
+},
+{
+"s": "Mutsun",
+"qid": "Q3111869",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Standard Algerian Berber",
+"qid": "Q61053330",
+"v": [
+"Algeria"
+],
+"vq": [
+"Q262"
+]
+},
+{
+"s": "Foodo",
+"qid": "Q5465566",
+"v": [
+"Benin"
+],
+"vq": [
+"Q962"
+]
+},
+{
+"s": "Khwe",
+"qid": "Q28305",
+"v": [
+"Botswana",
+"Namibia",
+"Angola"
+],
+"vq": [
+"Q963",
+"Q1030",
+"Q916"
+]
+},
+{
+"s": "Memoni",
+"qid": "Q4180871",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Tareeno",
+"qid": "Q7967334",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Bathari",
+"qid": "Q2586893",
+"v": [
+"Oman"
+],
+"vq": [
+"Q842"
+]
+},
+{
+"s": "Noakhali",
+"qid": "Q107548681",
+"v": [
+"India",
+"Bangladesh"
+],
+"vq": [
+"Q668",
+"Q902"
+]
+},
+{
+"s": "Lahnda Kashmiri",
+"qid": "Q141434848",
+"v": [
+"India",
+"Pakistan"
+],
+"vq": [
+"Q668",
+"Q843"
+]
+},
+{
+"s": "Davawenyo",
+"qid": "Q5228174",
+"v": [
+"Philippines"
+],
+"vq": [
+"Q928"
+]
+},
+{
+"s": "Ait Seghrouchen Berber",
+"qid": "Q4699269",
+"v": [
+"Morocco"
+],
+"vq": [
+"Q1028"
+]
+},
+{
+"s": "Parkari Koli",
+"qid": "Q3244176",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Argobba",
+"qid": "Q29292",
+"v": [
+"Ethiopia"
+],
+"vq": [
+"Q115"
+]
+},
+{
+"s": "Dhakaiya Urdu",
+"qid": "Q96376315",
+"v": [
+"Bangladesh"
+],
+"vq": [
+"Q902"
+]
+},
+{
+"s": "Montenegrin",
+"qid": "Q8821",
+"v": [
+"Montenegro"
+],
+"vq": [
+"Q236"
+]
+},
+{
+"s": "Tumak",
+"qid": "Q3121045",
+"v": [
+"Chad"
+],
+"vq": [
+"Q657"
+]
+},
+{
+"s": "Nateni",
+"qid": "Q3070731",
+"v": [
+"Benin"
+],
+"vq": [
+"Q962"
+]
+},
+{
+"s": "Danish",
+"qid": "Q9035",
+"v": [
+"Denmark",
+"Faroe Islands",
+"Greenland",
+"Kingdom of Denmark"
+],
+"vq": [
+"Q35",
+"Q4628",
+"Q223",
+"Q756617"
+]
+},
+{
+"s": "Modern Hebrew",
+"qid": "Q8141",
+"v": [
+"Israel"
+],
+"vq": [
+"Q801"
+]
+},
+{
+"s": "Gawwada",
+"qid": "Q3032135",
+"v": [
+"Ethiopia"
+],
+"vq": [
+"Q115"
+]
+},
+{
+"s": "Russian",
+"qid": "Q7737",
+"v": [
+"Russia"
+],
+"vq": [
+"Q159"
+]
+},
+{
+"s": "Central Asian Arabic",
+"qid": "Q50948445",
+"v": [
+"Uzbekistan",
+"Tajikistan",
+"Afghanistan"
+],
+"vq": [
+"Q265",
+"Q863",
+"Q889"
+]
+},
+{
+"s": "Bulgarian",
+"qid": "Q7918",
+"v": [
+"Greece",
+"Russia",
+"Bulgaria",
+"Turkey"
+],
+"vq": [
+"Q41",
+"Q159",
+"Q219",
+"Q43"
+]
+},
+{
+"s": "Galician",
+"qid": "Q9307",
+"v": [
+"Spain",
+"Portugal"
+],
+"vq": [
+"Q29",
+"Q45"
+]
+},
+{
+"s": "Zazaki",
+"qid": "Q10199",
+"v": [
+"Turkey",
+"Germany"
+],
+"vq": [
+"Q43",
+"Q183"
+]
+},
+{
+"s": "Swedish",
+"qid": "Q9027",
+"v": [
+"Finland",
+"Sweden",
+"Estonia"
+],
+"vq": [
+"Q33",
+"Q34",
+"Q191"
+]
+},
+{
+"s": "Bavarian",
+"qid": "Q29540",
+"v": [
+"Austria",
+"Germany"
+],
+"vq": [
+"Q40",
+"Q183"
+]
+},
+{
+"s": "Jedek",
+"qid": "Q48068440",
+"v": [
+"Malaysia"
+],
+"vq": [
+"Q833"
+]
+},
+{
+"s": "Pallanganmiddang",
+"qid": "Q7127734",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Southern Tutchone",
+"qid": "Q31091048",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Vaghri",
+"qid": "Q7908480",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Waama",
+"qid": "Q7958576",
+"v": [
+"Benin"
+],
+"vq": [
+"Q962"
+]
+},
+{
+"s": "Xipaya",
+"qid": "Q13226",
+"v": [
+"Brazil"
+],
+"vq": [
+"Q155"
+]
+},
+{
+"s": "Hakha-Chin",
+"qid": "Q3250286",
+"v": [
+"Myanmar",
+"India",
+"Bangladesh"
+],
+"vq": [
+"Q836",
+"Q668",
+"Q902"
+]
+},
+{
+"s": "Taa",
+"qid": "Q13229",
+"v": [
+"Botswana",
+"Namibia"
+],
+"vq": [
+"Q963",
+"Q1030"
+]
+},
+{
+"s": "Mishing",
+"qid": "Q3316328",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Palembang",
+"qid": "Q12497929",
+"v": [
+"Indonesia"
+],
+"vq": [
+"Q252"
+]
+},
+{
+"s": "Raute",
+"qid": "Q7296262",
+"v": [
+"Nepal"
+],
+"vq": [
+"Q837"
+]
+},
+{
+"s": "Zapotec",
+"qid": "Q13214",
+"v": [
+"Mexico"
+],
+"vq": [
+"Q96"
+]
+},
+{
+"s": "Kukatja",
+"qid": "Q10549839",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Alemannic",
+"qid": "Q131339",
+"v": [
+"Italy",
+"Switzerland",
+"Austria",
+"Germany"
+],
+"vq": [
+"Q38",
+"Q39",
+"Q40",
+"Q183"
+]
+},
+{
+"s": "Rajbanshi",
+"qid": "Q12640969",
+"v": [
+"Nepal"
+],
+"vq": [
+"Q837"
+]
+},
+{
+"s": "Jad",
+"qid": "Q12633440",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Wadiyara",
+"qid": "Q12953645",
+"v": [
+"India",
+"Pakistan"
+],
+"vq": [
+"Q668",
+"Q843"
+]
+},
+{
+"s": "Spiti Bhoti",
+"qid": "Q22080879",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Chinali",
+"qid": "Q11855245",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Tetserret",
+"qid": "Q7706841",
+"v": [
+"Niger"
+],
+"vq": [
+"Q1032"
+]
+},
+{
+"s": "Bhaya",
+"qid": "Q8841168",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Luyana",
+"qid": "Q3268098",
+"v": [
+"Zambia"
+],
+"vq": [
+"Q953"
+]
+},
+{
+"s": "Kachi Koli",
+"qid": "Q12953646",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Jogi",
+"qid": "Q19572305",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Ghera",
+"qid": "Q22808992",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Sindhi Bhil",
+"qid": "Q25559289",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Tchumbuli",
+"qid": "Q11008162",
+"v": [
+"Benin"
+],
+"vq": [
+"Q962"
+]
+},
+{
+"s": "Notre",
+"qid": "Q11009194",
+"v": [
+"Benin"
+],
+"vq": [
+"Q962"
+]
+},
+{
+"s": "Iznasen Berber",
+"qid": "Q22948538",
+"v": [
+"Morocco"
+],
+"vq": [
+"Q1028"
+]
+},
+{
+"s": "Laalaa Bwamu",
+"qid": "Q11017275",
+"v": [
+"Burkina Faso"
+],
+"vq": [
+"Q965"
+]
+},
+{
+"s": "Cwi Bwamu",
+"qid": "Q11150714",
+"v": [
+"Burkina Faso"
+],
+"vq": [
+"Q965"
+]
+},
+{
+"s": "Soqotri",
+"qid": "Q13283",
+"v": [
+"Yemen"
+],
+"vq": [
+"Q805"
+]
+}
+]

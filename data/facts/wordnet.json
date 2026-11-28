@@ -1,0 +1,637 @@
+{
+"synonym": [
+{
+"s": "but",
+"v": [
+"just",
+"only"
+]
+},
+{
+"s": "around",
+"v": [
+"about"
+]
+},
+{
+"s": "always",
+"v": [
+"ever"
+]
+},
+{
+"s": "sorry",
+"v": [
+"bad"
+]
+},
+{
+"s": "shiny",
+"v": [
+"shining"
+]
+},
+{
+"s": "next",
+"v": [
+"following"
+]
+},
+{
+"s": "yummy",
+"v": [
+"delicious"
+]
+},
+{
+"s": "before",
+"v": [
+"earlier"
+]
+},
+{
+"s": "also",
+"v": [
+"too"
+]
+},
+{
+"s": "finally",
+"v": [
+"eventually"
+]
+},
+{
+"s": "curious",
+"v": [
+"funny"
+]
+},
+{
+"s": "through",
+"v": [
+"done"
+]
+},
+{
+"s": "colorful",
+"v": [
+"colourful"
+]
+},
+{
+"s": "really",
+"v": [
+"truly"
+]
+},
+{
+"s": "any",
+"v": [
+"whatever"
+]
+},
+{
+"s": "lonely",
+"v": [
+"alone"
+]
+},
+{
+"s": "mad",
+"v": [
+"sore"
+]
+},
+{
+"s": "naughty",
+"v": [
+"blue",
+"juicy",
+"spicy"
+]
+},
+{
+"s": "slowly",
+"v": [
+"slow",
+"easy"
+]
+},
+{
+"s": "magical",
+"v": [
+"charming",
+"magic",
+"wizard"
+]
+},
+{
+"s": "grumpy",
+"v": [
+"cross"
+]
+},
+{
+"s": "grateful",
+"v": [
+"thankful"
+]
+},
+{
+"s": "along",
+"v": [
+"on"
+]
+},
+{
+"s": "icy",
+"v": [
+"frozen"
+]
+},
+{
+"s": "unique",
+"v": [
+"alone"
+]
+},
+{
+"s": "eventually",
+"v": [
+"finally"
+]
+},
+{
+"s": "mysterious",
+"v": [
+"deep"
+]
+},
+{
+"s": "difficult",
+"v": [
+"hard"
+]
+},
+{
+"s": "jealous",
+"v": [
+"envious"
+]
+},
+{
+"s": "thankful",
+"v": [
+"grateful"
+]
+},
+{
+"s": "comfortable",
+"v": [
+"comfy"
+]
+},
+{
+"s": "dependable",
+"v": [
+"reliable"
+]
+},
+{
+"s": "fragile",
+"v": [
+"delicate"
+]
+},
+{
+"s": "almost",
+"v": [
+"about",
+"most",
+"near"
+]
+},
+{
+"s": "envious",
+"v": [
+"jealous"
+]
+},
+{
+"s": "harsh",
+"v": [
+"rough"
+]
+},
+{
+"s": "reliable",
+"v": [
+"dependable"
+]
+},
+{
+"s": "wealthy",
+"v": [
+"loaded"
+]
+},
+{
+"s": "loudly",
+"v": [
+"loud"
+]
+},
+{
+"s": "adorable",
+"v": [
+"lovely"
+]
+},
+{
+"s": "ahead",
+"v": [
+"leading"
+]
+},
+{
+"s": "alive",
+"v": [
+"live"
+]
+},
+{
+"s": "bouncy",
+"v": [
+"live",
+"lively"
+]
+},
+{
+"s": "brightly",
+"v": [
+"bright"
+]
+},
+{
+"s": "older",
+"v": [
+"elderly"
+]
+},
+{
+"s": "softly",
+"v": [
+"quietly"
+]
+},
+{
+"s": "colourful",
+"v": [
+"colorful"
+]
+},
+{
+"s": "snowy",
+"v": [
+"white"
+]
+},
+{
+"s": "below",
+"v": [
+"beneath"
+]
+},
+{
+"s": "yucky",
+"v": [
+"disgusting"
+]
+},
+{
+"s": "easily",
+"v": [
+"easy"
+]
+},
+{
+"s": "immediately",
+"v": [
+"now"
+]
+},
+{
+"s": "quietly",
+"v": [
+"softly"
+]
+},
+{
+"s": "however",
+"v": [
+"still",
+"yet"
+]
+},
+{
+"s": "perfectly",
+"v": [
+"dead"
+]
+},
+{
+"s": "beneath",
+"v": [
+"below"
+]
+},
+{
+"s": "comfy",
+"v": [
+"comfortable"
+]
+},
+{
+"s": "golden",
+"v": [
+"gold"
+]
+},
+{
+"s": "hardly",
+"v": [
+"barely",
+"just"
+]
+},
+{
+"s": "afterwards",
+"v": [
+"later",
+"after"
+]
+},
+{
+"s": "actually",
+"v": [
+"really"
+]
+},
+{
+"s": "awesome",
+"v": [
+"amazing"
+]
+},
+{
+"s": "whatever",
+"v": [
+"any"
+]
+},
+{
+"s": "onwards",
+"v": [
+"ahead",
+"forward"
+]
+},
+{
+"s": "foxy",
+"v": [
+"tricky"
+]
+}
+],
+"antonym": [
+{
+"s": "sad",
+"v": [
+"glad"
+]
+},
+{
+"s": "new",
+"v": [
+"old"
+]
+},
+{
+"s": "other",
+"v": [
+"same"
+]
+},
+{
+"s": "some",
+"v": [
+"no"
+]
+},
+{
+"s": "never",
+"v": [
+"ever"
+]
+},
+{
+"s": "unexpected",
+"v": [
+"expected"
+]
+},
+{
+"s": "proud",
+"v": [
+"humble"
+]
+},
+{
+"s": "beautiful",
+"v": [
+"ugly"
+]
+},
+{
+"s": "soft",
+"v": [
+"hard"
+]
+},
+{
+"s": "different",
+"v": [
+"same"
+]
+},
+{
+"s": "quickly",
+"v": [
+"slowly"
+]
+},
+{
+"s": "dangerous",
+"v": [
+"safe"
+]
+},
+{
+"s": "slowly",
+"v": [
+"quickly"
+]
+},
+{
+"s": "late",
+"v": [
+"early"
+]
+},
+{
+"s": "easy",
+"v": [
+"difficult"
+]
+},
+{
+"s": "weak",
+"v": [
+"strong"
+]
+},
+{
+"s": "expensive",
+"v": [
+"cheap"
+]
+},
+{
+"s": "foolish",
+"v": [
+"wise"
+]
+},
+{
+"s": "difficult",
+"v": [
+"easy"
+]
+},
+{
+"s": "asleep",
+"v": [
+"awake"
+]
+},
+{
+"s": "unusual",
+"v": [
+"usual"
+]
+},
+{
+"s": "uncomfortable",
+"v": [
+"comfortable"
+]
+},
+{
+"s": "comfortable",
+"v": [
+"uncomfortable"
+]
+},
+{
+"s": "careless",
+"v": [
+"careful"
+]
+},
+{
+"s": "lively",
+"v": [
+"dull"
+]
+},
+{
+"s": "loudly",
+"v": [
+"softly"
+]
+},
+{
+"s": "less",
+"v": [
+"more"
+]
+},
+{
+"s": "impatient",
+"v": [
+"patient"
+]
+},
+{
+"s": "distant",
+"v": [
+"close"
+]
+},
+{
+"s": "sadly",
+"v": [
+"happily"
+]
+},
+{
+"s": "softly",
+"v": [
+"loudly"
+]
+},
+{
+"s": "below",
+"v": [
+"above"
+]
+},
+{
+"s": "unhappy",
+"v": [
+"happy"
+]
+},
+{
+"s": "quietly",
+"v": [
+"loudly"
+]
+},
+{
+"s": "downstairs",
+"v": [
+"upstairs"
+]
+},
+{
+"s": "beneath",
+"v": [
+"above"
+]
+},
+{
+"s": "luckily",
+"v": [
+"unfortunately"
+]
+},
+{
+"s": "comfy",
+"v": [
+"uncomfortable"
+]
+}
+]
+}

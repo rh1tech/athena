@@ -1,0 +1,401 @@
+[
+ {
+  "name": "Alabama",
+  "abbreviation": "AL",
+  "capital": "Montgomery",
+  "region": "South",
+  "nickname": "Yellowhammer State"
+ },
+ {
+  "name": "Alaska",
+  "abbreviation": "AK",
+  "capital": "Juneau",
+  "largest_city": "Anchorage",
+  "region": "West",
+  "nickname": "The Last Frontier"
+ },
+ {
+  "name": "Arizona",
+  "abbreviation": "AZ",
+  "capital": "Phoenix",
+  "largest_city": "Phoenix",
+  "region": "West",
+  "nickname": "Grand Canyon State"
+ },
+ {
+  "name": "Arkansas",
+  "abbreviation": "AR",
+  "capital": "Little Rock",
+  "largest_city": "Little Rock",
+  "region": "South",
+  "nickname": "The Natural State"
+ },
+ {
+  "name": "California",
+  "abbreviation": "CA",
+  "capital": "Sacramento",
+  "largest_city": "Los Angeles",
+  "region": "West",
+  "nickname": "Golden State"
+ },
+ {
+  "name": "Colorado",
+  "abbreviation": "CO",
+  "capital": "Denver",
+  "largest_city": "Denver",
+  "region": "West",
+  "nickname": "Centennial State"
+ },
+ {
+  "name": "Connecticut",
+  "abbreviation": "CT",
+  "capital": "Hartford",
+  "largest_city": "Bridgeport",
+  "region": "Northeast",
+  "nickname": "Constitution State"
+ },
+ {
+  "name": "Delaware",
+  "abbreviation": "DE",
+  "capital": "Dover",
+  "largest_city": "Wilmington",
+  "region": "South",
+  "nickname": "First State"
+ },
+ {
+  "name": "Florida",
+  "abbreviation": "FL",
+  "capital": "Tallahassee",
+  "largest_city": "Jacksonville",
+  "region": "South",
+  "nickname": "Sunshine State"
+ },
+ {
+  "name": "Georgia",
+  "abbreviation": "GA",
+  "capital": "Atlanta",
+  "largest_city": "Atlanta",
+  "region": "South",
+  "nickname": "Peach State"
+ },
+ {
+  "name": "Hawaii",
+  "abbreviation": "HI",
+  "capital": "Honolulu",
+  "largest_city": "Honolulu",
+  "region": "West",
+  "nickname": "Aloha State"
+ },
+ {
+  "name": "Idaho",
+  "abbreviation": "ID",
+  "capital": "Boise",
+  "largest_city": "Boise",
+  "region": "West",
+  "nickname": "Gem State"
+ },
+ {
+  "name": "Illinois",
+  "abbreviation": "IL",
+  "capital": "Springfield",
+  "largest_city": "Chicago",
+  "region": "Midwest",
+  "nickname": "Prairie State"
+ },
+ {
+  "name": "Indiana",
+  "abbreviation": "IN",
+  "capital": "Indianapolis",
+  "largest_city": "Indianapolis",
+  "region": "Midwest",
+  "nickname": "Hoosier State"
+ },
+ {
+  "name": "Iowa",
+  "abbreviation": "IA",
+  "capital": "Des Moines",
+  "largest_city": "Des Moines",
+  "region": "Midwest",
+  "nickname": "Hawkeye State"
+ },
+ {
+  "name": "Kansas",
+  "abbreviation": "KS",
+  "capital": "Topeka",
+  "largest_city": "Wichita",
+  "region": "Midwest",
+  "nickname": "Sunflower State"
+ },
+ {
+  "name": "Kentucky",
+  "abbreviation": "KY",
+  "capital": "Frankfort",
+  "largest_city": "Louisville",
+  "region": "South",
+  "nickname": "Bluegrass State"
+ },
+ {
+  "name": "Louisiana",
+  "abbreviation": "LA",
+  "capital": "Baton Rouge",
+  "largest_city": "New Orleans",
+  "region": "South",
+  "nickname": "Pelican State"
+ },
+ {
+  "name": "Maine",
+  "abbreviation": "ME",
+  "capital": "Augusta",
+  "largest_city": "Portland",
+  "region": "Northeast",
+  "nickname": "Pine Tree State"
+ },
+ {
+  "name": "Maryland",
+  "abbreviation": "MD",
+  "capital": "Annapolis",
+  "largest_city": "Baltimore",
+  "region": "South",
+  "nickname": "Old Line State"
+ },
+ {
+  "name": "Massachusetts",
+  "abbreviation": "MA",
+  "capital": "Boston",
+  "largest_city": "Boston",
+  "region": "Northeast",
+  "nickname": "Bay State"
+ },
+ {
+  "name": "Michigan",
+  "abbreviation": "MI",
+  "capital": "Lansing",
+  "largest_city": "Detroit",
+  "region": "Midwest",
+  "nickname": "Great Lakes State"
+ },
+ {
+  "name": "Minnesota",
+  "abbreviation": "MN",
+  "capital": "Saint Paul",
+  "largest_city": "Minneapolis",
+  "region": "Midwest",
+  "nickname": "North Star State"
+ },
+ {
+  "name": "Mississippi",
+  "abbreviation": "MS",
+  "capital": "Jackson",
+  "largest_city": "Jackson",
+  "region": "South",
+  "nickname": "Magnolia State"
+ },
+ {
+  "name": "Missouri",
+  "abbreviation": "MO",
+  "capital": "Jefferson City",
+  "largest_city": "Kansas City",
+  "region": "Midwest",
+  "nickname": "Show Me State"
+ },
+ {
+  "name": "Montana",
+  "abbreviation": "MT",
+  "capital": "Helena",
+  "largest_city": "Billings",
+  "region": "West",
+  "nickname": "Treasure State"
+ },
+ {
+  "name": "Nebraska",
+  "abbreviation": "NE",
+  "capital": "Lincoln",
+  "largest_city": "Omaha",
+  "region": "Midwest",
+  "nickname": "Cornhusker State"
+ },
+ {
+  "name": "Nevada",
+  "abbreviation": "NV",
+  "capital": "Carson City",
+  "largest_city": "Las Vegas",
+  "region": "West",
+  "nickname": "Silver State"
+ },
+ {
+  "name": "New Hampshire",
+  "abbreviation": "NH",
+  "capital": "Concord",
+  "largest_city": "Manchester",
+  "region": "Northeast",
+  "nickname": "Granite State"
+ },
+ {
+  "name": "New Jersey",
+  "abbreviation": "NJ",
+  "capital": "Trenton",
+  "largest_city": "Newark",
+  "region": "Northeast",
+  "nickname": "Garden State"
+ },
+ {
+  "name": "New Mexico",
+  "abbreviation": "NM",
+  "capital": "Santa Fe",
+  "largest_city": "Albuquerque",
+  "region": "West",
+  "nickname": "Land of Enchantment"
+ },
+ {
+  "name": "New York",
+  "abbreviation": "NY",
+  "capital": "Albany",
+  "largest_city": "New York City",
+  "region": "Northeast",
+  "nickname": "Empire State"
+ },
+ {
+  "name": "North Carolina",
+  "abbreviation": "NC",
+  "capital": "Raleigh",
+  "largest_city": "Charlotte",
+  "region": "South",
+  "nickname": "Tar Heel State"
+ },
+ {
+  "name": "North Dakota",
+  "abbreviation": "ND",
+  "capital": "Bismarck",
+  "largest_city": "Fargo",
+  "region": "Midwest",
+  "nickname": "Peace Garden State"
+ },
+ {
+  "name": "Ohio",
+  "abbreviation": "OH",
+  "capital": "Columbus",
+  "largest_city": "Columbus",
+  "region": "Midwest",
+  "nickname": "Buckeye State"
+ },
+ {
+  "name": "Oklahoma",
+  "abbreviation": "OK",
+  "capital": "Oklahoma City",
+  "largest_city": "Oklahoma City",
+  "region": "South",
+  "nickname": "Sooner State"
+ },
+ {
+  "name": "Oregon",
+  "abbreviation": "OR",
+  "capital": "Salem",
+  "largest_city": "Portland",
+  "region": "West",
+  "nickname": "Beaver State"
+ },
+ {
+  "name": "Pennsylvania",
+  "abbreviation": "PA",
+  "capital": "Harrisburg",
+  "largest_city": "Philadelphia",
+  "region": "Northeast",
+  "nickname": "Keystone State"
+ },
+ {
+  "name": "Rhode Island",
+  "abbreviation": "RI",
+  "capital": "Providence",
+  "largest_city": "Providence",
+  "region": "Northeast",
+  "nickname": "Ocean State"
+ },
+ {
+  "name": "South Carolina",
+  "abbreviation": "SC",
+  "capital": "Columbia",
+  "largest_city": "Charleston",
+  "region": "South",
+  "nickname": "Palmetto State"
+ },
+ {
+  "name": "South Dakota",
+  "abbreviation": "SD",
+  "capital": "Pierre",
+  "largest_city": "Sioux Falls",
+  "region": "Midwest",
+  "nickname": "Mount Rushmore State"
+ },
+ {
+  "name": "Tennessee",
+  "abbreviation": "TN",
+  "capital": "Nashville",
+  "largest_city": "Nashville",
+  "region": "South",
+  "nickname": "Volunteer State"
+ },
+ {
+  "name": "Texas",
+  "abbreviation": "TX",
+  "capital": "Austin",
+  "largest_city": "Houston",
+  "region": "South",
+  "nickname": "Lone Star State"
+ },
+ {
+  "name": "Utah",
+  "abbreviation": "UT",
+  "capital": "Salt Lake City",
+  "largest_city": "Salt Lake City",
+  "region": "West",
+  "nickname": "Beehive State"
+ },
+ {
+  "name": "Vermont",
+  "abbreviation": "VT",
+  "capital": "Montpelier",
+  "largest_city": "Burlington",
+  "region": "Northeast",
+  "nickname": "Green Mountain State"
+ },
+ {
+  "name": "Virginia",
+  "abbreviation": "VA",
+  "capital": "Richmond",
+  "largest_city": "Virginia Beach",
+  "region": "South",
+  "nickname": "Old Dominion"
+ },
+ {
+  "name": "Washington",
+  "abbreviation": "WA",
+  "capital": "Olympia",
+  "largest_city": "Seattle",
+  "region": "West",
+  "nickname": "Evergreen State"
+ },
+ {
+  "name": "West Virginia",
+  "abbreviation": "WV",
+  "capital": "Charleston",
+  "largest_city": "Charleston",
+  "region": "South",
+  "nickname": "Mountain State"
+ },
+ {
+  "name": "Wisconsin",
+  "abbreviation": "WI",
+  "capital": "Madison",
+  "largest_city": "Milwaukee",
+  "region": "Midwest",
+  "nickname": "Badger State"
+ },
+ {
+  "name": "Wyoming",
+  "abbreviation": "WY",
+  "capital": "Cheyenne",
+  "largest_city": "Cheyenne",
+  "region": "West",
+  "nickname": "Equality State"
+ }
+]

@@ -1,0 +1,9862 @@
+[
+{
+"s": "Hansel and Gretel",
+"qid": "Q11829",
+"v": [
+"Jacob Grimm",
+"Brothers Grimm",
+"Wilhelm Grimm"
+],
+"vq": [
+"Q6701",
+"Q2793",
+"Q6714"
+]
+},
+{
+"s": "Snow White",
+"qid": "Q11831",
+"v": [
+"Brothers Grimm"
+],
+"vq": [
+"Q2793"
+]
+},
+{
+"s": "The Steadfast Tin Soldier",
+"qid": "Q11872",
+"v": [
+"Hans Christian Andersen"
+],
+"vq": [
+"Q5673"
+]
+},
+{
+"s": "The Little Match Girl",
+"qid": "Q11876",
+"v": [
+"Hans Christian Andersen"
+],
+"vq": [
+"Q5673"
+]
+},
+{
+"s": "The Emperor's New Clothes",
+"qid": "Q11866",
+"v": [
+"Hans Christian Andersen"
+],
+"vq": [
+"Q5673"
+]
+},
+{
+"s": "Thumbelina",
+"qid": "Q11870",
+"v": [
+"Hans Christian Andersen"
+],
+"vq": [
+"Q5673"
+]
+},
+{
+"s": "The Princess and the Pea",
+"qid": "Q11861",
+"v": [
+"Hans Christian Andersen"
+],
+"vq": [
+"Q5673"
+]
+},
+{
+"s": "The Little Mermaid",
+"qid": "Q11859",
+"v": [
+"Hans Christian Andersen"
+],
+"vq": [
+"Q5673"
+]
+},
+{
+"s": "All Quiet on the Western Front",
+"qid": "Q207332",
+"v": [
+"Erich Maria Remarque"
+],
+"vq": [
+"Q47293"
+]
+},
+{
+"s": "The Merchant of Venice",
+"qid": "Q206400",
+"v": [
+"William Shakespeare"
+],
+"vq": [
+"Q692"
+]
+},
+{
+"s": "The Decameron",
+"qid": "Q16438",
+"v": [
+"Giovanni Boccaccio"
+],
+"vq": [
+"Q1402"
+]
+},
+{
+"s": "Lolita",
+"qid": "Q127149",
+"v": [
+"Vladimir Nabokov"
+],
+"vq": [
+"Q36591"
+]
+},
+{
+"s": "The Lord of the Rings",
+"qid": "Q15228",
+"v": [
+"J. R. R. Tolkien"
+],
+"vq": [
+"Q892"
+]
+},
+{
+"s": "The Snow Queen",
+"qid": "Q11880",
+"v": [
+"Hans Christian Andersen"
+],
+"vq": [
+"Q5673"
+]
+},
+{
+"s": "Watchmen",
+"qid": "Q128444",
+"v": [
+"Alan Moore",
+"Dave Gibbons"
+],
+"vq": [
+"Q205739",
+"Q445765"
+]
+},
+{
+"s": "The Republic",
+"qid": "Q123397",
+"v": [
+"Plato"
+],
+"vq": [
+"Q859"
+]
+},
+{
+"s": "The Green Book",
+"qid": "Q107790",
+"v": [
+"Muammar Gaddafi"
+],
+"vq": [
+"Q19878"
+]
+},
+{
+"s": "Casino Royale",
+"qid": "Q1047711",
+"v": [
+"Ian Fleming"
+],
+"vq": [
+"Q82104"
+]
+},
+{
+"s": "The Golden Ass",
+"qid": "Q1044767",
+"v": [
+"Apuleius"
+],
+"vq": [
+"Q170512"
+]
+},
+{
+"s": "The Cask of Amontillado",
+"qid": "Q1130590",
+"v": [
+"Edgar Allan Poe"
+],
+"vq": [
+"Q16867"
+]
+},
+{
+"s": "First Epistle to the Thessalonians",
+"qid": "Q131115",
+"v": [
+"Paul the Apostle"
+],
+"vq": [
+"Q9200"
+]
+},
+{
+"s": "The Vagina Monologues",
+"qid": "Q127546",
+"v": [
+"Eve Ensler"
+],
+"vq": [
+"Q2086841"
+]
+},
+{
+"s": "Epistle to Philemon",
+"qid": "Q131104",
+"v": [
+"Paul the Apostle"
+],
+"vq": [
+"Q9200"
+]
+},
+{
+"s": "The Cry of the Icemark",
+"qid": "Q1130859",
+"v": [
+"Stuart Hill"
+],
+"vq": [
+"Q2270271"
+]
+},
+{
+"s": "Nineteen Eighty-Four",
+"qid": "Q208460",
+"v": [
+"George Orwell"
+],
+"vq": [
+"Q3335"
+]
+},
+{
+"s": "Moonrise",
+"qid": "Q1066455",
+"v": [
+"Erin Hunter",
+"Cherith Baldry"
+],
+"vq": [
+"Q641740",
+"Q465339"
+]
+},
+{
+"s": "Forest of Secrets",
+"qid": "Q1066506",
+"v": [
+"Erin Hunter",
+"Cherith Baldry",
+"Victoria Holmes"
+],
+"vq": [
+"Q641740",
+"Q465339",
+"Q522277"
+]
+},
+{
+"s": "The Idiot",
+"qid": "Q210784",
+"v": [
+"Fyodor Dostoyevsky"
+],
+"vq": [
+"Q991"
+]
+},
+{
+"s": "Old Testament",
+"qid": "Q19786",
+"v": [
+"various authors"
+],
+"vq": [
+"Q2818964"
+]
+},
+{
+"s": "Waiting for Godot",
+"qid": "Q19871",
+"v": [
+"Samuel Beckett"
+],
+"vq": [
+"Q37327"
+]
+},
+{
+"s": "A Dangerous Path",
+"qid": "Q1066435",
+"v": [
+"Cherith Baldry",
+"Victoria Holmes",
+"Erin Hunter"
+],
+"vq": [
+"Q465339",
+"Q522277",
+"Q641740"
+]
+},
+{
+"s": "The Maid of Orleans",
+"qid": "Q1125010",
+"v": [
+"Friedrich Schiller"
+],
+"vq": [
+"Q22670"
+]
+},
+{
+"s": "Blade of Fire",
+"qid": "Q1130867",
+"v": [
+"Stuart Hill"
+],
+"vq": [
+"Q2270271"
+]
+},
+{
+"s": "The Tatami Galaxy",
+"qid": "Q1134458",
+"v": [
+"Tomihiko Morimi"
+],
+"vq": [
+"Q3247979"
+]
+},
+{
+"s": "Cyrano de Bergerac",
+"qid": "Q1048916",
+"v": [
+"Edmond Rostand"
+],
+"vq": [
+"Q202749"
+]
+},
+{
+"s": "Erewhon",
+"qid": "Q1350048",
+"v": [
+"Samuel Butler"
+],
+"vq": [
+"Q312829"
+]
+},
+{
+"s": "Bluebeard",
+"qid": "Q161138",
+"v": [
+"Charles Perrault"
+],
+"vq": [
+"Q128460"
+]
+},
+{
+"s": "Vita Nuova",
+"qid": "Q18084",
+"v": [
+"Dante Alighieri"
+],
+"vq": [
+"Q1067"
+]
+},
+{
+"s": "Down and Out in Paris and London",
+"qid": "Q1355487",
+"v": [
+"George Orwell"
+],
+"vq": [
+"Q3335"
+]
+},
+{
+"s": "Second Epistle to the Thessalonians",
+"qid": "Q131107",
+"v": [
+"Paul the Apostle"
+],
+"vq": [
+"Q9200"
+]
+},
+{
+"s": "The Heart of a Dog",
+"qid": "Q1345004",
+"v": [
+"Mikhail Bulgakov"
+],
+"vq": [
+"Q835"
+]
+},
+{
+"s": "Stabat Mater",
+"qid": "Q210080",
+"v": [
+"Jacopone da Todi"
+],
+"vq": [
+"Q317267"
+]
+},
+{
+"s": "War and Peace",
+"qid": "Q161531",
+"v": [
+"Leo Tolstoy"
+],
+"vq": [
+"Q7243"
+]
+},
+{
+"s": "The Grapes of Wrath",
+"qid": "Q215983",
+"v": [
+"John Steinbeck"
+],
+"vq": [
+"Q39212"
+]
+},
+{
+"s": "The Great Gatsby",
+"qid": "Q214371",
+"v": [
+"F. Scott Fitzgerald"
+],
+"vq": [
+"Q93354"
+]
+},
+{
+"s": "Rip Van Winkle",
+"qid": "Q1129589",
+"v": [
+"Washington Irving"
+],
+"vq": [
+"Q181667"
+]
+},
+{
+"s": "Goldilocks and the Three Bears",
+"qid": "Q128917",
+"v": [
+"Robert Southey"
+],
+"vq": [
+"Q216838"
+]
+},
+{
+"s": "The English Patient",
+"qid": "Q1292533",
+"v": [
+"Michael Ondaatje"
+],
+"vq": [
+"Q313593"
+]
+},
+{
+"s": "Jaws",
+"qid": "Q1322449",
+"v": [
+"Peter Benchley"
+],
+"vq": [
+"Q333251"
+]
+},
+{
+"s": "Venus and Adonis",
+"qid": "Q1066765",
+"v": [
+"William Shakespeare"
+],
+"vq": [
+"Q692"
+]
+},
+{
+"s": "To Kill a Mockingbird",
+"qid": "Q212340",
+"v": [
+"Harper Lee"
+],
+"vq": [
+"Q182658"
+]
+},
+{
+"s": "The Beginning Place",
+"qid": "Q1144667",
+"v": [
+"Ursula K. Le Guin"
+],
+"vq": [
+"Q181659"
+]
+},
+{
+"s": "Commentarii de Bello Gallico",
+"qid": "Q106199",
+"v": [
+"Julius Caesar"
+],
+"vq": [
+"Q1048"
+]
+},
+{
+"s": "Don Juan",
+"qid": "Q1245187",
+"v": [
+"Lord Byron"
+],
+"vq": [
+"Q5679"
+]
+},
+{
+"s": "The Spanish Tragedy",
+"qid": "Q1115255",
+"v": [
+"Thomas Kyd"
+],
+"vq": [
+"Q337082"
+]
+},
+{
+"s": "The Grand Inquisitor",
+"qid": "Q1113102",
+"v": [
+"Fyodor Dostoyevsky"
+],
+"vq": [
+"Q991"
+]
+},
+{
+"s": "The Power of One",
+"qid": "Q1089763",
+"v": [
+"Bryce Courtenay"
+],
+"vq": [
+"Q128837"
+]
+},
+{
+"s": "Howards End",
+"qid": "Q1146642",
+"v": [
+"E. M. Forster"
+],
+"vq": [
+"Q189119"
+]
+},
+{
+"s": "The Hunting of the Snark",
+"qid": "Q1079681",
+"v": [
+"Lewis Carroll"
+],
+"vq": [
+"Q38082"
+]
+},
+{
+"s": "New Atlantis",
+"qid": "Q1233830",
+"v": [
+"Francis Bacon"
+],
+"vq": [
+"Q37388"
+]
+},
+{
+"s": "The Titan's Curse",
+"qid": "Q1140036",
+"v": [
+"Rick Riordan"
+],
+"vq": [
+"Q212727"
+]
+},
+{
+"s": "Jerusalem Delivered",
+"qid": "Q1053313",
+"v": [
+"Torquato Tasso"
+],
+"vq": [
+"Q168962"
+]
+},
+{
+"s": "The Age of Extremes",
+"qid": "Q1368077",
+"v": [
+"Eric Hobsbawm"
+],
+"vq": [
+"Q34933"
+]
+},
+{
+"s": "Elckerlijc",
+"qid": "Q1325504",
+"v": [
+"Peter van Diest"
+],
+"vq": [
+"Q2984676"
+]
+},
+{
+"s": "Infinite Jest",
+"qid": "Q1077445",
+"v": [
+"David Foster Wallace"
+],
+"vq": [
+"Q313246"
+]
+},
+{
+"s": "The House of the Seven Gables",
+"qid": "Q1141732",
+"v": [
+"Nathaniel Hawthorne"
+],
+"vq": [
+"Q69339"
+]
+},
+{
+"s": "Yotsuya Kaidan",
+"qid": "Q1339373",
+"v": [
+"Tsuruya Nanboku IV"
+],
+"vq": [
+"Q2458613"
+]
+},
+{
+"s": "Heart of Darkness",
+"qid": "Q129778",
+"v": [
+"Joseph Conrad"
+],
+"vq": [
+"Q82925"
+]
+},
+{
+"s": "Animal Farm",
+"qid": "Q1396889",
+"v": [
+"George Orwell"
+],
+"vq": [
+"Q3335"
+]
+},
+{
+"s": "Epistle to the Galatians",
+"qid": "Q128620",
+"v": [
+"Paul the Apostle"
+],
+"vq": [
+"Q9200"
+]
+},
+{
+"s": "Great Expectations",
+"qid": "Q219552",
+"v": [
+"Charles Dickens"
+],
+"vq": [
+"Q5686"
+]
+},
+{
+"s": "The Massacre at Paris",
+"qid": "Q1239178",
+"v": [
+"Christopher Marlowe"
+],
+"vq": [
+"Q28975"
+]
+},
+{
+"s": "Gospel of Mark",
+"qid": "Q107388",
+"v": [
+"Mark the Evangelist"
+],
+"vq": [
+"Q31966"
+]
+},
+{
+"s": "Hyouka",
+"qid": "Q1339165",
+"v": [
+"Honobu Yonezawa"
+],
+"vq": [
+"Q9323704"
+]
+},
+{
+"s": "The City of God",
+"qid": "Q212318",
+"v": [
+"Augustine of Hippo"
+],
+"vq": [
+"Q8018"
+]
+},
+{
+"s": "Fanny Hill",
+"qid": "Q1395765",
+"v": [
+"John Cleland"
+],
+"vq": [
+"Q460861"
+]
+},
+{
+"s": "The 39 Clues",
+"qid": "Q130438",
+"v": [
+"Rick Riordan",
+"Margaret Peterson Haddix",
+"Linda Sue Park",
+"Roland Smith"
+],
+"vq": [
+"Q212727",
+"Q540024",
+"Q910538",
+"Q2110818"
+]
+},
+{
+"s": "The Invisible Man",
+"qid": "Q1539509",
+"v": [
+"H. G. Wells"
+],
+"vq": [
+"Q42511"
+]
+},
+{
+"s": "An Outcast of the Islands",
+"qid": "Q1090444",
+"v": [
+"Joseph Conrad"
+],
+"vq": [
+"Q82925"
+]
+},
+{
+"s": "The Well of Loneliness",
+"qid": "Q1514807",
+"v": [
+"Radclyffe Hall"
+],
+"vq": [
+"Q237639"
+]
+},
+{
+"s": "About the Mystery of the Letters",
+"qid": "Q1526203",
+"v": [
+"Pseudo-Sabas"
+],
+"vq": [
+"Q120727675"
+]
+},
+{
+"s": "Playing for Pizza",
+"qid": "Q1577004",
+"v": [
+"John Grisham"
+],
+"vq": [
+"Q106465"
+]
+},
+{
+"s": "V.",
+"qid": "Q1191071",
+"v": [
+"Thomas Pynchon"
+],
+"vq": [
+"Q35155"
+]
+},
+{
+"s": "The Boy Who Cried Wolf",
+"qid": "Q1190945",
+"v": [
+"Aesop"
+],
+"vq": [
+"Q43423"
+]
+},
+{
+"s": "The Fox and the Grapes",
+"qid": "Q1193645",
+"v": [
+"Aesop"
+],
+"vq": [
+"Q43423"
+]
+},
+{
+"s": "Cancer Ward",
+"qid": "Q1093483",
+"v": [
+"Aleksandr Solzhenitsyn"
+],
+"vq": [
+"Q34474"
+]
+},
+{
+"s": "Grimms' fairy tales",
+"qid": "Q163027",
+"v": [
+"Jacob Grimm",
+"Wilhelm Grimm"
+],
+"vq": [
+"Q6701",
+"Q6714"
+]
+},
+{
+"s": "The Tinderbox",
+"qid": "Q1167862",
+"v": [
+"Hans Christian Andersen"
+],
+"vq": [
+"Q5673"
+]
+},
+{
+"s": "Hamzanama",
+"qid": "Q1574072",
+"v": [
+"Ghalib Lakhnavi"
+],
+"vq": [
+"Q42435995"
+]
+},
+{
+"s": "Second Epistle to the Corinthians",
+"qid": "Q123808",
+"v": [
+"Paul the Apostle"
+],
+"vq": [
+"Q9200"
+]
+},
+{
+"s": "De mulieribus claris",
+"qid": "Q1169267",
+"v": [
+"Giovanni Boccaccio"
+],
+"vq": [
+"Q1402"
+]
+},
+{
+"s": "Treatise on the people of Wa",
+"qid": "Q1135798",
+"v": [
+"Chen Shou"
+],
+"vq": [
+"Q468890"
+]
+},
+{
+"s": "The Resistible Rise of Arturo Ui",
+"qid": "Q1198320",
+"v": [
+"Bertolt Brecht"
+],
+"vq": [
+"Q38757"
+]
+},
+{
+"s": "Hop-o'-My-Thumb",
+"qid": "Q1199243",
+"v": [
+"Charles Perrault"
+],
+"vq": [
+"Q128460"
+]
+},
+{
+"s": "The Swineherd",
+"qid": "Q1196800",
+"v": [
+"Hans Christian Andersen"
+],
+"vq": [
+"Q5673"
+]
+},
+{
+"s": "The Book of the Law",
+"qid": "Q1169632",
+"v": [
+"Aleister Crowley"
+],
+"vq": [
+"Q172684"
+]
+},
+{
+"s": "The Gift of the Magi",
+"qid": "Q1168338",
+"v": [
+"O. Henry"
+],
+"vq": [
+"Q172788"
+]
+},
+{
+"s": "The Wonderful Wizard of Oz",
+"qid": "Q130295",
+"v": [
+"L. Frank Baum"
+],
+"vq": [
+"Q207544"
+]
+},
+{
+"s": "The Marriage of Figaro",
+"qid": "Q1199684",
+"v": [
+"Pierre-Augustin de Beaumarchais"
+],
+"vq": [
+"Q70326"
+]
+},
+{
+"s": "Kubla Khan",
+"qid": "Q1089037",
+"v": [
+"Samuel Taylor Coleridge"
+],
+"vq": [
+"Q82409"
+]
+},
+{
+"s": "Out of the Silent Planet",
+"qid": "Q1687429",
+"v": [
+"C. S. Lewis"
+],
+"vq": [
+"Q9204"
+]
+},
+{
+"s": "The Wee Free Men",
+"qid": "Q1517543",
+"v": [
+"Terry Pratchett"
+],
+"vq": [
+"Q46248"
+]
+},
+{
+"s": "A Journey to the Centre of the Earth",
+"qid": "Q219457",
+"v": [
+"Jules Verne"
+],
+"vq": [
+"Q33977"
+]
+},
+{
+"s": "Tao Te Ching",
+"qid": "Q134425",
+"v": [
+"Laozi"
+],
+"vq": [
+"Q9333"
+]
+},
+{
+"s": "The Lathe of Heaven",
+"qid": "Q132062",
+"v": [
+"Ursula K. Le Guin"
+],
+"vq": [
+"Q181659"
+]
+},
+{
+"s": "The Nightingale",
+"qid": "Q1200454",
+"v": [
+"Hans Christian Andersen"
+],
+"vq": [
+"Q5673"
+]
+},
+{
+"s": "The Marvelous Land of Oz",
+"qid": "Q1659447",
+"v": [
+"L. Frank Baum"
+],
+"vq": [
+"Q207544"
+]
+},
+{
+"s": "Leaves of Grass",
+"qid": "Q132042",
+"v": [
+"Walt Whitman"
+],
+"vq": [
+"Q81438"
+]
+},
+{
+"s": "Rage",
+"qid": "Q277260",
+"v": [
+"Stephen King"
+],
+"vq": [
+"Q39829"
+]
+},
+{
+"s": "Gorboduc",
+"qid": "Q1038249",
+"v": [
+"Thomas Norton"
+],
+"vq": [
+"Q337443"
+]
+},
+{
+"s": "The Expression of the Emotions in Man and Animals",
+"qid": "Q1192325",
+"v": [
+"Charles Darwin"
+],
+"vq": [
+"Q1035"
+]
+},
+{
+"s": "The Pillars of the Earth",
+"qid": "Q1163227",
+"v": [
+"Ken Follett"
+],
+"vq": [
+"Q210669"
+]
+},
+{
+"s": "Dying of the Light",
+"qid": "Q135165",
+"v": [
+"George R. R. Martin"
+],
+"vq": [
+"Q181677"
+]
+},
+{
+"s": "William Wilson",
+"qid": "Q1275853",
+"v": [
+"Edgar Allan Poe"
+],
+"vq": [
+"Q16867"
+]
+},
+{
+"s": "The Game of Love and Chance",
+"qid": "Q1170425",
+"v": [
+"Pierre de Marivaux"
+],
+"vq": [
+"Q49478"
+]
+},
+{
+"s": "The Cold Heart",
+"qid": "Q1171377",
+"v": [
+"Wilhelm Hauff"
+],
+"vq": [
+"Q57966"
+]
+},
+{
+"s": "The Prophet",
+"qid": "Q1196302",
+"v": [
+"Kahlil Gibran"
+],
+"vq": [
+"Q47737"
+]
+},
+{
+"s": "The Mystery of Edwin Drood",
+"qid": "Q1168105",
+"v": [
+"Charles Dickens"
+],
+"vq": [
+"Q5686"
+]
+},
+{
+"s": "Wyrd Sisters",
+"qid": "Q1765450",
+"v": [
+"Terry Pratchett"
+],
+"vq": [
+"Q46248"
+]
+},
+{
+"s": "The Landlady",
+"qid": "Q1217594",
+"v": [
+"Roald Dahl"
+],
+"vq": [
+"Q25161"
+]
+},
+{
+"s": "The Twits",
+"qid": "Q1217792",
+"v": [
+"Roald Dahl"
+],
+"vq": [
+"Q25161"
+]
+},
+{
+"s": "Gulliver's Travels",
+"qid": "Q181488",
+"v": [
+"Jonathan Swift"
+],
+"vq": [
+"Q41166"
+]
+},
+{
+"s": "The Perfumed Garden",
+"qid": "Q1199496",
+"v": [
+"Muhammad al-Nafzawi"
+],
+"vq": [
+"Q2962111"
+]
+},
+{
+"s": "Injil",
+"qid": "Q1762323",
+"v": [
+"God in Islam"
+],
+"vq": [
+"Q2095353"
+]
+},
+{
+"s": "Inkheart",
+"qid": "Q1458903",
+"v": [
+"Cornelia Funke"
+],
+"vq": [
+"Q57971"
+]
+},
+{
+"s": "Island of the Blue Dolphins",
+"qid": "Q1453053",
+"v": [
+"Scott O'Dell"
+],
+"vq": [
+"Q114509"
+]
+},
+{
+"s": "A Visit from St. Nicholas",
+"qid": "Q1704645",
+"v": [
+"Clement Clarke Moore"
+],
+"vq": [
+"Q2978887"
+]
+},
+{
+"s": "The Conqueror Worm",
+"qid": "Q1711962",
+"v": [
+"Edgar Allan Poe"
+],
+"vq": [
+"Q16867"
+]
+},
+{
+"s": "Yellowfang's Secret",
+"qid": "Q17059298",
+"v": [
+"Erin Hunter",
+"Cherith Baldry"
+],
+"vq": [
+"Q641740",
+"Q465339"
+]
+},
+{
+"s": "Siesta",
+"qid": "Q17090247",
+"v": [
+"Shampa Sinha"
+],
+"vq": [
+"Q16210452"
+]
+},
+{
+"s": "Journalists",
+"qid": "Q18407833",
+"v": [
+"Sergey Khummedov"
+],
+"vq": [
+"Q17908513"
+]
+},
+{
+"s": "A Feast for Crows",
+"qid": "Q1764445",
+"v": [
+"George R. R. Martin"
+],
+"vq": [
+"Q181677"
+]
+},
+{
+"s": "Lost Horizon",
+"qid": "Q1199794",
+"v": [
+"James Hilton"
+],
+"vq": [
+"Q43227"
+]
+},
+{
+"s": "Devi-Bhagavata Purana",
+"qid": "Q1206749",
+"v": [
+"Vyasa"
+],
+"vq": [
+"Q330521"
+]
+},
+{
+"s": "Keep the Aspidistra Flying",
+"qid": "Q1217656",
+"v": [
+"George Orwell"
+],
+"vq": [
+"Q3335"
+]
+},
+{
+"s": "Percy Jackson's Greek Gods",
+"qid": "Q18387659",
+"v": [
+"Rick Riordan"
+],
+"vq": [
+"Q212727"
+]
+},
+{
+"s": "The Son of Neptune",
+"qid": "Q1277076",
+"v": [
+"Rick Riordan"
+],
+"vq": [
+"Q212727"
+]
+},
+{
+"s": "A Dog of Flanders",
+"qid": "Q11036624",
+"v": [
+"Ouida"
+],
+"vq": [
+"Q258001"
+]
+},
+{
+"s": "A Little Princess",
+"qid": "Q10483376",
+"v": [
+"Frances Hodgson Burnett"
+],
+"vq": [
+"Q276028"
+]
+},
+{
+"s": "Tamburlaine",
+"qid": "Q1214597",
+"v": [
+"Christopher Marlowe"
+],
+"vq": [
+"Q28975"
+]
+},
+{
+"s": "Educating Rita",
+"qid": "Q1682792",
+"v": [
+"Willy Russell"
+],
+"vq": [
+"Q761466"
+]
+},
+{
+"s": "Allegiant",
+"qid": "Q15238761",
+"v": [
+"Veronica Roth"
+],
+"vq": [
+"Q328212"
+]
+},
+{
+"s": "The Story of Mankind",
+"qid": "Q13802568",
+"v": [
+"Hendrik Willem van Loon"
+],
+"vq": [
+"Q959097"
+]
+},
+{
+"s": "The Walrus and the Carpenter",
+"qid": "Q1290846",
+"v": [
+"Lewis Carroll"
+],
+"vq": [
+"Q38082"
+]
+},
+{
+"s": "The Crucible",
+"qid": "Q1183443",
+"v": [
+"Arthur Miller"
+],
+"vq": [
+"Q80596"
+]
+},
+{
+"s": "A Wizard of Earthsea",
+"qid": "Q1771810",
+"v": [
+"Ursula K. Le Guin"
+],
+"vq": [
+"Q181659"
+]
+},
+{
+"s": "Like Water for Chocolate",
+"qid": "Q1777072",
+"v": [
+"Laura Esquivel"
+],
+"vq": [
+"Q230586"
+]
+},
+{
+"s": "Johnny the Walrus",
+"qid": "Q109973553",
+"v": [
+"Matt Walsh"
+],
+"vq": [
+"Q100417135"
+]
+},
+{
+"s": "The Corsair",
+"qid": "Q1751431",
+"v": [
+"Lord Byron"
+],
+"vq": [
+"Q5679"
+]
+},
+{
+"s": "The Rape of Lucrece",
+"qid": "Q1398793",
+"v": [
+"William Shakespeare"
+],
+"vq": [
+"Q692"
+]
+},
+{
+"s": "The Sketch Book of Geoffrey Crayon, Gent.",
+"qid": "Q1170393",
+"v": [
+"Washington Irving"
+],
+"vq": [
+"Q181667"
+]
+},
+{
+"s": "A Modern Utopia",
+"qid": "Q1249074",
+"v": [
+"H. G. Wells"
+],
+"vq": [
+"Q42511"
+]
+},
+{
+"s": "Wicked",
+"qid": "Q1735754",
+"v": [
+"Gregory Maguire"
+],
+"vq": [
+"Q736137"
+]
+},
+{
+"s": "General Secretary Xi Jinping important speech series",
+"qid": "Q17500933",
+"v": [
+"Xi Jinping"
+],
+"vq": [
+"Q15031"
+]
+},
+{
+"s": "Pentamerone",
+"qid": "Q1473417",
+"v": [
+"Giambattista Basile"
+],
+"vq": [
+"Q555291"
+]
+},
+{
+"s": "Jo's Boys",
+"qid": "Q1436824",
+"v": [
+"Louisa May Alcott"
+],
+"vq": [
+"Q185696"
+]
+},
+{
+"s": "An Old-Fashioned Girl",
+"qid": "Q1448469",
+"v": [
+"Louisa May Alcott"
+],
+"vq": [
+"Q185696"
+]
+},
+{
+"s": "Theory of the Earth",
+"qid": "Q15015194",
+"v": [
+"James Hutton"
+],
+"vq": [
+"Q192927"
+]
+},
+{
+"s": "The Reptile Room",
+"qid": "Q1771382",
+"v": [
+"Daniel Handler"
+],
+"vq": [
+"Q1060636"
+]
+},
+{
+"s": "Funeral Blues",
+"qid": "Q1474247",
+"v": [
+"W. H. Auden"
+],
+"vq": [
+"Q178698"
+]
+},
+{
+"s": "The Book of the City of Ladies",
+"qid": "Q1479512",
+"v": [
+"Christine de Pizan"
+],
+"vq": [
+"Q234816"
+]
+},
+{
+"s": "Chasing Vermeer",
+"qid": "Q1170049",
+"v": [
+"Blue Balliett"
+],
+"vq": [
+"Q2283031"
+]
+},
+{
+"s": "Angels & Demons",
+"qid": "Q182502",
+"v": [
+"Dan Brown"
+],
+"vq": [
+"Q7345"
+]
+},
+{
+"s": "Theogony",
+"qid": "Q156498",
+"v": [
+"Hesiod"
+],
+"vq": [
+"Q44233"
+]
+},
+{
+"s": "A Game of Thrones",
+"qid": "Q1751870",
+"v": [
+"George R. R. Martin"
+],
+"vq": [
+"Q181677"
+]
+},
+{
+"s": "Son of the Shadows",
+"qid": "Q10339147",
+"v": [
+"Juliet Marillier"
+],
+"vq": [
+"Q460187"
+]
+},
+{
+"s": "The Highwayman",
+"qid": "Q11153710",
+"v": [
+"Alfred Noyes"
+],
+"vq": [
+"Q1390604"
+]
+},
+{
+"s": "I Ching",
+"qid": "Q181937",
+"v": [
+"Fuxi"
+],
+"vq": [
+"Q236972"
+]
+},
+{
+"s": "Around the World in Eighty Days",
+"qid": "Q1219561",
+"v": [
+"Jules Verne"
+],
+"vq": [
+"Q33977"
+]
+},
+{
+"s": "Burmese Days",
+"qid": "Q1762079",
+"v": [
+"George Orwell"
+],
+"vq": [
+"Q3335"
+]
+},
+{
+"s": "The Outsiders",
+"qid": "Q1215312",
+"v": [
+"S. E. Hinton"
+],
+"vq": [
+"Q117425"
+]
+},
+{
+"s": "Panghuang",
+"qid": "Q11070132",
+"v": [
+"Lu Xun"
+],
+"vq": [
+"Q23114"
+]
+},
+{
+"s": "Rosemary's Baby",
+"qid": "Q1194339",
+"v": [
+"Ira Levin"
+],
+"vq": [
+"Q317631"
+]
+},
+{
+"s": "Voyage of Slaves",
+"qid": "Q14876643",
+"v": [
+"Brian Jacques"
+],
+"vq": [
+"Q468851"
+]
+},
+{
+"s": "The Lady of Shalott",
+"qid": "Q2091538",
+"v": [
+"Alfred Tennyson"
+],
+"vq": [
+"Q173869"
+]
+},
+{
+"s": "The Eagle and the Jackdaw",
+"qid": "Q52735220",
+"v": [
+"Aesop"
+],
+"vq": [
+"Q43423"
+]
+},
+{
+"s": "The Tombs of Atuan",
+"qid": "Q2070380",
+"v": [
+"Ursula K. Le Guin"
+],
+"vq": [
+"Q181659"
+]
+},
+{
+"s": "Diwan-e Shams-e Tabrizi",
+"qid": "Q1231638",
+"v": [
+"Rumi"
+],
+"vq": [
+"Q43347"
+]
+},
+{
+"s": "The Deemster",
+"qid": "Q16385445",
+"v": [
+"Hall Caine"
+],
+"vq": [
+"Q2331144"
+]
+},
+{
+"s": "Shikasta",
+"qid": "Q1463723",
+"v": [
+"Doris Lessing"
+],
+"vq": [
+"Q40874"
+]
+},
+{
+"s": "The Last Olympian",
+"qid": "Q2077641",
+"v": [
+"Rick Riordan"
+],
+"vq": [
+"Q212727"
+]
+},
+{
+"s": "Henry VI",
+"qid": "Q20857440",
+"v": [
+"William Shakespeare"
+],
+"vq": [
+"Q692"
+]
+},
+{
+"s": "Getica",
+"qid": "Q1250583",
+"v": [
+"Jordanes"
+],
+"vq": [
+"Q131548"
+]
+},
+{
+"s": "Why I Am Not a Christian",
+"qid": "Q164543",
+"v": [
+"Bertrand Russell"
+],
+"vq": [
+"Q33760"
+]
+},
+{
+"s": "After the Fall",
+"qid": "Q1761217",
+"v": [
+"Arthur Miller"
+],
+"vq": [
+"Q80596"
+]
+},
+{
+"s": "Project Hail Mary",
+"qid": "Q106852836",
+"v": [
+"Andy Weir"
+],
+"vq": [
+"Q18590295"
+]
+},
+{
+"s": "My Immortal",
+"qid": "Q21501482",
+"v": [
+"Tara Gilesbie"
+],
+"vq": [
+"Q139884760"
+]
+},
+{
+"s": "The Alchemist",
+"qid": "Q179021",
+"v": [
+"Paulo Coelho"
+],
+"vq": [
+"Q12881"
+]
+},
+{
+"s": "The Three Musketeers",
+"qid": "Q140527",
+"v": [
+"Alexandre Dumas"
+],
+"vq": [
+"Q38337"
+]
+},
+{
+"s": "Fire and Ice",
+"qid": "Q2066319",
+"v": [
+"Erin Hunter"
+],
+"vq": [
+"Q641740"
+]
+},
+{
+"s": "The Red Badge of Courage",
+"qid": "Q1219239",
+"v": [
+"Stephen Crane"
+],
+"vq": [
+"Q206534"
+]
+},
+{
+"s": "Tristan",
+"qid": "Q58353103",
+"v": [
+"Thomas of Britain"
+],
+"vq": [
+"Q545807"
+]
+},
+{
+"s": "Pride and Prejudice",
+"qid": "Q170583",
+"v": [
+"Jane Austen"
+],
+"vq": [
+"Q36322"
+]
+},
+{
+"s": "The Fall of the House of Usher",
+"qid": "Q1197735",
+"v": [
+"Edgar Allan Poe"
+],
+"vq": [
+"Q16867"
+]
+},
+{
+"s": "The Metamorphosis",
+"qid": "Q184222",
+"v": [
+"Franz Kafka"
+],
+"vq": [
+"Q905"
+]
+},
+{
+"s": "Persian inscriptions on Indian monuments",
+"qid": "Q15699892",
+"v": [
+"Ali-Asghar Hekmat"
+],
+"vq": [
+"Q6566527"
+]
+},
+{
+"s": "Liber Abaci",
+"qid": "Q2044496",
+"v": [
+"Fibonacci"
+],
+"vq": [
+"Q8763"
+]
+},
+{
+"s": "Mat'",
+"qid": "Q169632",
+"v": [
+"Maxim Gorky"
+],
+"vq": [
+"Q12706"
+]
+},
+{
+"s": "The White Guard",
+"qid": "Q1219874",
+"v": [
+"Mikhail Bulgakov"
+],
+"vq": [
+"Q835"
+]
+},
+{
+"s": "Earth of Mankind",
+"qid": "Q18670097",
+"v": [
+"Pramoedya Ananta Toer"
+],
+"vq": [
+"Q326935"
+]
+},
+{
+"s": "The Stranger",
+"qid": "Q163297",
+"v": [
+"Albert Camus"
+],
+"vq": [
+"Q34670"
+]
+},
+{
+"s": "Go Set a Watchman",
+"qid": "Q18949486",
+"v": [
+"Harper Lee"
+],
+"vq": [
+"Q182658"
+]
+},
+{
+"s": "Dune",
+"qid": "Q190192",
+"v": [
+"Frank Herbert"
+],
+"vq": [
+"Q7934"
+]
+},
+{
+"s": "Metamorphoses",
+"qid": "Q184742",
+"v": [
+"Ovid"
+],
+"vq": [
+"Q7198"
+]
+},
+{
+"s": "The Chalice of the Gods",
+"qid": "Q120134887",
+"v": [
+"Rick Riordan"
+],
+"vq": [
+"Q212727"
+]
+},
+{
+"s": "The Master and Margarita",
+"qid": "Q188538",
+"v": [
+"Mikhail Bulgakov"
+],
+"vq": [
+"Q835"
+]
+},
+{
+"s": "Ahkam Ahl al-Dhimmah",
+"qid": "Q19416608",
+"v": [
+"Ibn Qayyim al-Jawziyya"
+],
+"vq": [
+"Q119679"
+]
+},
+{
+"s": "Turukul Hikmiyat",
+"qid": "Q19454498",
+"v": [
+"Ibn Qayyim al-Jawziyya"
+],
+"vq": [
+"Q119679"
+]
+},
+{
+"s": "The Road to Serfdom",
+"qid": "Q1638194",
+"v": [
+"Friedrich Hayek"
+],
+"vq": [
+"Q1325"
+]
+},
+{
+"s": "Web of the City",
+"qid": "Q11084374",
+"v": [
+"Harlan Ellison"
+],
+"vq": [
+"Q311253"
+]
+},
+{
+"s": "Nabiji",
+"qid": "Q125417135",
+"v": [
+"Humayun Ahmed"
+],
+"vq": [
+"Q12052777"
+]
+},
+{
+"s": "Presentation",
+"qid": "Q125857380",
+"v": [
+"Andrei Gusev"
+],
+"vq": [
+"Q17907843"
+]
+},
+{
+"s": "Mister Novelist",
+"qid": "Q127413076",
+"v": [
+"Andrei Gusev"
+],
+"vq": [
+"Q17907843"
+]
+},
+{
+"s": "Crime and Punishment",
+"qid": "Q165318",
+"v": [
+"Fyodor Dostoyevsky"
+],
+"vq": [
+"Q991"
+]
+},
+{
+"s": "Evelina",
+"qid": "Q1635110",
+"v": [
+"Frances Burney"
+],
+"vq": [
+"Q259530"
+]
+},
+{
+"s": "The Language of the Night",
+"qid": "Q19893660",
+"v": [
+"Ursula K. Le Guin"
+],
+"vq": [
+"Q181659"
+]
+},
+{
+"s": "Wyrms",
+"qid": "Q2022034",
+"v": [
+"Orson Scott Card"
+],
+"vq": [
+"Q217110"
+]
+},
+{
+"s": "Sylvie and Bruno",
+"qid": "Q1632505",
+"v": [
+"Lewis Carroll"
+],
+"vq": [
+"Q38082"
+]
+},
+{
+"s": "The Song of Roland",
+"qid": "Q185427",
+"v": [
+"Turold"
+],
+"vq": [
+"Q2704099"
+]
+},
+{
+"s": "Madame Bovary",
+"qid": "Q193417",
+"v": [
+"Gustave Flaubert"
+],
+"vq": [
+"Q43444"
+]
+},
+{
+"s": "The Age of Reason",
+"qid": "Q1983019",
+"v": [
+"Thomas Paine"
+],
+"vq": [
+"Q126462"
+]
+},
+{
+"s": "Loamhedge",
+"qid": "Q1977275",
+"v": [
+"Brian Jacques"
+],
+"vq": [
+"Q468851"
+]
+},
+{
+"s": "House of Cards",
+"qid": "Q20749261",
+"v": [
+"Michael Dobbs"
+],
+"vq": [
+"Q1496611"
+]
+},
+{
+"s": "Beyond Order",
+"qid": "Q104551679",
+"v": [
+"Jordan Peterson"
+],
+"vq": [
+"Q6276882"
+]
+},
+{
+"s": "My Name Is Rachel Corrie",
+"qid": "Q1895526",
+"v": [
+"Rachel Corrie"
+],
+"vq": [
+"Q195154"
+]
+},
+{
+"s": "Sourcery",
+"qid": "Q2020225",
+"v": [
+"Terry Pratchett"
+],
+"vq": [
+"Q46248"
+]
+},
+{
+"s": "Gert Fram",
+"qid": "Q12858341",
+"v": [
+"Orson Scott Card"
+],
+"vq": [
+"Q217110"
+]
+},
+{
+"s": "Holes",
+"qid": "Q175421",
+"v": [
+"Louis Sachar"
+],
+"vq": [
+"Q553137"
+]
+},
+{
+"s": "La Reine Margot",
+"qid": "Q2020094",
+"v": [
+"Alexandre Dumas"
+],
+"vq": [
+"Q38337"
+]
+},
+{
+"s": "The Hunchback of Notre Dame",
+"qid": "Q191380",
+"v": [
+"Victor Hugo"
+],
+"vq": [
+"Q535"
+]
+},
+{
+"s": "The Charge of the Light Brigade",
+"qid": "Q1867023",
+"v": [
+"Alfred Tennyson"
+],
+"vq": [
+"Q173869"
+]
+},
+{
+"s": "The Vicar of Wakefield",
+"qid": "Q1196205",
+"v": [
+"Oliver Goldsmith"
+],
+"vq": [
+"Q236236"
+]
+},
+{
+"s": "Wonder",
+"qid": "Q13476115",
+"v": [
+"R. J. Palacio"
+],
+"vq": [
+"Q2123852"
+]
+},
+{
+"s": "The History of Little Goody Two-Shoes",
+"qid": "Q12060236",
+"v": [
+"Oliver Goldsmith"
+],
+"vq": [
+"Q236236"
+]
+},
+{
+"s": "A Key to Uncle Tom's Cabin",
+"qid": "Q12857642",
+"v": [
+"Harriet Beecher Stowe"
+],
+"vq": [
+"Q102513"
+]
+},
+{
+"s": "The Catcher in the Rye",
+"qid": "Q183883",
+"v": [
+"J. D. Salinger"
+],
+"vq": [
+"Q79904"
+]
+},
+{
+"s": "Laudato si'",
+"qid": "Q20064904",
+"v": [
+"Pope Francis"
+],
+"vq": [
+"Q450675"
+]
+},
+{
+"s": "Militancy in the name of Islam",
+"qid": "Q131359234",
+"v": [
+"Khandaker Abdullah Jahangir"
+],
+"vq": [
+"Q108120939"
+]
+},
+{
+"s": "Cupid and Psyche",
+"qid": "Q135662",
+"v": [
+"Apuleius"
+],
+"vq": [
+"Q170512"
+]
+},
+{
+"s": "A Fall of Moondust",
+"qid": "Q1986393",
+"v": [
+"Arthur C. Clarke"
+],
+"vq": [
+"Q47087"
+]
+},
+{
+"s": "Chanakyaniti",
+"qid": "Q12426224",
+"v": [
+"Chanakya"
+],
+"vq": [
+"Q9045"
+]
+},
+{
+"s": "The Canterbury Tales",
+"qid": "Q191663",
+"v": [
+"Geoffrey Chaucer"
+],
+"vq": [
+"Q5683"
+]
+},
+{
+"s": "Brave New World",
+"qid": "Q191949",
+"v": [
+"Aldous Huxley"
+],
+"vq": [
+"Q81447"
+]
+},
+{
+"s": "The Crow Eaters",
+"qid": "Q111728287",
+"v": [
+"Bapsi Sidhwa"
+],
+"vq": [
+"Q2020488"
+]
+},
+{
+"s": "Middlesex",
+"qid": "Q1609780",
+"v": [
+"Jeffrey Kent Eugenides"
+],
+"vq": [
+"Q357108"
+]
+},
+{
+"s": "Shirley Valentine",
+"qid": "Q1604118",
+"v": [
+"Willy Russell"
+],
+"vq": [
+"Q761466"
+]
+},
+{
+"s": "The Shepherd's Crown",
+"qid": "Q19897982",
+"v": [
+"Terry Pratchett"
+],
+"vq": [
+"Q46248"
+]
+},
+{
+"s": "The Miserable Mill",
+"qid": "Q1981701",
+"v": [
+"Daniel Handler"
+],
+"vq": [
+"Q1060636"
+]
+},
+{
+"s": "Eragon",
+"qid": "Q185449",
+"v": [
+"Christopher Paolini"
+],
+"vq": [
+"Q93620"
+]
+},
+{
+"s": "The Author's Farce",
+"qid": "Q12859902",
+"v": [
+"Henry Fielding"
+],
+"vq": [
+"Q34190"
+]
+},
+{
+"s": "Pyramids",
+"qid": "Q1996868",
+"v": [
+"Terry Pratchett"
+],
+"vq": [
+"Q46248"
+]
+},
+{
+"s": "The Brothers Karamazov",
+"qid": "Q183157",
+"v": [
+"Fyodor Dostoyevsky"
+],
+"vq": [
+"Q991"
+]
+},
+{
+"s": "Endymion",
+"qid": "Q2083848",
+"v": [
+"John Keats"
+],
+"vq": [
+"Q82083"
+]
+},
+{
+"s": "Stormbreaker",
+"qid": "Q2027418",
+"v": [
+"Anthony Horowitz"
+],
+"vq": [
+"Q279305"
+]
+},
+{
+"s": "Of Thee I Sing",
+"qid": "Q1859308",
+"v": [
+"Barack Obama"
+],
+"vq": [
+"Q76"
+]
+},
+{
+"s": "First Book of Samuel",
+"qid": "Q1975029",
+"v": [
+"Nathan",
+"Gad",
+"Samuel"
+],
+"vq": [
+"Q319116",
+"Q2559051",
+"Q6577515"
+]
+},
+{
+"s": "Brave and Bold",
+"qid": "Q12857847",
+"v": [
+"Horatio Alger"
+],
+"vq": [
+"Q453251"
+]
+},
+{
+"s": "Storms of My Grandchildren",
+"qid": "Q12859798",
+"v": [
+"James E. Hansen"
+],
+"vq": [
+"Q724095"
+]
+},
+{
+"s": "The Count of Monte Cristo",
+"qid": "Q191838",
+"v": [
+"Alexandre Dumas"
+],
+"vq": [
+"Q38337"
+]
+},
+{
+"s": "Henry IV, Part 2",
+"qid": "Q1232349",
+"v": [
+"William Shakespeare"
+],
+"vq": [
+"Q692"
+]
+},
+{
+"s": "Bear",
+"qid": "Q19876383",
+"v": [
+"Marian Engel"
+],
+"vq": [
+"Q273196"
+]
+},
+{
+"s": "Killing Reagan",
+"qid": "Q20047228",
+"v": [
+"Bill O'Reilly"
+],
+"vq": [
+"Q310953"
+]
+},
+{
+"s": "Magnificent Obsession",
+"qid": "Q12858981",
+"v": [
+"Lloyd C. Douglas"
+],
+"vq": [
+"Q1318617"
+]
+},
+{
+"s": "Obaman oppivuosi",
+"qid": "Q11885086",
+"v": [
+"Keijo Korhonen"
+],
+"vq": [
+"Q1335237"
+]
+},
+{
+"s": "The Left Hand of Darkness",
+"qid": "Q2008211",
+"v": [
+"Ursula K. Le Guin"
+],
+"vq": [
+"Q181659"
+]
+},
+{
+"s": "The Witches",
+"qid": "Q1422745",
+"v": [
+"Roald Dahl"
+],
+"vq": [
+"Q25161"
+]
+},
+{
+"s": "Matilda",
+"qid": "Q1426188",
+"v": [
+"Roald Dahl"
+],
+"vq": [
+"Q25161"
+]
+},
+{
+"s": "Make Way for Ducklings",
+"qid": "Q1886318",
+"v": [
+"Robert McCloskey"
+],
+"vq": [
+"Q354148"
+]
+},
+{
+"s": "Treasure Island",
+"qid": "Q185118",
+"v": [
+"Robert Louis Stevenson"
+],
+"vq": [
+"Q1512"
+]
+},
+{
+"s": "Moby-Dick",
+"qid": "Q174596",
+"v": [
+"Herman Melville"
+],
+"vq": [
+"Q4985"
+]
+},
+{
+"s": "Il Filostrato",
+"qid": "Q1402912",
+"v": [
+"Giovanni Boccaccio"
+],
+"vq": [
+"Q1402"
+]
+},
+{
+"s": "Death Be Not Proud",
+"qid": "Q2088281",
+"v": [
+"John Donne"
+],
+"vq": [
+"Q140412"
+]
+},
+{
+"s": "The Last Day",
+"qid": "Q13132472",
+"v": [
+"Owain Owain"
+],
+"vq": [
+"Q3398027"
+]
+},
+{
+"s": "Homeless Bird",
+"qid": "Q12858491",
+"v": [
+"Gloria Whelan"
+],
+"vq": [
+"Q5571483"
+]
+},
+{
+"s": "Oliver Twist",
+"qid": "Q164974",
+"v": [
+"Charles Dickens"
+],
+"vq": [
+"Q5686"
+]
+},
+{
+"s": "The Wendigo",
+"qid": "Q19102119",
+"v": [
+"Algernon Blackwood"
+],
+"vq": [
+"Q507991"
+]
+},
+{
+"s": "Maniac Magee",
+"qid": "Q19364554",
+"v": [
+"Jerry Spinelli"
+],
+"vq": [
+"Q563118"
+]
+},
+{
+"s": "Matched",
+"qid": "Q1211172",
+"v": [
+"Ally Condie"
+],
+"vq": [
+"Q437370"
+]
+},
+{
+"s": "The Monkey's Paw",
+"qid": "Q1210939",
+"v": [
+"W. W. Jacobs"
+],
+"vq": [
+"Q1385758"
+]
+},
+{
+"s": "The Battle of the Labyrinth",
+"qid": "Q1991641",
+"v": [
+"Rick Riordan"
+],
+"vq": [
+"Q212727"
+]
+},
+{
+"s": "David Copperfield",
+"qid": "Q189811",
+"v": [
+"Charles Dickens"
+],
+"vq": [
+"Q5686"
+]
+},
+{
+"s": "The Blind Owl",
+"qid": "Q1211660",
+"v": [
+"Sadegh Hedayat"
+],
+"vq": [
+"Q315017"
+]
+},
+{
+"s": "Fahrenheit 451",
+"qid": "Q202009",
+"v": [
+"Ray Bradbury"
+],
+"vq": [
+"Q40640"
+]
+},
+{
+"s": "Sun, Moon, and Talia",
+"qid": "Q2002867",
+"v": [
+"Giambattista Basile"
+],
+"vq": [
+"Q555291"
+]
+},
+{
+"s": "Hyperion",
+"qid": "Q182794",
+"v": [
+"John Keats"
+],
+"vq": [
+"Q82083"
+]
+},
+{
+"s": "The Rape of the Lock",
+"qid": "Q1823920",
+"v": [
+"Alexander Pope"
+],
+"vq": [
+"Q164047"
+]
+},
+{
+"s": "Hyperion",
+"qid": "Q1798059",
+"v": [
+"Dan Simmons"
+],
+"vq": [
+"Q297538"
+]
+},
+{
+"s": "Edward II",
+"qid": "Q195219",
+"v": [
+"Christopher Marlowe"
+],
+"vq": [
+"Q28975"
+]
+},
+{
+"s": "Toilers of the Sea",
+"qid": "Q1211109",
+"v": [
+"Victor Hugo"
+],
+"vq": [
+"Q535"
+]
+},
+{
+"s": "Twenty Thousand Leagues Under the Sea",
+"qid": "Q183565",
+"v": [
+"Jules Verne"
+],
+"vq": [
+"Q33977"
+]
+},
+{
+"s": "The Sorrows of Young Werther",
+"qid": "Q151883",
+"v": [
+"Johann Wolfgang von Goethe"
+],
+"vq": [
+"Q5879"
+]
+},
+{
+"s": "Anna Karenina",
+"qid": "Q147787",
+"v": [
+"Leo Tolstoy"
+],
+"vq": [
+"Q7243"
+]
+},
+{
+"s": "The Raven",
+"qid": "Q22726",
+"v": [
+"Edgar Allan Poe"
+],
+"vq": [
+"Q16867"
+]
+},
+{
+"s": "Uncle Tom's Cabin",
+"qid": "Q2222",
+"v": [
+"Harriet Beecher Stowe"
+],
+"vq": [
+"Q102513"
+]
+},
+{
+"s": "The Old Man and the Sea",
+"qid": "Q26505",
+"v": [
+"Ernest Hemingway"
+],
+"vq": [
+"Q23434"
+]
+},
+{
+"s": "The Day of the Jackal",
+"qid": "Q26085",
+"v": [
+"Frederick Forsyth"
+],
+"vq": [
+"Q249197"
+]
+},
+{
+"s": "The Adventures of Tom Sawyer",
+"qid": "Q326914",
+"v": [
+"Mark Twain"
+],
+"vq": [
+"Q7245"
+]
+},
+{
+"s": "Civil Disobedience",
+"qid": "Q331092",
+"v": [
+"Henry David Thoreau"
+],
+"vq": [
+"Q131149"
+]
+},
+{
+"s": "Don Quixote",
+"qid": "Q480",
+"v": [
+"Miguel de Cervantes"
+],
+"vq": [
+"Q5682"
+]
+},
+{
+"s": "Allegory of the Cave",
+"qid": "Q22738",
+"v": [
+"Plato"
+],
+"vq": [
+"Q859"
+]
+},
+{
+"s": "The Gulag Archipelago",
+"qid": "Q369944",
+"v": [
+"Aleksandr Solzhenitsyn"
+],
+"vq": [
+"Q34474"
+]
+},
+{
+"s": "Persuasion",
+"qid": "Q333179",
+"v": [
+"Jane Austen"
+],
+"vq": [
+"Q36322"
+]
+},
+{
+"s": "Faust",
+"qid": "Q29478",
+"v": [
+"Johann Wolfgang von Goethe"
+],
+"vq": [
+"Q5879"
+]
+},
+{
+"s": "The Hound of the Baskervilles",
+"qid": "Q45192",
+"v": [
+"Arthur Conan Doyle"
+],
+"vq": [
+"Q35610"
+]
+},
+{
+"s": "Charlotte's Web",
+"qid": "Q45735",
+"v": [
+"E. B. White"
+],
+"vq": [
+"Q361617"
+]
+},
+{
+"s": "Live and Let Die",
+"qid": "Q368432",
+"v": [
+"Ian Fleming"
+],
+"vq": [
+"Q82104"
+]
+},
+{
+"s": "The Communist Manifesto",
+"qid": "Q40591",
+"v": [
+"Karl Marx",
+"Friedrich Engels"
+],
+"vq": [
+"Q9061",
+"Q34787"
+]
+},
+{
+"s": "Proverbs",
+"qid": "Q4579",
+"v": [
+"Solomon"
+],
+"vq": [
+"Q37085"
+]
+},
+{
+"s": "Cat's Cradle",
+"qid": "Q41359",
+"v": [
+"Kurt Vonnegut"
+],
+"vq": [
+"Q49074"
+]
+},
+{
+"s": "Harry Potter and the Goblet of Fire",
+"qid": "Q46751",
+"v": [
+"J. K. Rowling"
+],
+"vq": [
+"Q34660"
+]
+},
+{
+"s": "Harry Potter and the Deathly Hallows",
+"qid": "Q46758",
+"v": [
+"J. K. Rowling"
+],
+"vq": [
+"Q34660"
+]
+},
+{
+"s": "Harry Potter and the Chamber of Secrets",
+"qid": "Q47209",
+"v": [
+"J. K. Rowling"
+],
+"vq": [
+"Q34660"
+]
+},
+{
+"s": "Gone with the Wind",
+"qid": "Q2870",
+"v": [
+"Margaret Mitchell"
+],
+"vq": [
+"Q173540"
+]
+},
+{
+"s": "Bhagavad Gita",
+"qid": "Q46802",
+"v": [
+"Vyasa"
+],
+"vq": [
+"Q330521"
+]
+},
+{
+"s": "Harry Potter and the Prisoner of Azkaban",
+"qid": "Q47598",
+"v": [
+"J. K. Rowling"
+],
+"vq": [
+"Q34660"
+]
+},
+{
+"s": "Dracula",
+"qid": "Q41542",
+"v": [
+"Bram Stoker"
+],
+"vq": [
+"Q36184"
+]
+},
+{
+"s": "Naked Lunch",
+"qid": "Q379286",
+"v": [
+"William S. Burroughs"
+],
+"vq": [
+"Q188176"
+]
+},
+{
+"s": "Acts of the Apostles",
+"qid": "Q40309",
+"v": [
+"Luke the Evangelist"
+],
+"vq": [
+"Q128538"
+]
+},
+{
+"s": "The Gods Themselves",
+"qid": "Q389750",
+"v": [
+"Isaac Asimov"
+],
+"vq": [
+"Q34981"
+]
+},
+{
+"s": "Paradise Lost",
+"qid": "Q28754",
+"v": [
+"John Milton"
+],
+"vq": [
+"Q79759"
+]
+},
+{
+"s": "Life of Pi",
+"qid": "Q374204",
+"v": [
+"Yann Martel"
+],
+"vq": [
+"Q13914"
+]
+},
+{
+"s": "Atlas Shrugged",
+"qid": "Q374098",
+"v": [
+"Ayn Rand"
+],
+"vq": [
+"Q132524"
+]
+},
+{
+"s": "Little Lord Fauntleroy",
+"qid": "Q387480",
+"v": [
+"Frances Hodgson Burnett"
+],
+"vq": [
+"Q276028"
+]
+},
+{
+"s": "An Inspector Calls",
+"qid": "Q375090",
+"v": [
+"J. B. Priestley"
+],
+"vq": [
+"Q443528"
+]
+},
+{
+"s": "Harry Potter and the Half-Blood Prince",
+"qid": "Q46887",
+"v": [
+"J. K. Rowling"
+],
+"vq": [
+"Q34660"
+]
+},
+{
+"s": "Gita Govinda",
+"qid": "Q389414",
+"v": [
+"Jayadeva"
+],
+"vq": [
+"Q335015"
+]
+},
+{
+"s": "A Storm of Swords",
+"qid": "Q431927",
+"v": [
+"George R. R. Martin"
+],
+"vq": [
+"Q181677"
+]
+},
+{
+"s": "Harry Potter and the Philosopher's Stone",
+"qid": "Q43361",
+"v": [
+"J. K. Rowling"
+],
+"vq": [
+"Q34660"
+]
+},
+{
+"s": "Book of Revelation",
+"qid": "Q42040",
+"v": [
+"John of Patmos"
+],
+"vq": [
+"Q2733634"
+]
+},
+{
+"s": "Torah",
+"qid": "Q34990",
+"v": [
+"Moses"
+],
+"vq": [
+"Q9077"
+]
+},
+{
+"s": "Nation",
+"qid": "Q2640690",
+"v": [
+"Terry Pratchett"
+],
+"vq": [
+"Q46248"
+]
+},
+{
+"s": "One Day in the Life of Ivan Denisovich",
+"qid": "Q27321",
+"v": [
+"Aleksandr Solzhenitsyn"
+],
+"vq": [
+"Q34474"
+]
+},
+{
+"s": "The Yearling",
+"qid": "Q429806",
+"v": [
+"Marjorie Kinnan Rawlings"
+],
+"vq": [
+"Q465237"
+]
+},
+{
+"s": "Eugene Onegin",
+"qid": "Q50948",
+"v": [
+"Alexander Pushkin"
+],
+"vq": [
+"Q7200"
+]
+},
+{
+"s": "The War of the Worlds",
+"qid": "Q213019",
+"v": [
+"H. G. Wells"
+],
+"vq": [
+"Q42511"
+]
+},
+{
+"s": "Epistle to the Romans",
+"qid": "Q48203",
+"v": [
+"Paul the Apostle"
+],
+"vq": [
+"Q9200"
+]
+},
+{
+"s": "Odyssey",
+"qid": "Q35160",
+"v": [
+"Homer"
+],
+"vq": [
+"Q6691"
+]
+},
+{
+"s": "Mein Kampf",
+"qid": "Q48244",
+"v": [
+"Hitler"
+],
+"vq": [
+"Q346521"
+]
+},
+{
+"s": "Of Mice and Men",
+"qid": "Q457977",
+"v": [
+"John Steinbeck"
+],
+"vq": [
+"Q39212"
+]
+},
+{
+"s": "Ramayana",
+"qid": "Q37293",
+"v": [
+"Valmiki"
+],
+"vq": [
+"Q715607"
+]
+},
+{
+"s": "The Tragical History of Doctor Faustus",
+"qid": "Q50919",
+"v": [
+"Christopher Marlowe"
+],
+"vq": [
+"Q28975"
+]
+},
+{
+"s": "Beatitudes",
+"qid": "Q51643",
+"v": [
+"Jesus Christ"
+],
+"vq": [
+"Q302"
+]
+},
+{
+"s": "Alexandra",
+"qid": "Q2643574",
+"v": [
+"Lycophron"
+],
+"vq": [
+"Q432737"
+]
+},
+{
+"s": "Kitab al-Kafi",
+"qid": "Q2632318",
+"v": [
+"Muhammad ibn Ya'qub al-Kulayni"
+],
+"vq": [
+"Q2973730"
+]
+},
+{
+"s": "The Colour of Magic",
+"qid": "Q32136",
+"v": [
+"Terry Pratchett"
+],
+"vq": [
+"Q46248"
+]
+},
+{
+"s": "The Very Hungry Caterpillar",
+"qid": "Q491657",
+"v": [
+"Eric Carle"
+],
+"vq": [
+"Q606557"
+]
+},
+{
+"s": "Lavinia",
+"qid": "Q2811112",
+"v": [
+"Ursula K. Le Guin"
+],
+"vq": [
+"Q181659"
+]
+},
+{
+"s": "Quotations from Chairman Mao Tse-tung",
+"qid": "Q36393",
+"v": [
+"Mao Zedong"
+],
+"vq": [
+"Q5816"
+]
+},
+{
+"s": "Shadow of the Giant",
+"qid": "Q2915291",
+"v": [
+"Orson Scott Card"
+],
+"vq": [
+"Q217110"
+]
+},
+{
+"s": "Xenocide",
+"qid": "Q2915294",
+"v": [
+"Orson Scott Card"
+],
+"vq": [
+"Q217110"
+]
+},
+{
+"s": "A Study in Scarlet",
+"qid": "Q223131",
+"v": [
+"Arthur Conan Doyle"
+],
+"vq": [
+"Q35610"
+]
+},
+{
+"s": "Through the Looking-Glass",
+"qid": "Q220331",
+"v": [
+"Lewis Carroll"
+],
+"vq": [
+"Q38082"
+]
+},
+{
+"s": "The Burrow",
+"qid": "Q468834",
+"v": [
+"Franz Kafka"
+],
+"vq": [
+"Q905"
+]
+},
+{
+"s": "In Search of Lost Time",
+"qid": "Q464928",
+"v": [
+"Marcel Proust"
+],
+"vq": [
+"Q7199"
+]
+},
+{
+"s": "Little Women",
+"qid": "Q523076",
+"v": [
+"Louisa May Alcott"
+],
+"vq": [
+"Q185696"
+]
+},
+{
+"s": "The Black Cat",
+"qid": "Q465395",
+"v": [
+"Edgar Allan Poe"
+],
+"vq": [
+"Q16867"
+]
+},
+{
+"s": "The Host",
+"qid": "Q464220",
+"v": [
+"Stephenie Meyer"
+],
+"vq": [
+"Q160219"
+]
+},
+{
+"s": "Dubliners",
+"qid": "Q459592",
+"v": [
+"James Joyce"
+],
+"vq": [
+"Q6882"
+]
+},
+{
+"s": "Endymion",
+"qid": "Q2656138",
+"v": [
+"Dan Simmons"
+],
+"vq": [
+"Q297538"
+]
+},
+{
+"s": "Dexter in the Dark",
+"qid": "Q2700672",
+"v": [
+"Jeff Lindsay"
+],
+"vq": [
+"Q313038"
+]
+},
+{
+"s": "Belinda",
+"qid": "Q2894491",
+"v": [
+"Maria Edgeworth"
+],
+"vq": [
+"Q237575"
+]
+},
+{
+"s": "Charlie and the Chocolate Factory",
+"qid": "Q466605",
+"v": [
+"Roald Dahl"
+],
+"vq": [
+"Q25161"
+]
+},
+{
+"s": "The Dispossessed",
+"qid": "Q467720",
+"v": [
+"Ursula K. Le Guin"
+],
+"vq": [
+"Q181659"
+]
+},
+{
+"s": "Amphitryon 38",
+"qid": "Q2844429",
+"v": [
+"Jean Giraudoux"
+],
+"vq": [
+"Q309974"
+]
+},
+{
+"s": "Berenice",
+"qid": "Q512082",
+"v": [
+"Edgar Allan Poe"
+],
+"vq": [
+"Q16867"
+]
+},
+{
+"s": "Mansfield Park",
+"qid": "Q469690",
+"v": [
+"Jane Austen"
+],
+"vq": [
+"Q36322"
+]
+},
+{
+"s": "Perelandra",
+"qid": "Q392170",
+"v": [
+"C. S. Lewis"
+],
+"vq": [
+"Q9204"
+]
+},
+{
+"s": "Gospel of Luke",
+"qid": "Q39939",
+"v": [
+"Luke the Evangelist"
+],
+"vq": [
+"Q128538"
+]
+},
+{
+"s": "A Portrait of the Artist as a Young Man",
+"qid": "Q465360",
+"v": [
+"James Joyce"
+],
+"vq": [
+"Q6882"
+]
+},
+{
+"s": "The Screwtape Letters",
+"qid": "Q2267287",
+"v": [
+"C. S. Lewis"
+],
+"vq": [
+"Q9204"
+]
+},
+{
+"s": "Full Dark, No Stars",
+"qid": "Q244884",
+"v": [
+"Stephen King"
+],
+"vq": [
+"Q39829"
+]
+},
+{
+"s": "Tender Is the Night",
+"qid": "Q247372",
+"v": [
+"F. Scott Fitzgerald"
+],
+"vq": [
+"Q93354"
+]
+},
+{
+"s": "The Divine Comedy",
+"qid": "Q40185",
+"v": [
+"Dante Alighieri"
+],
+"vq": [
+"Q1067"
+]
+},
+{
+"s": "Wizard's First Rule",
+"qid": "Q255711",
+"v": [
+"Terry Goodkind"
+],
+"vq": [
+"Q366150"
+]
+},
+{
+"s": "I, Robot",
+"qid": "Q393018",
+"v": [
+"Isaac Asimov"
+],
+"vq": [
+"Q34981"
+]
+},
+{
+"s": "Ender's Shadow",
+"qid": "Q2746500",
+"v": [
+"Orson Scott Card"
+],
+"vq": [
+"Q217110"
+]
+},
+{
+"s": "The Farthest Shore",
+"qid": "Q2288175",
+"v": [
+"Ursula K. Le Guin"
+],
+"vq": [
+"Q181659"
+]
+},
+{
+"s": "The Light Fantastic",
+"qid": "Q469969",
+"v": [
+"Terry Pratchett"
+],
+"vq": [
+"Q46248"
+]
+},
+{
+"s": "A Brief History of Time",
+"qid": "Q471726",
+"v": [
+"Stephen Hawking"
+],
+"vq": [
+"Q17714"
+]
+},
+{
+"s": "The Naked Sun",
+"qid": "Q469862",
+"v": [
+"Isaac Asimov"
+],
+"vq": [
+"Q34981"
+]
+},
+{
+"s": "The Shining",
+"qid": "Q470937",
+"v": [
+"Stephen King"
+],
+"vq": [
+"Q39829"
+]
+},
+{
+"s": "Ur-Hamlet",
+"qid": "Q2747111",
+"v": [
+"William Shakespeare",
+"Thomas Kyd"
+],
+"vq": [
+"Q692",
+"Q337082"
+]
+},
+{
+"s": "Epistle to the Philippians",
+"qid": "Q51613",
+"v": [
+"Paul the Apostle"
+],
+"vq": [
+"Q9200"
+]
+},
+{
+"s": "Robinson Crusoe",
+"qid": "Q483034",
+"v": [
+"Daniel Defoe"
+],
+"vq": [
+"Q40946"
+]
+},
+{
+"s": "The Story of Doctor Dolittle",
+"qid": "Q251604",
+"v": [
+"Hugh Lofting"
+],
+"vq": [
+"Q560015"
+]
+},
+{
+"s": "Thinner",
+"qid": "Q253925",
+"v": [
+"Stephen King"
+],
+"vq": [
+"Q39829"
+]
+},
+{
+"s": "The Giver",
+"qid": "Q258953",
+"v": [
+"Lois Lowry"
+],
+"vq": [
+"Q238124"
+]
+},
+{
+"s": "Le Papa de Simon",
+"qid": "Q3225179",
+"v": [
+"Guy de Maupassant"
+],
+"vq": [
+"Q9327"
+]
+},
+{
+"s": "Adventures of Huckleberry Finn",
+"qid": "Q215410",
+"v": [
+"Mark Twain"
+],
+"vq": [
+"Q7245"
+]
+},
+{
+"s": "And Then There Were None",
+"qid": "Q214132",
+"v": [
+"Agatha Christie"
+],
+"vq": [
+"Q35064"
+]
+},
+{
+"s": "The Rest of the Robots",
+"qid": "Q2252893",
+"v": [
+"Isaac Asimov"
+],
+"vq": [
+"Q34981"
+]
+},
+{
+"s": "Les Fleurs du mal",
+"qid": "Q216578",
+"v": [
+"Charles Baudelaire"
+],
+"vq": [
+"Q501"
+]
+},
+{
+"s": "Northanger Abbey",
+"qid": "Q477508",
+"v": [
+"Jane Austen"
+],
+"vq": [
+"Q36322"
+]
+},
+{
+"s": "The Wealth of Nations",
+"qid": "Q233562",
+"v": [
+"Adam Smith"
+],
+"vq": [
+"Q9381"
+]
+},
+{
+"s": "The House of Hades",
+"qid": "Q2274863",
+"v": [
+"Rick Riordan"
+],
+"vq": [
+"Q212727"
+]
+},
+{
+"s": "Shadow Puppets",
+"qid": "Q2915295",
+"v": [
+"Orson Scott Card"
+],
+"vq": [
+"Q217110"
+]
+},
+{
+"s": "Shadow of the Hegemon",
+"qid": "Q2915310",
+"v": [
+"Orson Scott Card"
+],
+"vq": [
+"Q217110"
+]
+},
+{
+"s": "Strange Case of Dr Jekyll and Mr Hyde",
+"qid": "Q217352",
+"v": [
+"Robert Louis Stevenson"
+],
+"vq": [
+"Q1512"
+]
+},
+{
+"s": "A Modest Proposal",
+"qid": "Q264143",
+"v": [
+"Jonathan Swift"
+],
+"vq": [
+"Q41166"
+]
+},
+{
+"s": "Tehanu",
+"qid": "Q2261855",
+"v": [
+"Ursula K. Le Guin"
+],
+"vq": [
+"Q181659"
+]
+},
+{
+"s": "The Jungle",
+"qid": "Q260205",
+"v": [
+"Upton Sinclair"
+],
+"vq": [
+"Q216134"
+]
+},
+{
+"s": "Ella Enchanted",
+"qid": "Q2911967",
+"v": [
+"Gail Carson Levine"
+],
+"vq": [
+"Q2897946"
+]
+},
+{
+"s": "Turtles All the Way Down",
+"qid": "Q30612665",
+"v": [
+"John Green"
+],
+"vq": [
+"Q630446"
+]
+},
+{
+"s": "Chronicle of the Descendants of Timur",
+"qid": "Q28028314",
+"v": [
+"various authors"
+],
+"vq": [
+"Q2818964"
+]
+},
+{
+"s": "Lord of the Flies",
+"qid": "Q271764",
+"v": [
+"William Golding"
+],
+"vq": [
+"Q44183"
+]
+},
+{
+"s": "The Subtle Knife",
+"qid": "Q472208",
+"v": [
+"Philip Pullman"
+],
+"vq": [
+"Q190220"
+]
+},
+{
+"s": "The Marble Faun",
+"qid": "Q3222702",
+"v": [
+"Nathaniel Hawthorne"
+],
+"vq": [
+"Q69339"
+]
+},
+{
+"s": "Cell",
+"qid": "Q469889",
+"v": [
+"Stephen King"
+],
+"vq": [
+"Q39829"
+]
+},
+{
+"s": "Ilium",
+"qid": "Q2725656",
+"v": [
+"Dan Simmons"
+],
+"vq": [
+"Q297538"
+]
+},
+{
+"s": "Green Eggs and Ham",
+"qid": "Q2759523",
+"v": [
+"Dr. Seuss"
+],
+"vq": [
+"Q298685"
+]
+},
+{
+"s": "The Absolutely True Diary of a Part-Time Indian",
+"qid": "Q2944509",
+"v": [
+"Sherman Alexie"
+],
+"vq": [
+"Q727331"
+]
+},
+{
+"s": "Slaughterhouse-Five",
+"qid": "Q265954",
+"v": [
+"Kurt Vonnegut"
+],
+"vq": [
+"Q49074"
+]
+},
+{
+"s": "Daemonologie",
+"qid": "Q3011799",
+"v": [
+"James VI and I"
+],
+"vq": [
+"Q79972"
+]
+},
+{
+"s": "Al-Kutub al-Sittah",
+"qid": "Q310756",
+"v": [
+"rawah al-jamaa"
+],
+"vq": [
+"Q28714907"
+]
+},
+{
+"s": "Starship Troopers",
+"qid": "Q492207",
+"v": [
+"Robert A. Heinlein"
+],
+"vq": [
+"Q123078"
+]
+},
+{
+"s": "The Last of the Mohicans",
+"qid": "Q493574",
+"v": [
+"James Fenimore Cooper"
+],
+"vq": [
+"Q167856"
+]
+},
+{
+"s": "Heidi",
+"qid": "Q271697",
+"v": [
+"Johanna Spyri"
+],
+"vq": [
+"Q123053"
+]
+},
+{
+"s": "Der Zauberlehrling",
+"qid": "Q260514",
+"v": [
+"Johann Wolfgang von Goethe"
+],
+"vq": [
+"Q5879"
+]
+},
+{
+"s": "Calamus",
+"qid": "Q3247297",
+"v": [
+"Walt Whitman"
+],
+"vq": [
+"Q81438"
+]
+},
+{
+"s": "World Poverty and Human Rights",
+"qid": "Q265394",
+"v": [
+"Thomas Pogge"
+],
+"vq": [
+"Q66820"
+]
+},
+{
+"s": "Inferno",
+"qid": "Q4509219",
+"v": [
+"Dante Alighieri"
+],
+"vq": [
+"Q1067"
+]
+},
+{
+"s": "The Westing Game",
+"qid": "Q4549494",
+"v": [
+"Ellen Raskin"
+],
+"vq": [
+"Q5364985"
+]
+},
+{
+"s": "Diamonds and Toads",
+"qid": "Q2985121",
+"v": [
+"Charles Perrault"
+],
+"vq": [
+"Q128460"
+]
+},
+{
+"s": "The Call of the Wild",
+"qid": "Q476871",
+"v": [
+"Jack London"
+],
+"vq": [
+"Q45765"
+]
+},
+{
+"s": "Becket ou l'Honneur de Dieu",
+"qid": "Q2725345",
+"v": [
+"Jean Anouilh"
+],
+"vq": [
+"Q179025"
+]
+},
+{
+"s": "Lassie Come-Home",
+"qid": "Q2916011",
+"v": [
+"Eric Knight"
+],
+"vq": [
+"Q728684"
+]
+},
+{
+"s": "Cecilia",
+"qid": "Q3233990",
+"v": [
+"Frances Burney"
+],
+"vq": [
+"Q259530"
+]
+},
+{
+"s": "The Named",
+"qid": "Q3234421",
+"v": [
+"Marianne Curley"
+],
+"vq": [
+"Q268524"
+]
+},
+{
+"s": "The Dark",
+"qid": "Q3234428",
+"v": [
+"Marianne Curley"
+],
+"vq": [
+"Q268524"
+]
+},
+{
+"s": "The Key",
+"qid": "Q3234437",
+"v": [
+"Marianne Curley"
+],
+"vq": [
+"Q268524"
+]
+},
+{
+"s": "Eldest",
+"qid": "Q308982",
+"v": [
+"Christopher Paolini"
+],
+"vq": [
+"Q93620"
+]
+},
+{
+"s": "Middlemarch",
+"qid": "Q313129",
+"v": [
+"George Eliot"
+],
+"vq": [
+"Q131333"
+]
+},
+{
+"s": "Sinners in the Hands of an Angry God",
+"qid": "Q3241081",
+"v": [
+"Jonathan Edwards"
+],
+"vq": [
+"Q313073"
+]
+},
+{
+"s": "Windhaven",
+"qid": "Q3235534",
+"v": [
+"Lisa Tuttle",
+"George R. R. Martin"
+],
+"vq": [
+"Q440744",
+"Q181677"
+]
+},
+{
+"s": "Trifles",
+"qid": "Q491876",
+"v": [
+"Susan Glaspell"
+],
+"vq": [
+"Q468667"
+]
+},
+{
+"s": "The Lawnmower Man",
+"qid": "Q3878483",
+"v": [
+"Stephen King"
+],
+"vq": [
+"Q39829"
+]
+},
+{
+"s": "A Clergyman's Daughter",
+"qid": "Q2619167",
+"v": [
+"George Orwell"
+],
+"vq": [
+"Q3335"
+]
+},
+{
+"s": "The Sands of Mars",
+"qid": "Q2538493",
+"v": [
+"Arthur C. Clarke"
+],
+"vq": [
+"Q47087"
+]
+},
+{
+"s": "Harrison Bergeron",
+"qid": "Q3025364",
+"v": [
+"Kurt Vonnegut"
+],
+"vq": [
+"Q49074"
+]
+},
+{
+"s": "Belling the Cat",
+"qid": "Q2994336",
+"v": [
+"Aesop"
+],
+"vq": [
+"Q43423"
+]
+},
+{
+"s": "Speaker for the Dead",
+"qid": "Q2291295",
+"v": [
+"Orson Scott Card"
+],
+"vq": [
+"Q217110"
+]
+},
+{
+"s": "A Wrinkle in Time",
+"qid": "Q2268391",
+"v": [
+"Madeleine L'Engle"
+],
+"vq": [
+"Q257261"
+]
+},
+{
+"s": "The Open Boat",
+"qid": "Q3220359",
+"v": [
+"Stephen Crane"
+],
+"vq": [
+"Q206534"
+]
+},
+{
+"s": "This Side of Paradise",
+"qid": "Q2581681",
+"v": [
+"F. Scott Fitzgerald"
+],
+"vq": [
+"Q93354"
+]
+},
+{
+"s": "Half of a Yellow Sun",
+"qid": "Q3235393",
+"v": [
+"Chimamanda Ngozi Adichie"
+],
+"vq": [
+"Q230141"
+]
+},
+{
+"s": "Kitab al-Futuh",
+"qid": "Q25538511",
+"v": [
+"Ahmad ibn A'tham"
+],
+"vq": [
+"Q2896945"
+]
+},
+{
+"s": "Homeland",
+"qid": "Q28530525",
+"v": [
+"Fernando Aramburu"
+],
+"vq": [
+"Q5444600"
+]
+},
+{
+"s": "On Denoting",
+"qid": "Q3020431",
+"v": [
+"Bertrand Russell"
+],
+"vq": [
+"Q33760"
+]
+},
+{
+"s": "Snuff",
+"qid": "Q2999009",
+"v": [
+"Terry Pratchett"
+],
+"vq": [
+"Q46248"
+]
+},
+{
+"s": "The Last Hero",
+"qid": "Q2624734",
+"v": [
+"Terry Pratchett"
+],
+"vq": [
+"Q46248"
+]
+},
+{
+"s": "Rappaccini's Daughter",
+"qid": "Q3822374",
+"v": [
+"Nathaniel Hawthorne"
+],
+"vq": [
+"Q69339"
+]
+},
+{
+"s": "No Longer at Ease",
+"qid": "Q3886052",
+"v": [
+"Chinua Achebe"
+],
+"vq": [
+"Q155845"
+]
+},
+{
+"s": "Going Solo",
+"qid": "Q2917369",
+"v": [
+"Roald Dahl"
+],
+"vq": [
+"Q25161"
+]
+},
+{
+"s": "Fevre Dream",
+"qid": "Q2915854",
+"v": [
+"George R. R. Martin"
+],
+"vq": [
+"Q181677"
+]
+},
+{
+"s": "A Child's Garden of Verses",
+"qid": "Q4655846",
+"v": [
+"Robert Louis Stevenson"
+],
+"vq": [
+"Q1512"
+]
+},
+{
+"s": "Indian Camp",
+"qid": "Q3067537",
+"v": [
+"Ernest Hemingway"
+],
+"vq": [
+"Q23434"
+]
+},
+{
+"s": "Children of the Mind",
+"qid": "Q2608698",
+"v": [
+"Orson Scott Card"
+],
+"vq": [
+"Q217110"
+]
+},
+{
+"s": "Olympos",
+"qid": "Q2525080",
+"v": [
+"Dan Simmons"
+],
+"vq": [
+"Q297538"
+]
+},
+{
+"s": "The Secret Garden",
+"qid": "Q472194",
+"v": [
+"Frances Hodgson Burnett"
+],
+"vq": [
+"Q276028"
+]
+},
+{
+"s": "Rakkety Tam",
+"qid": "Q3211639",
+"v": [
+"Brian Jacques"
+],
+"vq": [
+"Q468851"
+]
+},
+{
+"s": "The Legend of Luke",
+"qid": "Q3223417",
+"v": [
+"Brian Jacques"
+],
+"vq": [
+"Q468851"
+]
+},
+{
+"s": "The Taggerung",
+"qid": "Q3225994",
+"v": [
+"Brian Jacques"
+],
+"vq": [
+"Q468851"
+]
+},
+{
+"s": "Marlfox",
+"qid": "Q3234346",
+"v": [
+"Brian Jacques"
+],
+"vq": [
+"Q468851"
+]
+},
+{
+"s": "Almayer's Folly",
+"qid": "Q2404359",
+"v": [
+"Joseph Conrad"
+],
+"vq": [
+"Q82925"
+]
+},
+{
+"s": "Analects",
+"qid": "Q276015",
+"v": [
+"anonymous"
+],
+"vq": [
+"Q4233718"
+]
+},
+{
+"s": "A Lost Wand",
+"qid": "Q4504963",
+"v": [
+"Jean Ingelow"
+],
+"vq": [
+"Q467915"
+]
+},
+{
+"s": "A Darkling Plain",
+"qid": "Q4656261",
+"v": [
+"Philip Reeve"
+],
+"vq": [
+"Q937084"
+]
+},
+{
+"s": "The Sable Quean",
+"qid": "Q3522576",
+"v": [
+"Brian Jacques"
+],
+"vq": [
+"Q468851"
+]
+},
+{
+"s": "Predator's Gold",
+"qid": "Q3753136",
+"v": [
+"Philip Reeve"
+],
+"vq": [
+"Q937084"
+]
+},
+{
+"s": "Mossflower",
+"qid": "Q2576767",
+"v": [
+"Brian Jacques"
+],
+"vq": [
+"Q468851"
+]
+},
+{
+"s": "Charyapada",
+"qid": "Q2580743",
+"v": [
+"various authors"
+],
+"vq": [
+"Q2818964"
+]
+},
+{
+"s": "Red Prophet",
+"qid": "Q3226029",
+"v": [
+"Orson Scott Card"
+],
+"vq": [
+"Q217110"
+]
+},
+{
+"s": "The Worthing Chronicle",
+"qid": "Q3234035",
+"v": [
+"Orson Scott Card"
+],
+"vq": [
+"Q217110"
+]
+},
+{
+"s": "The Demigod Files",
+"qid": "Q3235370",
+"v": [
+"Rick Riordan"
+],
+"vq": [
+"Q212727"
+]
+},
+{
+"s": "Vocabulario de la Lengua Bicol",
+"qid": "Q25662667",
+"v": [
+"Mark of Lisbon"
+],
+"vq": [
+"Q6770515"
+]
+},
+{
+"s": "Hillbilly Elegy",
+"qid": "Q27536725",
+"v": [
+"JD Vance"
+],
+"vq": [
+"Q28935729"
+]
+},
+{
+"s": "The Pilgrim's Progress",
+"qid": "Q268211",
+"v": [
+"John Bunyan"
+],
+"vq": [
+"Q108206"
+]
+},
+{
+"s": "Rumplestiltskin",
+"qid": "Q322188",
+"v": [
+"Wilhelm Grimm",
+"Jacob Grimm",
+"Brothers Grimm"
+],
+"vq": [
+"Q6714",
+"Q6701",
+"Q2793"
+]
+},
+{
+"s": "Max and Moritz",
+"qid": "Q316894",
+"v": [
+"Wilhelm Busch"
+],
+"vq": [
+"Q109540"
+]
+},
+{
+"s": "Heartfire",
+"qid": "Q3042041",
+"v": [
+"Orson Scott Card"
+],
+"vq": [
+"Q217110"
+]
+},
+{
+"s": "The Crystal City",
+"qid": "Q3042047",
+"v": [
+"Orson Scott Card"
+],
+"vq": [
+"Q217110"
+]
+},
+{
+"s": "Prentice Alvin",
+"qid": "Q3089022",
+"v": [
+"Orson Scott Card"
+],
+"vq": [
+"Q217110"
+]
+},
+{
+"s": "On the Beach",
+"qid": "Q3819831",
+"v": [
+"Nevil Shute"
+],
+"vq": [
+"Q356639"
+]
+},
+{
+"s": "The Boy in the Striped Pyjamas",
+"qid": "Q322156",
+"v": [
+"John Boyne"
+],
+"vq": [
+"Q372533"
+]
+},
+{
+"s": "Scenes of Bohemian Life",
+"qid": "Q3111594",
+"v": [
+"Henri Murger"
+],
+"vq": [
+"Q31258"
+]
+},
+{
+"s": "Sense and Sensibility",
+"qid": "Q274744",
+"v": [
+"Jane Austen"
+],
+"vq": [
+"Q36322"
+]
+},
+{
+"s": "Don Carlos",
+"qid": "Q498408",
+"v": [
+"Friedrich Schiller"
+],
+"vq": [
+"Q22670"
+]
+},
+{
+"s": "Dead Children Playing",
+"qid": "Q5245129",
+"v": [
+"Stanley Donwood",
+"Thom Yorke"
+],
+"vq": [
+"Q1352622",
+"Q188668"
+]
+},
+{
+"s": "The Fall of Nineveh",
+"qid": "Q24577043",
+"v": [
+"Edwin Atherstone"
+],
+"vq": [
+"Q5346215"
+]
+},
+{
+"s": "Doctor Sleep",
+"qid": "Q3657739",
+"v": [
+"Stephen King"
+],
+"vq": [
+"Q39829"
+]
+},
+{
+"s": "Cancioneiro Geral",
+"qid": "Q3655160",
+"v": [
+"Garcia de Resende"
+],
+"vq": [
+"Q373581"
+]
+},
+{
+"s": "Riquet with the Tuft",
+"qid": "Q2436441",
+"v": [
+"Charles Perrault"
+],
+"vq": [
+"Q128460"
+]
+},
+{
+"s": "The Tales of my Mother Goose",
+"qid": "Q5104112",
+"v": [
+"Charles Perrault"
+],
+"vq": [
+"Q128460"
+]
+},
+{
+"s": "Christine",
+"qid": "Q250123",
+"v": [
+"Stephen King"
+],
+"vq": [
+"Q39829"
+]
+},
+{
+"s": "Cedric the Forester",
+"qid": "Q5057169",
+"v": [
+"Bernard Marshall"
+],
+"vq": [
+"Q4893407"
+]
+},
+{
+"s": "Chicka Chicka 1, 2, 3",
+"qid": "Q5096166",
+"v": [
+"Bill Martin Jr.",
+"Michael Sampson"
+],
+"vq": [
+"Q4910037",
+"Q15452769"
+]
+},
+{
+"s": "Night Watch",
+"qid": "Q2410203",
+"v": [
+"Terry Pratchett"
+],
+"vq": [
+"Q46248"
+]
+},
+{
+"s": "Pippi Longstocking",
+"qid": "Q2446285",
+"v": [
+"Astrid Lindgren"
+],
+"vq": [
+"Q55767"
+]
+},
+{
+"s": "The Hidden Oracle",
+"qid": "Q25438763",
+"v": [
+"Rick Riordan"
+],
+"vq": [
+"Q212727"
+]
+},
+{
+"s": "Doomwyte",
+"qid": "Q3036906",
+"v": [
+"Brian Jacques"
+],
+"vq": [
+"Q468851"
+]
+},
+{
+"s": "The Pearls of Lutra",
+"qid": "Q3063707",
+"v": [
+"Brian Jacques"
+],
+"vq": [
+"Q468851"
+]
+},
+{
+"s": "Mariel of Redwall",
+"qid": "Q3063726",
+"v": [
+"Brian Jacques"
+],
+"vq": [
+"Q468851"
+]
+},
+{
+"s": "Outcast of Redwall",
+"qid": "Q3063735",
+"v": [
+"Brian Jacques"
+],
+"vq": [
+"Q468851"
+]
+},
+{
+"s": "The Bellmaker",
+"qid": "Q3064024",
+"v": [
+"Brian Jacques"
+],
+"vq": [
+"Q468851"
+]
+},
+{
+"s": "Halfway Across the Galaxy and Turn Left",
+"qid": "Q3576837",
+"v": [
+"Robin Klein"
+],
+"vq": [
+"Q7352595"
+]
+},
+{
+"s": "Jabberwocky",
+"qid": "Q250371",
+"v": [
+"Lewis Carroll"
+],
+"vq": [
+"Q38082"
+]
+},
+{
+"s": "Chicka Chicka Boom Boom",
+"qid": "Q5096168",
+"v": [
+"Bill Martin Jr.",
+"John Archambault"
+],
+"vq": [
+"Q4910037",
+"Q6219297"
+]
+},
+{
+"s": "Island Nights' Entertainments",
+"qid": "Q4710615",
+"v": [
+"Robert Louis Stevenson"
+],
+"vq": [
+"Q1512"
+]
+},
+{
+"s": "Catwings",
+"qid": "Q5054219",
+"v": [
+"Ursula K. Le Guin"
+],
+"vq": [
+"Q181659"
+]
+},
+{
+"s": "Catwings Return",
+"qid": "Q5054220",
+"v": [
+"Ursula K. Le Guin"
+],
+"vq": [
+"Q181659"
+]
+},
+{
+"s": "The World According to Novikoff",
+"qid": "Q23538340",
+"v": [
+"Andrei Gusev"
+],
+"vq": [
+"Q17907843"
+]
+},
+{
+"s": "The Telling",
+"qid": "Q2623688",
+"v": [
+"Ursula K. Le Guin"
+],
+"vq": [
+"Q181659"
+]
+},
+{
+"s": "The Long Patrol",
+"qid": "Q2399558",
+"v": [
+"Brian Jacques"
+],
+"vq": [
+"Q468851"
+]
+},
+{
+"s": "The Final Problem",
+"qid": "Q228119",
+"v": [
+"Arthur Conan Doyle"
+],
+"vq": [
+"Q35610"
+]
+},
+{
+"s": "The Story of Babar",
+"qid": "Q21743249",
+"v": [
+"Jean de Brunhoff"
+],
+"vq": [
+"Q636357"
+]
+},
+{
+"s": "Dead Calm",
+"qid": "Q5245113",
+"v": [
+"Charles Williams"
+],
+"vq": [
+"Q1066463"
+]
+},
+{
+"s": "The World Set Free",
+"qid": "Q5051290",
+"v": [
+"H. G. Wells"
+],
+"vq": [
+"Q42511"
+]
+},
+{
+"s": "Outsider in the House",
+"qid": "Q22338845",
+"v": [
+"Bernie Sanders"
+],
+"vq": [
+"Q359442"
+]
+},
+{
+"s": "Abandoned Farmhouse",
+"qid": "Q4663367",
+"v": [
+"Ted Kooser"
+],
+"vq": [
+"Q140196"
+]
+},
+{
+"s": "The Phantom of the Opera",
+"qid": "Q272506",
+"v": [
+"Gaston Leroux"
+],
+"vq": [
+"Q298827"
+]
+},
+{
+"s": "Conan the Indomitable",
+"qid": "Q5158169",
+"v": [
+"Steve Perry"
+],
+"vq": [
+"Q1368134"
+]
+},
+{
+"s": "Contesting the Future of Nuclear Power",
+"qid": "Q5165159",
+"v": [
+"Benjamin K. Sovacool"
+],
+"vq": [
+"Q3301372"
+]
+},
+{
+"s": "Always Coming Home",
+"qid": "Q4677090",
+"v": [
+"Ursula K. Le Guin"
+],
+"vq": [
+"Q181659"
+]
+},
+{
+"s": "Crito",
+"qid": "Q267634",
+"v": [
+"Plato"
+],
+"vq": [
+"Q859"
+]
+},
+{
+"s": "To a Mouse",
+"qid": "Q3307327",
+"v": [
+"Robert Burns"
+],
+"vq": [
+"Q81960"
+]
+},
+{
+"s": "A Long Fatal Love Chase",
+"qid": "Q4657912",
+"v": [
+"Louisa May Alcott"
+],
+"vq": [
+"Q185696"
+]
+},
+{
+"s": "Emma",
+"qid": "Q223880",
+"v": [
+"Jane Austen"
+],
+"vq": [
+"Q36322"
+]
+},
+{
+"s": "The Lightning Thief",
+"qid": "Q501514",
+"v": [
+"Rick Riordan"
+],
+"vq": [
+"Q212727"
+]
+},
+{
+"s": "Redwall",
+"qid": "Q2617336",
+"v": [
+"Brian Jacques"
+],
+"vq": [
+"Q468851"
+]
+},
+{
+"s": "Isaac Asimov's Utopia",
+"qid": "Q3552769",
+"v": [
+"Roger MacBride Allen"
+],
+"vq": [
+"Q1346691"
+]
+},
+{
+"s": "The Fall of Hyperion",
+"qid": "Q2362526",
+"v": [
+"Dan Simmons"
+],
+"vq": [
+"Q297538"
+]
+},
+{
+"s": "Tawrat",
+"qid": "Q2383104",
+"v": [
+"God in Islam"
+],
+"vq": [
+"Q2095353"
+]
+},
+{
+"s": "Vande Mataram",
+"qid": "Q279417",
+"v": [
+"Bankim Chandra Chatterjee"
+],
+"vq": [
+"Q377881"
+]
+},
+{
+"s": "Diary of a Wimpy Kid",
+"qid": "Q3285408",
+"v": [
+"Jeff Kinney"
+],
+"vq": [
+"Q311704"
+]
+},
+{
+"s": "The Word for World Is Forest",
+"qid": "Q2447776",
+"v": [
+"Ursula K. Le Guin"
+],
+"vq": [
+"Q181659"
+]
+},
+{
+"s": "Rocannon's World",
+"qid": "Q2453300",
+"v": [
+"Ursula K. Le Guin"
+],
+"vq": [
+"Q181659"
+]
+},
+{
+"s": "Becoming",
+"qid": "Q50282028",
+"v": [
+"Michelle Obama"
+],
+"vq": [
+"Q13133"
+]
+},
+{
+"s": "The Siege of Numantia",
+"qid": "Q290051",
+"v": [
+"Miguel de Cervantes"
+],
+"vq": [
+"Q5682"
+]
+},
+{
+"s": "Night of the Auk",
+"qid": "Q23582129",
+"v": [
+"Arch Oboler"
+],
+"vq": [
+"Q632079"
+]
+},
+{
+"s": "Sribhargavaraghaviyam",
+"qid": "Q3290974",
+"v": [
+"Rambhadracharya"
+],
+"vq": [
+"Q53619"
+]
+},
+{
+"s": "Jikji",
+"qid": "Q494611",
+"v": [
+"Baegun"
+],
+"vq": [
+"Q125853851"
+]
+},
+{
+"s": "De doctrina Christiana",
+"qid": "Q5244902",
+"v": [
+"Augustine of Hippo"
+],
+"vq": [
+"Q8018"
+]
+},
+{
+"s": "Shams al-Ma'arif",
+"qid": "Q4166495",
+"v": [
+"Ahmad al-Buni"
+],
+"vq": [
+"Q4695507"
+]
+},
+{
+"s": "Arthashastra",
+"qid": "Q323133",
+"v": [
+"Chanakya"
+],
+"vq": [
+"Q9045"
+]
+},
+{
+"s": "Another Country",
+"qid": "Q4770221",
+"v": [
+"James Baldwin"
+],
+"vq": [
+"Q273210"
+]
+},
+{
+"s": "Midnight",
+"qid": "Q3290838",
+"v": [
+"Erin Hunter"
+],
+"vq": [
+"Q641740"
+]
+},
+{
+"s": "Mumu",
+"qid": "Q2467862",
+"v": [
+"Ivan Turgenev"
+],
+"vq": [
+"Q42831"
+]
+},
+{
+"s": "A Web of Air",
+"qid": "Q4660596",
+"v": [
+"Philip Reeve"
+],
+"vq": [
+"Q937084"
+]
+},
+{
+"s": "Behind the Paint",
+"qid": "Q4880881",
+"v": [
+"Joseph Bruce"
+],
+"vq": [
+"Q2576435"
+]
+},
+{
+"s": "A Painful Case",
+"qid": "Q2334223",
+"v": [
+"James Joyce"
+],
+"vq": [
+"Q6882"
+]
+},
+{
+"s": "Bluestar's Prophecy",
+"qid": "Q4930566",
+"v": [
+"Kate Cary",
+"Erin Hunter"
+],
+"vq": [
+"Q465326",
+"Q641740"
+]
+},
+{
+"s": "Kidnapped",
+"qid": "Q2349094",
+"v": [
+"Robert Louis Stevenson"
+],
+"vq": [
+"Q1512"
+]
+},
+{
+"s": "Heimskringla",
+"qid": "Q215806",
+"v": [
+"Snorri Sturluson"
+],
+"vq": [
+"Q102323"
+]
+},
+{
+"s": "No Man's Land",
+"qid": "Q3342427",
+"v": [
+"Harold Pinter"
+],
+"vq": [
+"Q41042"
+]
+},
+{
+"s": "Songmaster",
+"qid": "Q3234507",
+"v": [
+"Orson Scott Card"
+],
+"vq": [
+"Q217110"
+]
+},
+{
+"s": "The Call of Earth",
+"qid": "Q3234516",
+"v": [
+"Orson Scott Card"
+],
+"vq": [
+"Q217110"
+]
+},
+{
+"s": "The Memory of Earth",
+"qid": "Q3234544",
+"v": [
+"Orson Scott Card"
+],
+"vq": [
+"Q217110"
+]
+},
+{
+"s": "The Ships of Earth",
+"qid": "Q3235281",
+"v": [
+"Orson Scott Card"
+],
+"vq": [
+"Q217110"
+]
+},
+{
+"s": "The Day Before the Revolution",
+"qid": "Q4182240",
+"v": [
+"Ursula K. Le Guin"
+],
+"vq": [
+"Q181659"
+]
+},
+{
+"s": "Inherit the Wind",
+"qid": "Q3561870",
+"v": [
+"Jerome Lawrence",
+"Robert Edwin Lee"
+],
+"vq": [
+"Q6182811",
+"Q7343994"
+]
+},
+{
+"s": "The Canterville Ghost",
+"qid": "Q288020",
+"v": [
+"Oscar Wilde"
+],
+"vq": [
+"Q30875"
+]
+},
+{
+"s": "The Ship of the Dead",
+"qid": "Q47411206",
+"v": [
+"Rick Riordan"
+],
+"vq": [
+"Q212727"
+]
+},
+{
+"s": "Gitanjali",
+"qid": "Q2358930",
+"v": [
+"Rabindranath Tagore"
+],
+"vq": [
+"Q7241"
+]
+},
+{
+"s": "The Mark of Athena",
+"qid": "Q3283718",
+"v": [
+"Rick Riordan"
+],
+"vq": [
+"Q212727"
+]
+},
+{
+"s": "Salamandastron",
+"qid": "Q2346562",
+"v": [
+"Brian Jacques"
+],
+"vq": [
+"Q468851"
+]
+},
+{
+"s": "The Fir-Tree",
+"qid": "Q2341648",
+"v": [
+"Hans Christian Andersen"
+],
+"vq": [
+"Q5673"
+]
+},
+{
+"s": "The Bridges of Madison County",
+"qid": "Q284395",
+"v": [
+"Robert James Waller"
+],
+"vq": [
+"Q1394609"
+]
+},
+{
+"s": "Bud, Not Buddy",
+"qid": "Q4983750",
+"v": [
+"Christopher Paul Curtis"
+],
+"vq": [
+"Q5113035"
+]
+},
+{
+"s": "Bard's Oath",
+"qid": "Q4860016",
+"v": [
+"Joanne Bertin"
+],
+"vq": [
+"Q6206058"
+]
+},
+{
+"s": "Buried Alive",
+"qid": "Q4998827",
+"v": [
+"Ralph Fletcher"
+],
+"vq": [
+"Q7287492"
+]
+},
+{
+"s": "Alexander and the Terrible, Horrible, No Good, Very Bad Day",
+"qid": "Q4720469",
+"v": [
+"Judith Viorst"
+],
+"vq": [
+"Q219483"
+]
+},
+{
+"s": "Castle Rackrent",
+"qid": "Q5050238",
+"v": [
+"Maria Edgeworth"
+],
+"vq": [
+"Q237575"
+]
+},
+{
+"s": "La Galatea",
+"qid": "Q2348040",
+"v": [
+"Miguel de Cervantes"
+],
+"vq": [
+"Q5682"
+]
+},
+{
+"s": "12 Rules for Life",
+"qid": "Q51530290",
+"v": [
+"Jordan Peterson"
+],
+"vq": [
+"Q6276882"
+]
+},
+{
+"s": "Jeffrey Bernard Is Unwell",
+"qid": "Q4160241",
+"v": [
+"Keith Waterhouse"
+],
+"vq": [
+"Q963015"
+]
+},
+{
+"s": "A Clash of Kings",
+"qid": "Q300370",
+"v": [
+"George R. R. Martin"
+],
+"vq": [
+"Q181677"
+]
+},
+{
+"s": "Barrymore",
+"qid": "Q4864939",
+"v": [
+"William Luce"
+],
+"vq": [
+"Q8014767"
+]
+},
+{
+"s": "The Crying of Lot 49",
+"qid": "Q2344707",
+"v": [
+"Thomas Pynchon"
+],
+"vq": [
+"Q35155"
+]
+},
+{
+"s": "Pollyanna",
+"qid": "Q2348190",
+"v": [
+"Eleanor H. Porter"
+],
+"vq": [
+"Q235368"
+]
+},
+{
+"s": "Suda",
+"qid": "Q216299",
+"v": [
+"various authors"
+],
+"vq": [
+"Q2818964"
+]
+},
+{
+"s": "Bambi's Children",
+"qid": "Q3235292",
+"v": [
+"Felix Salten"
+],
+"vq": [
+"Q163747"
+]
+},
+{
+"s": "The Life and Loves of a She-Devil",
+"qid": "Q3234798",
+"v": [
+"Fay Weldon"
+],
+"vq": [
+"Q239501"
+]
+},
+{
+"s": "The Black Cauldron",
+"qid": "Q3234634",
+"v": [
+"Lloyd Alexander"
+],
+"vq": [
+"Q366643"
+]
+},
+{
+"s": "The Tale of Squirrel Nutkin",
+"qid": "Q4272152",
+"v": [
+"Beatrix Potter"
+],
+"vq": [
+"Q214565"
+]
+},
+{
+"s": "Daughter of the Forest",
+"qid": "Q3235157",
+"v": [
+"Juliet Marillier"
+],
+"vq": [
+"Q460187"
+]
+},
+{
+"s": "Rising Storm",
+"qid": "Q3235356",
+"v": [
+"Erin Hunter"
+],
+"vq": [
+"Q641740"
+]
+},
+{
+"s": "Beautiful Joe",
+"qid": "Q3235199",
+"v": [
+"Margaret Marshall Saunders"
+],
+"vq": [
+"Q6759691"
+]
+},
+{
+"s": "The Stinky Cheese Man and Other Fairly Stupid Tales",
+"qid": "Q3235114",
+"v": [
+"Jon Scieszka"
+],
+"vq": [
+"Q13434300"
+]
+},
+{
+"s": "The Rogue Crew",
+"qid": "Q3522537",
+"v": [
+"Brian Jacques"
+],
+"vq": [
+"Q468851"
+]
+},
+{
+"s": "The Discoverie of Witchcraft",
+"qid": "Q3520634",
+"v": [
+"Reginald Scot"
+],
+"vq": [
+"Q2138020"
+]
+},
+{
+"s": "Lorna Doone",
+"qid": "Q3400981",
+"v": [
+"Richard Doddridge Blackmore"
+],
+"vq": [
+"Q3316148"
+]
+},
+{
+"s": "Jazz",
+"qid": "Q3163324",
+"v": [
+"Toni Morrison"
+],
+"vq": [
+"Q72334"
+]
+},
+{
+"s": "The Lost Hero",
+"qid": "Q2356878",
+"v": [
+"Rick Riordan"
+],
+"vq": [
+"Q212727"
+]
+},
+{
+"s": "The Rise of Endymion",
+"qid": "Q2521688",
+"v": [
+"Dan Simmons"
+],
+"vq": [
+"Q297538"
+]
+},
+{
+"s": "Bernie Sanders Guide to Political Revolution",
+"qid": "Q39061147",
+"v": [
+"Bernie Sanders"
+],
+"vq": [
+"Q359442"
+]
+},
+{
+"s": "High Rhulain",
+"qid": "Q3135390",
+"v": [
+"Brian Jacques"
+],
+"vq": [
+"Q468851"
+]
+},
+{
+"s": "Triss",
+"qid": "Q3204428",
+"v": [
+"Brian Jacques"
+],
+"vq": [
+"Q468851"
+]
+},
+{
+"s": "Lord Brocktree",
+"qid": "Q3209154",
+"v": [
+"Brian Jacques"
+],
+"vq": [
+"Q468851"
+]
+},
+{
+"s": "A Raisin in the Sun",
+"qid": "Q300532",
+"v": [
+"Lorraine Hansberry"
+],
+"vq": [
+"Q461758"
+]
+},
+{
+"s": "Tales from Earthsea",
+"qid": "Q2499675",
+"v": [
+"Ursula K. Le Guin"
+],
+"vq": [
+"Q181659"
+]
+},
+{
+"s": "The Master of Ballantrae",
+"qid": "Q2615930",
+"v": [
+"Robert Louis Stevenson"
+],
+"vq": [
+"Q1512"
+]
+},
+{
+"s": "Into the Wild",
+"qid": "Q2499667",
+"v": [
+"Erin Hunter"
+],
+"vq": [
+"Q641740"
+]
+},
+{
+"s": "Fulgens and Lucrece",
+"qid": "Q2498141",
+"v": [
+"Henry Medwall"
+],
+"vq": [
+"Q1949164"
+]
+},
+{
+"s": "Sketches by Boz",
+"qid": "Q2609480",
+"v": [
+"Charles Dickens"
+],
+"vq": [
+"Q5686"
+]
+},
+{
+"s": "Water for Elephants",
+"qid": "Q3179227",
+"v": [
+"Sara Gruen"
+],
+"vq": [
+"Q2635762"
+]
+},
+{
+"s": "The Gambler",
+"qid": "Q223688",
+"v": [
+"Fyodor Dostoyevsky"
+],
+"vq": [
+"Q991"
+]
+},
+{
+"s": "The Ask",
+"qid": "Q41663589",
+"v": [
+"Sam Lipsyte"
+],
+"vq": [
+"Q598494"
+]
+},
+{
+"s": "The President's Keepers",
+"qid": "Q42916154",
+"v": [
+"Jacques Pauw"
+],
+"vq": [
+"Q6120793"
+]
+},
+{
+"s": "Fire and Fury",
+"qid": "Q47053801",
+"v": [
+"Michael Wolff"
+],
+"vq": [
+"Q6835425"
+]
+},
+{
+"s": "Madness and Civilization",
+"qid": "Q2335578",
+"v": [
+"Michel Foucault"
+],
+"vq": [
+"Q44272"
+]
+},
+{
+"s": "The Last Continent",
+"qid": "Q2357179",
+"v": [
+"Terry Pratchett"
+],
+"vq": [
+"Q46248"
+]
+},
+{
+"s": "Interesting Times",
+"qid": "Q2357201",
+"v": [
+"Terry Pratchett"
+],
+"vq": [
+"Q46248"
+]
+},
+{
+"s": "Wintersmith",
+"qid": "Q2468631",
+"v": [
+"Terry Pratchett"
+],
+"vq": [
+"Q46248"
+]
+},
+{
+"s": "Making Money",
+"qid": "Q2469019",
+"v": [
+"Terry Pratchett"
+],
+"vq": [
+"Q46248"
+]
+},
+{
+"s": "Seventh Son",
+"qid": "Q3142271",
+"v": [
+"Orson Scott Card"
+],
+"vq": [
+"Q217110"
+]
+},
+{
+"s": "The Black Unicorn",
+"qid": "Q3210036",
+"v": [
+"Terry Brooks"
+],
+"vq": [
+"Q318845"
+]
+},
+{
+"s": "Night of January 16th",
+"qid": "Q3211241",
+"v": [
+"Ayn Rand"
+],
+"vq": [
+"Q132524"
+]
+},
+{
+"s": "The Red Room",
+"qid": "Q3400844",
+"v": [
+"H. G. Wells"
+],
+"vq": [
+"Q42511"
+]
+},
+{
+"s": "A Tale of Two Cities",
+"qid": "Q308918",
+"v": [
+"Charles Dickens"
+],
+"vq": [
+"Q5686"
+]
+},
+{
+"s": "Stumbling on Happiness",
+"qid": "Q2509382",
+"v": [
+"Daniel Gilbert"
+],
+"vq": [
+"Q449564"
+]
+},
+{
+"s": "City of Joy",
+"qid": "Q2311068",
+"v": [
+"Dominique Lapierre"
+],
+"vq": [
+"Q1238249"
+]
+},
+{
+"s": "Finnegans Wake",
+"qid": "Q6507",
+"v": [
+"James Joyce"
+],
+"vq": [
+"Q6882"
+]
+},
+{
+"s": "Ulysses",
+"qid": "Q6511",
+"v": [
+"James Joyce"
+],
+"vq": [
+"Q6882"
+]
+},
+{
+"s": "Dream of the Red Chamber",
+"qid": "Q8265",
+"v": [
+"Cao Xueqin"
+],
+"vq": [
+"Q182874"
+]
+},
+{
+"s": "Diary of Anne Frank",
+"qid": "Q6911",
+"v": [
+"Anne Frank"
+],
+"vq": [
+"Q4583"
+]
+},
+{
+"s": "One Thousand and One Nights",
+"qid": "Q8258",
+"v": [
+"various authors"
+],
+"vq": [
+"Q2818964"
+]
+},
+{
+"s": "Flatland",
+"qid": "Q728312",
+"v": [
+"Edwin Abbott Abbott"
+],
+"vq": [
+"Q531606"
+]
+},
+{
+"s": "Lord Jim",
+"qid": "Q727408",
+"v": [
+"Joseph Conrad"
+],
+"vq": [
+"Q82925"
+]
+},
+{
+"s": "Brisingr",
+"qid": "Q718289",
+"v": [
+"Christopher Paolini"
+],
+"vq": [
+"Q93620"
+]
+},
+{
+"s": "Te Deum",
+"qid": "Q743376",
+"v": [
+"Augustine of Hippo",
+"Ambrose"
+],
+"vq": [
+"Q8018",
+"Q43689"
+]
+},
+{
+"s": "Epistulae morales ad Lucilium",
+"qid": "Q720535",
+"v": [
+"Seneca"
+],
+"vq": [
+"Q2054"
+]
+},
+{
+"s": "I Am Legend",
+"qid": "Q734493",
+"v": [
+"Richard Matheson"
+],
+"vq": [
+"Q325130"
+]
+},
+{
+"s": "Bambi, A Life in the Woods",
+"qid": "Q742753",
+"v": [
+"Felix Salten"
+],
+"vq": [
+"Q163747"
+]
+},
+{
+"s": "Argonautica",
+"qid": "Q739529",
+"v": [
+"Apollonius of Rhodes"
+],
+"vq": [
+"Q192638"
+]
+},
+{
+"s": "The Lost World",
+"qid": "Q785255",
+"v": [
+"Arthur Conan Doyle"
+],
+"vq": [
+"Q35610"
+]
+},
+{
+"s": "A Sound of Thunder",
+"qid": "Q783017",
+"v": [
+"Ray Bradbury"
+],
+"vq": [
+"Q40640"
+]
+},
+{
+"s": "Res Gestae Divi Augusti",
+"qid": "Q734095",
+"v": [
+"Augustus"
+],
+"vq": [
+"Q1405"
+]
+},
+{
+"s": "Mort",
+"qid": "Q843400",
+"v": [
+"Terry Pratchett"
+],
+"vq": [
+"Q46248"
+]
+},
+{
+"s": "Common Sense",
+"qid": "Q843940",
+"v": [
+"Thomas Paine"
+],
+"vq": [
+"Q126462"
+]
+},
+{
+"s": "On the Road",
+"qid": "Q743180",
+"v": [
+"Jack Kerouac"
+],
+"vq": [
+"Q160534"
+]
+},
+{
+"s": "The Nutcracker and the Mouse King",
+"qid": "Q744557",
+"v": [
+"E. T. A. Hoffmann"
+],
+"vq": [
+"Q150471"
+]
+},
+{
+"s": "Rigveda",
+"qid": "Q727413",
+"v": [
+"various authors"
+],
+"vq": [
+"Q2818964"
+]
+},
+{
+"s": "Shahnameh",
+"qid": "Q8279",
+"v": [
+"Abu-Mansur Daqiqi",
+"Ferdowsi"
+],
+"vq": [
+"Q538902",
+"Q43459"
+]
+},
+{
+"s": "The Tale of Genji",
+"qid": "Q8269",
+"v": [
+"Murasaki Shikibu"
+],
+"vq": [
+"Q81731"
+]
+},
+{
+"s": "Nicholas Nickleby",
+"qid": "Q847642",
+"v": [
+"Charles Dickens"
+],
+"vq": [
+"Q5686"
+]
+},
+{
+"s": "The Hundred and One Dalmatians",
+"qid": "Q8563",
+"v": [
+"Dodie Smith"
+],
+"vq": [
+"Q449085"
+]
+},
+{
+"s": "Totem and Taboo",
+"qid": "Q910769",
+"v": [
+"Sigmund Freud"
+],
+"vq": [
+"Q9215"
+]
+},
+{
+"s": "Metro 2033",
+"qid": "Q916423",
+"v": [
+"Dmitry Glukhovsky"
+],
+"vq": [
+"Q283408"
+]
+},
+{
+"s": "Brief Lives",
+"qid": "Q914059",
+"v": [
+"John Aubrey"
+],
+"vq": [
+"Q356317"
+]
+},
+{
+"s": "Flowers for Algernon",
+"qid": "Q837934",
+"v": [
+"Daniel Keyes"
+],
+"vq": [
+"Q185714"
+]
+},
+{
+"s": "Bridge to Terabithia",
+"qid": "Q838776",
+"v": [
+"Katherine Paterson"
+],
+"vq": [
+"Q236321"
+]
+},
+{
+"s": "Book of Common Prayer",
+"qid": "Q784710",
+"v": [
+"Thomas Cranmer"
+],
+"vq": [
+"Q199894"
+]
+},
+{
+"s": "A Planet Called Treason",
+"qid": "Q780585",
+"v": [
+"Orson Scott Card"
+],
+"vq": [
+"Q217110"
+]
+},
+{
+"s": "The Wind's Twelve Quarters",
+"qid": "Q747087",
+"v": [
+"Ursula K. Le Guin"
+],
+"vq": [
+"Q181659"
+]
+},
+{
+"s": "Ivanhoe",
+"qid": "Q840974",
+"v": [
+"Walter Scott"
+],
+"vq": [
+"Q79025"
+]
+},
+{
+"s": "From the Earth to the Moon",
+"qid": "Q53592",
+"v": [
+"Jules Verne"
+],
+"vq": [
+"Q33977"
+]
+},
+{
+"s": "Iliad",
+"qid": "Q8275",
+"v": [
+"Homer"
+],
+"vq": [
+"Q6691"
+]
+},
+{
+"s": "Murder on the Orient Express",
+"qid": "Q845889",
+"v": [
+"Agatha Christie"
+],
+"vq": [
+"Q35064"
+]
+},
+{
+"s": "Mahabharata",
+"qid": "Q8276",
+"v": [
+"Vyasa"
+],
+"vq": [
+"Q330521"
+]
+},
+{
+"s": "The Sandman",
+"qid": "Q798227",
+"v": [
+"E. T. A. Hoffmann"
+],
+"vq": [
+"Q150471"
+]
+},
+{
+"s": "Kojiki",
+"qid": "Q813031",
+"v": [
+"Hieda no Are"
+],
+"vq": [
+"Q164522"
+]
+},
+{
+"s": "Death of a Salesman",
+"qid": "Q820862",
+"v": [
+"Arthur Miller"
+],
+"vq": [
+"Q80596"
+]
+},
+{
+"s": "Darkly Dreaming Dexter",
+"qid": "Q840125",
+"v": [
+"Jeff Lindsay"
+],
+"vq": [
+"Q313038"
+]
+},
+{
+"s": "The Fox and the Hound",
+"qid": "Q918060",
+"v": [
+"Daniel P. Mannix"
+],
+"vq": [
+"Q2368388"
+]
+},
+{
+"s": "Book of Genesis",
+"qid": "Q9184",
+"v": [
+"Moses"
+],
+"vq": [
+"Q9077"
+]
+},
+{
+"s": "The Worm Ouroboros",
+"qid": "Q826727",
+"v": [
+"E. R. Eddison"
+],
+"vq": [
+"Q260982"
+]
+},
+{
+"s": "Shulchan Aruch",
+"qid": "Q822206",
+"v": [
+"Joseph ben Ephraim Karo"
+],
+"vq": [
+"Q467148"
+]
+},
+{
+"s": "The Tale of the Heike",
+"qid": "Q830740",
+"v": [
+"Akashi Kakuichi",
+"Fujiwara no Yukinaga"
+],
+"vq": [
+"Q11512555",
+"Q24874368"
+]
+},
+{
+"s": "Il Canzoniere",
+"qid": "Q777574",
+"v": [
+"Petrarch"
+],
+"vq": [
+"Q1401"
+]
+},
+{
+"s": "Alvin Journeyman",
+"qid": "Q934580",
+"v": [
+"Orson Scott Card"
+],
+"vq": [
+"Q217110"
+]
+},
+{
+"s": "One Flew Over the Cuckoo's Nest",
+"qid": "Q857313",
+"v": [
+"Ken Kesey"
+],
+"vq": [
+"Q244390"
+]
+},
+{
+"s": "A Connecticut Yankee in King Arthur's Court",
+"qid": "Q848612",
+"v": [
+"Mark Twain"
+],
+"vq": [
+"Q7245"
+]
+},
+{
+"s": "First Folio",
+"qid": "Q833645",
+"v": [
+"William Shakespeare"
+],
+"vq": [
+"Q692"
+]
+},
+{
+"s": "Principia Discordia",
+"qid": "Q749274",
+"v": [
+"Kerry Wendell Thornley",
+"Malaclypse the Younger"
+],
+"vq": [
+"Q320281",
+"Q2247142"
+]
+},
+{
+"s": "Book of Shadows",
+"qid": "Q745760",
+"v": [
+"Gerald Gardner"
+],
+"vq": [
+"Q350708"
+]
+},
+{
+"s": "Sir Gawain and the Green Knight",
+"qid": "Q756715",
+"v": [
+"Pearl poet"
+],
+"vq": [
+"Q1792099"
+]
+},
+{
+"s": "The Wind in the Willows",
+"qid": "Q936276",
+"v": [
+"Kenneth Grahame"
+],
+"vq": [
+"Q314897"
+]
+},
+{
+"s": "Lisey's Story",
+"qid": "Q957123",
+"v": [
+"Stephen King"
+],
+"vq": [
+"Q39829"
+]
+},
+{
+"s": "City of Illusions",
+"qid": "Q948372",
+"v": [
+"Ursula K. Le Guin"
+],
+"vq": [
+"Q181659"
+]
+},
+{
+"s": "Alice's Adventures in Wonderland",
+"qid": "Q92640",
+"v": [
+"Lewis Carroll"
+],
+"vq": [
+"Q38082"
+]
+},
+{
+"s": "Dido, Queen of Carthage",
+"qid": "Q857989",
+"v": [
+"Christopher Marlowe"
+],
+"vq": [
+"Q28975"
+]
+},
+{
+"s": "Ligeia",
+"qid": "Q948786",
+"v": [
+"Edgar Allan Poe"
+],
+"vq": [
+"Q16867"
+]
+},
+{
+"s": "Parallel Lives",
+"qid": "Q842337",
+"v": [
+"Plutarch"
+],
+"vq": [
+"Q41523"
+]
+},
+{
+"s": "Ender's Game",
+"qid": "Q816016",
+"v": [
+"Orson Scott Card"
+],
+"vq": [
+"Q217110"
+]
+},
+{
+"s": "My Sister's Keeper",
+"qid": "Q814765",
+"v": [
+"Jodi Picoult"
+],
+"vq": [
+"Q234443"
+]
+},
+{
+"s": "Coming Up for Air",
+"qid": "Q967866",
+"v": [
+"George Orwell"
+],
+"vq": [
+"Q3335"
+]
+},
+{
+"s": "The Legend of Sleepy Hollow",
+"qid": "Q72309",
+"v": [
+"Washington Irving"
+],
+"vq": [
+"Q181667"
+]
+},
+{
+"s": "Breaking Dawn",
+"qid": "Q53945",
+"v": [
+"Stephenie Meyer"
+],
+"vq": [
+"Q160219"
+]
+},
+{
+"s": "A Christmas Carol",
+"qid": "Q62879",
+"v": [
+"Charles Dickens"
+],
+"vq": [
+"Q5686"
+]
+},
+{
+"s": "Eric",
+"qid": "Q927768",
+"v": [
+"Terry Pratchett"
+],
+"vq": [
+"Q46248"
+]
+},
+{
+"s": "The Prince and the Pauper",
+"qid": "Q869725",
+"v": [
+"Mark Twain"
+],
+"vq": [
+"Q7245"
+]
+},
+{
+"s": "Inheritance",
+"qid": "Q60672",
+"v": [
+"Christopher Paolini"
+],
+"vq": [
+"Q93620"
+]
+},
+{
+"s": "Walden",
+"qid": "Q863534",
+"v": [
+"Henry David Thoreau"
+],
+"vq": [
+"Q131149"
+]
+},
+{
+"s": "The Portrait of a Lady",
+"qid": "Q861017",
+"v": [
+"Henry James"
+],
+"vq": [
+"Q170509"
+]
+},
+{
+"s": "Spamalot",
+"qid": "Q939143",
+"v": [
+"Eric Idle"
+],
+"vq": [
+"Q210741"
+]
+},
+{
+"s": "Life & Times of Michael K",
+"qid": "Q761474",
+"v": [
+"J. M. Coetzee"
+],
+"vq": [
+"Q43293"
+]
+},
+{
+"s": "Hatchet",
+"qid": "Q5681091",
+"v": [
+"Gary Paulsen"
+],
+"vq": [
+"Q718463"
+]
+},
+{
+"s": "A Sentimental Journey Through France and Italy",
+"qid": "Q768792",
+"v": [
+"Laurence Sterne"
+],
+"vq": [
+"Q218960"
+]
+},
+{
+"s": "Fear and Loathing in Las Vegas",
+"qid": "Q772435",
+"v": [
+"Hunter S. Thompson"
+],
+"vq": [
+"Q219780"
+]
+},
+{
+"s": "The Autobiography of Calvin Coolidge",
+"qid": "Q7714960",
+"v": [
+"Calvin Coolidge"
+],
+"vq": [
+"Q36023"
+]
+},
+{
+"s": "Black Beauty",
+"qid": "Q880092",
+"v": [
+"Anna Sewell"
+],
+"vq": [
+"Q258741"
+]
+},
+{
+"s": "Hart's Hope",
+"qid": "Q5674021",
+"v": [
+"Orson Scott Card"
+],
+"vq": [
+"Q217110"
+]
+},
+{
+"s": "Foundations of Geopolitics",
+"qid": "Q5474568",
+"v": [
+"Alexander Dugin"
+],
+"vq": [
+"Q438839"
+]
+},
+{
+"s": "The Tell-Tale Heart",
+"qid": "Q762206",
+"v": [
+"Edgar Allan Poe"
+],
+"vq": [
+"Q16867"
+]
+},
+{
+"s": "The Masque of the Red Death",
+"qid": "Q766086",
+"v": [
+"Edgar Allan Poe"
+],
+"vq": [
+"Q16867"
+]
+},
+{
+"s": "The End",
+"qid": "Q936672",
+"v": [
+"Daniel Handler"
+],
+"vq": [
+"Q1060636"
+]
+},
+{
+"s": "Spider Kiss",
+"qid": "Q7577028",
+"v": [
+"Harlan Ellison"
+],
+"vq": [
+"Q311253"
+]
+},
+{
+"s": "Goodnight Moon",
+"qid": "Q5583528",
+"v": [
+"Margaret Wise Brown"
+],
+"vq": [
+"Q5970117"
+]
+},
+{
+"s": "Grandpa Never Lies",
+"qid": "Q5595517",
+"v": [
+"Ralph Fletcher"
+],
+"vq": [
+"Q7287492"
+]
+},
+{
+"s": "Hello, Harvest Moon",
+"qid": "Q5708498",
+"v": [
+"Ralph Fletcher"
+],
+"vq": [
+"Q7287492"
+]
+},
+{
+"s": "The Assault on Truth",
+"qid": "Q7714703",
+"v": [
+"Jeffrey Masson"
+],
+"vq": [
+"Q1399625"
+]
+},
+{
+"s": "Stoner",
+"qid": "Q7619282",
+"v": [
+"John Edward Williams"
+],
+"vq": [
+"Q2077062"
+]
+},
+{
+"s": "Shiloh",
+"qid": "Q7496714",
+"v": [
+"Phyllis Reynolds Naylor"
+],
+"vq": [
+"Q3381868"
+]
+},
+{
+"s": "Ten, Nine, Eight",
+"qid": "Q7699104",
+"v": [
+"Molly Bang"
+],
+"vq": [
+"Q6896520"
+]
+},
+{
+"s": "Sonny's Blues",
+"qid": "Q7561986",
+"v": [
+"James Baldwin"
+],
+"vq": [
+"Q273210"
+]
+},
+{
+"s": "Stranger with My Face",
+"qid": "Q7621571",
+"v": [
+"Lois Duncan"
+],
+"vq": [
+"Q460323"
+]
+},
+{
+"s": "The Wolves in the Walls",
+"qid": "Q7775455",
+"v": [
+"Neil Gaiman",
+"Dave McKean"
+],
+"vq": [
+"Q210059",
+"Q721300"
+]
+},
+{
+"s": "Water Margin",
+"qid": "Q70827",
+"v": [
+"Shi Nai'an"
+],
+"vq": [
+"Q1777502"
+]
+},
+{
+"s": "Sirach",
+"qid": "Q155980",
+"v": [
+"Ben Sira"
+],
+"vq": [
+"Q3092598"
+]
+},
+{
+"s": "Henry Huggins",
+"qid": "Q5723398",
+"v": [
+"Beverly Cleary"
+],
+"vq": [
+"Q1316719"
+]
+},
+{
+"s": "Freak the Mighty",
+"qid": "Q5494209",
+"v": [
+"Rodman Philbrick"
+],
+"vq": [
+"Q2161170"
+]
+},
+{
+"s": "Harold and the Purple Crayon",
+"qid": "Q5662880",
+"v": [
+"Crockett Johnson"
+],
+"vq": [
+"Q2894539"
+]
+},
+{
+"s": "The Angel's Command",
+"qid": "Q7713731",
+"v": [
+"Brian Jacques"
+],
+"vq": [
+"Q468851"
+]
+},
+{
+"s": "Shikwa and Jawab e Shikwa",
+"qid": "Q7496620",
+"v": [
+"Muhammad Iqbal"
+],
+"vq": [
+"Q484141"
+]
+},
+{
+"s": "The Hobbit",
+"qid": "Q74287",
+"v": [
+"J. R. R. Tolkien"
+],
+"vq": [
+"Q892"
+]
+},
+{
+"s": "Second Book of Samuel",
+"qid": "Q209719",
+"v": [
+"Nathan",
+"Gad"
+],
+"vq": [
+"Q319116",
+"Q2559051"
+]
+},
+{
+"s": "The Wreck of the Zanzibar",
+"qid": "Q7776283",
+"v": [
+"Michael Morpurgo"
+],
+"vq": [
+"Q1387224"
+]
+},
+{
+"s": "Genius Squad",
+"qid": "Q5533277",
+"v": [
+"Catherine Jinks"
+],
+"vq": [
+"Q542777"
+]
+},
+{
+"s": "The History Boys",
+"qid": "Q5572447",
+"v": [
+"Alan Bennett"
+],
+"vq": [
+"Q654730"
+]
+},
+{
+"s": "The Scarlet Letter",
+"qid": "Q907568",
+"v": [
+"Nathaniel Hawthorne"
+],
+"vq": [
+"Q69339"
+]
+},
+{
+"s": "Aeneid",
+"qid": "Q60220",
+"v": [
+"Virgil"
+],
+"vq": [
+"Q1398"
+]
+},
+{
+"s": "Death of a Hero",
+"qid": "Q5247568",
+"v": [
+"Richard Aldington"
+],
+"vq": [
+"Q514998"
+]
+},
+{
+"s": "Feathertop",
+"qid": "Q5439658",
+"v": [
+"Nathaniel Hawthorne"
+],
+"vq": [
+"Q69339"
+]
+},
+{
+"s": "The Windy Hill",
+"qid": "Q7775120",
+"v": [
+"Cornelia Meigs"
+],
+"vq": [
+"Q5171168"
+]
+},
+{
+"s": "Tommy Trouble and the Magic Marble",
+"qid": "Q7819957",
+"v": [
+"Ralph Fletcher"
+],
+"vq": [
+"Q7287492"
+]
+},
+{
+"s": "Bleak House",
+"qid": "Q883305",
+"v": [
+"Charles Dickens"
+],
+"vq": [
+"Q5686"
+]
+},
+{
+"s": "I Shall Wear Midnight",
+"qid": "Q980558",
+"v": [
+"Terry Pratchett"
+],
+"vq": [
+"Q46248"
+]
+},
+{
+"s": "The Cat in the Hat",
+"qid": "Q973053",
+"v": [
+"Dr. Seuss"
+],
+"vq": [
+"Q298685"
+]
+},
+{
+"s": "The Da Vinci Code",
+"qid": "Q81689",
+"v": [
+"Dan Brown"
+],
+"vq": [
+"Q7345"
+]
+},
+{
+"s": "To Helen",
+"qid": "Q7810956",
+"v": [
+"Edgar Allan Poe"
+],
+"vq": [
+"Q16867"
+]
+},
+{
+"s": "Watership Down",
+"qid": "Q936801",
+"v": [
+"Richard Adams"
+],
+"vq": [
+"Q313289"
+]
+},
+{
+"s": "Four Ways to Forgiveness",
+"qid": "Q73588",
+"v": [
+"Ursula K. Le Guin"
+],
+"vq": [
+"Q181659"
+]
+},
+{
+"s": "Notes on Nationalism",
+"qid": "Q7062629",
+"v": [
+"George Orwell"
+],
+"vq": [
+"Q3335"
+]
+},
+{
+"s": "Evil Genius",
+"qid": "Q5418432",
+"v": [
+"Catherine Jinks"
+],
+"vq": [
+"Q542777"
+]
+},
+{
+"s": "Epistles of Wisdom",
+"qid": "Q5383624",
+"v": [
+"Hamza ibn Ali ibn Ahmad"
+],
+"vq": [
+"Q615555"
+]
+},
+{
+"s": "You Are Old, Father William",
+"qid": "Q8056885",
+"v": [
+"Lewis Carroll"
+],
+"vq": [
+"Q38082"
+]
+},
+{
+"s": "Anne of Green Gables",
+"qid": "Q565911",
+"v": [
+"Lucy Maud Montgomery"
+],
+"vq": [
+"Q273034"
+]
+},
+{
+"s": "Crossed",
+"qid": "Q5188550",
+"v": [
+"Ally Condie"
+],
+"vq": [
+"Q437370"
+]
+},
+{
+"s": "Journey to the West",
+"qid": "Q70784",
+"v": [
+"Wu Cheng'en"
+],
+"vq": [
+"Q228889"
+]
+},
+{
+"s": "Torch Song Trilogy",
+"qid": "Q7825548",
+"v": [
+"Harvey Fierstein"
+],
+"vq": [
+"Q446481"
+]
+},
+{
+"s": "Earthborn",
+"qid": "Q5327194",
+"v": [
+"Orson Scott Card"
+],
+"vq": [
+"Q217110"
+]
+},
+{
+"s": "Earthfall",
+"qid": "Q5327216",
+"v": [
+"Orson Scott Card"
+],
+"vq": [
+"Q217110"
+]
+},
+{
+"s": "Eye for Eye",
+"qid": "Q5422656",
+"v": [
+"Orson Scott Card"
+],
+"vq": [
+"Q217110"
+]
+},
+{
+"s": "Three Character Classic",
+"qid": "Q603260",
+"v": [
+"Wang Yinglin",
+"Stanislas Julien"
+],
+"vq": [
+"Q5365469",
+"Q373633"
+]
+},
+{
+"s": "It",
+"qid": "Q602288",
+"v": [
+"Stephen King"
+],
+"vq": [
+"Q39829"
+]
+},
+{
+"s": "The Romance of the Three Kingdoms",
+"qid": "Q70806",
+"v": [
+"Luo Guanzhong"
+],
+"vq": [
+"Q264517"
+]
+},
+{
+"s": "The Kite Runner",
+"qid": "Q637839",
+"v": [
+"Khaled Hosseini"
+],
+"vq": [
+"Q193116"
+]
+},
+{
+"s": "The Ickabog",
+"qid": "Q95612695",
+"v": [
+"J. K. Rowling"
+],
+"vq": [
+"Q34660"
+]
+},
+{
+"s": "The Sceptical Chymist",
+"qid": "Q60161",
+"v": [
+"Robert Boyle"
+],
+"vq": [
+"Q43393"
+]
+},
+{
+"s": "Infernal Devices",
+"qid": "Q6029482",
+"v": [
+"Philip Reeve"
+],
+"vq": [
+"Q937084"
+]
+},
+{
+"s": "In Mortal Hands",
+"qid": "Q6010034",
+"v": [
+"Stephanie Cooke"
+],
+"vq": [
+"Q583494"
+]
+},
+{
+"s": "J.B.",
+"qid": "Q6103910",
+"v": [
+"Archibald MacLeish"
+],
+"vq": [
+"Q633354"
+]
+},
+{
+"s": "Under the Lilacs",
+"qid": "Q7883341",
+"v": [
+"Louisa May Alcott"
+],
+"vq": [
+"Q185696"
+]
+},
+{
+"s": "Homage to Catalonia",
+"qid": "Q514694",
+"v": [
+"George Orwell"
+],
+"vq": [
+"Q3335"
+]
+},
+{
+"s": "Rose in Bloom",
+"qid": "Q7368002",
+"v": [
+"Louisa May Alcott"
+],
+"vq": [
+"Q185696"
+]
+},
+{
+"s": "Starlight",
+"qid": "Q7602070",
+"v": [
+"Erin Hunter"
+],
+"vq": [
+"Q641740"
+]
+},
+{
+"s": "The Audience",
+"qid": "Q7714882",
+"v": [
+"Peter Morgan"
+],
+"vq": [
+"Q948122"
+]
+},
+{
+"s": "Annabel Lee",
+"qid": "Q564072",
+"v": [
+"Edgar Allan Poe"
+],
+"vq": [
+"Q16867"
+]
+},
+{
+"s": "The Sea of Monsters",
+"qid": "Q901384",
+"v": [
+"Rick Riordan"
+],
+"vq": [
+"Q212727"
+]
+},
+{
+"s": "Rumi ghazal 163",
+"qid": "Q96403101",
+"v": [
+"Rumi"
+],
+"vq": [
+"Q43347"
+]
+},
+{
+"s": "Fall of a Kingdom",
+"qid": "Q5432168",
+"v": [
+"Hilari Bell"
+],
+"vq": [
+"Q3135550"
+]
+},
+{
+"s": "Forging the Sword",
+"qid": "Q5469687",
+"v": [
+"Hilari Bell"
+],
+"vq": [
+"Q3135550"
+]
+},
+{
+"s": "Divergent",
+"qid": "Q627192",
+"v": [
+"Veronica Roth"
+],
+"vq": [
+"Q328212"
+]
+},
+{
+"s": "Mr Stink",
+"qid": "Q6929465",
+"v": [
+"David Walliams"
+],
+"vq": [
+"Q359665"
+]
+},
+{
+"s": "Brideshead Revisited",
+"qid": "Q6992413",
+"v": [
+"Evelyn Waugh"
+],
+"vq": [
+"Q107002"
+]
+},
+{
+"s": "Jane On Her Own",
+"qid": "Q96036913",
+"v": [
+"Ursula K. Le Guin"
+],
+"vq": [
+"Q181659"
+]
+},
+{
+"s": "The Wave in the Mind",
+"qid": "Q97224818",
+"v": [
+"Ursula K. Le Guin"
+],
+"vq": [
+"Q181659"
+]
+},
+{
+"s": "The Fountainhead",
+"qid": "Q612688",
+"v": [
+"Ayn Rand"
+],
+"vq": [
+"Q132524"
+]
+},
+{
+"s": "Insurgent",
+"qid": "Q5918512",
+"v": [
+"Veronica Roth"
+],
+"vq": [
+"Q328212"
+]
+},
+{
+"s": "Hotel for Dogs",
+"qid": "Q5912205",
+"v": [
+"Lois Duncan"
+],
+"vq": [
+"Q460323"
+]
+},
+{
+"s": "Irreducible Mind",
+"qid": "Q6073572",
+"v": [
+"Bruce Greyson"
+],
+"vq": [
+"Q3246321"
+]
+},
+{
+"s": "Homecoming",
+"qid": "Q5889384",
+"v": [
+"Bruce Dawe"
+],
+"vq": [
+"Q4977359"
+]
+},
+{
+"s": "I Am Wings",
+"qid": "Q5976119",
+"v": [
+"Ralph Fletcher"
+],
+"vq": [
+"Q7287492"
+]
+},
+{
+"s": "Hot Sleep",
+"qid": "Q5910399",
+"v": [
+"Orson Scott Card"
+],
+"vq": [
+"Q217110"
+]
+},
+{
+"s": "How to Create a Mind",
+"qid": "Q5918529",
+"v": [
+"Raymond Kurzweil"
+],
+"vq": [
+"Q298341"
+]
+},
+{
+"s": "World Nuclear Industry Status Report",
+"qid": "Q8035995",
+"v": [
+"Mycle Schneider",
+"Antony Froggatt"
+],
+"vq": [
+"Q3119905",
+"Q4777203"
+]
+},
+{
+"s": "Twelve Years a Slave",
+"qid": "Q7857661",
+"v": [
+"Solomon Northup"
+],
+"vq": [
+"Q3489578"
+]
+},
+{
+"s": "Twilight Comes Twice",
+"qid": "Q7857982",
+"v": [
+"Ralph Fletcher"
+],
+"vq": [
+"Q7287492"
+]
+},
+{
+"s": "Uncle Daddy",
+"qid": "Q7882719",
+"v": [
+"Ralph Fletcher"
+],
+"vq": [
+"Q7287492"
+]
+},
+{
+"s": "Walking Trees",
+"qid": "Q7962479",
+"v": [
+"Ralph Fletcher"
+],
+"vq": [
+"Q7287492"
+]
+},
+{
+"s": "Spider Boy",
+"qid": "Q7577015",
+"v": [
+"Ralph Fletcher"
+],
+"vq": [
+"Q7287492"
+]
+},
+{
+"s": "Saints",
+"qid": "Q7402404",
+"v": [
+"Orson Scott Card"
+],
+"vq": [
+"Q217110"
+]
+},
+{
+"s": "Fading Echoes",
+"qid": "Q5429261",
+"v": [
+"Erin Hunter"
+],
+"vq": [
+"Q641740"
+]
+},
+{
+"s": "Firestar's Quest",
+"qid": "Q5451961",
+"v": [
+"Erin Hunter"
+],
+"vq": [
+"Q641740"
+]
+},
+{
+"s": "Fever Crumb",
+"qid": "Q5446066",
+"v": [
+"Philip Reeve"
+],
+"vq": [
+"Q937084"
+]
+},
+{
+"s": "Winning the Oil Endgame",
+"qid": "Q8025716",
+"v": [
+"Amory Lovins"
+],
+"vq": [
+"Q474194"
+]
+},
+{
+"s": "Vampire Lesbians of Sodom",
+"qid": "Q7912994",
+"v": [
+"Charles Busch"
+],
+"vq": [
+"Q1063851"
+]
+},
+{
+"s": "The Gates of the Forest",
+"qid": "Q7735937",
+"v": [
+"Elie Wiesel"
+],
+"vq": [
+"Q18391"
+]
+},
+{
+"s": "Pakistan Declaration",
+"qid": "Q7125566",
+"v": [
+"Chuhdary Rahmat Ali"
+],
+"vq": [
+"Q263795"
+]
+},
+{
+"s": "Reached",
+"qid": "Q7300209",
+"v": [
+"Ally Condie"
+],
+"vq": [
+"Q437370"
+]
+},
+{
+"s": "Dragon and Phoenix",
+"qid": "Q5305309",
+"v": [
+"Joanne Bertin"
+],
+"vq": [
+"Q6206058"
+]
+},
+{
+"s": "Fig Pudding",
+"qid": "Q5447676",
+"v": [
+"Ralph Fletcher"
+],
+"vq": [
+"Q7287492"
+]
+},
+{
+"s": "Flying Solo",
+"qid": "Q5463520",
+"v": [
+"Ralph Fletcher"
+],
+"vq": [
+"Q7287492"
+]
+},
+{
+"s": "Old Yeller",
+"qid": "Q7085457",
+"v": [
+"Fred Gipson"
+],
+"vq": [
+"Q15512037"
+]
+},
+{
+"s": "The Facts in the Case of M. Valdemar",
+"qid": "Q612026",
+"v": [
+"Edgar Allan Poe"
+],
+"vq": [
+"Q16867"
+]
+},
+{
+"s": "Little House in the Big Woods",
+"qid": "Q7173181",
+"v": [
+"Laura Ingalls Wilder"
+],
+"vq": [
+"Q237514"
+]
+},
+{
+"s": "Where the Red Fern Grows",
+"qid": "Q7993463",
+"v": [
+"Wilson Rawls"
+],
+"vq": [
+"Q8023184"
+]
+},
+{
+"s": "On Human Nature",
+"qid": "Q7091018",
+"v": [
+"Edward O. Wilson"
+],
+"vq": [
+"Q211029"
+]
+},
+{
+"s": "Malafrena",
+"qid": "Q6740961",
+"v": [
+"Ursula K. Le Guin"
+],
+"vq": [
+"Q181659"
+]
+},
+{
+"s": "News from Nowhere",
+"qid": "Q7019506",
+"v": [
+"William Morris"
+],
+"vq": [
+"Q182589"
+]
+},
+{
+"s": "Marshfield Dreams",
+"qid": "Q6773912",
+"v": [
+"Ralph Fletcher"
+],
+"vq": [
+"Q7287492"
+]
+},
+{
+"s": "Moving Day",
+"qid": "Q6927051",
+"v": [
+"Ralph Fletcher"
+],
+"vq": [
+"Q7287492"
+]
+},
+{
+"s": "The Clean Tech Revolution",
+"qid": "Q7723337",
+"v": [
+"Clint Wilder",
+"Ron Pernick"
+],
+"vq": [
+"Q5134009",
+"Q7364255"
+]
+},
+{
+"s": "The Circus Surprise",
+"qid": "Q7723098",
+"v": [
+"Ralph Fletcher"
+],
+"vq": [
+"Q7287492"
+]
+},
+{
+"s": "Miracles of Our Lady",
+"qid": "Q9033089",
+"v": [
+"Gonzalo de Berceo"
+],
+"vq": [
+"Q1156048"
+]
+},
+{
+"s": "Afonso Africano",
+"qid": "Q9586979",
+"v": [
+"Vasco Mouzinho de Quebedo"
+],
+"vq": [
+"Q10389332"
+]
+},
+{
+"s": "Areopagitica",
+"qid": "Q642635",
+"v": [
+"John Milton"
+],
+"vq": [
+"Q79759"
+]
+},
+{
+"s": "Carrie",
+"qid": "Q623394",
+"v": [
+"Stephen King"
+],
+"vq": [
+"Q39829"
+]
+},
+{
+"s": "The Turn of the Screw",
+"qid": "Q625923",
+"v": [
+"Henry James"
+],
+"vq": [
+"Q170509"
+]
+},
+{
+"s": "The Adventures of Pinocchio",
+"qid": "Q8065468",
+"v": [
+"Carlo Collodi"
+],
+"vq": [
+"Q199588"
+]
+},
+{
+"s": "Shakespeare's sonnets",
+"qid": "Q662550",
+"v": [
+"William Shakespeare"
+],
+"vq": [
+"Q692"
+]
+},
+{
+"s": "The Eye of the Heron",
+"qid": "Q7732925",
+"v": [
+"Ursula K. Le Guin"
+],
+"vq": [
+"Q181659"
+]
+},
+{
+"s": "The Martian Chronicles",
+"qid": "Q918052",
+"v": [
+"Ray Bradbury"
+],
+"vq": [
+"Q40640"
+]
+},
+{
+"s": "The Unbearable Lightness of Being",
+"qid": "Q917055",
+"v": [
+"Milan Kundera"
+],
+"vq": [
+"Q93166"
+]
+},
+{
+"s": "The Genetical Theory of Natural Selection",
+"qid": "Q7736096",
+"v": [
+"Ronald Fisher"
+],
+"vq": [
+"Q216723"
+]
+},
+{
+"s": "The Good Doctor",
+"qid": "Q7737205",
+"v": [
+"Neil Simon"
+],
+"vq": [
+"Q315808"
+]
+},
+{
+"s": "The Malay Dilemma",
+"qid": "Q7327537",
+"v": [
+"Mahathir Mohamad"
+],
+"vq": [
+"Q181383"
+]
+},
+{
+"s": "Harry Potter and the Order of the Phoenix",
+"qid": "Q80817",
+"v": [
+"J. K. Rowling"
+],
+"vq": [
+"Q34660"
+]
+},
+{
+"s": "Mortal Engines",
+"qid": "Q595950",
+"v": [
+"Philip Reeve"
+],
+"vq": [
+"Q937084"
+]
+},
+{
+"s": "Silas Marner",
+"qid": "Q638327",
+"v": [
+"George Eliot"
+],
+"vq": [
+"Q131333"
+]
+},
+{
+"s": "Ragged Dick",
+"qid": "Q7282890",
+"v": [
+"Horatio Alger"
+],
+"vq": [
+"Q453251"
+]
+},
+{
+"s": "Refugee Boy",
+"qid": "Q7307650",
+"v": [
+"Benjamin Zephaniah"
+],
+"vq": [
+"Q561142"
+]
+},
+{
+"s": "The Perks of Being a Wallflower",
+"qid": "Q7723889",
+"v": [
+"Stephen Chbosky"
+],
+"vq": [
+"Q2070360"
+]
+},
+{
+"s": "The Cartoon History of the Universe",
+"qid": "Q7721462",
+"v": [
+"Larry Gonick"
+],
+"vq": [
+"Q3218057"
+]
+},
+{
+"s": "The Bridge",
+"qid": "Q7720066",
+"v": [
+"Hart Crane"
+],
+"vq": [
+"Q380723"
+]
+},
+{
+"s": "Mattimeo",
+"qid": "Q683464",
+"v": [
+"Brian Jacques"
+],
+"vq": [
+"Q468851"
+]
+},
+{
+"s": "Non-Nuclear Futures",
+"qid": "Q7048785",
+"v": [
+"Amory Lovins"
+],
+"vq": [
+"Q474194"
+]
+},
+{
+"s": "Max the Mighty",
+"qid": "Q6795420",
+"v": [
+"Rodman Philbrick"
+],
+"vq": [
+"Q2161170"
+]
+},
+{
+"s": "A Clockwork Orange",
+"qid": "Q692557",
+"v": [
+"Anthony Burgess"
+],
+"vq": [
+"Q217619"
+]
+},
+{
+"s": "The Golden Fleece and the Heroes Who Lived Before Achilles",
+"qid": "Q7737037",
+"v": [
+"Padraic Colum"
+],
+"vq": [
+"Q429440"
+]
+},
+{
+"s": "The Black Pearl",
+"qid": "Q7718412",
+"v": [
+"Scott O'Dell"
+],
+"vq": [
+"Q114509"
+]
+},
+{
+"s": "The Gold Bug",
+"qid": "Q7736960",
+"v": [
+"Orson Scott Card"
+],
+"vq": [
+"Q217110"
+]
+},
+{
+"s": "Going Postal",
+"qid": "Q595128",
+"v": [
+"Terry Pratchett"
+],
+"vq": [
+"Q46248"
+]
+},
+{
+"s": "Young Goodman Brown",
+"qid": "Q595934",
+"v": [
+"Nathaniel Hawthorne"
+],
+"vq": [
+"Q69339"
+]
+},
+{
+"s": "John, Paul, George, Ringo ... and Bert",
+"qid": "Q6217325",
+"v": [
+"Willy Russell"
+],
+"vq": [
+"Q761466"
+]
+},
+{
+"s": "The Great Redwall Feast",
+"qid": "Q7737906",
+"v": [
+"Brian Jacques"
+],
+"vq": [
+"Q468851"
+]
+},
+{
+"s": "The Meaning of Meaning",
+"qid": "Q7750820",
+"v": [
+"Charles Kay Ogden",
+"I. A. Richards"
+],
+"vq": [
+"Q503276",
+"Q718585"
+]
+},
+{
+"s": "The Love Dare",
+"qid": "Q7748899",
+"v": [
+"Alex Kendrick",
+"Stephen Kendrick"
+],
+"vq": [
+"Q621514",
+"Q7609670"
+]
+},
+{
+"s": "The Unlimited Dream Company",
+"qid": "Q7771659",
+"v": [
+"J. G. Ballard"
+],
+"vq": [
+"Q140201"
+]
+},
+{
+"s": "The Ones Who Walk Away from Omelas",
+"qid": "Q7755107",
+"v": [
+"Ursula K. Le Guin"
+],
+"vq": [
+"Q181659"
+]
+},
+{
+"s": "Last of the Conquerors",
+"qid": "Q6494813",
+"v": [
+"William Gardner Smith"
+],
+"vq": [
+"Q3568649"
+]
+},
+{
+"s": "Kristubhagavatam",
+"qid": "Q6438457",
+"v": [
+"P. C. Devassia"
+],
+"vq": [
+"Q7117153"
+]
+},
+{
+"s": "Charlie and the Great Glass Elevator",
+"qid": "Q530406",
+"v": [
+"Roald Dahl"
+],
+"vq": [
+"Q25161"
+]
+},
+{
+"s": "First Epistle to the Corinthians",
+"qid": "Q80355",
+"v": [
+"Paul the Apostle"
+],
+"vq": [
+"Q9200"
+]
+},
+{
+"s": "Lost Boys",
+"qid": "Q6683886",
+"v": [
+"Orson Scott Card"
+],
+"vq": [
+"Q217110"
+]
+},
+{
+"s": "The Seven Spiritual Laws of Success",
+"qid": "Q6658193",
+"v": [
+"Deepak Chopra"
+],
+"vq": [
+"Q318506"
+]
+},
+{
+"s": "Rival Lovers",
+"qid": "Q572073",
+"v": [
+"Plato"
+],
+"vq": [
+"Q859"
+]
+},
+{
+"s": "The Mask of Sanity",
+"qid": "Q7750519",
+"v": [
+"Hervey M. Cleckley"
+],
+"vq": [
+"Q2237214"
+]
+},
+{
+"s": "The Dirty Energy Dilemma",
+"qid": "Q7730268",
+"v": [
+"Benjamin K. Sovacool"
+],
+"vq": [
+"Q3301372"
+]
+},
+{
+"s": "The Great Quest",
+"qid": "Q7737898",
+"v": [
+"Charles Hawes"
+],
+"vq": [
+"Q5078843"
+]
+},
+{
+"s": "I, Don Quixote",
+"qid": "Q5967413",
+"v": [
+"Dale Wasserman"
+],
+"vq": [
+"Q710329"
+]
+},
+{
+"s": "The Tale of Peter Rabbit",
+"qid": "Q580463",
+"v": [
+"Beatrix Potter"
+],
+"vq": [
+"Q214565"
+]
+},
+{
+"s": "Plausible Prejudices",
+"qid": "Q7202881",
+"v": [
+"Joseph Epstein"
+],
+"vq": [
+"Q974779"
+]
+},
+{
+"s": "Rise of a Hero",
+"qid": "Q7335947",
+"v": [
+"Hilari Bell"
+],
+"vq": [
+"Q3135550"
+]
+},
+{
+"s": "Ordinary Things",
+"qid": "Q7100842",
+"v": [
+"Ralph Fletcher"
+],
+"vq": [
+"Q7287492"
+]
+},
+{
+"s": "Relatively Speaking",
+"qid": "Q7310817",
+"v": [
+"Ralph Fletcher"
+],
+"vq": [
+"Q7287492"
+]
+},
+{
+"s": "The Picture of Dorian Gray",
+"qid": "Q82464",
+"v": [
+"Oscar Wilde"
+],
+"vq": [
+"Q30875"
+]
+},
+{
+"s": "The Crow and the Pitcher",
+"qid": "Q7728214",
+"v": [
+"Avianus"
+],
+"vq": [
+"Q185732"
+]
+},
+{
+"s": "Men at Arms",
+"qid": "Q690744",
+"v": [
+"Terry Pratchett"
+],
+"vq": [
+"Q46248"
+]
+},
+{
+"s": "Martin the Warrior",
+"qid": "Q664389",
+"v": [
+"Brian Jacques"
+],
+"vq": [
+"Q468851"
+]
+},
+{
+"s": "The Bulls and the Lion",
+"qid": "Q60791853",
+"v": [
+"Aesop"
+],
+"vq": [
+"Q43423"
+]
+},
+{
+"s": "Too Much and Never Enough",
+"qid": "Q96419560",
+"v": [
+"Mary L. Trump"
+],
+"vq": [
+"Q96475328"
+]
+},
+{
+"s": "Junie B. Jones",
+"qid": "Q6313085",
+"v": [
+"Barbara Park"
+],
+"vq": [
+"Q790290"
+]
+},
+{
+"s": "Daisy Miller",
+"qid": "Q574887",
+"v": [
+"Henry James"
+],
+"vq": [
+"Q170509"
+]
+},
+{
+"s": "The Swiss Family Robinson",
+"qid": "Q665715",
+"v": [
+"Johann David Wyss"
+],
+"vq": [
+"Q115822"
+]
+},
+{
+"s": "Little Foxes",
+"qid": "Q6650095",
+"v": [
+"Michael Morpurgo"
+],
+"vq": [
+"Q1387224"
+]
+},
+{
+"s": "Old Possum's Book of Practical Cats",
+"qid": "Q671859",
+"v": [
+"T. S. Eliot"
+],
+"vq": [
+"Q37767"
+]
+},
+{
+"s": "The Stolen Child",
+"qid": "Q7766565",
+"v": [
+"William Butler Yeats"
+],
+"vq": [
+"Q40213"
+]
+},
+{
+"s": "The Diary of the Rose",
+"qid": "Q85806956",
+"v": [
+"Ursula K. Le Guin"
+],
+"vq": [
+"Q181659"
+]
+},
+{
+"s": "Wonderful Alexander and the Catwings",
+"qid": "Q85951172",
+"v": [
+"Ursula K. Le Guin"
+],
+"vq": [
+"Q181659"
+]
+},
+{
+"s": "Yongle Encyclopedia",
+"qid": "Q696077",
+"v": [
+"various authors"
+],
+"vq": [
+"Q2818964"
+]
+},
+{
+"s": "The Enemy",
+"qid": "Q7732179",
+"v": [
+"Charlie Higson"
+],
+"vq": [
+"Q917004"
+]
+},
+{
+"s": "The Three Little Pigs",
+"qid": "Q651532",
+"v": [
+"James Halliwell-Phillipps"
+],
+"vq": [
+"Q321691"
+]
+},
+{
+"s": "The Last Dragonlord",
+"qid": "Q7745720",
+"v": [
+"Joanne Bertin"
+],
+"vq": [
+"Q6206058"
+]
+},
+{
+"s": "The Elephant Whisperer",
+"qid": "Q7731765",
+"v": [
+"Lawrence Anthony"
+],
+"vq": [
+"Q6503809"
+]
+},
+{
+"s": "Night Flights",
+"qid": "Q77683851",
+"v": [
+"Philip Reeve"
+],
+"vq": [
+"Q937084"
+]
+},
+{
+"s": "One Fine Day",
+"qid": "Q7092637",
+"v": [
+"Nonny Hogrogian"
+],
+"vq": [
+"Q722831"
+]
+},
+{
+"s": "Scrivener's Moon",
+"qid": "Q7439250",
+"v": [
+"Philip Reeve"
+],
+"vq": [
+"Q937084"
+]
+},
+{
+"s": "The Reagan Diaries",
+"qid": "Q7759550",
+"v": [
+"Ronald Reagan",
+"Douglas Brinkley"
+],
+"vq": [
+"Q9960",
+"Q5301276"
+]
+},
+{
+"s": "The Other Wind",
+"qid": "Q717326",
+"v": [
+"Ursula K. Le Guin"
+],
+"vq": [
+"Q181659"
+]
+},
+{
+"s": "Ecclesiastical History of the English People",
+"qid": "Q661541",
+"v": [
+"Bede"
+],
+"vq": [
+"Q154938"
+]
+},
+{
+"s": "Neuromancer",
+"qid": "Q662029",
+"v": [
+"William Gibson"
+],
+"vq": [
+"Q188987"
+]
+},
+{
+"s": "Planet of Exile",
+"qid": "Q588035",
+"v": [
+"Ursula K. Le Guin"
+],
+"vq": [
+"Q181659"
+]
+},
+{
+"s": "The Fault in Our Stars",
+"qid": "Q658375",
+"v": [
+"John Green"
+],
+"vq": [
+"Q630446"
+]
+},
+{
+"s": "The Redwall Cookbook",
+"qid": "Q7759995",
+"v": [
+"Brian Jacques"
+],
+"vq": [
+"Q468851"
+]
+},
+{
+"s": "The Jew of Malta",
+"qid": "Q649741",
+"v": [
+"Christopher Marlowe"
+],
+"vq": [
+"Q28975"
+]
+},
+{
+"s": "Thing Explainer",
+"qid": "Q60740291",
+"v": [
+"Randall Munroe"
+],
+"vq": [
+"Q285048"
+]
+},
+{
+"s": "The Mystery of the Vanished Prince",
+"qid": "Q7752927",
+"v": [
+"Enid Blyton"
+],
+"vq": [
+"Q192069"
+]
+},
+{
+"s": "Kat Kong",
+"qid": "Q6374963",
+"v": [
+"Dav Pilkey"
+],
+"vq": [
+"Q2550486"
+]
+},
+{
+"s": "La Celestina",
+"qid": "Q583705",
+"v": [
+"Fernando de Rojas"
+],
+"vq": [
+"Q353841"
+]
+},
+{
+"s": "Ozymandias",
+"qid": "Q662166",
+"v": [
+"Percy Bysshe Shelley"
+],
+"vq": [
+"Q93343"
+]
+},
+{
+"s": "The Bad Beginning",
+"qid": "Q678277",
+"v": [
+"Daniel Handler"
+],
+"vq": [
+"Q1060636"
+]
+},
+{
+"s": "Dork Diaries",
+"qid": "Q5298035",
+"v": [
+"Rachel Renee Russell"
+],
+"vq": [
+"Q2125229"
+]
+},
+{
+"s": "Long Day's Journey into Night",
+"qid": "Q618430",
+"v": [
+"Eugene O'Neill"
+],
+"vq": [
+"Q93157"
+]
+},
+{
+"s": "Henry VI, Part 1",
+"qid": "Q643236",
+"v": [
+"William Shakespeare"
+],
+"vq": [
+"Q692"
+]
+},
+{
+"s": "The Philadelphia Story",
+"qid": "Q7756900",
+"v": [
+"Philip Barry"
+],
+"vq": [
+"Q711063"
+]
+},
+{
+"s": "Ishi in Two Worlds",
+"qid": "Q65118959",
+"v": [
+"Theodora Kroeber"
+],
+"vq": [
+"Q604535"
+]
+},
+{
+"s": "Night",
+"qid": "Q592503",
+"v": [
+"Elie Wiesel"
+],
+"vq": [
+"Q18391"
+]
+},
+{
+"s": "Shoku Nihongi",
+"qid": "Q611399",
+"v": [
+"Fujiwara no Tsuginawa",
+"Sugano no Mamichi"
+],
+"vq": [
+"Q966654",
+"Q11619464"
+]
+},
+{
+"s": "Green Mansions",
+"qid": "Q605921",
+"v": [
+"William Henry Hudson"
+],
+"vq": [
+"Q1359140"
+]
+},
+{
+"s": "On the Edge of Magellanic Clouds",
+"qid": "Q54857171",
+"v": [
+"Andrei Gusev",
+"Sergey Khummedov"
+],
+"vq": [
+"Q17907843",
+"Q17908513"
+]
+},
+{
+"s": "The Last Girl",
+"qid": "Q56886127",
+"v": [
+"Nadia Murad"
+],
+"vq": [
+"Q22007112"
+]
+},
+{
+"s": "The Castle of Otranto",
+"qid": "Q548576",
+"v": [
+"Horace Walpole"
+],
+"vq": [
+"Q309903"
+]
+},
+{
+"s": "Forrest Gump",
+"qid": "Q552213",
+"v": [
+"Winston Groom"
+],
+"vq": [
+"Q464700"
+]
+},
+{
+"s": "Georgics",
+"qid": "Q674439",
+"v": [
+"Virgil"
+],
+"vq": [
+"Q1398"
+]
+},
+{
+"s": "Things Fall Apart",
+"qid": "Q622400",
+"v": [
+"Chinua Achebe"
+],
+"vq": [
+"Q155845"
+]
+},
+{
+"s": "The One O'Clock Chop",
+"qid": "Q7755048",
+"v": [
+"Ralph Fletcher"
+],
+"vq": [
+"Q7287492"
+]
+},
+{
+"s": "The Sandman",
+"qid": "Q7762231",
+"v": [
+"Ralph Fletcher"
+],
+"vq": [
+"Q7287492"
+]
+},
+{
+"s": "The Old Tobacco Shop",
+"qid": "Q7754922",
+"v": [
+"William Bowen"
+],
+"vq": [
+"Q19873778"
+]
+},
+{
+"s": "The Story of a Bad Boy",
+"qid": "Q7766815",
+"v": [
+"Thomas Bailey Aldrich"
+],
+"vq": [
+"Q922191"
+]
+},
+{
+"s": "The New American Poetry 1945-1960",
+"qid": "Q7753501",
+"v": [
+"Donald Allen"
+],
+"vq": [
+"Q5293963"
+]
+},
+{
+"s": "Artemis Fowl",
+"qid": "Q706725",
+"v": [
+"Eoin Colfer"
+],
+"vq": [
+"Q211893"
+]
+},
+{
+"s": "City of Bones",
+"qid": "Q589106",
+"v": [
+"Cassandra Clare"
+],
+"vq": [
+"Q235364"
+]
+},
+{
+"s": "Layla and Majnun",
+"qid": "Q673156",
+"v": [
+"Nizami Ganjavi"
+],
+"vq": [
+"Q234908"
+]
+},
+{
+"s": "The Royal Hunt of the Sun",
+"qid": "Q7761697",
+"v": [
+"Peter Shaffer"
+],
+"vq": [
+"Q318188"
+]
+},
+{
+"s": "The Legacy of Heorot",
+"qid": "Q589959",
+"v": [
+"Larry Niven",
+"Jerry Pournelle",
+"Steven Barnes"
+],
+"vq": [
+"Q316610",
+"Q578031",
+"Q2594458"
+]
+},
+{
+"s": "The Silmarillion",
+"qid": "Q79762",
+"v": [
+"J. R. R. Tolkien"
+],
+"vq": [
+"Q892"
+]
+},
+{
+"s": "Great Learning",
+"qid": "Q1069886",
+"v": [
+"Confucius",
+"Zengzi"
+],
+"vq": [
+"Q4604",
+"Q1207671"
+]
+},
+{
+"s": "The Pickwick Papers",
+"qid": "Q460583",
+"v": [
+"Charles Dickens"
+],
+"vq": [
+"Q5686"
+]
+},
+{
+"s": "Another",
+"qid": "Q567884",
+"v": [
+"Yukito Ayatsuji"
+],
+"vq": [
+"Q3266537"
+]
+},
+{
+"s": "The Kingdom of God Is Within You",
+"qid": "Q143931",
+"v": [
+"Leo Tolstoy"
+],
+"vq": [
+"Q7243"
+]
+},
+{
+"s": "Resurrection",
+"qid": "Q146866",
+"v": [
+"Leo Tolstoy"
+],
+"vq": [
+"Q7243"
+]
+},
+{
+"s": "Jurassic Park",
+"qid": "Q756866",
+"v": [
+"Michael Crichton"
+],
+"vq": [
+"Q172140"
+]
+},
+{
+"s": "Al-Risala",
+"qid": "Q534888",
+"v": [
+"Al-Shafi'i"
+],
+"vq": [
+"Q294281"
+]
+},
+{
+"s": "Psycho",
+"qid": "Q1275361",
+"v": [
+"Robert Bloch"
+],
+"vq": [
+"Q355879"
+]
+},
+{
+"s": "Zabur",
+"qid": "Q1369122",
+"v": [
+"God in Islam"
+],
+"vq": [
+"Q2095353"
+]
+},
+{
+"s": "The History of the Decline and Fall of the Roman Empire",
+"qid": "Q313030",
+"v": [
+"Edward Gibbon"
+],
+"vq": [
+"Q161841"
+]
+},
+{
+"s": "Struwwelpeter",
+"qid": "Q27912",
+"v": [
+"Heinrich Hoffmann"
+],
+"vq": [
+"Q215724"
+]
+},
+{
+"s": "Where the Wild Things Are",
+"qid": "Q13912",
+"v": [
+"Maurice Sendak"
+],
+"vq": [
+"Q314771"
+]
+},
+{
+"s": "Nihon Sandai Jitsuroku",
+"qid": "Q1052981",
+"v": [
+"Fujiwara no Tokihira",
+"Yoshiyuki Ookura",
+"Masahira Mimune",
+"Sugawara no Michizane"
+],
+"vq": [
+"Q2994735",
+"Q11438719",
+"Q24872745",
+"Q382005"
+]
+},
+{
+"s": "De architectura",
+"qid": "Q1232238",
+"v": [
+"Vitruvius"
+],
+"vq": [
+"Q47163"
+]
+},
+{
+"s": "Le Morte d'Arthur",
+"qid": "Q1136104",
+"v": [
+"Thomas Malory"
+],
+"vq": [
+"Q309907"
+]
+},
+{
+"s": "The Silence of the Lambs",
+"qid": "Q897685",
+"v": [
+"Thomas Harris"
+],
+"vq": [
+"Q313377"
+]
+},
+{
+"s": "The Trumpet of the Swan",
+"qid": "Q854213",
+"v": [
+"E. B. White"
+],
+"vq": [
+"Q361617"
+]
+},
+{
+"s": "The Sound and the Fury",
+"qid": "Q135515",
+"v": [
+"William Faulkner"
+],
+"vq": [
+"Q38392"
+]
+},
+{
+"s": "The Lion, the Witch, and the Wardrobe",
+"qid": "Q485093",
+"v": [
+"C. S. Lewis"
+],
+"vq": [
+"Q9204"
+]
+},
+{
+"s": "American Psycho",
+"qid": "Q466504",
+"v": [
+"Bret Easton Ellis"
+],
+"vq": [
+"Q241583"
+]
+},
+{
+"s": "God Sees the Truth, but Waits",
+"qid": "Q4088983",
+"v": [
+"Leo Tolstoy"
+],
+"vq": [
+"Q7243"
+]
+},
+{
+"s": "Alyosha the Pot",
+"qid": "Q4063807",
+"v": [
+"Leo Tolstoy"
+],
+"vq": [
+"Q7243"
+]
+},
+{
+"s": "The Mouse and His Child",
+"qid": "Q7752509",
+"v": [
+"Russell Hoban"
+],
+"vq": [
+"Q1353673"
+]
+},
+{
+"s": "Harmonium",
+"qid": "Q5659368",
+"v": [
+"Wallace Stevens"
+],
+"vq": [
+"Q166835"
+]
+},
+{
+"s": "Comedy in Music",
+"qid": "Q5151491",
+"v": [
+"Victor Borge"
+],
+"vq": [
+"Q251417"
+]
+},
+{
+"s": "The Big Sleep",
+"qid": "Q1649862",
+"v": [
+"Raymond Chandler"
+],
+"vq": [
+"Q180377"
+]
+},
+{
+"s": "Totem and Ore",
+"qid": "Q7828301",
+"v": [
+"B. Wongar"
+],
+"vq": [
+"Q4834265"
+]
+},
+{
+"s": "Stuart Little",
+"qid": "Q5241443",
+"v": [
+"E. B. White"
+],
+"vq": [
+"Q361617"
+]
+},
+{
+"s": "The Gods Are Not To Blame",
+"qid": "Q7736935",
+"v": [
+"Ola Rotimi"
+],
+"vq": [
+"Q1684073"
+]
+},
+{
+"s": "The Adventures of Super Diaper Baby",
+"qid": "Q7712656",
+"v": [
+"Dav Pilkey"
+],
+"vq": [
+"Q2550486"
+]
+},
+{
+"s": "Hairy Maclary from Donaldson's Dairy",
+"qid": "Q5639616",
+"v": [
+"Lynley Dodd"
+],
+"vq": [
+"Q3841019"
+]
+},
+{
+"s": "First Epistle of Clement",
+"qid": "Q10993949",
+"v": [
+"Clement"
+],
+"vq": [
+"Q42887"
+]
+},
+{
+"s": "The Gospel in Brief",
+"qid": "Q48728924",
+"v": [
+"Leo Tolstoy"
+],
+"vq": [
+"Q7243"
+]
+},
+{
+"s": "The Way of Kings",
+"qid": "Q2136877",
+"v": [
+"Brandon Sanderson"
+],
+"vq": [
+"Q457608"
+]
+},
+{
+"s": "Ready Player One",
+"qid": "Q3906523",
+"v": [
+"Ernest Cline"
+],
+"vq": [
+"Q3732112"
+]
+},
+{
+"s": "The Speech",
+"qid": "Q85808522",
+"v": [
+"Bernie Sanders"
+],
+"vq": [
+"Q359442"
+]
+},
+{
+"s": "Tamakatsuma",
+"qid": "Q55530290",
+"v": [
+"Motoori Norinaga"
+],
+"vq": [
+"Q384647"
+]
+},
+{
+"s": "Bahishti Zewar",
+"qid": "Q18562481",
+"v": [
+"Ashraf Ali Thanwi"
+],
+"vq": [
+"Q348127"
+]
+},
+{
+"s": "The Lamentations of a Sinner",
+"qid": "Q16934372",
+"v": [
+"Catherine Parr"
+],
+"vq": [
+"Q192943"
+]
+},
+{
+"s": "Dreamland",
+"qid": "Q135710931",
+"v": [
+"Nicholas Sparks"
+],
+"vq": [
+"Q219377"
+]
+},
+{
+"s": "The Angel Maker",
+"qid": "Q130376528",
+"v": [
+"Stefan Brijs"
+],
+"vq": [
+"Q530206"
+]
+},
+{
+"s": "A Hologram for the King",
+"qid": "Q16583894",
+"v": [
+"Dave Eggers"
+],
+"vq": [
+"Q589497"
+]
+},
+{
+"s": "Speak No Evil",
+"qid": "Q107377333",
+"v": [
+"Uzodinma Iweala"
+],
+"vq": [
+"Q1328771"
+]
+},
+{
+"s": "Shadow Ticket",
+"qid": "Q136389082",
+"v": [
+"Thomas Pynchon"
+],
+"vq": [
+"Q35155"
+]
+},
+{
+"s": "Tarikh-e-Mirza",
+"qid": "Q137572340",
+"v": [
+"Sanaullah Amritsari"
+],
+"vq": [
+"Q6811470"
+]
+},
+{
+"s": "Faizan-e-Sunnat",
+"qid": "Q16727000",
+"v": [
+"Ilyas Qadri"
+],
+"vq": [
+"Q6932517"
+]
+},
+{
+"s": "With Chronos' Permit",
+"qid": "Q24347131",
+"v": [
+"Andrei Gusev"
+],
+"vq": [
+"Q17907843"
+]
+},
+{
+"s": "Izumo Fudoki",
+"qid": "Q11395858",
+"v": [
+"Izumo no Hiroshima"
+],
+"vq": [
+"Q92924732"
+]
+},
+{
+"s": "The Castle of Tangled Magic",
+"qid": "Q122898359",
+"v": [
+"Sophie Anderson"
+],
+"vq": [
+"Q120617036"
+]
+},
+{
+"s": "Remarkably Bright Creatures",
+"qid": "Q130302415",
+"v": [
+"Shelby Van Pelt"
+],
+"vq": [
+"Q121472467"
+]
+}
+]

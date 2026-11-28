@@ -1,0 +1,395 @@
+[
+ {
+  "page": "about",
+  "level": 1,
+  "header": "About FRANK",
+  "text": "FRANK is a hardware emulation platform built around the Raspberry Pi RP2350 (Pico 2 modules and RP2350A QFN). It started as a fork of the Murmulator project by Alex Ekb, then picked up extra video outputs, audio paths, USB and WiFi support, and several form factors. The name comes from \"Frankenstein\" - the board is stitched together from parts of different projects, so the name stuck. RP2040 / Pico still works in FRANK's socket, but in practice only a handful of older firmware (mainly the original ZX Spectrum cores) still target RP2040. Everything modern (IBM PC, NES, SNES, Genesis, the DOOM / id Tech 1 ports, FRANK OS, and so on) is RP2350-only.",
+  "firmware": [],
+  "rows": []
+ },
+ {
+  "page": "about",
+  "level": 2,
+  "header": "The boards",
+  "text": "The repository ships ten maintained boards, one published prototype and three retro-CPU designs. The FRANK boards use the M2 GPIO layout, so any firmware build for M2 runs on them - subject to the feature differences below. FRANK Next, Core 2U and Core 2 Proto are the exception: they carry two RP2350 dies and firmware must be built for that split. FRANK PGA - full-size board built around the Pimoroni PGA2350 module (RP2350B). Native USB host with multiplexer, ESD protection, dedicated buttons. FRANK - same outline as FRANK PGA, but with a Raspberry Pi Pico / Pico 2 in a socket. Easiest to hand-solder, swap modules at will. RP2040-Zero on board bridges USB keyboards onto the PS/2 lines. MiniFRANK - credit-card-sized full-feature board with RP2350A QFN soldered directly. WiFi, VGA, HDMI and one gamepad port. MicroFRANK - smallest board. HDMI only. No PS/2, no DB9, no WiFi. Keyboards, mice and gamepads connect over the stacked USB host. Older revisions, retired boards, and accessory adapters such as HDMI2VGA and USB2PS2 live in rh1tech/frank-archive. Experimental designs live in rh1tech/frank-lab.",
+  "firmware": [],
+  "rows": []
+ },
+ {
+  "page": "about",
+  "level": 2,
+  "header": "PSRAM",
+  "text": "Most modern firmware (frank-os, frank-quest, frank-386, frank-genesis, frank-snes, frank-msx, frank-idtech1, frank-doom and so on) needs 8 MB of PSRAM. Some firmware refuses to boot without it. MiniFRANK and MicroFRANK: PSRAM is already on-board (8 MB ESP-PSRAM64). Nothing to do. FRANK PGA: the Pimoroni PGA2350 module already includes 8 MB PSRAM. Nothing to do. FRANK: the socketed Pico 2 has no PSRAM by default. Drop in a Pimoroni Pico Plus 2 (recommended), solder a PSRAM chip onto an RP2350 clone, or build a Nyx. The simplest FRANK board costs around $20 in parts.",
+  "firmware": [],
+  "rows": []
+ },
+ {
+  "page": "about_simple",
+  "level": 2,
+  "header": "What is FRANK?",
+  "text": "FRANK is a tiny circuit board - about the size of a credit card - that turns your TV into a retro gaming and computing station. Plug it into any TV or monitor with an HDMI cable, connect a keyboard or a gamepad, and you're good to go. It can play classic games from the NES, Super Nintendo, Sega Genesis, and more. It can run old computer systems like the ZX Spectrum and IBM PC. It can even run DOOM. All on a board that costs around $20.",
+  "firmware": [],
+  "rows": []
+ },
+ {
+  "page": "about_simple",
+  "level": 2,
+  "header": "Why not just use an emulator on my PC?",
+  "text": "Sure, you can install emulators on your computer. But here's why people love FRANK instead: No setup headaches. No Windows drivers, no compatibility issues, no \"which emulator do I download?\" confusion. Flash a file onto an SD card, plug FRANK into your TV, and play. That's it. It's a dedicated device. Your PC is for work, browsing, and a million other things. FRANK is just for retro fun - always ready, no distractions, no pop-up notifications interrupting your game. Works with real TVs. FRANK connects directly to your TV via HDMI (or even VGA for that authentic retro look). Grab the couch, grab a controller - it feels like the real thing. Low power, always on. FRANK sips power like a phone charger. Leave it connected to your TV, and it's always ready to go. No booting up a PC, no waiting. Take it anywhere. It fits in your pocket. Bring it to a friend's house, plug it into their TV, and you've got an instant retro party. No bloatware, no ads, no subscriptions. It's open-source hardware and software. You own it completely. No accounts, no cloud, no monthly fees.",
+  "firmware": [],
+  "rows": []
+ },
+ {
+  "page": "about_simple",
+  "level": 2,
+  "header": "What can FRANK actually run?",
+  "text": "Game consoles: NES, Super Nintendo, Sega Genesis / Mega Drive, and more. Retro computers: ZX Spectrum, IBM PC (DOS games!), MSX, and Soviet-era machines. Classic games: DOOM, Wolfenstein 3D, and other id Tech engine games. Its own OS: FRANK OS - a lightweight operating system with apps, a file manager, and Wi-Fi.",
+  "firmware": [],
+  "rows": []
+ },
+ {
+  "page": "about_simple",
+  "level": 2,
+  "header": "Is it hard to build?",
+  "text": "Not at all. FRANK comes in several versions - from ones you can hand-solder with basic tools to pre-assembled modules you just plug together. The simplest build costs about $20 in parts. If you can follow a recipe, you can build a FRANK.",
+  "firmware": [],
+  "rows": []
+ },
+ {
+  "page": "about_simple",
+  "level": 2,
+  "header": "Which FRANK should I choose?",
+  "text": "MicroFRANK - The tiniest one. HDMI only, USB for controllers and keyboards. Perfect if you just want to plug and play. MiniFRANK - Credit-card size, has everything: HDMI, VGA, Wi-Fi, and a gamepad port. The all-rounder. FRANK - Full-size board with swappable brain modules. Great if you like tinkering. FRANK Next - The powerhouse. Two RP2350 dies, on-board WiFi, three USB host ports and a real serial console. For the serious retro enthusiast.",
+  "firmware": [],
+  "rows": []
+ },
+ {
+  "page": "platforms",
+  "level": 1,
+  "header": "Supported Platforms",
+  "text": "Over thirty emulators and native ports run on FRANK boards. Each firmware is a separate UF2 image that you flash to the RP2350 (or, for older ZX Spectrum cores, the RP2040). The FRANK boards use the M2 GPIO layout, so any M2 build runs on every board, subject to the feature differences between models.",
+  "firmware": [],
+  "rows": []
+ },
+ {
+  "page": "platforms",
+  "level": 2,
+  "header": "Console emulators",
+  "text": "frank-nes - NES / Famicom (Dendy). Requires 8 MB PSRAM. frank-snes - SNES / Super Famicom. Requires 8 MB PSRAM. frank-genesis - Sega Genesis / Mega Drive. Requires 8 MB PSRAM. frank-c64 - Commodore 64. Requires 8 MB PSRAM. frank-apple - Apple IIe. PSRAM optional. frank-msx - MSX / MSX2 / MSX2+ (fMSX core). Requires 8 MB PSRAM.",
+  "firmware": [],
+  "rows": []
+ },
+ {
+  "page": "platforms",
+  "level": 2,
+  "header": "PC emulation",
+  "text": "frank-386 - IBM PC i386 (DOS, Windows 3.x / 95, Linux). Requires 8 MB PSRAM.",
+  "firmware": [],
+  "rows": []
+ },
+ {
+  "page": "platforms",
+  "level": 2,
+  "header": "Game engine ports",
+  "text": "frank-idtech1 - DOOM, Heretic, Hexen, Strife (all-in-one). Requires 8 MB PSRAM. frank-doom - DOOM (standalone). Requires 8 MB PSRAM. frank-heretic - Heretic. Requires 8 MB PSRAM. frank-wolf3d - Wolfenstein 3D. Requires 8 MB PSRAM. frank-duke3d - Duke Nukem 3D. Requires 8 MB PSRAM. frank-prince - Prince of Persia. Requires 8 MB PSRAM. frank-digger - Digger Remastered. No PSRAM needed. frank-quest - ScummVM (AGI, SCI, SCUMM v1-v7, GOB, KYRA): King's Quest, Monkey Island, Day of the Tentacle, Full Throttle, Gobliiins, Kyrandia and more. Requires 8 MB PSRAM.",
+  "firmware": [],
+  "rows": []
+ },
+ {
+  "page": "platforms",
+  "level": 2,
+  "header": "OS and utilities",
+  "text": "frank-os - Full desktop OS with Windows 95-style GUI, file manager, terminal and built-in apps. Requires 8 MB PSRAM. frank-kickstart - UF2 firmware launcher with SD card browser. PSRAM optional. frank-manul - Text-mode web browser (HTTP / HTTPS via ESP-01 WiFi). Requires 8 MB PSRAM. frank-netcard - AT modem firmware for the ESP-01 WiFi module. No PSRAM needed. hecate - USB-to-PS/2 bridge for FRANK's on-board RP2040-Zero. A pre-built UF2 ships in the murmulator repo under software/hecate_1_02.uf2.",
+  "firmware": [],
+  "rows": []
+ },
+ {
+  "page": "platforms",
+  "level": 2,
+  "header": "Murmulator firmware",
+  "text": "The original Murmulator project provides additional firmware that runs on FRANK boards as well.",
+  "firmware": [],
+  "rows": []
+ },
+ {
+  "page": "platforms",
+  "level": 3,
+  "header": "ZX Spectrum cores",
+  "text": "ZX Spectrum 48K / 128K / +3e (tecnocat, pico-spec, frut-bat, ZX Speccy P, murmulator). ZX Elf (pico-alf).",
+  "firmware": [],
+  "rows": []
+ },
+ {
+  "page": "platforms",
+  "level": 3,
+  "header": "Other cross-platform emulators",
+  "text": "MS-DOS IBM PC XT 8088. BK-0010 / BK-0011M (Soviet 16-bit home computers). Radio 86RK (Soviet 8-bit home computer). Macintosh. Atari 800. NES / Famicom / Dendy. Sega Master System / Game Gear. NEC PC Engine / TurboGrafx-16. Nintendo GameBoy / GameBoy Color. Watara Supervision. Atari Lynx. Bandai Wonderswan / Wonderswan Color. NeoGeo Pocket Color. Gamate. Game & Watch / Elektronika.",
+  "firmware": [],
+  "rows": []
+ },
+ {
+  "page": "platforms",
+  "level": 3,
+  "header": "Tools and applications",
+  "text": "MurmulatorOS. Picomite MMBasic. VersaTerm. Original Murmulator bootloader.",
+  "firmware": [],
+  "rows": []
+ },
+ {
+  "page": "platforms",
+  "level": 2,
+  "header": "Other compatible boards",
+  "text": "Most firmware also runs on hardware outside the FRANK family: Murmulator (M1 and M2). Olimex PICO-PC (some firmware). Waveshare RP2350-PiZero (some firmware).",
+  "firmware": [],
+  "rows": []
+ },
+ {
+  "page": "platforms",
+  "level": 2,
+  "header": "PSRAM requirements",
+  "text": "Most modern firmware (frank-os, frank-quest, frank-386, frank-genesis, frank-snes, frank-msx, frank-idtech1, frank-doom, ...) needs 8 MB of PSRAM and refuses to boot without it. MiniFRANK, MicroFRANK and FRANK PGA already have PSRAM on board (or via the PGA2350 module). On the socketed FRANK board, use a Pimoroni Pico Plus 2, an RP2350 clone with a soldered PSRAM chip, or a DIY Nyx module. The full firmware index is maintained in the rh1tech/frank repository.",
+  "firmware": [],
+  "rows": []
+ },
+ {
+  "page": "archive",
+  "level": 1,
+  "header": "Archive",
+  "text": "Older revisions, retired boards, and accessory adapters such as HDMI2VGA and USB2PS2 live in rh1tech/frank-archive. They are kept for historical reference, repair, and re-spin work - they are not part of the current production line. For experimental and unfinished designs, see rh1tech/frank-lab. For the currently maintained boards, see All Boards.",
+  "firmware": [],
+  "rows": []
+ },
+ {
+  "page": "archive",
+  "level": 2,
+  "header": "Retired full-size boards",
+  "text": "FRANK M1 - original full-size FRANK on the M1 GPIO layout. Pico / Pico 2 in a socket, HDMI + VGA + composite + TFT, audio multiplexer, hardware PS/2, two DB9 gamepads, tape input, PSRAM header, RP2040-Zero USB -> PS/2 helper. Direct predecessor of today's FRANK. Latest revision in archive: 2.06. FRANK M2 - early M2-layout revision of the full-size board. Snapshot kept as a reference between the M1 line and today's FRANK / FRANK PGA. FRANK RM1 P2 - full-size dual-MCU revision with both RP2040 and RP2350A on board, plus audio multiplexer, HDMI, TDA1387 DAC, DB9 gamepad, tape, USB stack, and dedicated power switch. Stepping stone toward the current FRANK PGA. Latest revision: 1.01. FRANK FastBeta M1 - very early \"fast beta\" prototype on the M1 layout. Pico, HDMI, audio, PS/2, DB9 gamepad, tape, PSRAM, SD - no VGA, no USB hub. Latest revision: 1.04.",
+  "firmware": [],
+  "rows": []
+ },
+ {
+  "page": "archive",
+  "level": 2,
+  "header": "Retired \"turbo\" boards",
+  "text": "TurboFRANK M1 P1 - Pico-based \"turbo\" full-size board with HDMI, VGA, composite, audio + amp, DB9 gamepad, RS232, PS/2, tape input, USB hub, RP2040-Zero, and a touchscreen header. Latest revision: 1.07. TurboFRANK M1 P2 - dual-MCU revision of TurboFRANK with both RP2040 and RP2350A, audio multiplexer, HDMI, VGA, DB9 gamepad, tape, USB multiplexer, and the touchscreen header. Latest revision: 1.01.",
+  "firmware": [],
+  "rows": []
+ },
+ {
+  "page": "archive",
+  "level": 2,
+  "header": "Retired MiniFRANK boards",
+  "text": "MiniFRANK M1 - original MiniFRANK on the M1 layout. RP2040 + Pico, HDMI, composite, audio multiplexer, PS/2, DB9 gamepad, tape, PSRAM, USB hub. Latest revision: 1.01. MiniFRANK RM1 - kitchen-sink revision: both RP2040 and RP2350A, ESP-8266 WiFi, HDMI, VGA, composite, RS232, USB hub + USB multiplexer, microSD, audio chain, touchscreen header, and a TurboFRANK companion sub-schematic. Latest revision: 2.07. MiniFRANK RM1 P2 - RP2350A-only revision close to today's MiniFRANK. HDMI, VGA, USB hub + multiplexer, PS/2, DB9 gamepad, tape, PSRAM. Latest revision: 1.01. MiniFRANK RM1 P2H - slimmed-down \"H\" variant of RM1 P2. RP2350A, HDMI-only (no VGA), no PSRAM, USB hub + multiplexer, PS/2, DB9 gamepad, tape. Latest revision: 1.01.",
+  "firmware": [],
+  "rows": []
+ },
+ {
+  "page": "archive",
+  "level": 2,
+  "header": "Retired MicroFRANK boards",
+  "text": "MicroFRANK RM1 P2 - early MicroFRANK with hardware PS/2, VGA, audio multiplexer, and a PSRAM block. Predecessor of today's MicroFRANK. Latest revision: 1.00. MicroFRANK RM1 P2U - \"U\" variant: USB-only, no PS/2, no VGA, no PSRAM. RP2350A, HDMI, audio multiplexer, microSD. Latest revision: 1.00.",
+  "firmware": [],
+  "rows": []
+ },
+ {
+  "page": "archive",
+  "level": 2,
+  "header": "Retired TinyFRANK",
+  "text": "TinyFRANK RM1 P1 - smallest archived design. RP2040, HDMI only, audio (TDA + amp), PSRAM, SD card. No VGA, no PS/2, no DB9 gamepad. Latest revision: 1.00.",
+  "firmware": [],
+  "rows": []
+ },
+ {
+  "page": "archive",
+  "level": 2,
+  "header": "Accessory adapters",
+  "text": "HDMI2VGA - standalone HDMI input -> VGA output adapter, with sync softcomp circuitry. Latest revision: 2.04. USB2PS2 - standalone USB host -> PS/2 adapter built around an RP2040-Zero clone (CMZJ2) with a level shifter. Lets PS/2-only boards drive USB keyboards. Latest revision: 1.03. Each project ships KiCad sources, Gerbers, BOMs, assembly PDFs, and a 3D model. Pick a project on GitHub for the full file set.",
+  "firmware": [],
+  "rows": []
+ },
+ {
+  "page": "hecate_firmware",
+  "level": 1,
+  "header": "Hecate Firmware",
+  "text": "Hecate is the USB-to-PS/2 keyboard and mouse converter firmware for the RP2040. It takes modern USB keyboards and mice and presents them to a vintage host as PS/2 devices, so you can use current peripherals with computers that only speak PS/2. It is the firmware that runs on the Hecate bridge board, and the same firmware that powers FRANK's on-board RP2040-Zero USB-to-PS/2 helper. Named after Hecate, the Greek goddess of crossroads and liminal spaces - the firmware stands at the intersection of modern USB and legacy PS/2.",
+  "firmware": [],
+  "rows": []
+ },
+ {
+  "page": "hecate_firmware",
+  "level": 3,
+  "header": "USB host",
+  "text": "Triple USB ports - native Type-C plus dual PIO-USB ports. Hybrid USB mode - use Type-C and PIO-USB simultaneously. USB hub support - connect multiple devices via a hub on any port. HID report parsing - boot protocol and full HID report descriptors. NKRO - N-key rollover for gaming keyboards.",
+  "firmware": [],
+  "rows": []
+ },
+ {
+  "page": "hecate_firmware",
+  "level": 3,
+  "header": "PS/2 keyboard emulation",
+  "text": "Full Scancode Set 2, including all standard keys. Extended keys (navigation, multimedia, special) with E0 prefix. Key repeat (typematic) with configurable rate and delay. LED feedback - Caps / Num / Scroll Lock synced with the host. Host commands - Reset, Echo, Identify, Set LEDs, Set Typematic Rate. Proper Pause/Break and Print Screen sequences.",
+  "firmware": [],
+  "rows": []
+ },
+ {
+  "page": "hecate_firmware",
+  "level": 3,
+  "header": "PS/2 mouse emulation",
+  "text": "Standard 3-button mouse. IntelliMouse scroll wheel (auto-detected). IntelliMouse Explorer 5-button (auto-detected). Stream and Remote modes with automatic detection. Host commands - Reset, Get ID, Enable/Disable, Read Data, Status.",
+  "firmware": [],
+  "rows": []
+ },
+ {
+  "page": "hecate_firmware",
+  "level": 3,
+  "header": "Status LED",
+  "text": "Connection indicator - on when a keyboard or mouse is connected. Activity indicator - blinks on keypress or mouse click. RP2040-Zero RGB - green when connected, blue flash on activity. Pico on-board LED - on when connected, blinks on activity.",
+  "firmware": [],
+  "rows": []
+ },
+ {
+  "page": "hecate_firmware",
+  "level": 2,
+  "header": "Supported boards",
+  "text": "Hecate board - the dedicated USB-to-PS/2 bridge PCB. Raspberry Pi Pico - on-board LED on GPIO 25 (default build). Waveshare RP2040-Zero - WS2812 RGB LED on GPIO 16 (build with -DUSE_WS2812=1).",
+  "firmware": [],
+  "rows": []
+ },
+ {
+  "page": "hecate_firmware",
+  "level": 2,
+  "header": "Flashing",
+  "text": "Hold the BOOTSEL button on the board. Connect USB while holding BOOTSEL. Release BOOTSEL - the board appears as a USB drive. Copy hecate.uf2 to the drive (or run the included flash.sh).",
+  "firmware": [],
+  "rows": []
+ },
+ {
+  "page": "fw_consoles",
+  "level": 1,
+  "header": "Game Consoles",
+  "text": "FRANK supports multiple game console emulators through its Murmulator compatibility. Each firmware listed below has different features and hardware requirements.",
+  "firmware": [
+   "frank-nes",
+   "frank-snes",
+   "frank-genesis",
+   "frank-c64",
+   "frank-apple",
+   "frank-msx",
+   "pico-nes",
+   "pico-infonesPlus",
+   "pico-sms",
+   "pico-pce",
+   "pico-megadrive",
+   "Gameboy",
+   "Watara Supervision",
+   "Atari Lynx",
+   "Bandai Wonderswan/Color",
+   "NeoGeo Pocket"
+  ],
+  "rows": []
+ },
+ {
+  "page": "fw_games",
+  "level": 1,
+  "header": "Game Engine Ports",
+  "text": "Native game engine ports running directly on FRANK hardware. Most require 8MB PSRAM.",
+  "firmware": [
+   "frank-idtech1",
+   "frank-doom",
+   "frank-heretic",
+   "frank-wolf3d",
+   "frank-duke3d",
+   "frank-prince",
+   "frank-digger",
+   "frank-quest"
+  ],
+  "rows": []
+ },
+ {
+  "page": "fw_homecomputers",
+  "level": 1,
+  "header": "Home Computers",
+  "text": "Classic home-computer firmware for FRANK and Murmulator-compatible boards. This section includes systems such as MSX, Amstrad CPC, Commodore 64, Apple IIe, and BBC Micro.",
+  "firmware": [],
+  "rows": []
+ },
+ {
+  "page": "fw_ibmpc",
+  "level": 1,
+  "header": "IBM PC",
+  "text": "The IBM PC XT came out on March 8, 1983, as the second model in IBM's Personal Computer line. Its main upgrade over the original PC was a 10 MB hard drive, which let users boot from disk instead of floppy.",
+  "firmware": [
+   "frank-386",
+   "pico-xt",
+   "pico-286"
+  ],
+  "rows": []
+ },
+ {
+  "page": "fw_misc",
+  "level": 1,
+  "header": "Miscellaneous Firmware",
+  "text": "Various firmware for Murmulator board.",
+  "firmware": [
+   "PicoMite",
+   "VersaTerm",
+   "pico-mac",
+   "Murmulator OS",
+   "DOOM"
+  ],
+  "rows": []
+ },
+ {
+  "page": "fw_os",
+  "level": 1,
+  "header": "OS & Utilities",
+  "text": "Operating systems, launchers, and networking tools for the FRANK platform.",
+  "firmware": [
+   "frank-os",
+   "frank-kickstart",
+   "frank-manul",
+   "frank-netcard"
+  ],
+  "rows": []
+ },
+ {
+  "page": "fw_soviet",
+  "level": 1,
+  "header": "Soviet Computers",
+  "text": "Emulators for Soviet-era home computers.",
+  "firmware": [
+   "emu80",
+   "BK-0011M"
+  ],
+  "rows": []
+ },
+ {
+  "page": "fw_zxspectrum",
+  "level": 1,
+  "header": "ZX Spectrum",
+  "text": "The ZX Spectrum was an 8-bit home computer released in 1982 by Sinclair Research. It had a rubber keyboard, a Z80A CPU at 3.5 MHz, and a color attribute system that produced the infamous \"color clash\" in graphics. It sold over five million units, spawned more than 24,000 software titles, and got a lot of people in the UK into programming. The Spectrum spawned numerous clones, particularly in Eastern Europe, where official models were scarce. Notable examples include Czechoslovakia's Didaktik series, Russia's Pentagon computers, and Spain's ZX128u+. Many clones expanded hardware capabilities, such as the Timex Sinclair 2068 (US model with enhanced sound).",
+  "firmware": [
+   "tecnocat",
+   "pico-spec",
+   "pico-zxspectrum",
+   "ZX Speccy P"
+  ],
+  "rows": []
+ },
+ {
+  "page": "license",
+  "level": 1,
+  "header": "License",
+  "text": "FRANK - hardware designs, firmware, FRANK OS - is released as open source under the GNU General Public License, Version 3 (GPL v3).",
+  "firmware": [],
+  "rows": []
+ },
+ {
+  "page": "license",
+  "level": 2,
+  "header": "Summary",
+  "text": "You may use, study, modify, and redistribute this software and hardware. Any redistribution - modified or not - must remain under GPL v3 and must include source code. Modified versions must carry prominent notices stating that you changed it and the date of the change. There is no warranty. The work is provided \"as is\". Third-party components retain their original licenses (FreeRTOS, DispHSTX, FatFs, Helix MP3, QuickNES, and others). The GPL v3 text below is the canonical license. Where the summary above and the license text disagree, the license text wins. The official copy lives at gnu.org/licenses/gpl-3.0.txt.",
+  "firmware": [],
+  "rows": []
+ }
+]

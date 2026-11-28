@@ -1,0 +1,720 @@
+[
+ {
+  "q": "who invented the telephone",
+  "a": "Alexander Graham Bell",
+  "alt": [
+   "Bell",
+   "Graham Bell"
+  ],
+  "topic": "inventors",
+  "subject": "telephone",
+  "relation": "inventor",
+  "object": "Alexander Graham Bell"
+ },
+ {
+  "q": "who invented the light bulb",
+  "a": "Thomas Edison is famous for it; Joseph Swan made one too",
+  "alt": [
+   "Thomas Edison",
+   "Edison"
+  ],
+  "topic": "inventors",
+  "subject": "light bulb",
+  "relation": "inventor",
+  "object": "Thomas Edison is famous for it; Joseph Swan made one too"
+ },
+ {
+  "q": "who invented the phonograph",
+  "a": "Thomas Edison",
+  "alt": [
+   "Edison"
+  ],
+  "topic": "inventors",
+  "subject": "phonograph",
+  "relation": "inventor",
+  "object": "Thomas Edison"
+ },
+ {
+  "q": "who invented the printing press",
+  "a": "Johannes Gutenberg",
+  "alt": [
+   "Gutenberg"
+  ],
+  "topic": "inventors",
+  "subject": "printing press",
+  "relation": "inventor",
+  "object": "Johannes Gutenberg"
+ },
+ {
+  "q": "who invented the airplane",
+  "a": "the Wright brothers",
+  "alt": [
+   "Wright brothers"
+  ],
+  "topic": "inventors",
+  "subject": "airplane",
+  "relation": "inventor",
+  "object": "the Wright brothers"
+ },
+ {
+  "q": "who invented the radio",
+  "a": "Guglielmo Marconi",
+  "alt": [
+   "Marconi"
+  ],
+  "topic": "inventors",
+  "subject": "radio",
+  "relation": "inventor",
+  "object": "Guglielmo Marconi"
+ },
+ {
+  "q": "who invented the television",
+  "a": "John Logie Baird",
+  "alt": [
+   "Baird",
+   "Philo Farnsworth"
+  ],
+  "topic": "inventors",
+  "subject": "television",
+  "relation": "inventor",
+  "object": "John Logie Baird"
+ },
+ {
+  "q": "who invented the world wide web",
+  "a": "Tim Berners-Lee",
+  "alt": [
+   "Berners-Lee"
+  ],
+  "topic": "inventors",
+  "subject": "world wide web",
+  "relation": "inventor",
+  "object": "Tim Berners-Lee"
+ },
+ {
+  "q": "who invented the steam engine",
+  "a": "James Watt improved it; Thomas Newcomen built an early one",
+  "alt": [
+   "James Watt",
+   "Watt"
+  ],
+  "topic": "inventors",
+  "subject": "steam engine",
+  "relation": "inventor",
+  "object": "James Watt improved it; Thomas Newcomen built an early one"
+ },
+ {
+  "q": "who built the first steam locomotive",
+  "a": "Richard Trevithick",
+  "alt": [
+   "Trevithick"
+  ],
+  "topic": "inventors",
+  "subject": "steam locomotive",
+  "relation": "inventor",
+  "object": "Richard Trevithick"
+ },
+ {
+  "q": "who built the rocket locomotive",
+  "a": "George and Robert Stephenson",
+  "alt": [
+   "Stephenson"
+  ],
+  "topic": "inventors",
+  "subject": "rocket locomotive",
+  "relation": "inventor",
+  "object": "George and Robert Stephenson"
+ },
+ {
+  "q": "who invented dynamite",
+  "a": "Alfred Nobel",
+  "alt": [
+   "Nobel"
+  ],
+  "topic": "inventors",
+  "subject": "dynamite",
+  "relation": "inventor",
+  "object": "Alfred Nobel"
+ },
+ {
+  "q": "who invented the car",
+  "a": "Karl Benz",
+  "alt": [
+   "Benz"
+  ],
+  "topic": "inventors",
+  "subject": "car",
+  "relation": "inventor",
+  "object": "Karl Benz"
+ },
+ {
+  "q": "who invented the diesel engine",
+  "a": "Rudolf Diesel",
+  "alt": [
+   "Diesel"
+  ],
+  "topic": "inventors",
+  "subject": "diesel engine",
+  "relation": "inventor",
+  "object": "Rudolf Diesel"
+ },
+ {
+  "q": "who invented the electric battery",
+  "a": "Alessandro Volta",
+  "alt": [
+   "Volta"
+  ],
+  "topic": "inventors",
+  "subject": "battery",
+  "relation": "inventor",
+  "object": "Alessandro Volta"
+ },
+ {
+  "q": "who invented the cotton gin",
+  "a": "Eli Whitney",
+  "alt": [
+   "Whitney"
+  ],
+  "topic": "inventors",
+  "subject": "cotton gin",
+  "relation": "inventor",
+  "object": "Eli Whitney"
+ },
+ {
+  "q": "who invented the sewing machine",
+  "a": "Elias Howe",
+  "alt": [
+   "Howe",
+   "Isaac Singer"
+  ],
+  "topic": "inventors",
+  "subject": "sewing machine",
+  "relation": "inventor",
+  "object": "Elias Howe"
+ },
+ {
+  "q": "who invented the telegraph code with dots and dashes",
+  "a": "Samuel Morse",
+  "alt": [
+   "Morse"
+  ],
+  "topic": "inventors",
+  "subject": "morse code",
+  "relation": "inventor",
+  "object": "Samuel Morse"
+ },
+ {
+  "q": "who invented the computer",
+  "a": "Charles Babbage designed the first one",
+  "alt": [
+   "Charles Babbage",
+   "Babbage"
+  ],
+  "topic": "inventors",
+  "subject": "computer",
+  "relation": "inventor",
+  "object": "Charles Babbage designed the first one"
+ },
+ {
+  "q": "who wrote the first computer program",
+  "a": "Ada Lovelace",
+  "alt": [
+   "Lovelace"
+  ],
+  "topic": "inventors",
+  "subject": "first computer program",
+  "relation": "author",
+  "object": "Ada Lovelace"
+ },
+ {
+  "q": "who invented the jet engine",
+  "a": "Frank Whittle",
+  "alt": [
+   "Whittle"
+  ],
+  "topic": "inventors",
+  "subject": "jet engine",
+  "relation": "inventor",
+  "object": "Frank Whittle"
+ },
+ {
+  "q": "who invented the helicopter",
+  "a": "Igor Sikorsky built the first practical one",
+  "alt": [
+   "Sikorsky"
+  ],
+  "topic": "inventors",
+  "subject": "helicopter",
+  "relation": "inventor",
+  "object": "Igor Sikorsky built the first practical one"
+ },
+ {
+  "q": "who invented the hot air balloon",
+  "a": "the Montgolfier brothers",
+  "alt": [
+   "Montgolfier"
+  ],
+  "topic": "inventors",
+  "subject": "hot air balloon",
+  "relation": "inventor",
+  "object": "the Montgolfier brothers"
+ },
+ {
+  "q": "who invented the bicycle",
+  "a": "Karl Drais built the first one",
+  "alt": [
+   "Drais"
+  ],
+  "topic": "inventors",
+  "subject": "bicycle",
+  "relation": "inventor",
+  "object": "Karl Drais built the first one"
+ },
+ {
+  "q": "who invented the thermometer",
+  "a": "Galileo made an early one; Fahrenheit made the mercury thermometer",
+  "alt": [
+   "Galileo",
+   "Fahrenheit"
+  ],
+  "topic": "inventors",
+  "subject": "thermometer",
+  "relation": "inventor",
+  "object": "Galileo made an early one; Fahrenheit made the mercury thermometer"
+ },
+ {
+  "q": "who invented the microscope",
+  "a": "Zacharias Janssen is often named; Antonie van Leeuwenhoek made it famous",
+  "alt": [
+   "Leeuwenhoek",
+   "Janssen"
+  ],
+  "topic": "inventors",
+  "subject": "microscope",
+  "relation": "inventor",
+  "object": "Zacharias Janssen is often named; Antonie van Leeuwenhoek made it famous"
+ },
+ {
+  "q": "who invented the lightning rod",
+  "a": "Benjamin Franklin",
+  "alt": [
+   "Franklin"
+  ],
+  "topic": "inventors",
+  "subject": "lightning rod",
+  "relation": "inventor",
+  "object": "Benjamin Franklin"
+ },
+ {
+  "q": "who invented bifocal glasses",
+  "a": "Benjamin Franklin",
+  "alt": [
+   "Franklin"
+  ],
+  "topic": "inventors",
+  "subject": "bifocals",
+  "relation": "inventor",
+  "object": "Benjamin Franklin"
+ },
+ {
+  "q": "who invented the alternating current motor",
+  "a": "Nikola Tesla",
+  "alt": [
+   "Tesla"
+  ],
+  "topic": "inventors",
+  "subject": "AC motor",
+  "relation": "inventor",
+  "object": "Nikola Tesla"
+ },
+ {
+  "q": "who invented the phone that fits in your pocket, the mobile phone",
+  "a": "Martin Cooper made the first handheld mobile call",
+  "alt": [
+   "Martin Cooper"
+  ],
+  "topic": "inventors",
+  "subject": "mobile phone",
+  "relation": "inventor",
+  "object": "Martin Cooper made the first handheld mobile call"
+ },
+ {
+  "q": "who invented the zipper",
+  "a": "Whitcomb Judson made an early one; Gideon Sundback made the modern zipper",
+  "alt": [
+   "Gideon Sundback",
+   "Judson"
+  ],
+  "topic": "inventors",
+  "subject": "zipper",
+  "relation": "inventor",
+  "object": "Whitcomb Judson made an early one; Gideon Sundback made the modern zipper"
+ },
+ {
+  "q": "who invented the braille alphabet",
+  "a": "Louis Braille",
+  "alt": [
+   "Braille"
+  ],
+  "topic": "inventors",
+  "subject": "braille",
+  "relation": "inventor",
+  "object": "Louis Braille"
+ },
+ {
+  "q": "who invented the periodic table",
+  "a": "Dmitri Mendeleev",
+  "alt": [
+   "Mendeleev"
+  ],
+  "topic": "inventors",
+  "subject": "periodic table",
+  "relation": "creator",
+  "object": "Dmitri Mendeleev"
+ },
+ {
+  "q": "who invented the pendulum clock",
+  "a": "Christiaan Huygens",
+  "alt": [
+   "Huygens"
+  ],
+  "topic": "inventors",
+  "subject": "pendulum clock",
+  "relation": "inventor",
+  "object": "Christiaan Huygens"
+ },
+ {
+  "q": "who invented the stethoscope",
+  "a": "Rene Laennec",
+  "alt": [
+   "Laennec"
+  ],
+  "topic": "inventors",
+  "subject": "stethoscope",
+  "relation": "inventor",
+  "object": "Rene Laennec"
+ },
+ {
+  "q": "who invented the x-ray",
+  "a": "Wilhelm Rontgen discovered X-rays",
+  "alt": [
+   "Rontgen",
+   "Roentgen"
+  ],
+  "topic": "inventors",
+  "subject": "x-rays",
+  "relation": "discoverer",
+  "object": "Wilhelm Rontgen discovered X-rays"
+ },
+ {
+  "q": "who invented the safety razor",
+  "a": "King Camp Gillette",
+  "alt": [
+   "Gillette"
+  ],
+  "topic": "inventors",
+  "subject": "safety razor",
+  "relation": "inventor",
+  "object": "King Camp Gillette"
+ },
+ {
+  "q": "who invented the typewriter",
+  "a": "Christopher Latham Sholes",
+  "alt": [
+   "Sholes"
+  ],
+  "topic": "inventors",
+  "subject": "typewriter",
+  "relation": "inventor",
+  "object": "Christopher Latham Sholes"
+ },
+ {
+  "q": "who invented the qwerty keyboard",
+  "a": "Christopher Latham Sholes",
+  "alt": [
+   "Sholes"
+  ],
+  "topic": "inventors",
+  "subject": "qwerty keyboard",
+  "relation": "inventor",
+  "object": "Christopher Latham Sholes"
+ },
+ {
+  "q": "who invented the transistor",
+  "a": "John Bardeen, Walter Brattain and William Shockley",
+  "alt": [
+   "Bardeen, Brattain and Shockley"
+  ],
+  "topic": "inventors",
+  "subject": "transistor",
+  "relation": "inventor",
+  "object": "John Bardeen, Walter Brattain and William Shockley"
+ },
+ {
+  "q": "who invented the integrated circuit",
+  "a": "Jack Kilby and Robert Noyce",
+  "alt": [
+   "Kilby",
+   "Noyce"
+  ],
+  "topic": "inventors",
+  "subject": "integrated circuit",
+  "relation": "inventor",
+  "object": "Jack Kilby and Robert Noyce"
+ },
+ {
+  "q": "who invented the mouse for computers",
+  "a": "Douglas Engelbart",
+  "alt": [
+   "Engelbart"
+  ],
+  "topic": "inventors",
+  "subject": "computer mouse",
+  "relation": "inventor",
+  "object": "Douglas Engelbart"
+ },
+ {
+  "q": "who invented the game tetris",
+  "a": "Alexey Pajitnov",
+  "alt": [
+   "Pajitnov"
+  ],
+  "topic": "inventors",
+  "subject": "tetris",
+  "relation": "inventor",
+  "object": "Alexey Pajitnov"
+ },
+ {
+  "q": "who invented the rubik's cube",
+  "a": "Erno Rubik",
+  "alt": [
+   "Rubik"
+  ],
+  "topic": "inventors",
+  "subject": "rubik's cube",
+  "relation": "inventor",
+  "object": "Erno Rubik"
+ },
+ {
+  "q": "who invented lego bricks",
+  "a": "Ole Kirk Christiansen's company, Lego",
+  "alt": [
+   "Ole Kirk Christiansen"
+  ],
+  "topic": "inventors",
+  "subject": "lego",
+  "relation": "inventor",
+  "object": "Ole Kirk Christiansen's company, Lego"
+ },
+ {
+  "q": "who invented the lightbulb in britain",
+  "a": "Joseph Swan",
+  "alt": [
+   "Swan"
+  ],
+  "topic": "inventors"
+ },
+ {
+  "q": "who invented the vaccine for smallpox",
+  "a": "Edward Jenner",
+  "alt": [
+   "Jenner"
+  ],
+  "topic": "inventors",
+  "subject": "smallpox vaccine",
+  "relation": "inventor",
+  "object": "Edward Jenner"
+ },
+ {
+  "q": "who invented the polio vaccine",
+  "a": "Jonas Salk",
+  "alt": [
+   "Salk"
+  ],
+  "topic": "inventors",
+  "subject": "polio vaccine",
+  "relation": "inventor",
+  "object": "Jonas Salk"
+ },
+ {
+  "q": "who invented pasteurization",
+  "a": "Louis Pasteur",
+  "alt": [
+   "Pasteur"
+  ],
+  "topic": "inventors",
+  "subject": "pasteurization",
+  "relation": "inventor",
+  "object": "Louis Pasteur"
+ },
+ {
+  "q": "who discovered electricity in lightning with a kite",
+  "a": "Benjamin Franklin",
+  "alt": [
+   "Franklin"
+  ],
+  "topic": "inventors"
+ },
+ {
+  "q": "who invented the electric motor",
+  "a": "Michael Faraday showed how it works",
+  "alt": [
+   "Faraday"
+  ],
+  "topic": "inventors",
+  "subject": "electric motor",
+  "relation": "inventor",
+  "object": "Michael Faraday showed how it works"
+ },
+ {
+  "q": "who invented the gramophone",
+  "a": "Emile Berliner",
+  "alt": [
+   "Berliner"
+  ],
+  "topic": "inventors",
+  "subject": "gramophone",
+  "relation": "inventor",
+  "object": "Emile Berliner"
+ },
+ {
+  "q": "who invented the cinema camera used by the lumiere brothers",
+  "a": "the Lumiere brothers",
+  "alt": [
+   "Lumiere"
+  ],
+  "topic": "inventors",
+  "subject": "cinematograph",
+  "relation": "inventor",
+  "object": "the Lumiere brothers"
+ },
+ {
+  "q": "who invented the first video game console for the home",
+  "a": "Ralph Baer",
+  "alt": [
+   "Baer"
+  ],
+  "topic": "inventors",
+  "subject": "home video game console",
+  "relation": "inventor",
+  "object": "Ralph Baer"
+ },
+ {
+  "q": "who invented the c programming language",
+  "a": "Dennis Ritchie",
+  "alt": [
+   "Ritchie"
+  ],
+  "topic": "inventors",
+  "subject": "c programming language",
+  "relation": "creator",
+  "object": "Dennis Ritchie"
+ },
+ {
+  "q": "who created the linux kernel",
+  "a": "Linus Torvalds",
+  "alt": [
+   "Torvalds"
+  ],
+  "topic": "inventors",
+  "subject": "linux",
+  "relation": "creator",
+  "object": "Linus Torvalds"
+ },
+ {
+  "q": "who founded microsoft",
+  "a": "Bill Gates and Paul Allen",
+  "alt": [
+   "Bill Gates"
+  ],
+  "topic": "inventors",
+  "subject": "microsoft",
+  "relation": "founder",
+  "object": "Bill Gates and Paul Allen"
+ },
+ {
+  "q": "who founded apple",
+  "a": "Steve Jobs, Steve Wozniak and Ronald Wayne",
+  "alt": [
+   "Steve Jobs",
+   "Steve Wozniak"
+  ],
+  "topic": "inventors",
+  "subject": "apple",
+  "relation": "founder",
+  "object": "Steve Jobs, Steve Wozniak and Ronald Wayne"
+ },
+ {
+  "q": "who designed the first apple computer",
+  "a": "Steve Wozniak",
+  "alt": [
+   "Wozniak"
+  ],
+  "topic": "inventors",
+  "subject": "apple I",
+  "relation": "designer",
+  "object": "Steve Wozniak"
+ },
+ {
+  "q": "who invented the zx spectrum",
+  "a": "Sinclair Research, led by Clive Sinclair; designed by Richard Altwasser",
+  "alt": [
+   "Clive Sinclair",
+   "Sinclair"
+  ],
+  "topic": "inventors",
+  "subject": "zx spectrum",
+  "relation": "maker",
+  "object": "Sinclair Research, led by Clive Sinclair; designed by Richard Altwasser"
+ },
+ {
+  "q": "who invented the paper clip as we know it",
+  "a": "nobody knows for sure",
+  "alt": [],
+  "topic": "inventors"
+ },
+ {
+  "q": "who invented paper",
+  "a": "the ancient Chinese; Cai Lun is often named",
+  "alt": [
+   "Cai Lun"
+  ],
+  "topic": "inventors",
+  "subject": "paper",
+  "relation": "inventor",
+  "object": "the ancient Chinese; Cai Lun is often named"
+ },
+ {
+  "q": "who invented gunpowder",
+  "a": "the ancient Chinese",
+  "alt": [
+   "the Chinese"
+  ],
+  "topic": "inventors",
+  "subject": "gunpowder",
+  "relation": "inventor",
+  "object": "the ancient Chinese"
+ },
+ {
+  "q": "who invented the compass",
+  "a": "the ancient Chinese",
+  "alt": [
+   "the Chinese"
+  ],
+  "topic": "inventors",
+  "subject": "compass",
+  "relation": "inventor",
+  "object": "the ancient Chinese"
+ },
+ {
+  "q": "who invented the wheel",
+  "a": "nobody knows; it was invented over 5000 years ago in Mesopotamia",
+  "alt": [],
+  "topic": "inventors"
+ },
+ {
+  "q": "who invented the abacus",
+  "a": "nobody knows; it is very old",
+  "alt": [],
+  "topic": "inventors"
+ }
+]

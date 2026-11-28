@@ -1,0 +1,1394 @@
+[
+{
+"s": "penis",
+"qid": "Q58",
+"v": [
+"male reproductive system",
+"urinary system"
+],
+"vq": [
+"Q842083",
+"Q181100"
+]
+},
+{
+"s": "human penis",
+"qid": "Q8124",
+"v": [
+"human male reproductive system"
+],
+"vq": [
+"Q139550901"
+]
+},
+{
+"s": "vagina",
+"qid": "Q5880",
+"v": [
+"female human reproductive system",
+"vulva"
+],
+"vq": [
+"Q844342",
+"Q2192288"
+]
+},
+{
+"s": "parietal bone",
+"qid": "Q16298",
+"v": [
+"desmocranium",
+"skull",
+"calvaria",
+"neurocranium"
+],
+"vq": [
+"Q66574014",
+"Q13147",
+"Q613203",
+"Q1148039"
+]
+},
+{
+"s": "brachial artery",
+"qid": "Q503643",
+"v": [
+"set of all arteries"
+],
+"vq": [
+"Q2223826"
+]
+},
+{
+"s": "frontal bone",
+"qid": "Q16295",
+"v": [
+"neurocranium",
+"desmocranium",
+"human skull",
+"calvaria"
+],
+"vq": [
+"Q1148039",
+"Q66574014",
+"Q9604",
+"Q613203"
+]
+},
+{
+"s": "eye",
+"qid": "Q7364",
+"v": [
+"visual system"
+],
+"vq": [
+"Q558363"
+]
+},
+{
+"s": "bronchiole",
+"qid": "Q502704",
+"v": [
+"respiratory system",
+"lower respiratory tract",
+"bronchus"
+],
+"vq": [
+"Q7891",
+"Q2859739",
+"Q181602"
+]
+},
+{
+"s": "sex chromosome",
+"qid": "Q667636",
+"v": [
+"genome"
+],
+"vq": [
+"Q7020"
+]
+},
+{
+"s": "endoplasmic reticulum",
+"qid": "Q79927",
+"v": [
+"cytoplasm",
+"endomembrane system"
+],
+"vq": [
+"Q79899",
+"Q899827"
+]
+},
+{
+"s": "clavicle",
+"qid": "Q16343",
+"v": [
+"bones of pectoral girdle"
+],
+"vq": [
+"Q66515739"
+]
+},
+{
+"s": "nucleolus",
+"qid": "Q30869",
+"v": [
+"nuclear lumen"
+],
+"vq": [
+"Q21130094"
+]
+},
+{
+"s": "perianth",
+"qid": "Q504930",
+"v": [
+"flower"
+],
+"vq": [
+"Q506"
+]
+},
+{
+"s": "prosencephalon",
+"qid": "Q507027",
+"v": [
+"encephalon"
+],
+"vq": [
+"Q75865"
+]
+},
+{
+"s": "sphenoid bone",
+"qid": "Q16321",
+"v": [
+"skull",
+"neurocranium"
+],
+"vq": [
+"Q13147",
+"Q1148039"
+]
+},
+{
+"s": "receptacle",
+"qid": "Q497512",
+"v": [
+"capitulum"
+],
+"vq": [
+"Q932540"
+]
+},
+{
+"s": "occipital bone",
+"qid": "Q16317",
+"v": [
+"skull",
+"calvaria",
+"neurocranium"
+],
+"vq": [
+"Q13147",
+"Q613203",
+"Q1148039"
+]
+},
+{
+"s": "Golgi apparatus",
+"qid": "Q83181",
+"v": [
+"cytoplasm",
+"endomembrane system"
+],
+"vq": [
+"Q79899",
+"Q899827"
+]
+},
+{
+"s": "prefrontal cortex",
+"qid": "Q18680",
+"v": [
+"frontal lobe"
+],
+"vq": [
+"Q749520"
+]
+},
+{
+"s": "temporal lobe",
+"qid": "Q744385",
+"v": [
+"cerebral hemisphere"
+],
+"vq": [
+"Q551808"
+]
+},
+{
+"s": "cervix",
+"qid": "Q666412",
+"v": [
+"uterus"
+],
+"vq": [
+"Q9612"
+]
+},
+{
+"s": "hydrogenosome",
+"qid": "Q525328",
+"v": [
+"cytoplasm"
+],
+"vq": [
+"Q79899"
+]
+},
+{
+"s": "nasal bone",
+"qid": "Q38155",
+"v": [
+"human skull"
+],
+"vq": [
+"Q9604"
+]
+},
+{
+"s": "mitochondrion",
+"qid": "Q39572",
+"v": [
+"cytoplasm"
+],
+"vq": [
+"Q79899"
+]
+},
+{
+"s": "cone",
+"qid": "Q22710",
+"v": [
+"conifer"
+],
+"vq": [
+"Q132825"
+]
+},
+{
+"s": "lymphatic system",
+"qid": "Q712604",
+"v": [
+"immune system",
+"human body",
+"circulatory system"
+],
+"vq": [
+"Q1059",
+"Q23852",
+"Q11068"
+]
+},
+{
+"s": "parietal lobe",
+"qid": "Q815334",
+"v": [
+"cerebral hemisphere"
+],
+"vq": [
+"Q551808"
+]
+},
+{
+"s": "X chromosome",
+"qid": "Q61333",
+"v": [
+"genome"
+],
+"vq": [
+"Q7020"
+]
+},
+{
+"s": "leaf",
+"qid": "Q33971",
+"v": [
+"foliage",
+"tree",
+"bulb"
+],
+"vq": [
+"Q18250160",
+"Q10884",
+"Q188748"
+]
+},
+{
+"s": "auditory system",
+"qid": "Q821413",
+"v": [
+"sensory nervous system"
+],
+"vq": [
+"Q11101"
+]
+},
+{
+"s": "frontal lobe",
+"qid": "Q749520",
+"v": [
+"cerebrum",
+"cerebral hemisphere"
+],
+"vq": [
+"Q75855",
+"Q551808"
+]
+},
+{
+"s": "Achilles' heel",
+"qid": "Q33785",
+"v": [
+"Achilles"
+],
+"vq": [
+"Q41746"
+]
+},
+{
+"s": "plasma membrane",
+"qid": "Q29548",
+"v": [
+"cell periphery"
+],
+"vq": [
+"Q14864171"
+]
+},
+{
+"s": "radula",
+"qid": "Q592940",
+"v": [
+"snail"
+],
+"vq": [
+"Q308841"
+]
+},
+{
+"s": "cerebrum",
+"qid": "Q75855",
+"v": [
+"prosencephalon"
+],
+"vq": [
+"Q507027"
+]
+},
+{
+"s": "cytoplasm",
+"qid": "Q79899",
+"v": [
+"intracellular anatomical structure"
+],
+"vq": [
+"Q3824358"
+]
+},
+{
+"s": "femoral artery",
+"qid": "Q707174",
+"v": [
+"set of all arteries"
+],
+"vq": [
+"Q2223826"
+]
+},
+{
+"s": "testicular artery",
+"qid": "Q707616",
+"v": [
+"set of all arteries"
+],
+"vq": [
+"Q2223826"
+]
+},
+{
+"s": "cisterna",
+"qid": "Q2390792",
+"v": [
+"Golgi apparatus"
+],
+"vq": [
+"Q83181"
+]
+},
+{
+"s": "tree hollow",
+"qid": "Q2392414",
+"v": [
+"trunk",
+"branch",
+"den tree"
+],
+"vq": [
+"Q193472",
+"Q2923673",
+"Q91126524"
+]
+},
+{
+"s": "stigma",
+"qid": "Q1427245",
+"v": [
+"carpel"
+],
+"vq": [
+"Q1113448"
+]
+},
+{
+"s": "osteon",
+"qid": "Q1424568",
+"v": [
+"long bone",
+"compact bone"
+],
+"vq": [
+"Q1512017",
+"Q1594789"
+]
+},
+{
+"s": "epicarp",
+"qid": "Q2722705",
+"v": [
+"pericarp"
+],
+"vq": [
+"Q876445"
+]
+},
+{
+"s": "branch",
+"qid": "Q2923673",
+"v": [
+"tree",
+"tree crown"
+],
+"vq": [
+"Q10884",
+"Q2138208"
+]
+},
+{
+"s": "olive branch",
+"qid": "Q138550",
+"v": [
+"Olea europaea"
+],
+"vq": [
+"Q37083"
+]
+},
+{
+"s": "nucleus",
+"qid": "Q40260",
+"v": [
+"eukaryotic cell"
+],
+"vq": [
+"Q3307661"
+]
+},
+{
+"s": "granum",
+"qid": "Q3115438",
+"v": [
+"chloroplast"
+],
+"vq": [
+"Q47263"
+]
+},
+{
+"s": "nematocyst",
+"qid": "Q9049242",
+"v": [
+"cnidocyte",
+"cell cortex"
+],
+"vq": [
+"Q916596",
+"Q5058180"
+]
+},
+{
+"s": "palmar plate",
+"qid": "Q7128149",
+"v": [
+"interphalangeal joint of hand"
+],
+"vq": [
+"Q2941792"
+]
+},
+{
+"s": "greater alar cartilage",
+"qid": "Q5600832",
+"v": [
+"nasal cartilage"
+],
+"vq": [
+"Q12229608"
+]
+},
+{
+"s": "dendrite",
+"qid": "Q12821248",
+"v": [
+"dendritic tree"
+],
+"vq": [
+"Q21114410"
+]
+},
+{
+"s": "plastid",
+"qid": "Q165963",
+"v": [
+"cytoplasm"
+],
+"vq": [
+"Q79899"
+]
+},
+{
+"s": "scrotum",
+"qid": "Q174471",
+"v": [
+"male reproductive system"
+],
+"vq": [
+"Q842083"
+]
+},
+{
+"s": "cytoskeleton",
+"qid": "Q154626",
+"v": [
+"cytoplasm"
+],
+"vq": [
+"Q79899"
+]
+},
+{
+"s": "mantle",
+"qid": "Q1380786",
+"v": [
+"Mollusca"
+],
+"vq": [
+"Q25326"
+]
+},
+{
+"s": "pericarp",
+"qid": "Q876445",
+"v": [
+"fruit"
+],
+"vq": [
+"Q1364"
+]
+},
+{
+"s": "pulp",
+"qid": "Q1470757",
+"v": [
+"fruit",
+"citrus fruit"
+],
+"vq": [
+"Q1364",
+"Q2574750"
+]
+},
+{
+"s": "arrector pili muscle",
+"qid": "Q1954107",
+"v": [
+"skin"
+],
+"vq": [
+"Q1074"
+]
+},
+{
+"s": "egg yolk",
+"qid": "Q181409",
+"v": [
+"bird egg",
+"egg",
+"cytoplasm",
+"egg as food"
+],
+"vq": [
+"Q659503",
+"Q17147",
+"Q79899",
+"Q93189"
+]
+},
+{
+"s": "Dali Man",
+"qid": "Q834098",
+"v": [
+"Homo erectus"
+],
+"vq": [
+"Q101362"
+]
+},
+{
+"s": "capillary",
+"qid": "Q103142",
+"v": [
+"blood vessel"
+],
+"vq": [
+"Q988343"
+]
+},
+{
+"s": "maxilla",
+"qid": "Q182895",
+"v": [
+"skull"
+],
+"vq": [
+"Q13147"
+]
+},
+{
+"s": "thalamus",
+"qid": "Q184215",
+"v": [
+"diencephalon"
+],
+"vq": [
+"Q192419"
+]
+},
+{
+"s": "contractile vacuole",
+"qid": "Q900261",
+"v": [
+"contractile vacuole complex"
+],
+"vq": [
+"Q70535597"
+]
+},
+{
+"s": "veal",
+"qid": "Q957434",
+"v": [
+"calf"
+],
+"vq": [
+"Q2935"
+]
+},
+{
+"s": "Parotoid gland",
+"qid": "Q977796",
+"v": [
+"Amphibia"
+],
+"vq": [
+"Q10908"
+]
+},
+{
+"s": "labia",
+"qid": "Q1406501",
+"v": [
+"vulva"
+],
+"vq": [
+"Q2192288"
+]
+},
+{
+"s": "hymenium",
+"qid": "Q914105",
+"v": [
+"fruiting body"
+],
+"vq": [
+"Q1132089"
+]
+},
+{
+"s": "microvillus",
+"qid": "Q939486",
+"v": [
+"brush border"
+],
+"vq": [
+"Q2462753"
+]
+},
+{
+"s": "node of Ranvier",
+"qid": "Q924483",
+"v": [
+"main axon"
+],
+"vq": [
+"Q22327672"
+]
+},
+{
+"s": "fusome",
+"qid": "Q22330245",
+"v": [
+"cytoplasm"
+],
+"vq": [
+"Q79899"
+]
+},
+{
+"s": "gums",
+"qid": "Q104280",
+"v": [
+"jaw"
+],
+"vq": [
+"Q180284"
+]
+},
+{
+"s": "spike protein",
+"qid": "Q22329850",
+"v": [
+"icosahedral viral capsid"
+],
+"vq": [
+"Q22329842"
+]
+},
+{
+"s": "protoplast",
+"qid": "Q1126500",
+"v": [
+"cell",
+"symplast"
+],
+"vq": [
+"Q7868",
+"Q1410116"
+]
+},
+{
+"s": "earlobe",
+"qid": "Q1778517",
+"v": [
+"ear",
+"auricle"
+],
+"vq": [
+"Q7362",
+"Q379858"
+]
+},
+{
+"s": "placenta",
+"qid": "Q1212935",
+"v": [
+"placental expulsion"
+],
+"vq": [
+"Q1962315"
+]
+},
+{
+"s": "vacuole",
+"qid": "Q127702",
+"v": [
+"cytoplasm"
+],
+"vq": [
+"Q79899"
+]
+},
+{
+"s": "superior colliculus",
+"qid": "Q1109417",
+"v": [
+"corpora quadrigemina"
+],
+"vq": [
+"Q891887"
+]
+},
+{
+"s": "clypeus",
+"qid": "Q1103783",
+"v": [
+"insect head"
+],
+"vq": [
+"Q2721030"
+]
+},
+{
+"s": "sepal",
+"qid": "Q107216",
+"v": [
+"calyx"
+],
+"vq": [
+"Q2933965"
+]
+},
+{
+"s": "respiratory tract",
+"qid": "Q13400765",
+"v": [
+"respiratory system"
+],
+"vq": [
+"Q7891"
+]
+},
+{
+"s": "axon",
+"qid": "Q178999",
+"v": [
+"nerve",
+"neuron"
+],
+"vq": [
+"Q9620",
+"Q43054"
+]
+},
+{
+"s": "tarsal bones",
+"qid": "Q1059724",
+"v": [
+"bones of the foot"
+],
+"vq": [
+"Q60029841"
+]
+},
+{
+"s": "neural nucleus",
+"qid": "Q1934178",
+"v": [
+"nervous system",
+"encephalon",
+"central nervous system",
+"body"
+],
+"vq": [
+"Q9404",
+"Q75865",
+"Q47273",
+"Q170494"
+]
+},
+{
+"s": "rhombencephalon",
+"qid": "Q1137072",
+"v": [
+"encephalon",
+"brain stem"
+],
+"vq": [
+"Q75865",
+"Q182228"
+]
+},
+{
+"s": "suprachiasmatic nucleus",
+"qid": "Q1156516",
+"v": [
+"hypothalamus"
+],
+"vq": [
+"Q164386"
+]
+},
+{
+"s": "chromatin",
+"qid": "Q180951",
+"v": [
+"chromosome"
+],
+"vq": [
+"Q37748"
+]
+},
+{
+"s": "chromosome, centromeric region",
+"qid": "Q14762596",
+"v": [
+"chromosome"
+],
+"vq": [
+"Q37748"
+]
+},
+{
+"s": "plasmodesma",
+"qid": "Q1134046",
+"v": [
+"symplast"
+],
+"vq": [
+"Q1410116"
+]
+},
+{
+"s": "nucleoplasm",
+"qid": "Q14817956",
+"v": [
+"nuclear lumen"
+],
+"vq": [
+"Q21130094"
+]
+},
+{
+"s": "human chromosome 21",
+"qid": "Q753218",
+"v": [
+"human genome"
+],
+"vq": [
+"Q720988"
+]
+},
+{
+"s": "abdominal aorta",
+"qid": "Q2264329",
+"v": [
+"descending aorta"
+],
+"vq": [
+"Q3270170"
+]
+},
+{
+"s": "raphe nuclei",
+"qid": "Q2061493",
+"v": [
+"midbrain tegmentum"
+],
+"vq": [
+"Q6841128"
+]
+},
+{
+"s": "phloem",
+"qid": "Q185138",
+"v": [
+"vascular tissue"
+],
+"vq": [
+"Q968604"
+]
+},
+{
+"s": "Y chromosome",
+"qid": "Q202771",
+"v": [
+"genome"
+],
+"vq": [
+"Q7020"
+]
+},
+{
+"s": "mycelium",
+"qid": "Q326228",
+"v": [
+"fungi"
+],
+"vq": [
+"Q764"
+]
+},
+{
+"s": "centriole",
+"qid": "Q178355",
+"v": [
+"microtubule organizing center"
+],
+"vq": [
+"Q903644"
+]
+},
+{
+"s": "insulin",
+"qid": "Q50265665",
+"v": [
+"regulation of insulin secretion",
+"Insulin processing",
+"signaling by insulin receptor",
+"exocytosis of Insulin"
+],
+"vq": [
+"Q45317343",
+"Q45317719",
+"Q45318056",
+"Q50294393"
+]
+},
+{
+"s": "labia majora",
+"qid": "Q1081574",
+"v": [
+"vulva"
+],
+"vq": [
+"Q2192288"
+]
+},
+{
+"s": "wheat",
+"qid": "Q15645384",
+"v": [
+"Russian cuisine"
+],
+"vq": [
+"Q12505"
+]
+},
+{
+"s": "telomere",
+"qid": "Q14872779",
+"v": [
+"chromosome"
+],
+"vq": [
+"Q37748"
+]
+},
+{
+"s": "hoof",
+"qid": "Q128007",
+"v": [
+"animal",
+"foot"
+],
+"vq": [
+"Q729",
+"Q15807"
+]
+},
+{
+"s": "plant stem",
+"qid": "Q134267",
+"v": [
+"plant"
+],
+"vq": [
+"Q756"
+]
+},
+{
+"s": "bark",
+"qid": "Q184453",
+"v": [
+"tree"
+],
+"vq": [
+"Q10884"
+]
+},
+{
+"s": "pons",
+"qid": "Q192570",
+"v": [
+"brain stem",
+"metencephalon"
+],
+"vq": [
+"Q182228",
+"Q1500793"
+]
+},
+{
+"s": "trunk",
+"qid": "Q193472",
+"v": [
+"tree"
+],
+"vq": [
+"Q10884"
+]
+},
+{
+"s": "mesencephalon",
+"qid": "Q185080",
+"v": [
+"brain stem",
+"brain"
+],
+"vq": [
+"Q182228",
+"Q1073"
+]
+},
+{
+"s": "cerebellum",
+"qid": "Q130983",
+"v": [
+"metencephalon"
+],
+"vq": [
+"Q1500793"
+]
+},
+{
+"s": "fur",
+"qid": "Q197204",
+"v": [
+"horse",
+"animal",
+"coat"
+],
+"vq": [
+"Q726",
+"Q729",
+"Q1817674"
+]
+},
+{
+"s": "central retinal artery",
+"qid": "Q489722",
+"v": [
+"set of all arteries"
+],
+"vq": [
+"Q2223826"
+]
+},
+{
+"s": "nuclear membrane",
+"qid": "Q465608",
+"v": [
+"nuclear envelope"
+],
+"vq": [
+"Q14865821"
+]
+},
+{
+"s": "medulla oblongata",
+"qid": "Q189033",
+"v": [
+"brain stem",
+"rhombencephalon"
+],
+"vq": [
+"Q182228",
+"Q1137072"
+]
+},
+{
+"s": "amygdala",
+"qid": "Q338924",
+"v": [
+"limbic system"
+],
+"vq": [
+"Q192560"
+]
+},
+{
+"s": "incisor",
+"qid": "Q273543",
+"v": [
+"anterior teeth"
+],
+"vq": [
+"Q4771404"
+]
+},
+{
+"s": "pineal gland",
+"qid": "Q198654",
+"v": [
+"epithalamus"
+],
+"vq": [
+"Q849277"
+]
+},
+{
+"s": "trapezius muscle",
+"qid": "Q204113",
+"v": [
+"hypaxial muscles of back"
+],
+"vq": [
+"Q130259866"
+]
+},
+{
+"s": "pulmonary artery",
+"qid": "Q206280",
+"v": [
+"pulmonary circulation",
+"set of all arteries",
+"great arteries"
+],
+"vq": [
+"Q494603",
+"Q2223826",
+"Q5600329"
+]
+},
+{
+"s": "crop",
+"qid": "Q214934",
+"v": [
+"esophagus"
+],
+"vq": [
+"Q173710"
+]
+},
+{
+"s": "common carotid artery",
+"qid": "Q214275",
+"v": [
+"set of all arteries"
+],
+"vq": [
+"Q2223826"
+]
+},
+{
+"s": "lacrimal bone",
+"qid": "Q212721",
+"v": [
+"skull"
+],
+"vq": [
+"Q13147"
+]
+},
+{
+"s": "Golden Fleece",
+"qid": "Q212262",
+"v": [
+"Greek mythology"
+],
+"vq": [
+"Q34726"
+]
+},
+{
+"s": "signal recognition particle",
+"qid": "Q424665",
+"v": [
+"cytoplasm"
+],
+"vq": [
+"Q79899"
+]
+},
+{
+"s": "fibrinogen complex",
+"qid": "Q381899",
+"v": [
+"extracellular space"
+],
+"vq": [
+"Q1385443"
+]
+},
+{
+"s": "Riesling",
+"qid": "Q456471",
+"v": [
+"Riesling Rot"
+],
+"vq": [
+"Q18412677"
+]
+},
+{
+"s": "microtubule",
+"qid": "Q189933",
+"v": [
+"microtubule cytoskeleton"
+],
+"vq": [
+"Q14888122"
+]
+},
+{
+"s": "integumentary system",
+"qid": "Q483213",
+"v": [
+"human body",
+"organ system",
+"covering"
+],
+"vq": [
+"Q23852",
+"Q188193",
+"Q23497974"
+]
+},
+{
+"s": "cytosol",
+"qid": "Q220599",
+"v": [
+"cytoplasm"
+],
+"vq": [
+"Q79899"
+]
+},
+{
+"s": "nucleosome",
+"qid": "Q271794",
+"v": [
+"chromatin"
+],
+"vq": [
+"Q180951"
+]
+},
+{
+"s": "nucleoid",
+"qid": "Q459485",
+"v": [
+"virion",
+"prokaryotic cell",
+"semiautonomous organelle"
+],
+"vq": [
+"Q1757347",
+"Q3664292",
+"Q12051365"
+]
+}
+]

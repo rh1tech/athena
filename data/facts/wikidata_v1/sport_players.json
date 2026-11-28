@@ -1,0 +1,1052 @@
+[
+{
+"s": "tennis",
+"qid": "Q847",
+"v": [
+"4"
+],
+"vq": [
+null
+]
+},
+{
+"s": "volleyball",
+"qid": "Q1734",
+"v": [
+"12"
+],
+"vq": [
+null
+]
+},
+{
+"s": "chess",
+"qid": "Q718",
+"v": [
+"2"
+],
+"vq": [
+null
+]
+},
+{
+"s": "association football",
+"qid": "Q2736",
+"v": [
+"22"
+],
+"vq": [
+null
+]
+},
+{
+"s": "VVVVVV",
+"qid": "Q5766",
+"v": [
+"1"
+],
+"vq": [
+null
+]
+},
+{
+"s": "badminton",
+"qid": "Q7291",
+"v": [
+"4"
+],
+"vq": [
+null
+]
+},
+{
+"s": "basketball",
+"qid": "Q5372",
+"v": [
+"5"
+],
+"vq": [
+null
+]
+},
+{
+"s": "table tennis",
+"qid": "Q3930",
+"v": [
+"4"
+],
+"vq": [
+null
+]
+},
+{
+"s": "beach volleyball",
+"qid": "Q4543",
+"v": [
+"6"
+],
+"vq": [
+null
+]
+},
+{
+"s": "go",
+"qid": "Q11413",
+"v": [
+"2"
+],
+"vq": [
+null
+]
+},
+{
+"s": "TAKI",
+"qid": "Q2911658",
+"v": [
+"10"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Shrek SuperSlam",
+"qid": "Q3959803",
+"v": [
+"4"
+],
+"vq": [
+null
+]
+},
+{
+"s": "water polo",
+"qid": "Q7707",
+"v": [
+"14"
+],
+"vq": [
+null
+]
+},
+{
+"s": "backgammon",
+"qid": "Q11411",
+"v": [
+"2"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Cootie",
+"qid": "Q5168122",
+"v": [
+"4"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Yoshi's Woolly World",
+"qid": "Q11955503",
+"v": [
+"2"
+],
+"vq": [
+null
+]
+},
+{
+"s": "baseball",
+"qid": "Q5369",
+"v": [
+"9"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Connect Four",
+"qid": "Q17254",
+"v": [
+"2"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Mafia",
+"qid": "Q17265",
+"v": [
+"30"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Uno",
+"qid": "Q17267",
+"v": [
+"10"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Mario Party 10",
+"qid": "Q17157196",
+"v": [
+"5"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Super Mario Maker",
+"qid": "Q17164955",
+"v": [
+"1"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Exploding Kittens",
+"qid": "Q18956795",
+"v": [
+"5"
+],
+"vq": [
+null
+]
+},
+{
+"s": "rugby",
+"qid": "Q5378",
+"v": [
+"30"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Telestrations",
+"qid": "Q60761580",
+"v": [
+"8"
+],
+"vq": [
+null
+]
+},
+{
+"s": "straight",
+"qid": "Q15464334",
+"v": [
+"8"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Evolve",
+"qid": "Q16267814",
+"v": [
+"5"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Sea of Thieves",
+"qid": "Q20113718",
+"v": [
+"4"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Undertale",
+"qid": "Q21039924",
+"v": [
+"1"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Dead by Daylight",
+"qid": "Q24514682",
+"v": [
+"5"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Secret Hitler",
+"qid": "Q25339944",
+"v": [
+"10"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Overcooked",
+"qid": "Q26252727",
+"v": [
+"4"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Crash Bandicoot N. Sane Trilogy",
+"qid": "Q26698531",
+"v": [
+"1"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Super Mario Odyssey",
+"qid": "Q28234671",
+"v": [
+"2"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Mario Kart 8 Deluxe",
+"qid": "Q28321447",
+"v": [
+"12"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Celeste",
+"qid": "Q28451532",
+"v": [
+"1"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Settlers of Catan",
+"qid": "Q17271",
+"v": [
+"4"
+],
+"vq": [
+null
+]
+},
+{
+"s": "boxing",
+"qid": "Q32112",
+"v": [
+"2"
+],
+"vq": [
+null
+]
+},
+{
+"s": "American Truck Simulator",
+"qid": "Q16970796",
+"v": [
+"1"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Pikmin 4",
+"qid": "Q113956704",
+"v": [
+"2"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Yes, Your Grace",
+"qid": "Q100389254",
+"v": [
+"1"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Friday Night Funkin'",
+"qid": "Q105731119",
+"v": [
+"1"
+],
+"vq": [
+null
+]
+},
+{
+"s": "floorball",
+"qid": "Q206763",
+"v": [
+"12"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Scrabble",
+"qid": "Q170436",
+"v": [
+"2"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Orange Box",
+"qid": "Q374556",
+"v": [
+"1"
+],
+"vq": [
+null
+]
+},
+{
+"s": "New Super Mario Bros. Wii",
+"qid": "Q170410",
+"v": [
+"12"
+],
+"vq": [
+null
+]
+},
+{
+"s": "New Super Mario Bros. U",
+"qid": "Q1506526",
+"v": [
+"5"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Golden Sun",
+"qid": "Q1545555",
+"v": [
+"1"
+],
+"vq": [
+null
+]
+},
+{
+"s": "hockey",
+"qid": "Q1622659",
+"v": [
+"12"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Super Mario Galaxy",
+"qid": "Q170489",
+"v": [
+"2"
+],
+"vq": [
+null
+]
+},
+{
+"s": "LittleBigPlanet 2",
+"qid": "Q1988886",
+"v": [
+"4"
+],
+"vq": [
+null
+]
+},
+{
+"s": "tic-tac-toe",
+"qid": "Q210339",
+"v": [
+"2"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Super Smash Bros. Ultimate",
+"qid": "Q54093632",
+"v": [
+"8"
+],
+"vq": [
+null
+]
+},
+{
+"s": "dominoes",
+"qid": "Q32907",
+"v": [
+"4"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Rubik's Cube",
+"qid": "Q47043",
+"v": [
+"1"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Kirby & the Amazing Mirror",
+"qid": "Q2306443",
+"v": [
+"4"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Risk",
+"qid": "Q12541",
+"v": [
+"6"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Monopoly",
+"qid": "Q17243",
+"v": [
+"8"
+],
+"vq": [
+null
+]
+},
+{
+"s": "The Battle for Wesnoth",
+"qid": "Q214142",
+"v": [
+"9"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Texas hold 'em",
+"qid": "Q214536",
+"v": [
+"9"
+],
+"vq": [
+null
+]
+},
+{
+"s": "shogi",
+"qid": "Q131375",
+"v": [
+"2"
+],
+"vq": [
+null
+]
+},
+{
+"s": "coxless pair",
+"qid": "Q232563",
+"v": [
+"2"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Stratego",
+"qid": "Q241538",
+"v": [
+"2"
+],
+"vq": [
+null
+]
+},
+{
+"s": "ultimate",
+"qid": "Q244700",
+"v": [
+"14"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Carmageddon",
+"qid": "Q379169",
+"v": [
+"6"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Left 4 Dead 2",
+"qid": "Q472909",
+"v": [
+"4"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Baldi's Basics in Education and Learning",
+"qid": "Q54882623",
+"v": [
+"1"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Super Mario Party",
+"qid": "Q54936079",
+"v": [
+"4"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Overcooked 2",
+"qid": "Q55713667",
+"v": [
+"4"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Poppy Playtime",
+"qid": "Q109278524",
+"v": [
+"1"
+],
+"vq": [
+null
+]
+},
+{
+"s": "New Super Mario Bros. U Deluxe",
+"qid": "Q56809272",
+"v": [
+"4"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Minecraft Dungeons",
+"qid": "Q56884780",
+"v": [
+"4"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Untitled Goose Game",
+"qid": "Q59618073",
+"v": [
+"2"
+],
+"vq": [
+null
+]
+},
+{
+"s": "futsal",
+"qid": "Q171401",
+"v": [
+"12"
+],
+"vq": [
+null
+]
+},
+{
+"s": "sudoku",
+"qid": "Q44914",
+"v": [
+"1"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Canadian football",
+"qid": "Q248534",
+"v": [
+"24"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Go-Stop",
+"qid": "Q145350",
+"v": [
+"7"
+],
+"vq": [
+null
+]
+},
+{
+"s": "contract bridge",
+"qid": "Q188966",
+"v": [
+"4"
+],
+"vq": [
+null
+]
+},
+{
+"s": "xiangqi",
+"qid": "Q191448",
+"v": [
+"2"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Company of Heroes",
+"qid": "Q500851",
+"v": [
+"8"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Super Paper Mario",
+"qid": "Q522508",
+"v": [
+"1"
+],
+"vq": [
+null
+]
+},
+{
+"s": "New Super Mario Bros. 2",
+"qid": "Q558621",
+"v": [
+"2"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Nim",
+"qid": "Q724409",
+"v": [
+"2"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Chess960",
+"qid": "Q724903",
+"v": [
+"2"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Dai shogi",
+"qid": "Q851294",
+"v": [
+"2"
+],
+"vq": [
+null
+]
+},
+{
+"s": "pickleball",
+"qid": "Q866224",
+"v": [
+"4"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Chu shogi",
+"qid": "Q1067132",
+"v": [
+"2"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Kirby Super Star Ultra",
+"qid": "Q1132456",
+"v": [
+"4"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Cranium",
+"qid": "Q1138894",
+"v": [
+"10"
+],
+"vq": [
+null
+]
+},
+{
+"s": "SKIP-BO",
+"qid": "Q1396749",
+"v": [
+"6"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Phase 10",
+"qid": "Q1473805",
+"v": [
+"6"
+],
+"vq": [
+null
+]
+},
+{
+"s": "whist",
+"qid": "Q767979",
+"v": [
+"4"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Crash Team Racing",
+"qid": "Q834872",
+"v": [
+"4"
+],
+"vq": [
+null
+]
+},
+{
+"s": "American football",
+"qid": "Q41323",
+"v": [
+"22"
+],
+"vq": [
+null
+]
+},
+{
+"s": "chaturanga",
+"qid": "Q206230",
+"v": [
+"2"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Super Mario Bros. Wonder",
+"qid": "Q119819453",
+"v": [
+"4"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Blood on the Clocktower",
+"qid": "Q122227092",
+"v": [
+"21"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Taco Cat Goat Cheese Pizza",
+"qid": "Q128580136",
+"v": [
+"8"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Split Fiction",
+"qid": "Q131433899",
+"v": [
+"2"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Portal",
+"qid": "Q274897",
+"v": [
+"1"
+],
+"vq": [
+null
+]
+},
+{
+"s": "shatranj",
+"qid": "Q279829",
+"v": [
+"2"
+],
+"vq": [
+null
+]
+},
+{
+"s": "craps",
+"qid": "Q869499",
+"v": [
+"16"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Jenga",
+"qid": "Q869870",
+"v": [
+"8"
+],
+"vq": [
+null
+]
+},
+{
+"s": "three-player chess",
+"qid": "Q933844",
+"v": [
+"3"
+],
+"vq": [
+null
+]
+},
+{
+"s": "Ludo",
+"qid": "Q1030283",
+"v": [
+"4"
+],
+"vq": [
+null
+]
+}
+]

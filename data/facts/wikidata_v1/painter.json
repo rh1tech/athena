@@ -1,0 +1,1526 @@
+[
+{
+"s": "Mona Lisa",
+"qid": "Q12418",
+"v": [
+"Leonardo da Vinci"
+],
+"vq": [
+"Q762"
+]
+},
+{
+"s": "Girl with a Pearl Earring",
+"qid": "Q185372",
+"v": [
+"Johannes Vermeer"
+],
+"vq": [
+"Q41264"
+]
+},
+{
+"s": "Lady with an Ermine",
+"qid": "Q474338",
+"v": [
+"Leonardo da Vinci"
+],
+"vq": [
+"Q762"
+]
+},
+{
+"s": "The Milkmaid",
+"qid": "Q167605",
+"v": [
+"Johannes Vermeer"
+],
+"vq": [
+"Q41264"
+]
+},
+{
+"s": "View of Delft",
+"qid": "Q523974",
+"v": [
+"Johannes Vermeer"
+],
+"vq": [
+"Q41264"
+]
+},
+{
+"s": "The Starry Night",
+"qid": "Q45585",
+"v": [
+"Vincent van Gogh"
+],
+"vq": [
+"Q5582"
+]
+},
+{
+"s": "The Potato Eaters",
+"qid": "Q154469",
+"v": [
+"Vincent van Gogh"
+],
+"vq": [
+"Q5582"
+]
+},
+{
+"s": "Wheatfield with Crows",
+"qid": "Q634122",
+"v": [
+"Vincent van Gogh"
+],
+"vq": [
+"Q5582"
+]
+},
+{
+"s": "Guernica",
+"qid": "Q175036",
+"v": [
+"Pablo Picasso"
+],
+"vq": [
+"Q5593"
+]
+},
+{
+"s": "Girl with a Red Hat",
+"qid": "Q614047",
+"v": [
+"Johannes Vermeer"
+],
+"vq": [
+"Q41264"
+]
+},
+{
+"s": "The Blue Boy",
+"qid": "Q604761",
+"v": [
+"Thomas Gainsborough"
+],
+"vq": [
+"Q192720"
+]
+},
+{
+"s": "The Birth of Venus",
+"qid": "Q151047",
+"v": [
+"Sandro Botticelli"
+],
+"vq": [
+"Q5669"
+]
+},
+{
+"s": "Freedom from Want",
+"qid": "Q713199",
+"v": [
+"Norman Rockwell"
+],
+"vq": [
+"Q271884"
+]
+},
+{
+"s": "Freedom of Speech",
+"qid": "Q713211",
+"v": [
+"Norman Rockwell"
+],
+"vq": [
+"Q271884"
+]
+},
+{
+"s": "Freedom of Worship",
+"qid": "Q714794",
+"v": [
+"Norman Rockwell"
+],
+"vq": [
+"Q271884"
+]
+},
+{
+"s": "Nighthawks",
+"qid": "Q83872",
+"v": [
+"Edward Hopper"
+],
+"vq": [
+"Q203401"
+]
+},
+{
+"s": "The Sleepers",
+"qid": "Q326503",
+"v": [
+"Gustave Courbet"
+],
+"vq": [
+"Q34618"
+]
+},
+{
+"s": "The Kiss",
+"qid": "Q698487",
+"v": [
+"Gustav Klimt"
+],
+"vq": [
+"Q34661"
+]
+},
+{
+"s": "Portrait of Adele Bloch-Bauer I",
+"qid": "Q354396",
+"v": [
+"Gustav Klimt"
+],
+"vq": [
+"Q34661"
+]
+},
+{
+"s": "Ghent Altarpiece",
+"qid": "Q734834",
+"v": [
+"Jan van Eyck",
+"Hubert van Eyck"
+],
+"vq": [
+"Q102272",
+"Q364350"
+]
+},
+{
+"s": "Freedom from Fear",
+"qid": "Q714804",
+"v": [
+"Norman Rockwell"
+],
+"vq": [
+"Q271884"
+]
+},
+{
+"s": "The Night Watch",
+"qid": "Q219831",
+"v": [
+"Rembrandt"
+],
+"vq": [
+"Q5598"
+]
+},
+{
+"s": "Bal du moulin de la Galette",
+"qid": "Q683274",
+"v": [
+"Pierre-Auguste Renoir"
+],
+"vq": [
+"Q39931"
+]
+},
+{
+"s": "Madame Georges Charpentier and her Children",
+"qid": "Q686105",
+"v": [
+"Pierre-Auguste Renoir"
+],
+"vq": [
+"Q39931"
+]
+},
+{
+"s": "American Gothic",
+"qid": "Q464782",
+"v": [
+"Grant Wood"
+],
+"vq": [
+"Q217434"
+]
+},
+{
+"s": "Heart of the Andes",
+"qid": "Q334604",
+"v": [
+"Frederic Edwin Church"
+],
+"vq": [
+"Q366212"
+]
+},
+{
+"s": "Annunciation",
+"qid": "Q2378567",
+"v": [
+"Fra Angelico"
+],
+"vq": [
+"Q5664"
+]
+},
+{
+"s": "Madonna with Canon Joris van der Paele",
+"qid": "Q2480921",
+"v": [
+"Jan van Eyck"
+],
+"vq": [
+"Q102272"
+]
+},
+{
+"s": "Marilyn Diptyque",
+"qid": "Q573949",
+"v": [
+"Andy Warhol"
+],
+"vq": [
+"Q5603"
+]
+},
+{
+"s": "Les Demoiselles d'Avignon",
+"qid": "Q910199",
+"v": [
+"Pablo Picasso"
+],
+"vq": [
+"Q5593"
+]
+},
+{
+"s": "Bedroom in Arles",
+"qid": "Q18713070",
+"v": [
+"Vincent van Gogh"
+],
+"vq": [
+"Q5582"
+]
+},
+{
+"s": "Gold Marilyn Monroe",
+"qid": "Q19887611",
+"v": [
+"Andy Warhol"
+],
+"vq": [
+"Q5603"
+]
+},
+{
+"s": "The Mill",
+"qid": "Q3224802",
+"v": [
+"Rembrandt"
+],
+"vq": [
+"Q5598"
+]
+},
+{
+"s": "Primavera",
+"qid": "Q549847",
+"v": [
+"Sandro Botticelli"
+],
+"vq": [
+"Q5669"
+]
+},
+{
+"s": "Campbell's Soup Cans",
+"qid": "Q2697937",
+"v": [
+"Andy Warhol"
+],
+"vq": [
+"Q5603"
+]
+},
+{
+"s": "Woman Holding a Balance",
+"qid": "Q969367",
+"v": [
+"Johannes Vermeer"
+],
+"vq": [
+"Q41264"
+]
+},
+{
+"s": "Portrait of Jacob de Gheyn III",
+"qid": "Q17343012",
+"v": [
+"Rembrandt"
+],
+"vq": [
+"Q5598"
+]
+},
+{
+"s": "Adoration of the Magi",
+"qid": "Q3531531",
+"v": [
+"Fra Angelico",
+"Filippo Lippi"
+],
+"vq": [
+"Q5664",
+"Q205148"
+]
+},
+{
+"s": "Weeping Woman",
+"qid": "Q3267954",
+"v": [
+"Pablo Picasso"
+],
+"vq": [
+"Q5593"
+]
+},
+{
+"s": "L'Origine du monde",
+"qid": "Q334138",
+"v": [
+"Gustave Courbet"
+],
+"vq": [
+"Q34618"
+]
+},
+{
+"s": "The Abbey in the Oakwood",
+"qid": "Q334360",
+"v": [
+"Caspar David Friedrich"
+],
+"vq": [
+"Q104884"
+]
+},
+{
+"s": "The Scream",
+"qid": "Q18891156",
+"v": [
+"Edvard Munch"
+],
+"vq": [
+"Q41406"
+]
+},
+{
+"s": "Ginevra de' Benci",
+"qid": "Q1267893",
+"v": [
+"Leonardo da Vinci"
+],
+"vq": [
+"Q762"
+]
+},
+{
+"s": "The Graham Children",
+"qid": "Q3451328",
+"v": [
+"William Hogarth"
+],
+"vq": [
+"Q171344"
+]
+},
+{
+"s": "The City Rises",
+"qid": "Q587514",
+"v": [
+"Umberto Boccioni"
+],
+"vq": [
+"Q152797"
+]
+},
+{
+"s": "Swimming",
+"qid": "Q766212",
+"v": [
+"Thomas Eakins"
+],
+"vq": [
+"Q214905"
+]
+},
+{
+"s": "The Slave Market",
+"qid": "Q743491",
+"v": [
+"Gustave Boulanger"
+],
+"vq": [
+"Q726564"
+]
+},
+{
+"s": "Wind from the Sea",
+"qid": "Q12860142",
+"v": [
+"Andrew Wyeth"
+],
+"vq": [
+"Q316325"
+]
+},
+{
+"s": "Kent vs Lancashire at Canterbury",
+"qid": "Q17166015",
+"v": [
+"Albert Chevallier Tayler"
+],
+"vq": [
+"Q595359"
+]
+},
+{
+"s": "River Valley",
+"qid": "Q17331731",
+"v": [
+"Hercules Seghers"
+],
+"vq": [
+"Q931846"
+]
+},
+{
+"s": "Portrait of Willem Coymans",
+"qid": "Q18010001",
+"v": [
+"Frans Hals"
+],
+"vq": [
+"Q167654"
+]
+},
+{
+"s": "The Destruction of Sodom And Gomorrah",
+"qid": "Q20354732",
+"v": [
+"John Martin"
+],
+"vq": [
+"Q937096"
+]
+},
+{
+"s": "Portrait of Wally",
+"qid": "Q1555137",
+"v": [
+"Egon Schiele"
+],
+"vq": [
+"Q44032"
+]
+},
+{
+"s": "The Disrobing of Christ",
+"qid": "Q2714617",
+"v": [
+"El Greco"
+],
+"vq": [
+"Q301"
+]
+},
+{
+"s": "Fatata te Miti",
+"qid": "Q4354644",
+"v": [
+"Paul Gauguin"
+],
+"vq": [
+"Q37693"
+]
+},
+{
+"s": "The Fall of Man",
+"qid": "Q3605057",
+"v": [
+"Peter Paul Rubens"
+],
+"vq": [
+"Q5599"
+]
+},
+{
+"s": "The Cup of Tea",
+"qid": "Q12859910",
+"v": [
+"Mary Cassatt"
+],
+"vq": [
+"Q173223"
+]
+},
+{
+"s": "Family portrait",
+"qid": "Q22678531",
+"v": [
+"France Kralj"
+],
+"vq": [
+"Q18529526"
+]
+},
+{
+"s": "Michael Shen Fu-Tsung",
+"qid": "Q7722559",
+"v": [
+"Godfrey Kneller"
+],
+"vq": [
+"Q65317"
+]
+},
+{
+"s": "Hogarth's Servants",
+"qid": "Q5722643",
+"v": [
+"William Hogarth"
+],
+"vq": [
+"Q171344"
+]
+},
+{
+"s": "New York City",
+"qid": "Q18710663",
+"v": [
+"Piet Mondrian"
+],
+"vq": [
+"Q151803"
+]
+},
+{
+"s": "Red Boats at Argenteuil",
+"qid": "Q10317575",
+"v": [
+"Claude Monet"
+],
+"vq": [
+"Q296"
+]
+},
+{
+"s": "Japanese Footbridge",
+"qid": "Q12858617",
+"v": [
+"Claude Monet"
+],
+"vq": [
+"Q296"
+]
+},
+{
+"s": "Materia",
+"qid": "Q16577076",
+"v": [
+"Umberto Boccioni"
+],
+"vq": [
+"Q152797"
+]
+},
+{
+"s": "The Dancing Class",
+"qid": "Q7476471",
+"v": [
+"Edgar Degas"
+],
+"vq": [
+"Q46373"
+]
+},
+{
+"s": "Portrait of a young man with a skull",
+"qid": "Q3777363",
+"v": [
+"Frans Hals"
+],
+"vq": [
+"Q167654"
+]
+},
+{
+"s": "The Shrimp Girl",
+"qid": "Q4164272",
+"v": [
+"William Hogarth"
+],
+"vq": [
+"Q171344"
+]
+},
+{
+"s": "Both Members of This Club",
+"qid": "Q12857837",
+"v": [
+"George Bellows"
+],
+"vq": [
+"Q167132"
+]
+},
+{
+"s": "Captain George K. H. Coussmaker",
+"qid": "Q5036652",
+"v": [
+"Joshua Reynolds"
+],
+"vq": [
+"Q194402"
+]
+},
+{
+"s": "Ivan the Terrible and his son Ivan on November 16, 1581",
+"qid": "Q4195595",
+"v": [
+"Ilya Repin"
+],
+"vq": [
+"Q172911"
+]
+},
+{
+"s": "The Death of General Wolfe",
+"qid": "Q956541",
+"v": [
+"Benjamin West"
+],
+"vq": [
+"Q313498"
+]
+},
+{
+"s": "Wrestlers",
+"qid": "Q8037781",
+"v": [
+"Thomas Eakins"
+],
+"vq": [
+"Q214905"
+]
+},
+{
+"s": "The Death of the Earl of Chatham",
+"qid": "Q7729474",
+"v": [
+"John Singleton Copley"
+],
+"vq": [
+"Q316016"
+]
+},
+{
+"s": "Self-portrait by Vincent van Gogh",
+"qid": "Q9162658",
+"v": [
+"Vincent van Gogh"
+],
+"vq": [
+"Q5582"
+]
+},
+{
+"s": "Mr and Mrs Andrews",
+"qid": "Q1619527",
+"v": [
+"Thomas Gainsborough"
+],
+"vq": [
+"Q192720"
+]
+},
+{
+"s": "A Philosopher Lecturing on the Orrery",
+"qid": "Q1651874",
+"v": [
+"Joseph Wright of Derby"
+],
+"vq": [
+"Q214062"
+]
+},
+{
+"s": "The Alchemist Discovering Phosphorus",
+"qid": "Q1652023",
+"v": [
+"Joseph Wright of Derby"
+],
+"vq": [
+"Q214062"
+]
+},
+{
+"s": "Breezing Up",
+"qid": "Q4960357",
+"v": [
+"Winslow Homer"
+],
+"vq": [
+"Q344838"
+]
+},
+{
+"s": "Frescos in the Oranienbaum, Russia",
+"qid": "Q67173476",
+"v": [
+"Giambattista Pittoni"
+],
+"vq": [
+"Q982011"
+]
+},
+{
+"s": "Head of the Virgin",
+"qid": "Q78771633",
+"v": [
+"Giambattista Pittoni"
+],
+"vq": [
+"Q982011"
+]
+},
+{
+"s": "Hagar in the desert",
+"qid": "Q79026167",
+"v": [
+"Giambattista Pittoni"
+],
+"vq": [
+"Q982011"
+]
+},
+{
+"s": "Officine a Porta Romana",
+"qid": "Q107522400",
+"v": [
+"Umberto Boccioni"
+],
+"vq": [
+"Q152797"
+]
+},
+{
+"s": "Il Mattino",
+"qid": "Q107691798",
+"v": [
+"Umberto Boccioni"
+],
+"vq": [
+"Q152797"
+]
+},
+{
+"s": "Twilight at Porta Romana",
+"qid": "Q107692304",
+"v": [
+"Umberto Boccioni"
+],
+"vq": [
+"Q152797"
+]
+},
+{
+"s": "The Drinker of Via Ripamonti",
+"qid": "Q107747103",
+"v": [
+"Umberto Boccioni"
+],
+"vq": [
+"Q152797"
+]
+},
+{
+"s": "Seeing off the Recruit",
+"qid": "Q105564577",
+"v": [
+"Ilya Repin"
+],
+"vq": [
+"Q172911"
+]
+},
+{
+"s": "Ruby Loftus Screwing a Breech Ring",
+"qid": "Q15930386",
+"v": [
+"Laura Knight"
+],
+"vq": [
+"Q2693890"
+]
+},
+{
+"s": "Mrs. Thomas Gainsborough, nee Margaret Burr",
+"qid": "Q12859121",
+"v": [
+"Thomas Gainsborough"
+],
+"vq": [
+"Q192720"
+]
+},
+{
+"s": "Arcadia",
+"qid": "Q1645088",
+"v": [
+"Thomas Eakins"
+],
+"vq": [
+"Q214905"
+]
+},
+{
+"s": "The Tragic Cradle",
+"qid": "Q99618893",
+"v": [
+"Giuseppe Amisani"
+],
+"vq": [
+"Q1877235"
+]
+},
+{
+"s": "Ritratto di Caterina",
+"qid": "Q106547526",
+"v": [
+"Giuseppe Amisani"
+],
+"vq": [
+"Q1877235"
+]
+},
+{
+"s": "The Hopeless Case",
+"qid": "Q56120715",
+"v": [
+"Antonio Rotta"
+],
+"vq": [
+"Q3620122"
+]
+},
+{
+"s": "The devoted child",
+"qid": "Q56122292",
+"v": [
+"Antonio Rotta"
+],
+"vq": [
+"Q3620122"
+]
+},
+{
+"s": "The death of the chick",
+"qid": "Q56149824",
+"v": [
+"Antonio Rotta"
+],
+"vq": [
+"Q3620122"
+]
+},
+{
+"s": "The little girl found in Venice",
+"qid": "Q61000768",
+"v": [
+"Antonio Rotta"
+],
+"vq": [
+"Q3620122"
+]
+},
+{
+"s": "Clinton Family Portrait",
+"qid": "Q5134111",
+"v": [
+"Larry D. Alexander"
+],
+"vq": [
+"Q6490162"
+]
+},
+{
+"s": "La Vetta",
+"qid": "Q108485725",
+"v": [
+"Cesare Saccaggi"
+],
+"vq": [
+"Q2947035"
+]
+},
+{
+"s": "A Venetian water fete",
+"qid": "Q94901651",
+"v": [
+"Antonio Rotta"
+],
+"vq": [
+"Q3620122"
+]
+},
+{
+"s": "The little girl playing with a butterfly",
+"qid": "Q106879076",
+"v": [
+"Antonio Rotta"
+],
+"vq": [
+"Q3620122"
+]
+},
+{
+"s": "Last Prize in Venice boat race",
+"qid": "Q108917736",
+"v": [
+"Antonio Rotta"
+],
+"vq": [
+"Q3620122"
+]
+},
+{
+"s": "The Storm on the Sea of Galilee",
+"qid": "Q2246489",
+"v": [
+"Rembrandt"
+],
+"vq": [
+"Q5598"
+]
+},
+{
+"s": "Max Schmitt in a Single Scull",
+"qid": "Q1913390",
+"v": [
+"Thomas Eakins"
+],
+"vq": [
+"Q214905"
+]
+},
+{
+"s": "Germania",
+"qid": "Q27987194",
+"v": [
+"Philipp Veit"
+],
+"vq": [
+"Q548914"
+]
+},
+{
+"s": "Bacchus and Ariadne",
+"qid": "Q22993308",
+"v": [
+"Giambattista Pittoni"
+],
+"vq": [
+"Q982011"
+]
+},
+{
+"s": "Venus and Mars of Warsaw",
+"qid": "Q22993342",
+"v": [
+"Giambattista Pittoni"
+],
+"vq": [
+"Q982011"
+]
+},
+{
+"s": "Madonna and Child with two angels",
+"qid": "Q27928414",
+"v": [
+"Giambattista Pittoni"
+],
+"vq": [
+"Q982011"
+]
+},
+{
+"s": "The Death of Socrates",
+"qid": "Q1752990",
+"v": [
+"Jacques-Louis David"
+],
+"vq": [
+"Q83155"
+]
+},
+{
+"s": "Ideal landscape with a young man killing a snake",
+"qid": "Q22922226",
+"v": [
+"Franz Caucig"
+],
+"vq": [
+"Q3083090"
+]
+},
+{
+"s": "At the foot of the glacier",
+"qid": "Q41629450",
+"v": [
+"Francesco Filippini"
+],
+"vq": [
+"Q3749980"
+]
+},
+{
+"s": "Condotta",
+"qid": "Q56824575",
+"v": [
+"Salvatore Garau"
+],
+"vq": [
+"Q16977527"
+]
+},
+{
+"s": "The death of the bull",
+"qid": "Q66363838",
+"v": [
+"Umberto Pettinicchio"
+],
+"vq": [
+"Q20685127"
+]
+},
+{
+"s": "Il torrente",
+"qid": "Q96192020",
+"v": [
+"Francesco Filippini"
+],
+"vq": [
+"Q3749980"
+]
+},
+{
+"s": "Il piano di Macugnaga",
+"qid": "Q96192036",
+"v": [
+"Francesco Filippini"
+],
+"vq": [
+"Q3749980"
+]
+},
+{
+"s": "In the mountains",
+"qid": "Q96192286",
+"v": [
+"Francesco Filippini"
+],
+"vq": [
+"Q3749980"
+]
+},
+{
+"s": "Impending storm",
+"qid": "Q96192292",
+"v": [
+"Francesco Filippini"
+],
+"vq": [
+"Q3749980"
+]
+},
+{
+"s": "The Corn Harvesters",
+"qid": "Q96192591",
+"v": [
+"Francesco Filippini"
+],
+"vq": [
+"Q3749980"
+]
+},
+{
+"s": "Shepherdess at rest",
+"qid": "Q96192662",
+"v": [
+"Francesco Filippini"
+],
+"vq": [
+"Q3749980"
+]
+},
+{
+"s": "Seascape",
+"qid": "Q96192803",
+"v": [
+"Francesco Filippini"
+],
+"vq": [
+"Q3749980"
+]
+},
+{
+"s": "Sunset",
+"qid": "Q106668695",
+"v": [
+"Francesco Filippini"
+],
+"vq": [
+"Q3749980"
+]
+},
+{
+"s": "Autumn",
+"qid": "Q106668948",
+"v": [
+"Francesco Filippini"
+],
+"vq": [
+"Q3749980"
+]
+},
+{
+"s": "The Trip hammer",
+"qid": "Q106707257",
+"v": [
+"Francesco Filippini"
+],
+"vq": [
+"Q3749980"
+]
+},
+{
+"s": "Nude Study",
+"qid": "Q108176720",
+"v": [
+"Francesco Filippini"
+],
+"vq": [
+"Q3749980"
+]
+},
+{
+"s": "Caduta di lago con scultura",
+"qid": "Q102037412",
+"v": [
+"Salvatore Garau"
+],
+"vq": [
+"Q16977527"
+]
+},
+{
+"s": "Irises",
+"qid": "Q2282256",
+"v": [
+"Vincent van Gogh"
+],
+"vq": [
+"Q5582"
+]
+},
+{
+"s": "Self-portrait with a friend",
+"qid": "Q2275653",
+"v": [
+"Raphael"
+],
+"vq": [
+"Q5597"
+]
+},
+{
+"s": "Madonna of the Goldfinch",
+"qid": "Q2344505",
+"v": [
+"Raphael"
+],
+"vq": [
+"Q5597"
+]
+},
+{
+"s": "Contadini al lavoro",
+"qid": "Q113026756",
+"v": [
+"Umberto Boccioni"
+],
+"vq": [
+"Q152797"
+]
+},
+{
+"s": "Lombard countryside",
+"qid": "Q113026810",
+"v": [
+"Umberto Boccioni"
+],
+"vq": [
+"Q152797"
+]
+},
+{
+"s": "Boats in Venice",
+"qid": "Q115829733",
+"v": [
+"Umberto Boccioni"
+],
+"vq": [
+"Q152797"
+]
+},
+{
+"s": "Farmer at work",
+"qid": "Q115829935",
+"v": [
+"Umberto Boccioni"
+],
+"vq": [
+"Q152797"
+]
+},
+{
+"s": "Portrait of the mother",
+"qid": "Q124307754",
+"v": [
+"Umberto Boccioni"
+],
+"vq": [
+"Q152797"
+]
+},
+{
+"s": "Sunrise at Spluga",
+"qid": "Q55814015",
+"v": [
+"Carlo Bazzi"
+],
+"vq": [
+"Q20739132"
+]
+},
+{
+"s": "Il cappello nero",
+"qid": "Q109913679",
+"v": [
+"Giuseppe Amisani"
+],
+"vq": [
+"Q1877235"
+]
+},
+{
+"s": "Boudoir",
+"qid": "Q109935376",
+"v": [
+"Giuseppe Amisani"
+],
+"vq": [
+"Q1877235"
+]
+},
+{
+"s": "La Modella di Villa Cedri",
+"qid": "Q110070855",
+"v": [
+"Giuseppe Amisani"
+],
+"vq": [
+"Q1877235"
+]
+},
+{
+"s": "Queen Elena of Savoy",
+"qid": "Q111255373",
+"v": [
+"Giuseppe Amisani"
+],
+"vq": [
+"Q1877235"
+]
+},
+{
+"s": "King Vittorio Emanuele III",
+"qid": "Q111255770",
+"v": [
+"Giuseppe Amisani"
+],
+"vq": [
+"Q1877235"
+]
+},
+{
+"s": "Eloquent silence",
+"qid": "Q111257029",
+"v": [
+"Antonio Rotta"
+],
+"vq": [
+"Q3620122"
+]
+},
+{
+"s": "Veduta di una laguna con casa e barche",
+"qid": "Q112240035",
+"v": [
+"Francesco Filippini"
+],
+"vq": [
+"Q3749980"
+]
+},
+{
+"s": "Imminent Thunderstorm",
+"qid": "Q112690881",
+"v": [
+"Francesco Filippini"
+],
+"vq": [
+"Q3749980"
+]
+},
+{
+"s": "Portrait of the mother",
+"qid": "Q112691116",
+"v": [
+"Francesco Filippini"
+],
+"vq": [
+"Q3749980"
+]
+},
+{
+"s": "Il Mercato",
+"qid": "Q112691476",
+"v": [
+"Francesco Filippini"
+],
+"vq": [
+"Q3749980"
+]
+},
+{
+"s": "Boats in Venice",
+"qid": "Q115829743",
+"v": [
+"Francesco Filippini"
+],
+"vq": [
+"Q3749980"
+]
+},
+{
+"s": "Head of a Woman",
+"qid": "Q119608884",
+"v": [
+"Francesco Filippini"
+],
+"vq": [
+"Q3749980"
+]
+},
+{
+"s": "Marina",
+"qid": "Q119608940",
+"v": [
+"Francesco Filippini"
+],
+"vq": [
+"Q3749980"
+]
+},
+{
+"s": "Sunset in Valtrompia",
+"qid": "Q119609007",
+"v": [
+"Francesco Filippini"
+],
+"vq": [
+"Q3749980"
+]
+},
+{
+"s": "Antarctic University",
+"qid": "Q110221362",
+"v": [
+"Salvatore Garau"
+],
+"vq": [
+"Q16977527"
+]
+},
+{
+"s": "Contact",
+"qid": "Q113461793",
+"v": [
+"Salvatore Garau"
+],
+"vq": [
+"Q16977527"
+]
+},
+{
+"s": "Bice in the Castle of Rosate",
+"qid": "Q111258362",
+"v": [
+"Vincenzo Petrocelli"
+],
+"vq": [
+"Q16059906"
+]
+},
+{
+"s": "Repressione",
+"qid": "Q109943691",
+"v": [
+"Mario Bardi"
+],
+"vq": [
+"Q20737648"
+]
+},
+{
+"s": "Episode",
+"qid": "Q109944318",
+"v": [
+"Mario Bardi"
+],
+"vq": [
+"Q20737648"
+]
+},
+{
+"s": "Sicilian landscape",
+"qid": "Q109944425",
+"v": [
+"Mario Bardi"
+],
+"vq": [
+"Q20737648"
+]
+}
+]

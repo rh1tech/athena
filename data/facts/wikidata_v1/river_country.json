@@ -1,0 +1,7882 @@
+[
+{
+"s": "River Wandle",
+"qid": "Q1187",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Don",
+"qid": "Q1229",
+"v": [
+"Russia"
+],
+"vq": [
+"Q159"
+]
+},
+{
+"s": "Colorado River",
+"qid": "Q1265",
+"v": [
+"United States",
+"Mexico"
+],
+"vq": [
+"Q30",
+"Q96"
+]
+},
+{
+"s": "Seine",
+"qid": "Q1471",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Loire",
+"qid": "Q1469",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Rio Negro",
+"qid": "Q118771",
+"v": [
+"Venezuela",
+"Brazil",
+"Colombia"
+],
+"vq": [
+"Q717",
+"Q155",
+"Q739"
+]
+},
+{
+"s": "Madeira River",
+"qid": "Q118251",
+"v": [
+"Bolivia",
+"Brazil"
+],
+"vq": [
+"Q750",
+"Q155"
+]
+},
+{
+"s": "Moselle",
+"qid": "Q1667",
+"v": [
+"France",
+"Luxembourg",
+"Germany"
+],
+"vq": [
+"Q142",
+"Q32",
+"Q183"
+]
+},
+{
+"s": "Danube",
+"qid": "Q1653",
+"v": [
+"Moldova",
+"Slovakia",
+"Hungary",
+"Germany"
+],
+"vq": [
+"Q217",
+"Q214",
+"Q28",
+"Q183"
+]
+},
+{
+"s": "Aare",
+"qid": "Q1675",
+"v": [
+"Switzerland"
+],
+"vq": [
+"Q39"
+]
+},
+{
+"s": "Indravati River",
+"qid": "Q118625",
+"v": [
+"Nepal"
+],
+"vq": [
+"Q837"
+]
+},
+{
+"s": "Chao Phraya River",
+"qid": "Q118850",
+"v": [
+"Thailand"
+],
+"vq": [
+"Q869"
+]
+},
+{
+"s": "Mississippi River",
+"qid": "Q1497",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Elbe",
+"qid": "Q1644",
+"v": [
+"Germany",
+"Czech Republic"
+],
+"vq": [
+"Q183",
+"Q213"
+]
+},
+{
+"s": "Vrbas",
+"qid": "Q126712",
+"v": [
+"Bosnia and Herzegovina"
+],
+"vq": [
+"Q225"
+]
+},
+{
+"s": "Prut",
+"qid": "Q182445",
+"v": [
+"Ukraine",
+"Moldova",
+"Romania"
+],
+"vq": [
+"Q212",
+"Q217",
+"Q218"
+]
+},
+{
+"s": "Olt River",
+"qid": "Q126822",
+"v": [
+"Romania"
+],
+"vq": [
+"Q218"
+]
+},
+{
+"s": "Main",
+"qid": "Q1670",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "Willamette River",
+"qid": "Q131071",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Darling River",
+"qid": "Q181482",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Murray River",
+"qid": "Q183078",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Weser",
+"qid": "Q1650",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "Mulde",
+"qid": "Q1680",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "Dniester",
+"qid": "Q131210",
+"v": [
+"Transnistria",
+"Moldova",
+"Ukraine"
+],
+"vq": [
+"Q907112",
+"Q217",
+"Q212"
+]
+},
+{
+"s": "Peace River",
+"qid": "Q2220",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Bigge",
+"qid": "Q317497",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "Detroit River",
+"qid": "Q318435",
+"v": [
+"Canada",
+"United States"
+],
+"vq": [
+"Q16",
+"Q30"
+]
+},
+{
+"s": "Slave River",
+"qid": "Q2226",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Columbia River",
+"qid": "Q2251",
+"v": [
+"Canada",
+"United States"
+],
+"vq": [
+"Q16",
+"Q30"
+]
+},
+{
+"s": "Irtysh",
+"qid": "Q128102",
+"v": [
+"Russia",
+"Kazakhstan",
+"People's Republic of China"
+],
+"vq": [
+"Q159",
+"Q232",
+"Q148"
+]
+},
+{
+"s": "Allier",
+"qid": "Q2464",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Spree",
+"qid": "Q1684",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "Cimarron River",
+"qid": "Q1092055",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Saale",
+"qid": "Q1678",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "Idrijca",
+"qid": "Q1574679",
+"v": [
+"Slovenia"
+],
+"vq": [
+"Q215"
+]
+},
+{
+"s": "Ruhr",
+"qid": "Q1664",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "Orange River",
+"qid": "Q181475",
+"v": [
+"Namibia",
+"South Africa",
+"Lesotho"
+],
+"vq": [
+"Q1030",
+"Q258",
+"Q1013"
+]
+},
+{
+"s": "Kali Serayu",
+"qid": "Q1631857",
+"v": [
+"Indonesia"
+],
+"vq": [
+"Q252"
+]
+},
+{
+"s": "River Forth",
+"qid": "Q2421",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Adige",
+"qid": "Q13696",
+"v": [
+"Italy"
+],
+"vq": [
+"Q38"
+]
+},
+{
+"s": "Yamuna",
+"qid": "Q132726",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Shyok River",
+"qid": "Q1587234",
+"v": [
+"India",
+"Pakistan"
+],
+"vq": [
+"Q668",
+"Q843"
+]
+},
+{
+"s": "River Shannon",
+"qid": "Q192820",
+"v": [
+"Ireland"
+],
+"vq": [
+"Q27"
+]
+},
+{
+"s": "Osage River",
+"qid": "Q1619907",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Tennessee River",
+"qid": "Q193737",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "River Tame",
+"qid": "Q1753684",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Neckar",
+"qid": "Q1673",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "Kishon River",
+"qid": "Q1743701",
+"v": [
+"Israel",
+"Palestine"
+],
+"vq": [
+"Q801",
+"Q219060"
+]
+},
+{
+"s": "Vipava",
+"qid": "Q1074370",
+"v": [
+"Italy",
+"Slovenia"
+],
+"vq": [
+"Q38",
+"Q215"
+]
+},
+{
+"s": "Cowlitz River",
+"qid": "Q1138229",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Regen",
+"qid": "Q317036",
+"v": [
+"Czech Republic",
+"Germany"
+],
+"vq": [
+"Q213",
+"Q183"
+]
+},
+{
+"s": "Ishikari River",
+"qid": "Q1061515",
+"v": [
+"Japan"
+],
+"vq": [
+"Q17"
+]
+},
+{
+"s": "Ozama River",
+"qid": "Q1634730",
+"v": [
+"Dominican Republic"
+],
+"vq": [
+"Q786"
+]
+},
+{
+"s": "Culgoa River",
+"qid": "Q1143406",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "River Dee",
+"qid": "Q1043657",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Tagus",
+"qid": "Q14294",
+"v": [
+"Portugal",
+"Spain"
+],
+"vq": [
+"Q45",
+"Q29"
+]
+},
+{
+"s": "Krishna River",
+"qid": "Q193499",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Cirocha",
+"qid": "Q1093095",
+"v": [
+"Slovakia"
+],
+"vq": [
+"Q214"
+]
+},
+{
+"s": "Guaviare River",
+"qid": "Q1047596",
+"v": [
+"Colombia"
+],
+"vq": [
+"Q739"
+]
+},
+{
+"s": "Pearl River",
+"qid": "Q201463",
+"v": [
+"People's Republic of China"
+],
+"vq": [
+"Q148"
+]
+},
+{
+"s": "Ravi River",
+"qid": "Q317899",
+"v": [
+"Pakistan",
+"India"
+],
+"vq": [
+"Q843",
+"Q668"
+]
+},
+{
+"s": "Tiber",
+"qid": "Q13712",
+"v": [
+"Italy"
+],
+"vq": [
+"Q38"
+]
+},
+{
+"s": "Wabash River",
+"qid": "Q196183",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Havel",
+"qid": "Q1682",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "Musi River",
+"qid": "Q185720",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Godavari River",
+"qid": "Q191314",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Yaqui River",
+"qid": "Q1889886",
+"v": [
+"Mexico"
+],
+"vq": [
+"Q96"
+]
+},
+{
+"s": "Kasai River",
+"qid": "Q186541",
+"v": [
+"Angola",
+"Democratic Republic of the Congo"
+],
+"vq": [
+"Q916",
+"Q974"
+]
+},
+{
+"s": "Oise",
+"qid": "Q200231",
+"v": [
+"Belgium",
+"France"
+],
+"vq": [
+"Q31",
+"Q142"
+]
+},
+{
+"s": "Abercrombie River",
+"qid": "Q319332",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Ebro",
+"qid": "Q10965",
+"v": [
+"Spain"
+],
+"vq": [
+"Q29"
+]
+},
+{
+"s": "Magdalena River",
+"qid": "Q191829",
+"v": [
+"Colombia"
+],
+"vq": [
+"Q739"
+]
+},
+{
+"s": "Cumberland River",
+"qid": "Q1143718",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Yakima River",
+"qid": "Q1861254",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Vltava",
+"qid": "Q131574",
+"v": [
+"Czech Republic"
+],
+"vq": [
+"Q213"
+]
+},
+{
+"s": "Tisza",
+"qid": "Q134350",
+"v": [
+"Hungary",
+"Slovakia",
+"Romania",
+"Ukraine"
+],
+"vq": [
+"Q28",
+"Q214",
+"Q218",
+"Q212"
+]
+},
+{
+"s": "Kinnickinnic River",
+"qid": "Q1742232",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Guadalquivir",
+"qid": "Q14309",
+"v": [
+"Spain"
+],
+"vq": [
+"Q29"
+]
+},
+{
+"s": "Saigon River",
+"qid": "Q1060805",
+"v": [
+"Vietnam"
+],
+"vq": [
+"Q881"
+]
+},
+{
+"s": "Hingol River",
+"qid": "Q1030189",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Saskatchewan River",
+"qid": "Q3047",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Schleuse",
+"qid": "Q320390",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "Lilongwe River",
+"qid": "Q1825272",
+"v": [
+"Malawi"
+],
+"vq": [
+"Q1020"
+]
+},
+{
+"s": "Wiltz",
+"qid": "Q1708483",
+"v": [
+"Belgium",
+"Luxembourg"
+],
+"vq": [
+"Q31",
+"Q32"
+]
+},
+{
+"s": "Mur",
+"qid": "Q204040",
+"v": [
+"Hungary",
+"Austria",
+"Slovenia",
+"Croatia"
+],
+"vq": [
+"Q28",
+"Q40",
+"Q215",
+"Q224"
+]
+},
+{
+"s": "Pasig River",
+"qid": "Q1156477",
+"v": [
+"Philippines"
+],
+"vq": [
+"Q928"
+]
+},
+{
+"s": "Cachapoal River",
+"qid": "Q1743110",
+"v": [
+"Chile"
+],
+"vq": [
+"Q298"
+]
+},
+{
+"s": "Orinoco River",
+"qid": "Q131792",
+"v": [
+"Venezuela",
+"Colombia"
+],
+"vq": [
+"Q717",
+"Q739"
+]
+},
+{
+"s": "River Lea",
+"qid": "Q10675",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Warta",
+"qid": "Q201823",
+"v": [
+"Poland"
+],
+"vq": [
+"Q36"
+]
+},
+{
+"s": "Huron River",
+"qid": "Q1165448",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Nestos",
+"qid": "Q193904",
+"v": [
+"Bulgaria",
+"Greece"
+],
+"vq": [
+"Q219",
+"Q41"
+]
+},
+{
+"s": "Shebelle River",
+"qid": "Q141915",
+"v": [
+"Somalia",
+"Eritrea",
+"Ethiopia"
+],
+"vq": [
+"Q1045",
+"Q986",
+"Q115"
+]
+},
+{
+"s": "Jubba River",
+"qid": "Q138491",
+"v": [
+"Ethiopia",
+"Somalia"
+],
+"vq": [
+"Q115",
+"Q1045"
+]
+},
+{
+"s": "Mary River",
+"qid": "Q1700323",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "King River",
+"qid": "Q1742080",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Volta River",
+"qid": "Q192415",
+"v": [
+"Ghana",
+"Burkina Faso"
+],
+"vq": [
+"Q117",
+"Q965"
+]
+},
+{
+"s": "St. Clair River",
+"qid": "Q1054325",
+"v": [
+"United States",
+"Canada"
+],
+"vq": [
+"Q30",
+"Q16"
+]
+},
+{
+"s": "Salado River",
+"qid": "Q1162365",
+"v": [
+"Argentina"
+],
+"vq": [
+"Q414"
+]
+},
+{
+"s": "Desna",
+"qid": "Q202796",
+"v": [
+"Ukraine",
+"Russia"
+],
+"vq": [
+"Q212",
+"Q159"
+]
+},
+{
+"s": "Panaro",
+"qid": "Q1243742",
+"v": [
+"Italy"
+],
+"vq": [
+"Q38"
+]
+},
+{
+"s": "Salzach",
+"qid": "Q152661",
+"v": [
+"Austria",
+"Germany"
+],
+"vq": [
+"Q40",
+"Q183"
+]
+},
+{
+"s": "Dore",
+"qid": "Q1243828",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "St. Lawrence River",
+"qid": "Q134750",
+"v": [
+"Canada",
+"United States"
+],
+"vq": [
+"Q16",
+"Q30"
+]
+},
+{
+"s": "Liffey",
+"qid": "Q208009",
+"v": [
+"Ireland"
+],
+"vq": [
+"Q27"
+]
+},
+{
+"s": "Dadou",
+"qid": "Q1157014",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Marecchia",
+"qid": "Q1236208",
+"v": [
+"Italy"
+],
+"vq": [
+"Q38"
+]
+},
+{
+"s": "Waikato River",
+"qid": "Q1048219",
+"v": [
+"New Zealand"
+],
+"vq": [
+"Q664"
+]
+},
+{
+"s": "Santa Ana River",
+"qid": "Q1761189",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Kobuk River",
+"qid": "Q1778017",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "White River",
+"qid": "Q1813795",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "San Luis Rey River",
+"qid": "Q2219786",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Santee River",
+"qid": "Q2223479",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Minnesota River",
+"qid": "Q1136502",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Saar",
+"qid": "Q153972",
+"v": [
+"France",
+"Germany"
+],
+"vq": [
+"Q142",
+"Q183"
+]
+},
+{
+"s": "Rosario River",
+"qid": "Q1130627",
+"v": [
+"Uruguay"
+],
+"vq": [
+"Q77"
+]
+},
+{
+"s": "River Cole",
+"qid": "Q1782186",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "River Ravensbourne",
+"qid": "Q1787950",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "River Exe",
+"qid": "Q1238790",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "River Fowey",
+"qid": "Q1212567",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Esmeraldas River",
+"qid": "Q2293631",
+"v": [
+"Ecuador"
+],
+"vq": [
+"Q736"
+]
+},
+{
+"s": "Savio",
+"qid": "Q2249944",
+"v": [
+"Italy"
+],
+"vq": [
+"Q38"
+]
+},
+{
+"s": "Seugne",
+"qid": "Q1131037",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Russian River",
+"qid": "Q2030974",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Alamo River",
+"qid": "Q2032998",
+"v": [
+"United States",
+"Mexico"
+],
+"vq": [
+"Q30",
+"Q96"
+]
+},
+{
+"s": "Red River of the North",
+"qid": "Q156006",
+"v": [
+"United States",
+"Canada"
+],
+"vq": [
+"Q30",
+"Q16"
+]
+},
+{
+"s": "Syre",
+"qid": "Q1772641",
+"v": [
+"Luxembourg"
+],
+"vq": [
+"Q32"
+]
+},
+{
+"s": "Rio Hondo",
+"qid": "Q2154382",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Salt Fork Arkansas River",
+"qid": "Q2215316",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "San Gabriel River",
+"qid": "Q2219578",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Diamantina River",
+"qid": "Q1208608",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "River Orwell",
+"qid": "Q2001027",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Sambre",
+"qid": "Q208267",
+"v": [
+"France",
+"Belgium"
+],
+"vq": [
+"Q142",
+"Q31"
+]
+},
+{
+"s": "River Dee",
+"qid": "Q155400",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Ticino",
+"qid": "Q14366",
+"v": [
+"Italy",
+"Switzerland"
+],
+"vq": [
+"Q38",
+"Q39"
+]
+},
+{
+"s": "Birs",
+"qid": "Q14340",
+"v": [
+"Switzerland"
+],
+"vq": [
+"Q39"
+]
+},
+{
+"s": "Rhins",
+"qid": "Q2148134",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Western Bug",
+"qid": "Q156237",
+"v": [
+"Poland",
+"Ukraine",
+"Belarus"
+],
+"vq": [
+"Q36",
+"Q212",
+"Q184"
+]
+},
+{
+"s": "Lyari River",
+"qid": "Q2009621",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Kansas River",
+"qid": "Q1367638",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Feather River",
+"qid": "Q1399312",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "River Ystwyth",
+"qid": "Q2121702",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "River Taw",
+"qid": "Q2155554",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Youghiogheny River",
+"qid": "Q1470734",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Ibi River",
+"qid": "Q1204160",
+"v": [
+"Japan"
+],
+"vq": [
+"Q17"
+]
+},
+{
+"s": "Suwannee River",
+"qid": "Q2299655",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Santa Cruz River",
+"qid": "Q2343949",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Yazoo River",
+"qid": "Q1201857",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Mae Klong",
+"qid": "Q1194112",
+"v": [
+"Thailand"
+],
+"vq": [
+"Q869"
+]
+},
+{
+"s": "Vanne",
+"qid": "Q2510451",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Singapore River",
+"qid": "Q1454776",
+"v": [
+"Singapore"
+],
+"vq": [
+"Q334"
+]
+},
+{
+"s": "River Medway",
+"qid": "Q1434222",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "River Hull",
+"qid": "Q1193908",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Putumayo River",
+"qid": "Q213782",
+"v": [
+"Brazil",
+"Colombia",
+"Ecuador",
+"Peru"
+],
+"vq": [
+"Q155",
+"Q739",
+"Q736",
+"Q419"
+]
+},
+{
+"s": "Fresquel",
+"qid": "Q1455721",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Moder",
+"qid": "Q1462580",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Douro",
+"qid": "Q14299",
+"v": [
+"Portugal",
+"Spain"
+],
+"vq": [
+"Q45",
+"Q29"
+]
+},
+{
+"s": "Marais des Cygnes River",
+"qid": "Q1892251",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Rottenbach",
+"qid": "Q2169006",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "River Wyre",
+"qid": "Q2544353",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Fall River",
+"qid": "Q16901475",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Lippe",
+"qid": "Q153945",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "Panjnad River",
+"qid": "Q2049556",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Mehi River",
+"qid": "Q1917246",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Onon River",
+"qid": "Q206694",
+"v": [
+"Russia",
+"Mongolia"
+],
+"vq": [
+"Q159",
+"Q711"
+]
+},
+{
+"s": "River Mudale",
+"qid": "Q24639677",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Smitley River",
+"qid": "Q16801126",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Ilomska",
+"qid": "Q17370780",
+"v": [
+"Bosnia and Herzegovina"
+],
+"vq": [
+"Q225"
+]
+},
+{
+"s": "Crkvenica",
+"qid": "Q17370812",
+"v": [
+"Bosnia and Herzegovina"
+],
+"vq": [
+"Q225"
+]
+},
+{
+"s": "Bosanka",
+"qid": "Q17997296",
+"v": [
+"Bosnia and Herzegovina"
+],
+"vq": [
+"Q225"
+]
+},
+{
+"s": "Cvrcka",
+"qid": "Q17997400",
+"v": [
+"Bosnia and Herzegovina"
+],
+"vq": [
+"Q225"
+]
+},
+{
+"s": "Passaic River",
+"qid": "Q2055835",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Pee Dee River",
+"qid": "Q2061230",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Benue River",
+"qid": "Q204806",
+"v": [
+"Cameroon",
+"Nigeria"
+],
+"vq": [
+"Q1009",
+"Q1033"
+]
+},
+{
+"s": "Mala Ilomska",
+"qid": "Q25554876",
+"v": [
+"Bosnia and Herzegovina"
+],
+"vq": [
+"Q225"
+]
+},
+{
+"s": "Whanganui River",
+"qid": "Q1940419",
+"v": [
+"New Zealand"
+],
+"vq": [
+"Q664"
+]
+},
+{
+"s": "Vaskojoki",
+"qid": "Q1351635",
+"v": [
+"Finland"
+],
+"vq": [
+"Q33"
+]
+},
+{
+"s": "St. Francis River",
+"qid": "Q1108022",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Tech",
+"qid": "Q2063591",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Vaigai River",
+"qid": "Q2744225",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "River Avon",
+"qid": "Q19709",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Gorgol River",
+"qid": "Q2679286",
+"v": [
+"Mauritania"
+],
+"vq": [
+"Q1025"
+]
+},
+{
+"s": "Hunza River",
+"qid": "Q1362563",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Soan River",
+"qid": "Q2665231",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Delaware River",
+"qid": "Q143762",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Segre",
+"qid": "Q23145",
+"v": [
+"Spain",
+"France"
+],
+"vq": [
+"Q29",
+"Q142"
+]
+},
+{
+"s": "Wieprz",
+"qid": "Q1130403",
+"v": [
+"Poland"
+],
+"vq": [
+"Q36"
+]
+},
+{
+"s": "Linth",
+"qid": "Q14335",
+"v": [
+"Switzerland"
+],
+"vq": [
+"Q39"
+]
+},
+{
+"s": "Limmat",
+"qid": "Q14338",
+"v": [
+"Switzerland"
+],
+"vq": [
+"Q39"
+]
+},
+{
+"s": "Thur",
+"qid": "Q14339",
+"v": [
+"Switzerland"
+],
+"vq": [
+"Q39"
+]
+},
+{
+"s": "Flint River",
+"qid": "Q1428859",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Grand River",
+"qid": "Q1542859",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Kentucky River",
+"qid": "Q1544834",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Thouet",
+"qid": "Q1548875",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Stringybark Creek",
+"qid": "Q21899923",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "River Ness",
+"qid": "Q1364584",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Chambal River",
+"qid": "Q1060631",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Seti Gandaki River",
+"qid": "Q17018531",
+"v": [
+"Nepal"
+],
+"vq": [
+"Q837"
+]
+},
+{
+"s": "Catatumbo River",
+"qid": "Q1948210",
+"v": [
+"Venezuela",
+"Colombia"
+],
+"vq": [
+"Q717",
+"Q739"
+]
+},
+{
+"s": "Lot",
+"qid": "Q211766",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "River Wear",
+"qid": "Q1433715",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "River Don",
+"qid": "Q1570197",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Couderay River",
+"qid": "Q2998714",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Adour",
+"qid": "Q207366",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Dordogne",
+"qid": "Q208174",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Baliung River",
+"qid": "Q25012168",
+"v": [
+"Indonesia"
+],
+"vq": [
+"Q252"
+]
+},
+{
+"s": "Aragua River",
+"qid": "Q3044639",
+"v": [
+"Venezuela"
+],
+"vq": [
+"Q717"
+]
+},
+{
+"s": "Feni River",
+"qid": "Q2982759",
+"v": [
+"Bangladesh"
+],
+"vq": [
+"Q902"
+]
+},
+{
+"s": "Sauer",
+"qid": "Q158847",
+"v": [
+"Luxembourg",
+"Belgium",
+"Germany"
+],
+"vq": [
+"Q32",
+"Q31",
+"Q183"
+]
+},
+{
+"s": "Zhob River",
+"qid": "Q2985177",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "River Clyde",
+"qid": "Q19721",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Pripyat River",
+"qid": "Q157042",
+"v": [
+"Ukraine",
+"Belarus"
+],
+"vq": [
+"Q212",
+"Q184"
+]
+},
+{
+"s": "Fitzroy River",
+"qid": "Q1421409",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Fitzroy River",
+"qid": "Q1421418",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Arun River",
+"qid": "Q1111197",
+"v": [
+"People's Republic of China"
+],
+"vq": [
+"Q148"
+]
+},
+{
+"s": "Genesee River",
+"qid": "Q1422687",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Songhua River",
+"qid": "Q210326",
+"v": [
+"People's Republic of China"
+],
+"vq": [
+"Q148"
+]
+},
+{
+"s": "River Nene",
+"qid": "Q19722",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Saline River",
+"qid": "Q2618310",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Brenta",
+"qid": "Q214551",
+"v": [
+"Italy"
+],
+"vq": [
+"Q38"
+]
+},
+{
+"s": "Son River",
+"qid": "Q1418174",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Hron",
+"qid": "Q213230",
+"v": [
+"Slovakia"
+],
+"vq": [
+"Q214"
+]
+},
+{
+"s": "Sava",
+"qid": "Q14383",
+"v": [
+"Slovenia",
+"Croatia",
+"Serbia",
+"Bosnia and Herzegovina"
+],
+"vq": [
+"Q215",
+"Q224",
+"Q403",
+"Q225"
+]
+},
+{
+"s": "Damodar River",
+"qid": "Q1971511",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Glomma",
+"qid": "Q214535",
+"v": [
+"Norway"
+],
+"vq": [
+"Q20"
+]
+},
+{
+"s": "River Parrett",
+"qid": "Q3046077",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Patapsco River",
+"qid": "Q2748733",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Aliso Creek",
+"qid": "Q2837146",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Farah River",
+"qid": "Q2091566",
+"v": [
+"Afghanistan"
+],
+"vq": [
+"Q889"
+]
+},
+{
+"s": "Tumbes River",
+"qid": "Q3236437",
+"v": [
+"Peru",
+"Ecuador"
+],
+"vq": [
+"Q419",
+"Q736"
+]
+},
+{
+"s": "Sokoto River",
+"qid": "Q2092438",
+"v": [
+"Niger",
+"Nigeria"
+],
+"vq": [
+"Q1032",
+"Q1033"
+]
+},
+{
+"s": "Eel River",
+"qid": "Q3048862",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Green River",
+"qid": "Q3116113",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Kundar River",
+"qid": "Q2613938",
+"v": [
+"Afghanistan",
+"Pakistan"
+],
+"vq": [
+"Q889",
+"Q843"
+]
+},
+{
+"s": "Sarstoon River",
+"qid": "Q2631071",
+"v": [
+"Guatemala",
+"Belize"
+],
+"vq": [
+"Q774",
+"Q242"
+]
+},
+{
+"s": "Almendares River",
+"qid": "Q2592558",
+"v": [
+"Cuba"
+],
+"vq": [
+"Q241"
+]
+},
+{
+"s": "Siret River",
+"qid": "Q208302",
+"v": [
+"Romania"
+],
+"vq": [
+"Q218"
+]
+},
+{
+"s": "Cher",
+"qid": "Q213503",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Tirso",
+"qid": "Q2121259",
+"v": [
+"Italy"
+],
+"vq": [
+"Q38"
+]
+},
+{
+"s": "Adyar River",
+"qid": "Q2825422",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Bhavani River",
+"qid": "Q2900667",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Piave",
+"qid": "Q213462",
+"v": [
+"Italy"
+],
+"vq": [
+"Q38"
+]
+},
+{
+"s": "River Camel",
+"qid": "Q2778836",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "River Calder",
+"qid": "Q2933751",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Zanskar River",
+"qid": "Q147014",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Cooum River",
+"qid": "Q1129931",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Inn",
+"qid": "Q14369",
+"v": [
+"Austria",
+"Germany",
+"Switzerland"
+],
+"vq": [
+"Q40",
+"Q183",
+"Q39"
+]
+},
+{
+"s": "Jamuna River",
+"qid": "Q150062",
+"v": [
+"Bangladesh"
+],
+"vq": [
+"Q902"
+]
+},
+{
+"s": "Meghna River",
+"qid": "Q1125242",
+"v": [
+"Bangladesh"
+],
+"vq": [
+"Q902"
+]
+},
+{
+"s": "Saint Croix River",
+"qid": "Q1507416",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "River Trent",
+"qid": "Q19714",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "River Great Ouse",
+"qid": "Q19716",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "River Tay",
+"qid": "Q19719",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "River Wey",
+"qid": "Q2096427",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Gartempe",
+"qid": "Q1494587",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Rio Grande de Mindanao",
+"qid": "Q2095415",
+"v": [
+"Philippines"
+],
+"vq": [
+"Q928"
+]
+},
+{
+"s": "Doubs",
+"qid": "Q14372",
+"v": [
+"France",
+"Switzerland"
+],
+"vq": [
+"Q142",
+"Q39"
+]
+},
+{
+"s": "Gelderner Fleuth",
+"qid": "Q1499477",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "Rappahannock River",
+"qid": "Q1333499",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Mohawk River",
+"qid": "Q1345896",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "River Garry",
+"qid": "Q1494502",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Drava",
+"qid": "Q171009",
+"v": [
+"Hungary",
+"Italy",
+"Austria",
+"Slovenia"
+],
+"vq": [
+"Q28",
+"Q38",
+"Q40",
+"Q215"
+]
+},
+{
+"s": "Jhelum River",
+"qid": "Q214874",
+"v": [
+"India",
+"Pakistan"
+],
+"vq": [
+"Q668",
+"Q843"
+]
+},
+{
+"s": "Lachlan River",
+"qid": "Q1321316",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Grand River",
+"qid": "Q1542840",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Kunhar River",
+"qid": "Q1316155",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "River Annalee",
+"qid": "Q11958206",
+"v": [
+"Ireland"
+],
+"vq": [
+"Q27"
+]
+},
+{
+"s": "South Nahanni River",
+"qid": "Q1535066",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Kemijoki",
+"qid": "Q214779",
+"v": [
+"Finland"
+],
+"vq": [
+"Q33"
+]
+},
+{
+"s": "Tarn",
+"qid": "Q215653",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Rio Grande",
+"qid": "Q160636",
+"v": [
+"United States",
+"Mexico"
+],
+"vq": [
+"Q30",
+"Q96"
+]
+},
+{
+"s": "Snake River",
+"qid": "Q272074",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Maquoketa River",
+"qid": "Q1523402",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "River Severn",
+"qid": "Q19682",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "River Goyt",
+"qid": "Q1540574",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Matsuura River",
+"qid": "Q11531799",
+"v": [
+"Japan"
+],
+"vq": [
+"Q17"
+]
+},
+{
+"s": "Little River",
+"qid": "Q14708576",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "San",
+"qid": "Q216488",
+"v": [
+"Poland",
+"Ukraine"
+],
+"vq": [
+"Q36",
+"Q212"
+]
+},
+{
+"s": "River Torridge",
+"qid": "Q15272721",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Margaret River",
+"qid": "Q13490974",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Hunter River",
+"qid": "Q15226916",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "River Aln",
+"qid": "Q1515974",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "River Teifi",
+"qid": "Q1523834",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Wami River",
+"qid": "Q1106820",
+"v": [
+"Tanzania"
+],
+"vq": [
+"Q924"
+]
+},
+{
+"s": "River Thames",
+"qid": "Q19686",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "River Tyne",
+"qid": "Q216373",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "River Avon",
+"qid": "Q19711",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Salween River",
+"qid": "Q26422",
+"v": [
+"People's Republic of China",
+"Myanmar",
+"Thailand"
+],
+"vq": [
+"Q148",
+"Q836",
+"Q869"
+]
+},
+{
+"s": "Yarlung Tsangpo River",
+"qid": "Q3244259",
+"v": [
+"People's Republic of China"
+],
+"vq": [
+"Q148"
+]
+},
+{
+"s": "Pho Chhu",
+"qid": "Q20926016",
+"v": [
+"Bhutan"
+],
+"vq": [
+"Q917"
+]
+},
+{
+"s": "Kalgan River",
+"qid": "Q1536744",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Victoria River",
+"qid": "Q1540063",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Waimakariri River",
+"qid": "Q1535123",
+"v": [
+"New Zealand"
+],
+"vq": [
+"Q664"
+]
+},
+{
+"s": "Red River",
+"qid": "Q156032",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Yonne",
+"qid": "Q213967",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Iijoki",
+"qid": "Q1472085",
+"v": [
+"Finland"
+],
+"vq": [
+"Q33"
+]
+},
+{
+"s": "Tone River",
+"qid": "Q177452",
+"v": [
+"Japan"
+],
+"vq": [
+"Q17"
+]
+},
+{
+"s": "Manimuthar River",
+"qid": "Q13646451",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Hondo River",
+"qid": "Q1494095",
+"v": [
+"Belize",
+"Mexico"
+],
+"vq": [
+"Q242",
+"Q96"
+]
+},
+{
+"s": "Assiniboine River",
+"qid": "Q220503",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Lahn",
+"qid": "Q103148",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "Iller",
+"qid": "Q159467",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "Nhundiaquara River",
+"qid": "Q12859187",
+"v": [
+"Brazil"
+],
+"vq": [
+"Q155"
+]
+},
+{
+"s": "Ilfis",
+"qid": "Q1471046",
+"v": [
+"Switzerland"
+],
+"vq": [
+"Q39"
+]
+},
+{
+"s": "Arani river",
+"qid": "Q12979183",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Ugar",
+"qid": "Q12644107",
+"v": [
+"Bosnia and Herzegovina"
+],
+"vq": [
+"Q225"
+]
+},
+{
+"s": "Sumida River",
+"qid": "Q222149",
+"v": [
+"Japan"
+],
+"vq": [
+"Q17"
+]
+},
+{
+"s": "Purus River",
+"qid": "Q26271",
+"v": [
+"Brazil"
+],
+"vq": [
+"Q155"
+]
+},
+{
+"s": "Segura",
+"qid": "Q18612",
+"v": [
+"Spain"
+],
+"vq": [
+"Q29"
+]
+},
+{
+"s": "Suceava River",
+"qid": "Q1415681",
+"v": [
+"Ukraine",
+"Romania"
+],
+"vq": [
+"Q212",
+"Q218"
+]
+},
+{
+"s": "Moskva River",
+"qid": "Q175117",
+"v": [
+"Russia"
+],
+"vq": [
+"Q159"
+]
+},
+{
+"s": "River Yare",
+"qid": "Q221807",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Sangha",
+"qid": "Q239883",
+"v": [
+"Central African Republic",
+"Republic of the Congo",
+"Cameroon"
+],
+"vq": [
+"Q929",
+"Q971",
+"Q1009"
+]
+},
+{
+"s": "Tocantins River",
+"qid": "Q156054",
+"v": [
+"Brazil"
+],
+"vq": [
+"Q155"
+]
+},
+{
+"s": "Irrawaddy River",
+"qid": "Q26076",
+"v": [
+"Myanmar"
+],
+"vq": [
+"Q836"
+]
+},
+{
+"s": "Indre River",
+"qid": "Q217347",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Nahe",
+"qid": "Q168696",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "Devetero vrela",
+"qid": "Q29053558",
+"v": [
+"Bosnia and Herzegovina"
+],
+"vq": [
+"Q225"
+]
+},
+{
+"s": "Trnovac",
+"qid": "Q30119942",
+"v": [
+"Bosnia and Herzegovina"
+],
+"vq": [
+"Q225"
+]
+},
+{
+"s": "Susquehanna River",
+"qid": "Q27538",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Finke River",
+"qid": "Q1417383",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Ubangi River",
+"qid": "Q171649",
+"v": [
+"Central African Republic",
+"Democratic Republic of the Congo",
+"Republic of the Congo"
+],
+"vq": [
+"Q929",
+"Q974",
+"Q971"
+]
+},
+{
+"s": "Morava",
+"qid": "Q179251",
+"v": [
+"Austria",
+"Czech Republic",
+"Slovakia"
+],
+"vq": [
+"Q40",
+"Q213",
+"Q214"
+]
+},
+{
+"s": "Smoky Hill River",
+"qid": "Q177627",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Hub River",
+"qid": "Q3248039",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Eyrieux",
+"qid": "Q178062",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Jiadhal River",
+"qid": "Q102124665",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Paraguay River",
+"qid": "Q179396",
+"v": [
+"Brazil",
+"Argentina",
+"Paraguay",
+"Bolivia"
+],
+"vq": [
+"Q155",
+"Q414",
+"Q733",
+"Q750"
+]
+},
+{
+"s": "Gambia River",
+"qid": "Q160819",
+"v": [
+"The Gambia",
+"Senegal",
+"Guinea"
+],
+"vq": [
+"Q1005",
+"Q1041",
+"Q1006"
+]
+},
+{
+"s": "Mabato River",
+"qid": "Q134470737",
+"v": [
+"Philippines"
+],
+"vq": [
+"Q928"
+]
+},
+{
+"s": "Potomac River",
+"qid": "Q179444",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Limpopo River",
+"qid": "Q173017",
+"v": [
+"South Africa",
+"Botswana",
+"Zimbabwe",
+"Mozambique"
+],
+"vq": [
+"Q258",
+"Q963",
+"Q954",
+"Q1029"
+]
+},
+{
+"s": "Uruguay River",
+"qid": "Q18278",
+"v": [
+"Brazil",
+"Uruguay",
+"Argentina"
+],
+"vq": [
+"Q155",
+"Q77",
+"Q414"
+]
+},
+{
+"s": "Colorado River",
+"qid": "Q270627",
+"v": [
+"Argentina"
+],
+"vq": [
+"Q414"
+]
+},
+{
+"s": "Angara",
+"qid": "Q162737",
+"v": [
+"Russia"
+],
+"vq": [
+"Q159"
+]
+},
+{
+"s": "Pegnitz",
+"qid": "Q163880",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "Usora",
+"qid": "Q250786",
+"v": [
+"Bosnia and Herzegovina"
+],
+"vq": [
+"Q225"
+]
+},
+{
+"s": "Loing",
+"qid": "Q249062",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Gran Valira",
+"qid": "Q24853",
+"v": [
+"Andorra",
+"Spain"
+],
+"vq": [
+"Q228",
+"Q29"
+]
+},
+{
+"s": "Zorn",
+"qid": "Q226757",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Rubicon",
+"qid": "Q172572",
+"v": [
+"Italy"
+],
+"vq": [
+"Q38"
+]
+},
+{
+"s": "Isar",
+"qid": "Q106588",
+"v": [
+"Austria",
+"Germany"
+],
+"vq": [
+"Q40",
+"Q183"
+]
+},
+{
+"s": "Bermejo",
+"qid": "Q270467",
+"v": [
+"Bolivia",
+"Argentina"
+],
+"vq": [
+"Q750",
+"Q414"
+]
+},
+{
+"s": "Ybbs",
+"qid": "Q258588",
+"v": [
+"Austria"
+],
+"vq": [
+"Q40"
+]
+},
+{
+"s": "Maumee River",
+"qid": "Q282052",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Chenab River",
+"qid": "Q216875",
+"v": [
+"India",
+"Pakistan"
+],
+"vq": [
+"Q668",
+"Q843"
+]
+},
+{
+"s": "Yukon River",
+"qid": "Q104437",
+"v": [
+"Canada",
+"United States"
+],
+"vq": [
+"Q16",
+"Q30"
+]
+},
+{
+"s": "Klondike River",
+"qid": "Q286340",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Fraser River",
+"qid": "Q269710",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Sutlej",
+"qid": "Q171675",
+"v": [
+"People's Republic of China",
+"Pakistan",
+"India"
+],
+"vq": [
+"Q148",
+"Q843",
+"Q668"
+]
+},
+{
+"s": "Narmada",
+"qid": "Q234004",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Oka",
+"qid": "Q172089",
+"v": [
+"Russia"
+],
+"vq": [
+"Q159"
+]
+},
+{
+"s": "Lesse",
+"qid": "Q260422",
+"v": [
+"Belgium"
+],
+"vq": [
+"Q31"
+]
+},
+{
+"s": "Eure",
+"qid": "Q23798",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Mayenne",
+"qid": "Q280650",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Skagit River",
+"qid": "Q305408",
+"v": [
+"Canada",
+"United States"
+],
+"vq": [
+"Q16",
+"Q30"
+]
+},
+{
+"s": "Brigach",
+"qid": "Q316393",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "Avon River",
+"qid": "Q263466",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Queanbeyan River",
+"qid": "Q267165",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Oder",
+"qid": "Q552",
+"v": [
+"Poland",
+"Czech Republic",
+"Germany"
+],
+"vq": [
+"Q36",
+"Q213",
+"Q183"
+]
+},
+{
+"s": "Rhine",
+"qid": "Q584",
+"v": [
+"Switzerland",
+"France",
+"Austria",
+"Netherlands"
+],
+"vq": [
+"Q39",
+"Q142",
+"Q40",
+"Q55"
+]
+},
+{
+"s": "Vistula",
+"qid": "Q548",
+"v": [
+"Poland"
+],
+"vq": [
+"Q36"
+]
+},
+{
+"s": "Volga",
+"qid": "Q626",
+"v": [
+"Russia"
+],
+"vq": [
+"Q159"
+]
+},
+{
+"s": "Dnieper",
+"qid": "Q40855",
+"v": [
+"Belarus",
+"Russia",
+"Ukraine"
+],
+"vq": [
+"Q184",
+"Q159",
+"Q212"
+]
+},
+{
+"s": "Jordan River",
+"qid": "Q40059",
+"v": [
+"Syria",
+"Palestine",
+"Israel",
+"Jordan"
+],
+"vq": [
+"Q858",
+"Q219060",
+"Q801",
+"Q810"
+]
+},
+{
+"s": "Po",
+"qid": "Q643",
+"v": [
+"Italy"
+],
+"vq": [
+"Q38"
+]
+},
+{
+"s": "Neosho River",
+"qid": "Q516393",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Mekong River",
+"qid": "Q41179",
+"v": [
+"People's Republic of China",
+"Laos",
+"Cambodia",
+"Myanmar"
+],
+"vq": [
+"Q148",
+"Q819",
+"Q424",
+"Q836"
+]
+},
+{
+"s": "Congo River",
+"qid": "Q3503",
+"v": [
+"Angola",
+"Democratic Republic of the Congo",
+"Zambia",
+"Republic of the Congo"
+],
+"vq": [
+"Q916",
+"Q974",
+"Q953",
+"Q971"
+]
+},
+{
+"s": "Meuse",
+"qid": "Q41986",
+"v": [
+"Belgium",
+"Netherlands",
+"France"
+],
+"vq": [
+"Q31",
+"Q55",
+"Q142"
+]
+},
+{
+"s": "Ob",
+"qid": "Q973",
+"v": [
+"Russia"
+],
+"vq": [
+"Q159"
+]
+},
+{
+"s": "Neva",
+"qid": "Q645",
+"v": [
+"Russia"
+],
+"vq": [
+"Q159"
+]
+},
+{
+"s": "Aisne",
+"qid": "Q41962",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Oste",
+"qid": "Q3330",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "Ilmenau",
+"qid": "Q3346",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "Canadian River",
+"qid": "Q597753",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "New River",
+"qid": "Q598479",
+"v": [
+"United States",
+"Mexico"
+],
+"vq": [
+"Q30",
+"Q96"
+]
+},
+{
+"s": "Chu River",
+"qid": "Q524206",
+"v": [
+"Kazakhstan",
+"Kyrgyzstan"
+],
+"vq": [
+"Q232",
+"Q813"
+]
+},
+{
+"s": "Aube",
+"qid": "Q548466",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Hudson River",
+"qid": "Q3140",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Eider",
+"qid": "Q3314",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "Niger River",
+"qid": "Q3542",
+"v": [
+"Benin",
+"Guinea",
+"Mali",
+"Niger"
+],
+"vq": [
+"Q962",
+"Q1006",
+"Q912",
+"Q1032"
+]
+},
+{
+"s": "Los Angeles River",
+"qid": "Q542965",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Mackenzie River",
+"qid": "Q3411",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "River Irwell",
+"qid": "Q47901",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Yaque del Norte River",
+"qid": "Q776071",
+"v": [
+"Dominican Republic"
+],
+"vq": [
+"Q786"
+]
+},
+{
+"s": "Brahmaputra River",
+"qid": "Q45403",
+"v": [
+"People's Republic of China",
+"India",
+"Bangladesh",
+"Nepal"
+],
+"vq": [
+"Q148",
+"Q668",
+"Q902",
+"Q837"
+]
+},
+{
+"s": "Castlereagh River",
+"qid": "Q573796",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Lena River",
+"qid": "Q46841",
+"v": [
+"Russia"
+],
+"vq": [
+"Q159"
+]
+},
+{
+"s": "Shenandoah River",
+"qid": "Q777907",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Senegal River",
+"qid": "Q3569",
+"v": [
+"Senegal",
+"Mali",
+"Mauritania"
+],
+"vq": [
+"Q1041",
+"Q912",
+"Q1025"
+]
+},
+{
+"s": "Liao River",
+"qid": "Q559661",
+"v": [
+"People's Republic of China"
+],
+"vq": [
+"Q148"
+]
+},
+{
+"s": "Maine",
+"qid": "Q756886",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Bogan River",
+"qid": "Q559546",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Bandama River",
+"qid": "Q789969",
+"v": [
+"Ivory Coast"
+],
+"vq": [
+"Q1008"
+]
+},
+{
+"s": "Alabama River",
+"qid": "Q558643",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Endeavour River",
+"qid": "Q527474",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Feller Bach",
+"qid": "Q554436",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "Narew",
+"qid": "Q60055",
+"v": [
+"Belarus",
+"Poland"
+],
+"vq": [
+"Q184",
+"Q36"
+]
+},
+{
+"s": "Reno",
+"qid": "Q658594",
+"v": [
+"Italy"
+],
+"vq": [
+"Q38"
+]
+},
+{
+"s": "Fuji River",
+"qid": "Q596110",
+"v": [
+"Japan"
+],
+"vq": [
+"Q17"
+]
+},
+{
+"s": "Bzura",
+"qid": "Q656640",
+"v": [
+"Poland"
+],
+"vq": [
+"Q36"
+]
+},
+{
+"s": "Ottawa River",
+"qid": "Q60974",
+"v": [
+"Canada"
+],
+"vq": [
+"Q16"
+]
+},
+{
+"s": "Kalamazoo River",
+"qid": "Q615010",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Sabine River",
+"qid": "Q596106",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Wambuul Macquarie River",
+"qid": "Q621609",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Apalachicola River",
+"qid": "Q617414",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Monongahela River",
+"qid": "Q643780",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "River Derwent",
+"qid": "Q583565",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Nile",
+"qid": "Q3392",
+"v": [
+"Burundi",
+"South Sudan",
+"Uganda",
+"Rwanda"
+],
+"vq": [
+"Q967",
+"Q958",
+"Q1036",
+"Q1037"
+]
+},
+{
+"s": "Chicago River",
+"qid": "Q643284",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Republican River",
+"qid": "Q673908",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Argun",
+"qid": "Q652052",
+"v": [
+"Russia",
+"Georgia"
+],
+"vq": [
+"Q159",
+"Q230"
+]
+},
+{
+"s": "Brenno",
+"qid": "Q670409",
+"v": [
+"Switzerland"
+],
+"vq": [
+"Q39"
+]
+},
+{
+"s": "Lorze",
+"qid": "Q670886",
+"v": [
+"Switzerland"
+],
+"vq": [
+"Q39"
+]
+},
+{
+"s": "Han River",
+"qid": "Q55500",
+"v": [
+"North Korea",
+"South Korea"
+],
+"vq": [
+"Q423",
+"Q884"
+]
+},
+{
+"s": "Kama",
+"qid": "Q79082",
+"v": [
+"Russia"
+],
+"vq": [
+"Q159"
+]
+},
+{
+"s": "Regnitz",
+"qid": "Q643525",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "Ural",
+"qid": "Q80240",
+"v": [
+"Russia",
+"Kazakhstan"
+],
+"vq": [
+"Q159",
+"Q232"
+]
+},
+{
+"s": "Sagami River",
+"qid": "Q612253",
+"v": [
+"Japan"
+],
+"vq": [
+"Q17"
+]
+},
+{
+"s": "Aveyron",
+"qid": "Q751887",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Durance",
+"qid": "Q754718",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Artibonite River",
+"qid": "Q48245",
+"v": [
+"Dominican Republic",
+"Haiti"
+],
+"vq": [
+"Q786",
+"Q790"
+]
+},
+{
+"s": "Rotte",
+"qid": "Q674294",
+"v": [
+"Netherlands"
+],
+"vq": [
+"Q55"
+]
+},
+{
+"s": "Wailua River",
+"qid": "Q751872",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Atchafalaya River",
+"qid": "Q753931",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Marne",
+"qid": "Q41983",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Blue Nile",
+"qid": "Q882739",
+"v": [
+"Sudan",
+"Ethiopia"
+],
+"vq": [
+"Q1049",
+"Q115"
+]
+},
+{
+"s": "Platte River",
+"qid": "Q655754",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Yalu River",
+"qid": "Q55498",
+"v": [
+"People's Republic of China",
+"North Korea"
+],
+"vq": [
+"Q148",
+"Q423"
+]
+},
+{
+"s": "Aubonne",
+"qid": "Q684824",
+"v": [
+"Switzerland"
+],
+"vq": [
+"Q39"
+]
+},
+{
+"s": "Wiese",
+"qid": "Q666946",
+"v": [
+"Germany",
+"Switzerland"
+],
+"vq": [
+"Q183",
+"Q39"
+]
+},
+{
+"s": "Pastaza River",
+"qid": "Q685475",
+"v": [
+"Peru",
+"Ecuador"
+],
+"vq": [
+"Q419",
+"Q736"
+]
+},
+{
+"s": "Schuylkill River",
+"qid": "Q605122",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Salmon River",
+"qid": "Q601853",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Belubula River",
+"qid": "Q816221",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Niers",
+"qid": "Q835333",
+"v": [
+"Netherlands",
+"Germany"
+],
+"vq": [
+"Q55",
+"Q183"
+]
+},
+{
+"s": "Dourbie",
+"qid": "Q642484",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Bell River",
+"qid": "Q4883243",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Big Blue River",
+"qid": "Q4905162",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Chicopee River",
+"qid": "Q5096490",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Cottonwood River",
+"qid": "Q5175833",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Crow River",
+"qid": "Q5189117",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Belle Fourche River",
+"qid": "Q815836",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Boutonne",
+"qid": "Q895296",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Ghaghara River",
+"qid": "Q390232",
+"v": [
+"India",
+"People's Republic of China",
+"Nepal"
+],
+"vq": [
+"Q668",
+"Q148",
+"Q837"
+]
+},
+{
+"s": "Bokhara River",
+"qid": "Q891220",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Boorowa River",
+"qid": "Q893088",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Chemung River",
+"qid": "Q900828",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Arjuna River",
+"qid": "Q4791600",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Auranga River",
+"qid": "Q4822104",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Bambar River",
+"qid": "Q4853336",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Vrbanja",
+"qid": "Q642003",
+"v": [
+"Bosnia and Herzegovina"
+],
+"vq": [
+"Q225"
+]
+},
+{
+"s": "Vils",
+"qid": "Q833841",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "Kwango River",
+"qid": "Q732790",
+"v": [
+"Angola",
+"Democratic Republic of the Congo"
+],
+"vq": [
+"Q916",
+"Q974"
+]
+},
+{
+"s": "Zarumilla River",
+"qid": "Q3848296",
+"v": [
+"Peru",
+"Ecuador"
+],
+"vq": [
+"Q419",
+"Q736"
+]
+},
+{
+"s": "Arakawa River",
+"qid": "Q625465",
+"v": [
+"Japan"
+],
+"vq": [
+"Q17"
+]
+},
+{
+"s": "Shinano River",
+"qid": "Q734455",
+"v": [
+"Japan"
+],
+"vq": [
+"Q17"
+]
+},
+{
+"s": "Kolyma",
+"qid": "Q78879",
+"v": [
+"Russia"
+],
+"vq": [
+"Q159"
+]
+},
+{
+"s": "Couesnon",
+"qid": "Q632961",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Nottoway River",
+"qid": "Q7063766",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Bago River",
+"qid": "Q4842059",
+"v": [
+"Myanmar"
+],
+"vq": [
+"Q836"
+]
+},
+{
+"s": "Kankai River",
+"qid": "Q3695379",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "River Goulbi de Maradi",
+"qid": "Q636174",
+"v": [
+"Niger",
+"Nigeria"
+],
+"vq": [
+"Q1032",
+"Q1033"
+]
+},
+{
+"s": "Fils",
+"qid": "Q700078",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "Red Clay Creek",
+"qid": "Q7303896",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "North Medwin",
+"qid": "Q7056070",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "River Alun",
+"qid": "Q7337078",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "River Conon",
+"qid": "Q7337300",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Khlong Ban Bong",
+"qid": "Q4853582",
+"v": [
+"Thailand"
+],
+"vq": [
+"Q869"
+]
+},
+{
+"s": "Ogun River",
+"qid": "Q4787012",
+"v": [
+"Nigeria"
+],
+"vq": [
+"Q1033"
+]
+},
+{
+"s": "Arre",
+"qid": "Q699332",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Kurram River",
+"qid": "Q3634002",
+"v": [
+"Pakistan",
+"Afghanistan"
+],
+"vq": [
+"Q843",
+"Q889"
+]
+},
+{
+"s": "Li River",
+"qid": "Q334225",
+"v": [
+"People's Republic of China"
+],
+"vq": [
+"Q148"
+]
+},
+{
+"s": "Bell River",
+"qid": "Q815717",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Annan River",
+"qid": "Q4767913",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Turkwel River",
+"qid": "Q695634",
+"v": [
+"Kenya"
+],
+"vq": [
+"Q114"
+]
+},
+{
+"s": "Thamirabarani River",
+"qid": "Q3429232",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Moyar River",
+"qid": "Q3523805",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Meenachil River",
+"qid": "Q3533712",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Burhi Gandak River",
+"qid": "Q3630468",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Brazos River",
+"qid": "Q903306",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Officer Creek",
+"qid": "Q7079445",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "River Vyrnwy",
+"qid": "Q3397555",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Amazon River",
+"qid": "Q3783",
+"v": [
+"Brazil",
+"Peru",
+"Colombia"
+],
+"vq": [
+"Q155",
+"Q419",
+"Q739"
+]
+},
+{
+"s": "Matukituki River",
+"qid": "Q6791965",
+"v": [
+"New Zealand"
+],
+"vq": [
+"Q664"
+]
+},
+{
+"s": "Pahau River",
+"qid": "Q7124536",
+"v": [
+"New Zealand"
+],
+"vq": [
+"Q664"
+]
+},
+{
+"s": "Pareora River",
+"qid": "Q7136836",
+"v": [
+"New Zealand"
+],
+"vq": [
+"Q664"
+]
+},
+{
+"s": "Rima River",
+"qid": "Q3935839",
+"v": [
+"Nigeria"
+],
+"vq": [
+"Q1033"
+]
+},
+{
+"s": "Brembo",
+"qid": "Q907254",
+"v": [
+"Italy"
+],
+"vq": [
+"Q38"
+]
+},
+{
+"s": "Paro Chhu",
+"qid": "Q3915526",
+"v": [
+"Bhutan"
+],
+"vq": [
+"Q917"
+]
+},
+{
+"s": "Arasalar River",
+"qid": "Q4784307",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Marikina River",
+"qid": "Q3551251",
+"v": [
+"Philippines"
+],
+"vq": [
+"Q928"
+]
+},
+{
+"s": "Teesta River",
+"qid": "Q907883",
+"v": [
+"India",
+"Bangladesh"
+],
+"vq": [
+"Q668",
+"Q902"
+]
+},
+{
+"s": "Brenne",
+"qid": "Q909082",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Nandalar River",
+"qid": "Q6963158",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Laborec",
+"qid": "Q852308",
+"v": [
+"Slovakia"
+],
+"vq": [
+"Q214"
+]
+},
+{
+"s": "Ill",
+"qid": "Q668472",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Hadejia River",
+"qid": "Q4786970",
+"v": [
+"Nigeria"
+],
+"vq": [
+"Q1033"
+]
+},
+{
+"s": "Yangtze River",
+"qid": "Q5413",
+"v": [
+"People's Republic of China"
+],
+"vq": [
+"Q148"
+]
+},
+{
+"s": "Alagnon",
+"qid": "Q575046",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Creuse",
+"qid": "Q841451",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Tana",
+"qid": "Q829866",
+"v": [
+"Norway",
+"Finland"
+],
+"vq": [
+"Q20",
+"Q33"
+]
+},
+{
+"s": "Ofanto",
+"qid": "Q841550",
+"v": [
+"Italy"
+],
+"vq": [
+"Q38"
+]
+},
+{
+"s": "Panjkora River",
+"qid": "Q7131261",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Abukuma River",
+"qid": "Q335853",
+"v": [
+"Japan"
+],
+"vq": [
+"Q17"
+]
+},
+{
+"s": "Allegheny River",
+"qid": "Q686021",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Charles River",
+"qid": "Q794927",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "River Tamar",
+"qid": "Q578127",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Sacramento River",
+"qid": "Q335575",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Delaware River",
+"qid": "Q5253337",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "James River",
+"qid": "Q6142142",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Lackawanna River",
+"qid": "Q6468697",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Little River",
+"qid": "Q6651678",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Reuss",
+"qid": "Q4015",
+"v": [
+"Switzerland"
+],
+"vq": [
+"Q39"
+]
+},
+{
+"s": "Our",
+"qid": "Q318762",
+"v": [
+"Luxembourg",
+"Belgium",
+"Germany"
+],
+"vq": [
+"Q32",
+"Q31",
+"Q183"
+]
+},
+{
+"s": "Aterno-Pescara",
+"qid": "Q71530",
+"v": [
+"Italy"
+],
+"vq": [
+"Q38"
+]
+},
+{
+"s": "Liri",
+"qid": "Q71562",
+"v": [
+"Italy"
+],
+"vq": [
+"Q38"
+]
+},
+{
+"s": "Jizera",
+"qid": "Q582675",
+"v": [
+"Czech Republic"
+],
+"vq": [
+"Q213"
+]
+},
+{
+"s": "Adelaide River",
+"qid": "Q354013",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Arroux",
+"qid": "Q702925",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Emme",
+"qid": "Q688240",
+"v": [
+"Switzerland"
+],
+"vq": [
+"Q39"
+]
+},
+{
+"s": "Drance",
+"qid": "Q689304",
+"v": [
+"Switzerland"
+],
+"vq": [
+"Q39"
+]
+},
+{
+"s": "Dora Baltea",
+"qid": "Q675028",
+"v": [
+"Italy"
+],
+"vq": [
+"Q38"
+]
+},
+{
+"s": "Adda",
+"qid": "Q63109",
+"v": [
+"Italy"
+],
+"vq": [
+"Q38"
+]
+},
+{
+"s": "Dronne",
+"qid": "Q740179",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Fitzgerald River",
+"qid": "Q5455612",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Yenisei",
+"qid": "Q78707",
+"v": [
+"Russia"
+],
+"vq": [
+"Q159"
+]
+},
+{
+"s": "Hooghly River",
+"qid": "Q739687",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Connecticut River",
+"qid": "Q379648",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Maipo River",
+"qid": "Q738867",
+"v": [
+"Chile"
+],
+"vq": [
+"Q298"
+]
+},
+{
+"s": "Vjosa",
+"qid": "Q81503",
+"v": [
+"Greece",
+"Albania"
+],
+"vq": [
+"Q41",
+"Q222"
+]
+},
+{
+"s": "River Aire",
+"qid": "Q408636",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Jade",
+"qid": "Q702719",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "Nidda",
+"qid": "Q706133",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "Gers",
+"qid": "Q836299",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Duncan River",
+"qid": "Q5314589",
+"v": [
+"New Zealand"
+],
+"vq": [
+"Q664"
+]
+},
+{
+"s": "Gorge River",
+"qid": "Q5586237",
+"v": [
+"New Zealand"
+],
+"vq": [
+"Q664"
+]
+},
+{
+"s": "Jerry River",
+"qid": "Q6184326",
+"v": [
+"New Zealand"
+],
+"vq": [
+"Q664"
+]
+},
+{
+"s": "Gandaki River",
+"qid": "Q849494",
+"v": [
+"Nepal",
+"India"
+],
+"vq": [
+"Q837",
+"Q668"
+]
+},
+{
+"s": "Loir",
+"qid": "Q376133",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Indus River",
+"qid": "Q7348",
+"v": [
+"People's Republic of China",
+"India",
+"Pakistan"
+],
+"vq": [
+"Q148",
+"Q668",
+"Q843"
+]
+},
+{
+"s": "Tumen River",
+"qid": "Q55499",
+"v": [
+"People's Republic of China",
+"Russia",
+"North Korea"
+],
+"vq": [
+"Q148",
+"Q159",
+"Q423"
+]
+},
+{
+"s": "Garonne",
+"qid": "Q5077",
+"v": [
+"France",
+"Spain"
+],
+"vq": [
+"Q142",
+"Q29"
+]
+},
+{
+"s": "Kosasthalaiyar River",
+"qid": "Q6433004",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Kudamurutti River",
+"qid": "Q6441645",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Savannah River",
+"qid": "Q370750",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Ohio River",
+"qid": "Q4915",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "San Juan Creek",
+"qid": "Q7414575",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Santa Margarita River",
+"qid": "Q7419664",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Kirtankhola River",
+"qid": "Q6416202",
+"v": [
+"Bangladesh"
+],
+"vq": [
+"Q902"
+]
+},
+{
+"s": "Tollense",
+"qid": "Q678026",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "Leukbach",
+"qid": "Q829510",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "Neman",
+"qid": "Q5622",
+"v": [
+"Lithuania",
+"Belarus",
+"Russia"
+],
+"vq": [
+"Q37",
+"Q184",
+"Q159"
+]
+},
+{
+"s": "River Adur",
+"qid": "Q379099",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Andalien River",
+"qid": "Q4534",
+"v": [
+"Chile"
+],
+"vq": [
+"Q298"
+]
+},
+{
+"s": "American Fork",
+"qid": "Q4743848",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Allan Water",
+"qid": "Q4731024",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Missouri River",
+"qid": "Q5419",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Alzette",
+"qid": "Q450722",
+"v": [
+"Luxembourg",
+"France"
+],
+"vq": [
+"Q32",
+"Q142"
+]
+},
+{
+"s": "Adi Ganga",
+"qid": "Q4682601",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Patuxent River",
+"qid": "Q432641",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Werra",
+"qid": "Q6424",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "Viaur",
+"qid": "Q372616",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Trishuli River",
+"qid": "Q4463211",
+"v": [
+"Nepal"
+],
+"vq": [
+"Q837"
+]
+},
+{
+"s": "Solomon River",
+"qid": "Q4113728",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "San Miguel River",
+"qid": "Q4407296",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Siikajoki",
+"qid": "Q890262",
+"v": [
+"Finland"
+],
+"vq": [
+"Q33"
+]
+},
+{
+"s": "Kymi River",
+"qid": "Q890526",
+"v": [
+"Finland"
+],
+"vq": [
+"Q33"
+]
+},
+{
+"s": "Avoca River",
+"qid": "Q791237",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Yarra River",
+"qid": "Q695081",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Kapuas River",
+"qid": "Q841359",
+"v": [
+"Indonesia"
+],
+"vq": [
+"Q252"
+]
+},
+{
+"s": "Blue Earth River",
+"qid": "Q885697",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Bois de Sioux River",
+"qid": "Q891065",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Bagmati River",
+"qid": "Q4461769",
+"v": [
+"Nepal"
+],
+"vq": [
+"Q837"
+]
+},
+{
+"s": "Ghaggar-Hakra river",
+"qid": "Q798422",
+"v": [
+"India",
+"Pakistan"
+],
+"vq": [
+"Q668",
+"Q843"
+]
+},
+{
+"s": "Kosi River",
+"qid": "Q695610",
+"v": [
+"India",
+"Nepal"
+],
+"vq": [
+"Q668",
+"Q837"
+]
+},
+{
+"s": "Agbado River",
+"qid": "Q4691641",
+"v": [
+"Benin"
+],
+"vq": [
+"Q962"
+]
+},
+{
+"s": "River Erewash",
+"qid": "Q7337395",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "River Erme",
+"qid": "Q7337398",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "River Lark",
+"qid": "Q7337563",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "River Leen",
+"qid": "Q7337573",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "River Leam",
+"qid": "Q7337577",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "River Lyvennet",
+"qid": "Q7337614",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "River Oykel",
+"qid": "Q7337688",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "River Pinn",
+"qid": "Q7337708",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "River Quoich",
+"qid": "Q7337723",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "River Tavy",
+"qid": "Q7337865",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "River Truro",
+"qid": "Q7337907",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Alz",
+"qid": "Q450584",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "Belokurikha",
+"qid": "Q4082564",
+"v": [
+"Russia"
+],
+"vq": [
+"Q159"
+]
+},
+{
+"s": "Snowy River",
+"qid": "Q498876",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Mo Chhu",
+"qid": "Q4298962",
+"v": [
+"Bhutan"
+],
+"vq": [
+"Q917"
+]
+},
+{
+"s": "Sheboygan River",
+"qid": "Q7492277",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Shell Rock River",
+"qid": "Q7493697",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Spring River",
+"qid": "Q7580668",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Trempealeau River",
+"qid": "Q7838194",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Tujunga Wash",
+"qid": "Q7851802",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Twisp River",
+"qid": "Q7858444",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Clain",
+"qid": "Q498302",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Zeravshan",
+"qid": "Q501027",
+"v": [
+"Uzbekistan",
+"Tajikistan"
+],
+"vq": [
+"Q265",
+"Q863"
+]
+},
+{
+"s": "Wisconsin River",
+"qid": "Q978496",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Verdigris River",
+"qid": "Q943521",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Green River",
+"qid": "Q952429",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Waimea River",
+"qid": "Q7960129",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Wakarusa River",
+"qid": "Q7960826",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Zumbro River",
+"qid": "Q8075247",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Gave de Pau River",
+"qid": "Q855193",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Chikugo River",
+"qid": "Q954320",
+"v": [
+"Japan"
+],
+"vq": [
+"Q17"
+]
+},
+{
+"s": "Lusatian Nysa",
+"qid": "Q5602",
+"v": [
+"Poland",
+"Czech Republic",
+"Germany"
+],
+"vq": [
+"Q36",
+"Q213",
+"Q183"
+]
+},
+{
+"s": "Hagenbach",
+"qid": "Q870323",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "Nissan",
+"qid": "Q958359",
+"v": [
+"Sweden"
+],
+"vq": [
+"Q34"
+]
+},
+{
+"s": "South Medwin",
+"qid": "Q7567931",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Foglia",
+"qid": "Q664362",
+"v": [
+"Italy"
+],
+"vq": [
+"Q38"
+]
+},
+{
+"s": "Agano River",
+"qid": "Q390458",
+"v": [
+"Japan"
+],
+"vq": [
+"Q17"
+]
+},
+{
+"s": "Klamath River",
+"qid": "Q968640",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Indigirka",
+"qid": "Q82207",
+"v": [
+"Russia"
+],
+"vq": [
+"Q159"
+]
+},
+{
+"s": "Vienne",
+"qid": "Q659546",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "River Dee",
+"qid": "Q964949",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "River Teign",
+"qid": "Q666291",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Nera",
+"qid": "Q932761",
+"v": [
+"Italy"
+],
+"vq": [
+"Q38"
+]
+},
+{
+"s": "Esino",
+"qid": "Q969496",
+"v": [
+"Italy"
+],
+"vq": [
+"Q38"
+]
+},
+{
+"s": "James River",
+"qid": "Q422487",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Nitra",
+"qid": "Q369773",
+"v": [
+"Slovakia"
+],
+"vq": [
+"Q214"
+]
+},
+{
+"s": "Padma River",
+"qid": "Q930773",
+"v": [
+"India",
+"Bangladesh"
+],
+"vq": [
+"Q668",
+"Q902"
+]
+},
+{
+"s": "Ganges",
+"qid": "Q5089",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Uppar River",
+"qid": "Q7898437",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Upper Gundar River",
+"qid": "Q7898673",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Valavaikkal River",
+"qid": "Q7909285",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Vasishta Nadi",
+"qid": "Q7916833",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Veera Chozhan river",
+"qid": "Q7918130",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Vennaaru River",
+"qid": "Q7920135",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Syr Darya",
+"qid": "Q483159",
+"v": [
+"Kazakhstan",
+"Uzbekistan",
+"Kyrgyzstan",
+"Tajikistan"
+],
+"vq": [
+"Q232",
+"Q265",
+"Q813",
+"Q863"
+]
+},
+{
+"s": "Ayalon River",
+"qid": "Q412019",
+"v": [
+"Israel"
+],
+"vq": [
+"Q801"
+]
+},
+{
+"s": "Isle",
+"qid": "Q935535",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Arros",
+"qid": "Q383268",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Bruche",
+"qid": "Q746324",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Savoureuse",
+"qid": "Q968936",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Nive",
+"qid": "Q974519",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Cooper Creek",
+"qid": "Q432278",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "San Miguel River",
+"qid": "Q7414974",
+"v": [
+"Ecuador"
+],
+"vq": [
+"Q736"
+]
+},
+{
+"s": "Duwamish River",
+"qid": "Q751663",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Yarkon River",
+"qid": "Q927016",
+"v": [
+"Israel"
+],
+"vq": [
+"Q801"
+]
+},
+{
+"s": "Sun Kosi",
+"qid": "Q7638365",
+"v": [
+"Nepal"
+],
+"vq": [
+"Q837"
+]
+},
+{
+"s": "Murrumbidgee River",
+"qid": "Q475597",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "American River",
+"qid": "Q466699",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "River Dart",
+"qid": "Q374873",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Amu Darya",
+"qid": "Q8493",
+"v": [
+"Uzbekistan",
+"Tajikistan",
+"Turkmenistan",
+"Afghanistan"
+],
+"vq": [
+"Q265",
+"Q863",
+"Q874",
+"Q889"
+]
+},
+{
+"s": "Cheonggyecheon",
+"qid": "Q495437",
+"v": [
+"South Korea"
+],
+"vq": [
+"Q884"
+]
+},
+{
+"s": "Anacostia River",
+"qid": "Q483607",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Raritan River",
+"qid": "Q749287",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "San Joaquin River",
+"qid": "Q751347",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Gomal River",
+"qid": "Q8501",
+"v": [
+"Afghanistan",
+"Pakistan"
+],
+"vq": [
+"Q889",
+"Q843"
+]
+},
+{
+"s": "Yellowstone River",
+"qid": "Q374772",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Sandie River",
+"qid": "Q7416346",
+"v": [
+"Taiwan"
+],
+"vq": [
+"Q865"
+]
+},
+{
+"s": "Uvac",
+"qid": "Q978571",
+"v": [
+"Bosnia and Herzegovina",
+"Serbia"
+],
+"vq": [
+"Q225",
+"Q403"
+]
+},
+{
+"s": "Thames River",
+"qid": "Q3246856",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "River Fal",
+"qid": "Q3242393",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "River Alt",
+"qid": "Q3247916",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Lluta River",
+"qid": "Q737718",
+"v": [
+"Chile"
+],
+"vq": [
+"Q298"
+]
+},
+{
+"s": "Loa River",
+"qid": "Q737831",
+"v": [
+"Chile"
+],
+"vq": [
+"Q298"
+]
+},
+{
+"s": "Aconcagua River",
+"qid": "Q738745",
+"v": [
+"Chile"
+],
+"vq": [
+"Q298"
+]
+},
+{
+"s": "Lukenie River",
+"qid": "Q913801",
+"v": [
+"Democratic Republic of the Congo"
+],
+"vq": [
+"Q974"
+]
+},
+{
+"s": "Bee Branch",
+"qid": "Q32837985",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "South Fabius River",
+"qid": "Q35313594",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Sarayu",
+"qid": "Q3241461",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Lutshuadi River",
+"qid": "Q3267924",
+"v": [
+"Democratic Republic of the Congo"
+],
+"vq": [
+"Q974"
+]
+},
+{
+"s": "Kunar River",
+"qid": "Q8519",
+"v": [
+"Pakistan",
+"Afghanistan"
+],
+"vq": [
+"Q843",
+"Q889"
+]
+},
+{
+"s": "Vanjiar River",
+"qid": "Q51877515",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Puravadayanar River",
+"qid": "Q51877719",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Pilica",
+"qid": "Q750418",
+"v": [
+"Poland"
+],
+"vq": [
+"Q36"
+]
+},
+{
+"s": "Coal River",
+"qid": "Q32163319",
+"v": [
+"New Zealand"
+],
+"vq": [
+"Q664"
+]
+},
+{
+"s": "Des Plaines River",
+"qid": "Q8637",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Uono River",
+"qid": "Q3304165",
+"v": [
+"Japan"
+],
+"vq": [
+"Q17"
+]
+},
+{
+"s": "Diezmo River",
+"qid": "Q32732681",
+"v": [
+"Philippines"
+],
+"vq": [
+"Q928"
+]
+},
+{
+"s": "River Ocoa",
+"qid": "Q9072006",
+"v": [
+"Dominican Republic"
+],
+"vq": [
+"Q786"
+]
+},
+{
+"s": "Kabul River",
+"qid": "Q8515",
+"v": [
+"Pakistan",
+"Afghanistan"
+],
+"vq": [
+"Q843",
+"Q889"
+]
+},
+{
+"s": "Ottauquechee River",
+"qid": "Q3306028",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Roper River",
+"qid": "Q743160",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Werribee River",
+"qid": "Q7983578",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Wyong River",
+"qid": "Q8040428",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Ruwer",
+"qid": "Q702418",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "Naab",
+"qid": "Q702507",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "Yellow River",
+"qid": "Q7355",
+"v": [
+"People's Republic of China"
+],
+"vq": [
+"Q148"
+]
+},
+{
+"s": "Shingo River",
+"qid": "Q3305996",
+"v": [
+"India",
+"Pakistan"
+],
+"vq": [
+"Q668",
+"Q843"
+]
+},
+{
+"s": "Tawi River",
+"qid": "Q3306198",
+"v": [
+"India",
+"Pakistan"
+],
+"vq": [
+"Q668",
+"Q843"
+]
+},
+{
+"s": "Daugava",
+"qid": "Q8197",
+"v": [
+"Russia",
+"Latvia",
+"Belarus"
+],
+"vq": [
+"Q159",
+"Q211",
+"Q184"
+]
+},
+{
+"s": "Northern Dvina",
+"qid": "Q8187",
+"v": [
+"Russia"
+],
+"vq": [
+"Q159"
+]
+},
+{
+"s": "Arkansas River",
+"qid": "Q8319",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "River Tern",
+"qid": "Q3321333",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Dryfe Water",
+"qid": "Q3335014",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Vettar River",
+"qid": "Q7923806",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Capibaribe River",
+"qid": "Q3352970",
+"v": [
+"Brazil"
+],
+"vq": [
+"Q155"
+]
+},
+{
+"s": "River Tees",
+"qid": "Q515022",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Gomti River",
+"qid": "Q477676",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "French Broad River",
+"qid": "Q478303",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Ajay River",
+"qid": "Q3350175",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Amur River",
+"qid": "Q6862",
+"v": [
+"Russia",
+"People's Republic of China"
+],
+"vq": [
+"Q159",
+"Q148"
+]
+},
+{
+"s": "Valea Voenilor",
+"qid": "Q3309664",
+"v": [
+"Romania"
+],
+"vq": [
+"Q218"
+]
+},
+{
+"s": "Illinois River",
+"qid": "Q8321",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Kankakee River",
+"qid": "Q8642",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Scheldt",
+"qid": "Q37620",
+"v": [
+"France",
+"Belgium",
+"Netherlands"
+],
+"vq": [
+"Q142",
+"Q31",
+"Q55"
+]
+},
+{
+"s": "Fulda",
+"qid": "Q6434",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "Pechora",
+"qid": "Q8168",
+"v": [
+"Russia"
+],
+"vq": [
+"Q159"
+]
+},
+{
+"s": "Euphrates",
+"qid": "Q34589",
+"v": [
+"Iraq",
+"Turkey",
+"Syria"
+],
+"vq": [
+"Q796",
+"Q43",
+"Q858"
+]
+},
+{
+"s": "Sarthe",
+"qid": "Q736600",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Tigris",
+"qid": "Q35591",
+"v": [
+"Iraq",
+"Turkey",
+"Syria"
+],
+"vq": [
+"Q796",
+"Q43",
+"Q858"
+]
+},
+{
+"s": "Hino River",
+"qid": "Q3307256",
+"v": [
+"Japan"
+],
+"vq": [
+"Q17"
+]
+},
+{
+"s": "Asuwa River",
+"qid": "Q3307289",
+"v": [
+"Japan"
+],
+"vq": [
+"Q17"
+]
+},
+{
+"s": "Methow River",
+"qid": "Q3307375",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Gardon",
+"qid": "Q497327",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Agly",
+"qid": "Q394311",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Agout",
+"qid": "Q395784",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "Ain",
+"qid": "Q405836",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "River Tweed",
+"qid": "Q503262",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "River Tone",
+"qid": "Q3309135",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "River Yeo",
+"qid": "Q3309166",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Ahja River",
+"qid": "Q400301",
+"v": [
+"Estonia"
+],
+"vq": [
+"Q191"
+]
+},
+{
+"s": "Helmand River",
+"qid": "Q8510",
+"v": [
+"Iran",
+"Afghanistan"
+],
+"vq": [
+"Q794",
+"Q889"
+]
+},
+{
+"s": "Naf River",
+"qid": "Q496952",
+"v": [
+"Bangladesh",
+"Myanmar"
+],
+"vq": [
+"Q902",
+"Q836"
+]
+},
+{
+"s": "Sindh River",
+"qid": "Q3308162",
+"v": [
+"India"
+],
+"vq": [
+"Q668"
+]
+},
+{
+"s": "Malir River",
+"qid": "Q3306960",
+"v": [
+"Pakistan"
+],
+"vq": [
+"Q843"
+]
+},
+{
+"s": "Chanthaburi river",
+"qid": "Q35441201",
+"v": [
+"Thailand"
+],
+"vq": [
+"Q869"
+]
+},
+{
+"s": "Breg",
+"qid": "Q316397",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "Toce",
+"qid": "Q679808",
+"v": [
+"Italy"
+],
+"vq": [
+"Q38"
+]
+},
+{
+"s": "Goulburn River",
+"qid": "Q609096",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Harvey River",
+"qid": "Q660766",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Mono River",
+"qid": "Q268624",
+"v": [
+"Togo",
+"Benin"
+],
+"vq": [
+"Q945",
+"Q962"
+]
+},
+{
+"s": "Epte",
+"qid": "Q990106",
+"v": [
+"France"
+],
+"vq": [
+"Q142"
+]
+},
+{
+"s": "River Hipper",
+"qid": "Q7337503",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "River Loxley",
+"qid": "Q7337601",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "River Rivelin",
+"qid": "Q7337755",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "River Rother",
+"qid": "Q7337775",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "River Ryton",
+"qid": "Q7337784",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Loddon River",
+"qid": "Q1860106",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Ovens River",
+"qid": "Q1861761",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Wimmera River",
+"qid": "Q3569244",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Woady Yaloak River",
+"qid": "Q8028950",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "Yarriambiack Creek",
+"qid": "Q8049560",
+"v": [
+"Australia"
+],
+"vq": [
+"Q408"
+]
+},
+{
+"s": "River Sheaf",
+"qid": "Q1789035",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "River Idle",
+"qid": "Q3147880",
+"v": [
+"United Kingdom"
+],
+"vq": [
+"Q145"
+]
+},
+{
+"s": "Provo River",
+"qid": "Q4379655",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Au Sable River",
+"qid": "Q4818973",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Hutchinson River",
+"qid": "Q12060632",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "New River",
+"qid": "Q14686281",
+"v": [
+"United States"
+],
+"vq": [
+"Q30"
+]
+},
+{
+"s": "Black Elster",
+"qid": "Q149182",
+"v": [
+"Germany"
+],
+"vq": [
+"Q183"
+]
+},
+{
+"s": "Bheri River",
+"qid": "Q3695384",
+"v": [
+"Nepal"
+],
+"vq": [
+"Q837"
+]
+},
+{
+"s": "Huangpu River",
+"qid": "Q99785",
+"v": [
+"People's Republic of China"
+],
+"vq": [
+"Q148"
+]
+}
+]
