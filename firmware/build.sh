@@ -13,13 +13,14 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 set -euo pipefail
 cd "$(dirname "$0")"
-BOARD=M2; REL=0; RU=0; CLEAN=0
+BOARD=M2; REL=0; RU=0; CLEAN=0; XOPTS=()
 for a in "$@"; do
     case $a in
         release) REL=1 ;;
         ru) RU=1 ;;
         -clean) CLEAN=1 ;;
         -h|--help) sed -n 2,10p "$0"; exit 0 ;;
+        -D*) XOPTS+=("$a") ;;   # a cmake option (-DATHENA_MHZ=252)
         *) BOARD=$(echo "$a" | tr a-z A-Z) ;;
     esac
 done
@@ -31,7 +32,7 @@ if [ $RU = 1 ]; then B=$B-ru; OPTS+=(-DATHENA_RU=ON); else OPTS+=(-DATHENA_RU=OF
 # The shell may export a stale PICO_SDK_PATH; use it only if it exists.
 [ -d "${PICO_SDK_PATH:-}" ] || PICO_SDK_PATH="$HOME/pico/pico-sdk"
 cmake -S . -B "$B" -G Ninja -DCMAKE_BUILD_TYPE=Release -DFRANK_BOARD="$BOARD" -DPICO_SDK_PATH="$PICO_SDK_PATH" \
-    "${OPTS[@]}" ${FRANK_SDK:+-DFRANK_SDK=$FRANK_SDK} > "$B.cmake.log" 2>&1 || { tail -20 "$B.cmake.log"; exit 1; }
+    "${OPTS[@]}" ${XOPTS[@]+"${XOPTS[@]}"} ${FRANK_SDK:+-DFRANK_SDK=$FRANK_SDK} > "$B.cmake.log" 2>&1 || { tail -20 "$B.cmake.log"; exit 1; }
 if ! cmake --build "$B" > "$B.build.log" 2>&1; then
     grep -E "error|FAILED" "$B.build.log" | head -20
     echo "build failed: $B.build.log" >&2; exit 1

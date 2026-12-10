@@ -14,6 +14,20 @@ if(NOT FRANK_SDK)
     set(FRANK_SDK ${CMAKE_CURRENT_LIST_DIR}/frank-sdk)
 endif()
 include(${FRANK_SDK}/cmake/board.cmake)
+
+# -DATHENA_MHZ=252|504 runs this clock instead of the board file's (the
+# release images come at both): every source gets it, frank-sdk's included
+set(ATHENA_MHZ "" CACHE STRING "clk_sys in MHz (252 or 504) instead of the board file's")
+if(ATHENA_MHZ)
+    if(ATHENA_MHZ GREATER_EQUAL 504)
+        set(_vreg VREG_VOLTAGE_1_65)
+    elseif(ATHENA_MHZ GREATER_EQUAL 378)
+        set(_vreg VREG_VOLTAGE_1_50)
+    else()
+        set(_vreg VREG_VOLTAGE_1_10)
+    endif()
+    add_compile_definitions(FRANK_CPU_MHZ=${ATHENA_MHZ} FRANK_VREG=${_vreg})
+endif()
 include(${FRANK_SDK_DIR}/pico_sdk_import.cmake)
 
 project(athena C CXX ASM)
